@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en"><head><meta name="robots" content="noindex,nofollow"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cuevas Drive In | Chicken fried steak, burritos and burgers | Lubbock, Texas</title>
+<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Barlow:ital,wght@0,500;0,700;1,500&family=Permanent+Marker&family=Zilla+Slab:ital,wght@1,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../fx/fx.css">
+<style>
+:root{--beam:#a5121f;--dk:#4f070e;--sign:#ffd21f;--ink:#17110c;--wood:#3b2114;--tile:#e9e0cf;--lime:#c8ff4a;--teal:#2d7f6f}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--tile);color:var(--ink);font-family:'Barlow',sans-serif;overflow-x:clip}
+a{color:inherit;text-decoration:none}
+.A{font-family:'Alfa Slab One',serif;font-weight:400}
+.Z{font-family:'Zilla Slab',serif;font-style:italic;font-weight:600}
+.M{font-family:'Permanent Marker',cursive}
+.split{padding-bottom:.2em;margin-bottom:-.16em}
+.loader{background:var(--sign)}.loader .A{font-size:120px}
+
+/* string lights hang across the beam */
+.bulbs{position:absolute;left:0;right:0;top:0;height:120px;z-index:6;pointer-events:none}
+.bulbs svg{position:absolute;inset:0;width:100%;height:100%}
+.bulbs i{position:absolute;width:15px;height:24px;border-radius:8px 8px 10px 10px;background:#ffe9a8;box-shadow:0 0 22px 7px rgba(255,214,110,.65);animation:tw 3s ease-in-out infinite}
+.bulbs i::before{content:"";position:absolute;left:3px;top:-9px;width:9px;height:10px;background:#1f4a35;border-radius:2px}
+@keyframes tw{50%{opacity:.5}}
+.hero{position:relative;height:100vh;min-height:820px;overflow:hidden;background:var(--beam);color:#fff;background-image:linear-gradient(rgba(0,0,0,.14) 3px,transparent 3px),linear-gradient(90deg,rgba(0,0,0,.14) 3px,transparent 3px);background-size:300px 150px}
+.blob{position:absolute;width:760px;height:760px;border-radius:50%;left:var(--cx,60%);top:var(--cy,40%);transform:translate(-50%,-50%);background:radial-gradient(circle,rgba(255,170,30,.55),transparent 65%);transition:left .5s ease-out,top .5s ease-out;pointer-events:none}
+.plate{position:absolute;right:-170px;bottom:-150px;width:800px;height:800px;border-radius:50%;overflow:hidden;animation:spin 70s linear infinite;box-shadow:0 0 0 16px #f5efe2,0 0 0 24px #6d3517,0 40px 90px rgba(0,0,0,.5)}
+.plate img{width:100%;height:100%;object-fit:cover;transform:scale(1.04)}
+.hero h1{position:absolute;left:50px;top:130px;z-index:3;font-size:min(21.5vw,330px);line-height:1;letter-spacing:-.01em}
+.hero h1 .ch{filter:saturate(1.2) contrast(1.05) brightness(1.2) drop-shadow(0 5px 0 rgba(60,0,0,.55))}
+.hero .sub{position:absolute;left:60px;top:min(calc(130px + 23vw),482px);z-index:4;font-size:62px;line-height:1.05;color:var(--sign)}
+.board{position:absolute;left:60px;bottom:92px;z-index:4;width:600px;background:var(--sign);color:var(--ink);padding:24px 30px;box-shadow:inset 0 0 0 4px var(--sign),inset 0 0 0 7px #b38b00,0 14px 30px rgba(0,0,0,.4);border-radius:10px;font-size:21px;line-height:1.4}
+.board .A{font-size:30px;display:flex;align-items:center;gap:14px;margin-bottom:6px}
+.board .A i{width:16px;height:16px;border-radius:50%;background:#8c7a33}.board.on .A i{background:#189a3c;box-shadow:0 0 0 5px rgba(24,154,60,.25)}
+.seal{position:absolute;right:540px;bottom:80px;width:176px;height:176px;z-index:5}
+.seal svg{position:absolute;inset:0;animation:spin 22s linear infinite;width:100%;height:100%}
+.seal b{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font:400 54px 'Alfa Slab One';color:#fff}
+.seal svg text{font:700 18.5px 'Barlow';letter-spacing:2.4px;fill:#fff}
+
+.good{background:var(--ink);color:#e7b24a;display:flex;justify-content:center;gap:34px;padding:24px 20px;font-size:40px}
+.good i{color:#d32231;font-style:normal}
+
+.two{padding:150px 60px 130px;display:grid;grid-template-columns:1.1fr 1fr;gap:70px;align-items:center}
+.two h2{font-size:132px;line-height:.98}.two h2 .r{color:var(--beam)}
+.two blockquote{font-size:50px;line-height:1.16;border-top:10px solid var(--sign);border-bottom:10px solid var(--sign);padding:32px 0}
+.two cite{display:block;font:500 18px 'Barlow';margin-top:20px}
+
+.cnt{padding:0 60px 150px;display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:120px;gap:22px}
+.cnt figure{position:relative;overflow:hidden;background:#fff;padding:12px 12px 58px;box-shadow:0 12px 26px rgba(70,40,10,.25);transition:rotate .4s}
+.cnt figure:hover{rotate:-1.3deg}
+.cnt img{width:100%;height:100%;object-fit:cover;display:block}
+.cnt figcaption{position:absolute;left:18px;bottom:13px;font:700 22px 'Barlow'}
+
+/* the specials board */
+.sp{background:var(--wood);padding:120px 60px}
+.led{background:#0d0f0c;border-radius:26px;padding:70px 70px 80px;max-width:1320px;margin:0 auto;box-shadow:0 0 0 8px var(--lime),0 0 60px 8px rgba(200,255,74,.55),inset 0 0 40px rgba(200,255,74,.22);position:relative}
+.led h2{font-size:130px;line-height:1.1;color:#ff7a3d;text-align:center;text-shadow:0 0 26px rgba(255,122,61,.55)}
+.led .g{display:grid;grid-template-columns:1fr 1fr;gap:56px 90px;margin-top:44px}
+.led h3{font-size:34px;font-weight:400;color:var(--lime);border-bottom:3px dashed rgba(200,255,74,.45);padding-bottom:8px;margin-bottom:12px}
+.led .it{position:relative;z-index:2;padding:8px 0;color:#fff6df;font-size:34px;line-height:1.15;transition:.25s}
+.led .it:hover{color:var(--sign);padding-left:14px}
+.led .it small{display:block;font:500 18px 'Barlow';color:#b9bfa8;margin-top:2px}
+.led .float{border:8px solid #fff}
+
+.room{display:grid;grid-template-columns:1fr 1fr;background:var(--teal);color:#fff;min-height:100vh}
+.room .p{overflow:hidden;position:relative}.room .p img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 0}
+.room .t{padding:100px 70px;display:flex;flex-direction:column;justify-content:center}
+.room h2{font-size:96px;line-height:1.02}.room p{font-size:25px;line-height:1.5;margin-top:30px;max-width:520px}
+
+.hs{background:var(--sign)}.hs .hs-track{align-items:center}
+.hs .intro{flex:0 0 600px}.hs .intro .A{font-size:128px;line-height:1}.hs .intro p{font-size:24px;margin-top:16px}
+.tk{flex:0 0 520px;height:500px;background:#fffdf4;padding:44px 40px;display:flex;flex-direction:column;justify-content:space-between;box-shadow:0 20px 40px rgba(110,80,0,.35);background-image:linear-gradient(transparent 46px,rgba(60,120,190,.22) 47px);background-size:100% 48px;clip-path:polygon(0 0,100% 0,100% 97%,95% 100%,90% 97%,85% 100%,80% 97%,75% 100%,70% 97%,65% 100%,60% 97%,55% 100%,50% 97%,45% 100%,40% 97%,35% 100%,30% 97%,25% 100%,20% 97%,15% 100%,10% 97%,5% 100%,0 97%)}
+.tk p{font-size:43px;line-height:48px}.tk small{font:700 18px 'Barlow';color:var(--beam);padding-bottom:20px}
+.sc{flex:0 0 640px;font-size:280px;color:var(--beam);line-height:1}
+
+.vis{background:var(--beam);color:#fff;padding:130px 60px 170px;display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center}
+.vis h2{font-size:120px;line-height:1;color:var(--sign)}
+.vis .ad{font-size:32px;line-height:1.35;margin:30px 0}
+.vis .ph{display:inline-block;background:var(--sign);color:var(--ink);font-size:40px;padding:18px 30px;border-radius:10px;box-shadow:inset 0 0 0 4px var(--sign),inset 0 0 0 7px #b38b00}
+.vis table{width:100%;border-collapse:collapse;background:#fffdf4;color:var(--ink);font-size:25px;box-shadow:0 20px 50px rgba(0,0,0,.35)}
+.vis td{padding:17px 28px;border-bottom:2px solid #eadfc8}.vis td:last-child{text-align:right;font-weight:700}
+.vis tr.n td{background:var(--sign)}.vis tr.c td{color:#6f614f}.vis tr.n.c td{color:#17110c}
+.static .hs{height:auto}.static .hs-sticky{position:relative}
+@media (max-width:820px){
+ .loader .A{font-size:16vw}
+ .hero{height:auto;min-height:100svh;padding:96px 20px 110px;display:flex;flex-direction:column}
+ .bulbs{height:70px}.bulbs i:nth-of-type(even){display:none}
+ .plate{order:3}.board{order:4}.hero h1,.hero .sub,.board,.plate{position:relative;left:auto;top:auto;right:auto;bottom:auto}
+ .hero h1{font-size:21vw;--foodsize:420px !important}.hero .sub{font-size:33px;margin-top:4px}
+ .plate{width:84vw;height:84vw;margin:34px auto 0;flex:none;box-shadow:0 0 0 8px #f5efe2,0 0 0 13px #6d3517}
+ .board{width:100%;margin-top:40px;padding:22px;font-size:18px}.board .A{font-size:21px}
+ .seal{display:none}.blob{width:420px;height:420px}
+ .good{flex-direction:column;align-items:center;gap:4px;font-size:32px}.good i{display:none}
+ .two{grid-template-columns:1fr;padding:80px 20px 60px;gap:40px}.two h2{font-size:16vw}.two blockquote{font-size:32px}
+ .cnt{display:block;padding:0 20px 70px}.cnt figure{margin-bottom:20px;height:84vw}
+ .sp{padding:60px 16px}.led{padding:40px 22px 46px;box-shadow:0 0 0 5px var(--lime),0 0 30px 4px rgba(200,255,74,.5)}.led h2{font-size:14.5vw}.led .g{grid-template-columns:1fr;gap:36px;margin-top:24px}.led .it{font-size:28px}
+ .room{display:block;min-height:0}.room .p{height:115vw}.room .t{padding:64px 20px 70px}.room h2{font-size:13vw}.room p{font-size:20px}
+ .hs .hs-track{scroll-padding-left:20px}.hs .intro .A{font-size:14vw}.tk{padding:34px 26px 40px !important;min-height:430px !important}.tk p{font-size:28px}.sc{font-size:34vw}
+ .vis{grid-template-columns:1fr;padding:76px 20px 130px;gap:44px}.vis h2{font-size:15vw}.vis .ad{font-size:23px}.vis .ph{font-size:29px}.vis table{font-size:20px}.vis td{padding:14px 16px}
+}
+</style></head>
+<body data-book="book.html" data-pvlabel="A preview made for Cuevas Drive In">
+<div class="loader"><div class="A split">Cuevas</div></div>
+<section class="hero"><div class="bulbs" id="bulbs"><svg viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 10Q240 110 480 20T960 20T1440 20" fill="none" stroke="#17110c" stroke-width="4"/></svg></div>
+<div class="blob"></div><div class="plate"><img src="img/gm05.jpg" alt="Chicken fried steak with white gravy, fries, toast and salad"></div>
+<h1 class="A split foodtext" data-food="img/tex.jpg" style="--foodsize:760px">Cuevas</h1>
+<div class="sub Z">chicken fried steak, burritos<br>&amp; burgers in Lubbock.</div>
+<div class="board" id="bd"><div class="A"><i></i><span>Cuevas Drive In</span></div><span id="bt">2013 N Ash Ave, Lubbock</span><br>(806) 500-3366</div>
+<div class="seal"><svg viewBox="0 0 200 200"><circle cx="100" cy="100" r="98" fill="#17110c"/><path id="c" d="M100 100m-74 0a74 74 0 1 1 148 0a74 74 0 1 1 -148 0" fill="none"/><text><textPath href="#c" textLength="456">190 GOOGLE REVIEWS ★ 190 GOOGLE REVIEWS ★ </textPath></text></svg><b>4.5</b></div>
+</section>
+<div class="good Z"><span>Good Food</span><i>★</i><span>Good Friends</span><i>★</i><span>Good Times</span></div>
+
+<section class="two"><h2 class="A"><span class="split">Come hungry,</span><span class="split r">wear stretchy pants.</span></h2>
+<blockquote class="Z" data-reveal>"it was the best carne guisada burrito I have had in Lubbock"<cite>Glafiro Garcia, Google review</cite></blockquote></section>
+
+<section class="cnt">
+<figure style="grid-area:1/1/span 5/span 7"><img src="img/gm08.jpg" alt="Steak covered in white gravy with green beans, mashed potatoes and toast"><figcaption>Gravy, green beans, toast</figcaption></figure>
+<figure style="grid-area:1/8/span 5/span 5"><img src="img/gm09.jpg" alt="Burger and fries on a tray" style="object-position:50% 75%"><figcaption>Burger and fries</figcaption></figure>
+<figure style="grid-area:6/1/span 4/span 4"><img src="img/gm03.jpg" alt="Eggs, sausage patties, beans and potatoes" style="object-position:50% 55%"><figcaption>Eggs, sausage, beans</figcaption></figure>
+<figure style="grid-area:6/5/span 4/span 4"><img src="img/gm02.jpg" alt="Enchiladas with rice and beans"><figcaption>Enchiladas, rice, beans</figcaption></figure>
+<figure style="grid-area:6/9/span 4/span 4"><img src="img/gm07.jpg" alt="Hamburger steak with onions, salad and crinkle fries"><figcaption>Hamburger steak and onions</figcaption></figure>
+</section>
+
+<section class="sp" id="menu"><div class="led hoverlist"><h2 class="M">Specials</h2><div class="g M">
+<div><h3>Plates</h3><div class="it" data-img="img/gm05.jpg">Chicken Fried Steak<small>white gravy, fries, toast, salad</small></div><div class="it" data-img="img/gm02.jpg">Enchiladas<small>with rice and beans</small></div><div class="it" data-img="img/gm07.jpg">Hamburger Steak<small>with onions</small></div></div>
+<div><h3>Rolled up</h3><div class="it">Carne Guisada Burrito<small>with cheese, in a homemade tortilla</small></div><div class="it">Breakfast Burritos<small>homemade tortillas</small></div></div>
+<div><h3>Burgers</h3><div class="it" data-img="img/gm09.jpg">Cheeseburger<small>add bacon</small></div><div class="it" data-img="img/gm09.jpg">Handcut Fries<small>"so good!!!"</small></div></div>
+<div><h3>And then</h3><div class="it" data-img="img/gm03.jpg">Eggs &amp; Sausage<small>with beans and potatoes</small></div><div class="it">Brownie<small>"I didn't order a second brownie"</small></div></div>
+</div></div></section>
+
+<section class="room"><div class="p"><img src="img/room.jpg" alt="Inside Cuevas, the red beam, kitchen counter and hanging sign"></div><div class="t"><h2 class="A">Pull up a red chair.</h2><p>A red beam over the kitchen window, a string of lights overhead, and a guitar hanging by the counter.</p><p>Breakfast and lunch, Tuesday to Saturday.</p></div></section>
+
+<section class="hs" id="reviews"><div class="hs-sticky"><div class="hs-track">
+<div class="intro"><div class="A split">Order up!</div><p>4.5 stars from 190 Google reviews. Keep scrolling.</p></div>
+<div class="tk"><p class="Z">"The burger was juicy, the fries disappeared faster than my willpower"</p><small>Maria Nicole</small></div>
+<div class="tk"><p class="Z">"Everything taste so fresh and you can't go wrong with homemade tortillas."</p><small>Jessica Marquez</small></div>
+<div class="tk"><p class="Z">"absolutely WONDERFUL and the handcut fries were so good!!!"</p><small>Jeannie Stevens</small></div>
+<div class="tk"><p class="Z">"Breakfast burritos homemade tortillas , chicken fried steaks are the best!"</p><small>Google review</small></div>
+<div class="sc A">4.5</div></div></div></section>
+
+<section class="vis" id="visit"><div><h2 class="A">N Ash Ave.</h2><p class="ad">2013 N Ash Ave<br>Lubbock, TX 79403</p><a class="ph A" href="#">(806) 500-3366</a></div>
+<table id="tb"></table></section>
+<script src="../fx/fx.js"></script>
+<script>
+(()=>{
+const b=document.getElementById('bulbs');for(let i=0;i<14;i++){const e=document.createElement('i'),t=(i+.5)/14;const u=t*3%1,seg=Math.floor(t*3);const y=seg===0?(1-u)*(1-u)*10+2*u*(1-u)*110+u*u*20:seg===1?20*(1-u)*(1-u)+2*u*(1-u)*-70+20*u*u:20*(1-u)*(1-u)+2*u*(1-u)*110+20*u*u;
+ e.style.left=`calc(${t*100}% - 7px)`;e.style.top=Math.max(8,y)/120*100+'%';e.style.animationDelay=-i*.7+'s';b.appendChild(e)}
+const n=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Chicago'})),d=n.getDay(),m=n.getHours()*60+n.getMinutes();
+const H={2:[420,840],3:[420,840],4:[420,840],5:[420,840],6:[480,780]},nm=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'],f=x=>(x/60>12?x/60-12:x/60)+(x<720?' AM':' PM');
+const h=H[d],on=h&&m>=h[0]&&m<h[1];let t;if(on)t='Open now until '+f(h[1]);else if(h&&m<h[0])t='Opens today at '+f(h[0]);else{let k=(d+1)%7;while(!H[k])k=(k+1)%7;t='Opens '+nm[k]+' at '+f(H[k][0])}
+document.getElementById('bd').classList.toggle('on',!!on);document.getElementById('bt').textContent=t+'. 2013 N Ash Ave, Lubbock.';
+document.getElementById('tb').innerHTML=[2,3,4,5,6,0,1].map(i=>`<tr class="${i===d?'n':''} ${H[i]?'':'c'}"><td>${nm[i]}</td><td>${H[i]?f(H[i][0])+' to '+f(H[i][1]):'Closed'}</td></tr>`).join('');
+})();
+</script></body></html>
