@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en-GB"><head><meta name="robots" content="noindex,nofollow"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Deli 1936 | James Reckitt Avenue, Hull</title>
+<link href="https://fonts.googleapis.com/css2?family=Saira+Stencil+One&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400;1,6..72,500&family=Barlow:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../fx/fx.css">
+<style>
+:root{--slate:#33322f;--brick:#c9622f;--wine:#6b1226;--rose:#b22a48;--lace:#f7f3ea;--gold:#c8962c;--leaf:#3f5b38}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--lace);color:var(--slate);font-family:Barlow,sans-serif;font-weight:500;overflow-x:clip}
+a{color:inherit;text-decoration:none}
+.S{font-family:'Saira Stencil One',sans-serif;font-weight:400;line-height:1;text-transform:uppercase}
+.N{font-family:Newsreader,serif;font-style:italic;font-weight:400;line-height:1.12}
+.loader{background:var(--wine);color:var(--lace)}.loader .S{font-size:100px}
+.scallop{height:34px;background:radial-gradient(circle at 50% 0,var(--c,var(--wine)) 69%,transparent 71%) 0 0/60px 34px repeat-x;position:relative;z-index:5;margin-bottom:-34px}
+/* the two front doors */
+.front{height:230vh;position:relative;background:var(--slate)}
+.stick{position:sticky;top:0;height:100vh;min-height:640px;overflow:hidden;perspective:1700px}
+.stick>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(calc(1.25 - var(--o,0)*.22))}
+.stick .veil{position:absolute;inset:0;background:linear-gradient(90deg,rgba(40,20,14,.82),rgba(40,20,14,.15) 70%);opacity:var(--o,0)}
+.fas{position:absolute;top:0;left:0;right:0;z-index:6;background:var(--slate);color:#f4f1e8;padding:22px 0;border-bottom:8px solid #23221f}
+.fas .marq span{font-size:38px;padding-right:22px}
+.aw{position:absolute;z-index:5;left:0;right:0;top:88px;height:34px;background:radial-gradient(circle at 50% 0,var(--wine) 69%,transparent 71%) 0 0/60px 34px repeat-x}
+.dr{position:absolute;top:82px;bottom:0;width:50%;background:linear-gradient(90deg,#fbfaf7,#e7e4dc);border:26px solid #f8f6f1;box-shadow:inset 0 0 0 3px #c9c4b6}
+.dr.l{left:0;transform-origin:0 50%;transform:rotateY(calc(var(--o,0)*-100deg))}.dr.r{right:0;transform-origin:100% 50%;transform:rotateY(calc(var(--o,0)*100deg))}
+.dr .sg{height:34%;background:var(--slate);color:#f4f1e8;display:grid;place-items:center;font-size:170px;outline:4px solid #f4f1e8;outline-offset:-16px}
+.dr .gl{position:absolute;left:0;right:0;top:calc(34% + 26px);bottom:0;background:linear-gradient(125deg,#20302d 0 30%,#33504a 30% 42%,#1b2926 42%);color:#f4e6b8;display:flex;flex-direction:column;gap:14px;align-items:center;justify-content:center;text-align:center;font-size:25px;padding:20px}
+.dr .gl .N{font-size:52px}
+.dr:after{content:"";position:absolute;top:56%;width:16px;height:100px;border-radius:8px;background:#25241f}.dr.l:after{right:-21px}.dr.r:after{left:-21px}
+.in{position:absolute;left:70px;bottom:120px;width:780px;color:#fff;opacity:calc(var(--o,0)*2 - 1)}
+.in h1{font-size:108px}.in p{font-size:36px;margin-top:18px}
+.welcome{padding:150px 70px 120px;display:grid;grid-template-columns:1fr 420px;gap:80px;align-items:center;background:radial-gradient(circle,#e6dcc8 2px,transparent 3px) 0 0/22px 22px}
+.welcome .N{font-size:86px;color:var(--wine)}.welcome .by{margin-top:24px;font-size:18px;font-weight:700}
+.plate{width:400px;height:400px;border-radius:50%;background:#fffdf8;border:10px solid var(--gold);box-shadow:inset 0 0 0 18px #fffdf8,inset 0 0 0 46px #f3d4d9,0 24px 60px rgba(70,20,20,.2);display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:20px}
+.plate .S{font-size:120px;color:var(--rose)}
+.col{position:relative;height:1640px;background:var(--brick);color:#fff;overflow:clip}
+.col .w{position:absolute;z-index:3;font-size:190px;pointer-events:none;line-height:1}
+.col .w.n{font-family:Newsreader;font-style:italic;font-size:210px}
+.col .ph{position:absolute;overflow:hidden;border:12px solid var(--lace);z-index:1}.col .ph img{width:100%;height:100%;object-fit:cover}
+/* tiered stand */
+.tiers{display:grid;grid-template-columns:1fr 1fr;background:var(--lace)}
+.tiers .im{position:sticky;top:0;height:100vh;overflow:hidden;background:#2b2320}.tiers .im img{width:100%;height:100%;object-fit:cover;transition:transform 1s cubic-bezier(.2,.8,.2,1),object-position 1s}
+.tiers[data-t="1"] .im img{transform:scale(1.5) translateY(18%)}.tiers[data-t="2"] .im img{transform:scale(1.6) translateY(0)}.tiers[data-t="3"] .im img{transform:scale(1.35) translateY(-12%)}
+.step{min-height:88vh;padding:60px 70px;display:flex;flex-direction:column;justify-content:center}
+.step .n{font-size:30px;color:var(--gold)}.step h3{font-size:88px;color:var(--rose)}.step p{font-size:25px;line-height:1.5;margin-top:16px;max-width:520px}
+.menu{background:var(--slate);color:var(--lace);padding:130px 70px}
+.menu h2{font-size:150px}.menu .hl{margin-top:50px}
+.row{display:flex;justify-content:space-between;gap:30px;align-items:baseline;border-bottom:2px dotted #79756b;padding:20px 0}
+.row b{font-family:Newsreader;font-style:italic;font-weight:400;font-size:62px;line-height:1.1;transition:.35s}.row:hover b{color:#f3b7a0;padding-left:24px}.row span{font-size:19px;text-align:right;color:#d9d3c4}
+.hs{background:#f0cfd4}.hs-track{align-items:center}.intro{flex:0 0 640px;font-size:150px;color:var(--wine)}
+.card{flex:0 0 560px;min-height:440px;background:#fffdf8;border:6px solid var(--gold);border-radius:240px 240px 12px 12px;padding:120px 56px 44px;text-align:center;display:flex;flex-direction:column;justify-content:space-between;gap:24px}
+.card .N{font-size:38px}.hp{flex:0 0 520px;height:500px;overflow:hidden;border:12px solid #fffdf8}.hp img{width:100%;height:100%;object-fit:cover}
+.visit{position:relative;min-height:100vh;overflow:hidden;display:flex;align-items:center;justify-content:flex-end;padding:100px 70px;background:#222}
+.visit>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.glassy{position:relative;width:640px;padding:54px;background:rgba(50,46,42,.86);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);color:#fff;border-top:10px solid var(--wine)}
+.glassy h2{font-size:78px;margin-bottom:28px}.glassy p{font-size:22px;line-height:1.5;margin-bottom:22px}.glassy p b{display:block;color:#f3b7a0}
+#op{display:inline-block;padding:14px 24px;background:#55504a;font-weight:700;font-size:18px}#op.on{background:#b6d89a;color:#1c2a16}
+footer{background:var(--wine);color:var(--lace);padding:60px 70px 120px;text-align:center}footer .S{font-size:14vw}
+@media(max-width:820px){
+.front{height:190vh}.stick{min-height:0;height:100svh}.fas{padding:15px 0}.fas .marq span{font-size:24px}.aw{top:60px}.dr{top:56px;border-width:10px}.dr .sg{font-size:17vw;outline-offset:-8px;height:24%}.dr .gl{top:calc(24% + 10px);font-size:15px;padding:8px}.dr .gl .N{font-size:28px}.dr.l:after{right:-9px;width:8px}.dr.r:after{left:-9px;width:8px}
+.in{left:20px;right:20px;width:auto;bottom:100px}.in h1{font-size:16vw}.in p{font-size:25px}.stick .veil{background:linear-gradient(transparent,rgba(40,20,14,.92) 75%)}
+.welcome{grid-template-columns:1fr;padding:90px 20px 70px;gap:44px;justify-items:center}.welcome .N{font-size:46px}.plate{width:290px;height:290px}.plate .S{font-size:84px}
+.col .w{font-size:15vw!important}.col .ph{border-width:7px;height:74vw!important}.col .ph.tall{height:auto!important}
+.tiers{grid-template-columns:1fr}.tiers .im{height:46svh;z-index:2}.step{min-height:54svh;padding:34px 20px;justify-content:flex-start}.step h3{font-size:13vw}.step p{font-size:19px}
+.menu{padding:80px 20px}.menu h2{font-size:17vw}.row{flex-direction:column;gap:2px;padding:14px 0}.row b{font-size:36px}.row span{text-align:left;font-size:16px}
+.intro{font-size:17vw}.card{padding:90px 26px 34px;min-height:400px!important}.card .N{font-size:27px}.hp{height:92vw!important}.hs-track{scroll-padding-left:20px}
+.visit{padding:0;display:block;min-height:0}.visit>img{position:relative;height:70vw;display:block}.glassy{width:100%;padding:50px 20px;background:var(--slate)}.glassy h2{font-size:13vw}.glassy p{font-size:19px}footer{padding:50px 20px 110px}
+}
+</style></head>
+<body data-book="book.html" data-pvlabel="A preview made for Deli 1936">
+<div class="loader"><div class="S split">Deli 1936</div></div>
+<section class="front" id="front"><div class="stick"><img src="img/gm05.jpg" alt="Green soup in a white gold-rimmed cup, a bread roll and a floral plate on a lace cloth"><div class="veil"></div>
+<div class="in"><h1 class="S">Come in, sit down.</h1><p class="N">Lace on the table, roses on the china.</p></div>
+<div class="dr l"><div class="sg S">Deli</div><div class="gl"><span class="N">James Reckitt Avenue</span><span>Hull</span></div></div>
+<div class="dr r"><div class="sg S">1936</div><div class="gl"><span class="N">4.7 on Google</span><span>84 reviews</span></div></div>
+<div class="aw"></div><div class="fas"><div class="marq S"><div><span>Coffee • Breakfast • Brunch • Cakes • Bakes • Lunch •</span><span>Coffee • Breakfast • Brunch • Cakes • Bakes • Lunch •</span><span>Coffee • Breakfast • Brunch • Cakes • Bakes • Lunch •</span><span>Coffee • Breakfast • Brunch • Cakes • Bakes • Lunch •</span></div></div></div></div></section>
+<section class="welcome"><div><p class="N" data-reveal>"It's got a lovely cosy atmosphere and the food is fresh and tasty."</p><p class="by">Hazel Hayward, Google review, 5 stars</p></div><div class="plate"><span class="S">4.7</span><span>84 Google reviews</span></div></section>
+<section class="col"><div class="w n split" style="left:70px;top:70px">Boards,</div>
+<figure class="ph" data-speed=".1" style="left:640px;top:110px;width:730px;height:430px"><img src="img/gm07.jpg" alt="Long wooden board with cheese, crackers, pastries, pickles and dips"></figure>
+<figure class="ph" data-speed="-.08" style="left:70px;top:390px;width:470px;height:470px"><img src="img/gm06.jpg" alt="Box with a pink-filled sandwich, crisps, cucumber and sweets"></figure>
+<div class="w S split" style="left:600px;top:680px">boxes</div>
+<figure class="ph" data-speed=".08" style="left:700px;top:910px;width:640px;height:380px"><img src="img/gm01.jpg" alt="Afternoon tea style box of sandwiches, rocket, macarons and scones"></figure>
+<div class="w n split" style="left:70px;top:960px">and bakes.</div>
+<figure class="ph" data-speed="-.06" style="left:200px;top:1220px;width:460px;height:330px"><img src="img/gm08.jpg" alt="Golden folded pastry with a tomato and cheese topping"></figure></section>
+<section class="tiers" id="tiers" data-t="0"><div class="im"><img src="img/tiers.jpg" alt="Three-tier stand with sandwiches, filled pastries and cakes"></div><div>
+<div class="step" data-n="0"><h3 class="S">Afternoon tea</h3><p>Stacked on three tiers, over a lace cloth.</p><p class="N" style="font-size:38px">"Lovely afternoon tea will definitely do it again"</p><p>Chris Doughty, 5 stars</p></div>
+<div class="step" data-n="1"><span class="n S">Top</span><h3 class="N">Cakes and bakes</h3><p>The sweet end of the stand.</p></div>
+<div class="step" data-n="2"><span class="n S">Middle</span><h3 class="N">Pastries</h3><p>Filled, golden and close together.</p></div>
+<div class="step" data-n="3"><span class="n S">Bottom</span><h3 class="N">Sandwiches</h3><p>Cut small, piled on a white plate with more savoury pastry.</p></div></div></section>
+<section class="menu"><h2 class="S">On the counter</h2><div class="hl hoverlist">
+<div class="row" data-img="img/tiers.jpg"><b>Afternoon tea</b><span>mentioned in 9 Google reviews</span></div>
+<div class="row"><b>Breakfast and brunch</b><span>"Breakfast was very nice" Lisa Briers, 4 stars</span></div>
+<div class="row"><b>Sausage rolls</b><span>mentioned in 7 Google reviews</span></div>
+<div class="row"><b>Bakewell</b><span>"looked too good to leave!" Paul Clifford, 4 stars</span></div>
+<div class="row" data-img="img/cakes.jpg"><b>Cakes and traybakes</b><span>lined up in the counter</span></div>
+<div class="row" data-img="img/gm06.jpg"><b>Sandwiches</b><span>on stands and in boxes</span></div>
+<div class="row" data-img="img/gm07.jpg"><b>Boards</b><span>cheese, crackers, pastries, pickles</span></div>
+<div class="row" data-img="img/gm05.jpg"><b>Soup and a roll</b><span>served in a gold-rimmed cup</span></div>
+<div class="row"><b>Coffee</b><span>it's on the sign</span></div></div></section>
+<section class="hs"><div class="hs-sticky"><div class="hs-track"><div class="intro S">Over a cuppa</div>
+<div class="card"><p class="N">"Staff were friendly, and the selection of baked goods etc was also good."</p><b>Google review summary</b></div>
+<div class="hp"><img src="img/gm04.jpg" alt="Two wooden boards with filled rolls, crackers, cheese and grapes"></div>
+<div class="card"><p class="N">"We took out a sausage roll and piece of Bakewell to have at home too, as they looked too good to leave!"</p><b>Paul Clifford, 4 stars</b></div>
+<div class="card"><p class="N">"A nice option for a post parkrun breakfast"</p><b>Joseph Goodwin, 5 stars</b></div>
+<div class="hp"><img src="img/cakes.jpg" alt="Slices of traybake on slate in the counter"></div></div></div></section>
+<section class="visit"><img src="img/gm00.jpg" alt="Brick and white shopfront with the Deli 1936 sign"><div class="glassy"><h2 class="S">Find the awning</h2><p><b>Address</b>387 James Reckitt Ave, Hull HU8 0JE</p><p><b>Hours</b>Tuesday to Friday, 9 AM to 2 PM<br>Saturday, 9 AM to 1 PM<br>Sunday and Monday, closed</p><p><b>Say hello</b>On Facebook: Deli1936</p><p><b>Outside</b>Seating outdoors, and guests mention it's dog friendly</p><span id="op"></span></div></section>
+<footer><div class="S">Deli 1936</div><p>James Reckitt Avenue, Hull</p></footer>
+<script src="../fx/fx.js"></script><script>
+const fr=document.getElementById('front');function dr(){const r=fr.getBoundingClientRect();let k=-r.top/((r.height-innerHeight)*.75);fr.style.setProperty('--o',Math.max(0,Math.min(1,k)).toFixed(3))}addEventListener('scroll',dr,{passive:true});dr();
+const ti=document.getElementById('tiers'),so=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)ti.dataset.t=e.target.dataset.n}),{rootMargin:'-60% 0px -30% 0px'});document.querySelectorAll('.step').forEach(s=>so.observe(s));
+(()=>{const n=new Date(new Date().toLocaleString('en-US',{timeZone:'Europe/London'})),d=n.getDay(),m=n.getHours()*60+n.getMinutes(),c=d===6?780:840,on=d>1&&m>=540&&m<c,e=document.getElementById('op');e.classList.toggle('on',on);e.textContent=on?'Open now, until '+(d===6?'1':'2')+' PM':'Closed right now'})();
+</script></body></html>
