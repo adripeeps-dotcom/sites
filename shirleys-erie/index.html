@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en"><head><meta name="robots" content="noindex,nofollow"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Shirley's | Breakfast and Lunch | Erie, Pennsylvania</title>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800;900&family=Londrina+Solid:wght@400;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../fx/fx.css">
+<style>
+:root{--t:#43c6a8;--wall:#9be0e2;--y:#f9d25c;--k:#26292b;--cream:#f4f1df;--stone:#8d7a66}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--k);color:var(--k);font-family:'Archivo',sans-serif;font-size:19px;overflow-x:clip}
+a{color:inherit;text-decoration:none}
+.A{font-weight:900;letter-spacing:-.04em}.L{font-family:'Londrina Solid';font-weight:400;text-transform:uppercase}
+.ck{background:conic-gradient(var(--t) 25%,var(--y) 0 50%,var(--t) 0 75%,var(--y) 0) 0 0/56px 56px}
+.loader{background:var(--cream)}
+.dia{position:relative;display:grid;place-items:center;filter:drop-shadow(0 14px 26px rgba(0,0,0,.2))}
+.dia:before{content:"";position:absolute;inset:0;background:var(--t);clip-path:polygon(50% 0,100% 50%,50% 100%,0 50%)}
+.dia span{position:relative;font-weight:800;letter-spacing:-.03em}
+.loader .dia{width:640px;height:340px}.loader .dia span{font-size:96px}
+.tp{position:fixed;z-index:800;top:16px;right:20px;background:var(--k);color:#fff;font-weight:800;padding:14px 22px;border-radius:6px}
+.sl{position:sticky;top:0;height:100vh;min-height:720px;overflow:hidden;transform-origin:50% 0}
+.s1{background:#9cc4e6}
+.s1>img{position:absolute;left:0;right:0;bottom:0;width:100%;height:100%;object-fit:cover;object-position:50% 100%}
+.board{position:absolute;left:-6px;right:-6px;top:9vh;height:40vh;min-height:300px;display:grid;grid-template-columns:150px 1fr 150px;background:var(--cream);border:6px solid var(--k);z-index:2;transform-origin:50% -60px;animation:drop 1.3s 1.2s cubic-bezier(.2,1.3,.4,1) both;box-shadow:0 30px 60px rgba(0,0,0,.35)}
+@keyframes drop{from{transform:translateY(-120%) rotate(3deg)}to{transform:none}}
+.board .m{position:relative;display:grid;place-items:center}
+.board .L{position:absolute;font-size:76px;line-height:1}.board .L.b{left:26px;top:18px}.board .L.l{right:26px;bottom:18px}
+.board .dia{width:min(54vw,740px);height:88%}.board .dia span{font-size:110px}
+.s1 .low{position:absolute;z-index:3;left:5vw;right:5vw;bottom:90px;display:flex;justify-content:space-between;align-items:flex-end;gap:30px}
+.s1 .low>div{background:var(--k);color:#fff;padding:20px 26px;border-radius:6px;line-height:1.45;font-weight:500}
+.s1 .low i{display:inline-block;width:12px;height:12px;border-radius:50%;background:#999;margin-right:10px}.s1 .low .on i{background:#58e08a}
+.s1 .low b{color:var(--y)}
+.s2{background:var(--y);display:grid;grid-template-columns:1fr 1fr}
+.s2 .n{padding:90px 5vw;display:flex;flex-direction:column;justify-content:center}
+.s2 .big{font-size:230px;line-height:1}.s2 h2{font-size:44px;line-height:1.1}.s2 p{font-size:27px;line-height:1.4;margin-top:26px;max-width:540px;font-weight:700}
+.s2 .im{position:relative}.s2 .im img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.s3{background:var(--wall);padding-top:80px}
+.s3 h2{font-size:110px;line-height:1.05;padding:0 5vw}
+.s3 .hint{padding:4px 5vw 18px;font-weight:700}
+.reel{display:flex;gap:34px;overflow-x:auto;padding:10px 5vw 20px;scrollbar-width:none;cursor:grab;touch-action:pan-x pan-y}
+.reel::-webkit-scrollbar{display:none}.reel.g{cursor:grabbing}
+.plt{flex:0 0 400px;background:var(--cream);padding:16px 16px 22px;border-radius:8px;user-select:none}
+.plt img{width:100%;height:calc(100vh - 520px);min-height:250px;object-fit:cover;pointer-events:none;border-radius:4px}
+.plt b{display:block;font-size:26px;margin-top:12px}.plt span{font-weight:500}
+.s4{display:grid;place-items:center;padding:20px 5vw 80px}
+.cover{background:linear-gradient(var(--y) 0 60%,#a9d8dc 60%);padding:26px 64px;width:min(1120px,100%);border:14px solid #1a1a1a;border-radius:6px}
+.cover .pg{background:#fff;padding:18px 60px 24px;text-align:center}
+.cover .dia{width:330px;height:150px;margin:0 auto 18px}.cover .dia span{font-size:46px}
+.cover h2{font-size:40px;line-height:1.2}
+.cover .g{display:grid;grid-template-columns:1fr 1fr;gap:10px 60px;text-align:left;margin-top:24px}
+.cover .g p{border-bottom:2px solid var(--t);padding:8px 0;font-weight:800;font-size:22px;line-height:1.25}.cover .g small{display:block;font-weight:500;font-size:17px}
+.cover .nt{margin-top:24px;font-weight:700}
+.s5{background:linear-gradient(var(--y) 0 64%,var(--wall) 64%)}
+.s5 h2{font-size:78px;padding:70px 5vw 0;line-height:1.05}
+.frames{display:grid;grid-template-columns:repeat(4,1fr);gap:26px;padding:30px 5vw 0;align-items:start}
+.fr{background:#fff;border:12px solid #1c1c1c;padding:26px 24px;font-weight:700;font-size:25px;line-height:1.22;box-shadow:0 12px 24px rgba(0,0,0,.28);transition:transform .35s;transform-origin:50% -20px}
+.fr:hover{transform:rotate(-3deg)}.fr small{display:block;font-weight:500;font-size:17px;margin-top:16px}
+.fr.eg{text-align:center;font-weight:500;letter-spacing:.06em;font-size:24px;line-height:1.35}
+.fr:nth-child(2n){margin-top:30px}
+.fr.y{background:var(--cream)}
+.s5 .ct{position:absolute;left:0;right:0;bottom:0;height:36vh;background:url(img/counter.jpg) 50% 60%/cover}
+.s6{background:var(--t);display:grid;grid-template-columns:1.15fr 1fr}
+.s6 .l{padding:70px 5vw;display:flex;flex-direction:column;justify-content:center}
+.s6 h2{font-size:100px;line-height:1.02}
+.s6 table{border-collapse:collapse;margin:26px 0;font-size:22px;font-weight:700}.s6 td{padding:6px 34px 6px 0}
+.s6 p{font-size:22px;line-height:1.45;font-weight:500}.s6 .go{align-self:flex-start;margin-top:22px;background:var(--k);color:#fff;font-weight:800;padding:18px 28px;border-radius:6px}
+.s6 .r{position:relative}.s6 .r img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+footer{position:relative;z-index:5;background:var(--k);color:#fff;padding:36px 5vw 100px;display:flex;justify-content:space-between;align-items:center}footer .A{font-size:60px}
+footer:before{content:"";position:absolute;left:0;right:0;top:0;height:14px;background:conic-gradient(var(--t) 25%,var(--y) 0 50%,var(--t) 0 75%,var(--y) 0) 0 0/14px 14px}
+@media (max-width:820px){
+ .sl{position:relative;height:auto;min-height:0}
+ .loader .dia{width:86vw;height:46vw}.loader .dia span{font-size:13vw}
+ .tp{top:12px;right:12px;padding:11px 14px;font-size:15px}
+ .s1{height:100svh;min-height:600px}.s1>img{height:125%;object-position:38% 100%}
+ .board{left:-4px;right:-4px;top:74px;height:290px;min-height:0;grid-template-columns:34px 1fr 34px;border-width:4px}.ck{background-size:34px 34px}
+ .board .L{font-size:38px}.board .L.b{left:12px;top:8px}.board .L.l{right:12px;bottom:8px}.board .dia{width:100%;height:62%}.board .dia span{font-size:48px}
+ .s1 .low{flex-direction:column;align-items:stretch;gap:10px;bottom:84px;left:14px;right:14px}.s1 .low>div{padding:14px 18px;font-size:17px}
+ .s2{grid-template-columns:1fr}.s2 .n{padding:60px 20px}.s2 .big{font-size:32vw}.s2 h2{font-size:32px}.s2 p{font-size:22px}.s2 .im{height:90vw}
+ .s3{padding:60px 0 50px}.s3 h2{font-size:17vw;padding:0 20px}.s3 .hint{padding:4px 20px 14px}.reel{padding:0 20px;gap:16px}.plt{flex-basis:78vw}.plt img{height:72vw;min-height:0}
+ .s4{padding:40px 14px}.cover{padding:18px;border-width:8px}.cover .pg{padding:26px 18px}.cover .g{grid-template-columns:1fr;gap:0}.cover .dia{width:230px;height:110px}.cover .dia span{font-size:32px}.cover h2{font-size:27px}
+ .s5{background:var(--y)}.s5 h2{font-size:13vw;padding:60px 20px 0}.frames{grid-template-columns:1fr;gap:18px;padding:24px 20px 30px}.fr:nth-child(2n){margin-top:0}.s5 .ct{position:relative;height:48vw}
+ .s6{grid-template-columns:1fr}.s6 .l{padding:60px 20px}.s6 h2{font-size:16vw}.s6 table,.s6 p{font-size:18px}.s6 .r{height:100vw}
+ footer{flex-direction:column;align-items:flex-start;gap:8px;padding:40px 20px 100px}
+}
+@media (prefers-reduced-motion:reduce){.board{animation:none}}
+</style></head>
+<body data-book="book.html" data-pvlabel="A preview made for Shirley's">
+<div class="loader"><div class="dia"><span>Shirley's</span></div></div>
+<a class="tp" href="tel:8143151059" data-cursor="CALL">(814) 315-1059</a>
+<section class="sl s1"><img src="img/gm00.jpg" alt="Shirley's storefront with stone pillars, yellow and teal umbrellas"><div class="board"><div class="ck"></div><div class="m"><span class="L b">Breakfast</span><h1 class="dia"><span>Shirley's</span></h1><span class="L l">Lunch</span></div><div class="ck"></div></div>
+<div class="low"><div id="op"><i></i><span>Open Wednesday to Monday from 6 AM</span></div><div><b>4.6 stars</b> from 1,067 Google reviews<br>5924 Old French Rd, Erie, PA 16509</div></div></section>
+<section class="sl s2"><div class="n"><div class="A big" id="cnt">1,067</div><h2 class="A">Google reviews. 4.6 stars.</h2><p>"So good we stopped Saturday and Sunday morning!!" Lee &amp; Dee</p></div><div class="im"><img src="img/skillet.jpg" alt="Eggs over ham and peppers with toast"></div></section>
+<section class="sl s3"><h2 class="A">Order up.</h2><p class="hint">Drag the plates along the counter.</p><div class="reel" id="reel">
+<div class="plt"><img src="img/gm06.jpg" alt="Two eggs with hash browns"><b>Eggs and hash browns</b><span>two eggs, sunny side up</span></div>
+<div class="plt"><img src="img/gm08.jpg" alt="Omelet with English muffin and potatoes"><b>Omelet</b><span>English muffin and potatoes</span></div>
+<div class="plt"><img src="img/gm01.jpg" alt="Pancake, scrambled eggs, bacon, toast and potatoes"><b>The full tray</b><span>pancake, eggs, bacon, toast, potatoes</span></div>
+<div class="plt"><img src="img/gm02.jpg" alt="Eggs over ham and peppers with toast"><b>Eggs over ham and peppers</b><span>with toast</span></div>
+<div class="plt"><img src="img/gm07.jpg" alt="Bacon with potatoes"><b>Bacon and potatoes</b><span>crisp on top</span></div></div></section>
+<section class="sl s4 ck"><div class="cover"><div class="pg"><div class="dia"><span>Shirley's</span></div><h2 class="A">From the griddle</h2><div class="g">
+<p>The Shirley Skillet<small>with green peppers and onions</small></p><p>Pancakes<small>a small stack, with butter</small></p><p>Omelets<small>with an English muffin and potatoes</small></p><p>Eggs and hash browns<small>two eggs, sunny side up</small></p><p>Bacon and potatoes<small>a breakfast plate</small></p><p>Coffee<small>"my coffee cup never ran dry"</small></p></div><p class="nt">Breakfast and lunch, with breakfast only on Sunday.</p></div></div></section>
+<section class="sl s5"><h2 class="A">On the wall</h2><div class="frames">
+<div class="fr">"Delicious Food, Great Service and even better Prices!!"<small>Lee &amp; Dee</small></div>
+<div class="fr eg">YOU CAN'T MAKE AN OMELET WITHOUT BREAKING A FEW EGGS<small>the sign on their wall</small></div>
+<div class="fr y">"Nice place. Tasty food, reasonable prices."<small>Steve Costa</small></div>
+<div class="fr">"Friendly staff and good home cooked food for a good price."<small>Google review</small></div></div><div class="ct"></div></section>
+<section class="sl s6"><div class="l"><h2 class="A">Plaza 97, Old French Rd</h2><table><tr><td>Mon</td><td>6 AM to 2 PM</td></tr><tr><td>Tue</td><td>Closed</td></tr><tr><td>Wed to Fri</td><td>6 AM to 2 PM</td></tr><tr><td>Sat and Sun</td><td>6 AM to 1 PM</td></tr></table><p>5924 Old French Rd, Erie, PA 16509</p><a class="go" href="tel:8143151059" data-cursor="CALL">Call (814) 315-1059</a></div><div class="r"><img src="img/gm03.jpg" alt="The entrance at Shirley's, stone pillars and the sign"></div></section>
+<footer><span class="A">Shirley's</span><b>Breakfast and lunch in Erie, Pennsylvania</b></footer>
+<script src="../fx/fx.js"></script>
+<script>
+(()=>{const S=[...document.querySelectorAll('.sl')],mob=()=>matchMedia('(max-width:820px)').matches;
+function f(){S.forEach((s,i)=>{const n=S[i+1];if(mob()||!n){s.style.transform=s.style.filter='';return}const k=Math.min(1,Math.max(0,1-n.getBoundingClientRect().top/innerHeight));s.style.transform='scale('+(1-k*.07)+')';s.style.filter=k?'brightness('+(1-k*.5)+')':''})}
+addEventListener('scroll',f,{passive:true});addEventListener('resize',f);f();
+const c=document.getElementById('cnt');if(location.hash!=='#static')new IntersectionObserver((e,o)=>{if(!e[0].isIntersecting)return;o.disconnect();const t0=performance.now();(function g(t){const p=Math.min(1,Math.max(0,(t-t0)/1400));c.textContent=Math.round(1067*(1-Math.pow(1-p,3))).toLocaleString('en-US');if(p<1)requestAnimationFrame(g)})(t0)},{threshold:.4}).observe(c);
+const r=document.getElementById('reel');let d=0,x=0,l=0;r.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse')return;d=1;x=e.clientX;l=r.scrollLeft;r.classList.add('g')});addEventListener('pointermove',e=>{if(!d)return;r.scrollLeft=l-(e.clientX-x);if(Math.abs(e.clientX-x)>5)window.__dragged=true});addEventListener('pointerup',()=>{d=0;r.classList.remove('g')});
+const n=new Date(new Date().toLocaleString('en-US',{timeZone:'America/New_York'})),D=n.getDay(),m=n.getHours()*60+n.getMinutes(),end=D===2?0:(D===0||D===6?780:840),on=m>=360&&m<end,o=document.getElementById('op');o.classList.toggle('on',on);
+o.lastElementChild.textContent=on?'Open now until '+(end/60-12)+' PM':(D===2?'Closed on Tuesdays':'Closed right now, opens at 6 AM except Tuesday')})();
+</script></body></html>
