@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en"><head><meta name="robots" content="noindex,nofollow"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Farmer Boy Restaurant | S Canton Rd, Akron OH</title>
+<link href="https://fonts.googleapis.com/css2?family=Holtwood+One+SC&family=Bitter:ital,wght@1,500;1,800&family=Barlow:wght@400;500;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../fx/fx.css">
+<style>
+:root{--bur:#7c1230;--ox:#4a0a1d;--neon:#ff4632;--grn:#3fdc6d;--oak:#8a5a2e;--cream:#fbf1de;--pine:#12382a;--ink:#23110c}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--cream);color:var(--ink);font-family:Barlow,sans-serif;font-size:20px}
+a{color:inherit;text-decoration:none}
+.H{font-family:'Holtwood One SC',serif;font-weight:400;line-height:1.05}
+.B{font-family:Bitter,serif;font-style:italic}
+.s{font-weight:800;font-size:13px;letter-spacing:.18em;text-transform:uppercase}
+/* zigzag from the dining room wall */
+.zig{height:72px;background:
+ linear-gradient(135deg,var(--a) 25%,transparent 25.5%) 0 0/72px 72px,
+ linear-gradient(225deg,var(--a) 25%,transparent 25.5%) 0 0/72px 72px,
+ linear-gradient(135deg,var(--c) 50%,transparent 50.5%) 0 0/72px 72px,
+ linear-gradient(225deg,var(--c) 50%,var(--b) 50.5%) 0 0/72px 72px}
+.z1{--a:#7c1230;--b:#fbf1de;--c:#c9a06a}.z2{--a:#12382a;--b:#fbf1de;--c:#c9a06a}.z3{--a:#fbf1de;--b:#4a0a1d;--c:#c9a06a}
+.loader{background:#1a1a1c;flex-direction:column}.loader .H{font-size:110px;color:var(--neon);text-shadow:0 0 28px #ff463299;border-top:6px solid var(--grn);padding-top:28px}
+nav{position:fixed;z-index:800;left:0;right:0;top:0;display:flex;justify-content:space-between;align-items:center;padding:12px 4vw;background:var(--ink);color:var(--cream);border-bottom:4px solid var(--grn)}
+nav .logo{font-family:'Holtwood One SC';font-size:24px;color:var(--neon)}nav .links{display:flex;gap:32px}nav .links a:hover{color:var(--grn)}
+nav .call{background:var(--cream);color:var(--bur);padding:12px 20px;border-radius:6px}
+.hero{position:relative;height:100vh;min-height:820px;background:var(--bur);color:var(--cream);overflow:hidden}
+.glow{position:absolute;width:800px;height:800px;border-radius:50%;left:var(--cx,28%);top:var(--cy,60%);transform:translate(-50%,-50%);background:radial-gradient(circle,#ff463288,transparent 65%);transition:left .6s ease-out,top .6s ease-out}
+.pl{position:absolute;right:-190px;top:120px;width:min(760px,84vh);height:min(760px,84vh);border-radius:50%;overflow:hidden;border:16px solid #f6ead4;box-shadow:0 30px 90px #0008;animation:spin 70s linear infinite}.pl img{width:100%;height:100%;object-fit:cover}
+.hero h1{position:absolute;left:4vw;top:112px;font-size:min(13.4vw,25vh);line-height:.98;z-index:2}
+.hero h1 .split{padding-bottom:.02em;margin-bottom:0}
+.hero .sub{position:absolute;left:4.3vw;top:calc(140px + min(27vw,50vh));font-size:min(52px,5.6vh);line-height:1.1;font-weight:500;z-index:3}
+.hero .info{position:absolute;left:4.3vw;bottom:54px;width:560px;padding:22px 28px;border-radius:10px;line-height:1.45;z-index:3;font-size:18px}
+.badge{position:absolute;right:calc(min(760px,84vh) - 280px);bottom:60px;width:180px;height:180px;z-index:4}
+.badge svg{position:absolute;inset:0;width:100%;height:100%;animation:spin 18s linear infinite}.badge b{position:absolute;inset:0;display:grid;place-content:center;text-align:center;font:400 46px 'Holtwood One SC';color:var(--cream)}
+.say{display:grid;grid-template-columns:1.25fr 1fr;gap:60px;padding:140px 4.5vw 120px;align-items:center}
+.say h2{font-size:8vw;line-height:1}.say h2 em{font-style:normal;color:var(--bur);display:block}
+.say blockquote{font-size:46px;line-height:1.25;font-weight:500;color:var(--pine)}.say cite{display:block;font:800 13px Barlow;letter-spacing:.18em;text-transform:uppercase;margin-top:22px;color:var(--ink)}
+/* table collage */
+.tab{position:relative;display:grid;grid-template-columns:repeat(12,1fr);gap:22px;padding:0 4.5vw 150px}
+.tab figure{overflow:hidden;border-radius:12px;position:relative;background:var(--ink)}.tab img{display:block;width:100%;height:100%;object-fit:cover;transition:transform 1s}.tab figure:hover img{transform:scale(1.06)}
+.tab figcaption{position:absolute;left:0;bottom:0;background:var(--cream);padding:10px 18px 6px;font-weight:700;border-radius:0 12px 0 0;font-size:18px}
+.a1{grid-column:1/8;height:560px}.a2{grid-column:8/13;height:560px;margin-top:90px}.a3{grid-column:2/6;height:360px;margin-top:-60px}.a4{grid-column:6/12;height:360px}
+/* carta */
+.carta{background:var(--pine);color:var(--cream);padding:120px 4.5vw 130px;display:grid;grid-template-columns:.8fr 1.4fr;gap:70px}
+.carta .side{position:sticky;top:110px;align-self:start}.carta h2{font-size:6.2vw}.carta .side p{margin-top:18px;max-width:340px;line-height:1.5}
+.g{margin-bottom:56px}.g h3{font:800 italic 30px Bitter;color:var(--grn);margin-bottom:8px}
+.row{display:flex;justify-content:space-between;align-items:baseline;gap:30px;padding:18px 0;border-bottom:2px dashed #fbf1de44;position:relative}
+.row .H{font-size:34px;transition:color .25s}.row:hover .H{color:#ff9c8e}.row span:last-child{font-size:18px;text-align:right;max-width:340px;line-height:1.35}
+.carta .float{border-radius:50%;width:300px;height:300px;border:10px solid #f6ead4}
+/* room */
+.room{display:grid;grid-template-columns:1.1fr 1fr;background:var(--oak)}
+.room .im{height:860px;overflow:hidden}.room .im img{width:100%;height:112%;object-fit:cover}
+.room .tx{background:repeating-linear-gradient(90deg,#f0dfbe 0 34px,#e7d3ab 34px 37px);padding:60px 5vw;display:flex;flex-direction:column;justify-content:center}
+.room h2{font-size:5.4vw;color:var(--bur)}.room .B{font-size:32px;line-height:1.4;margin-top:28px}.room .s{margin-top:24px}
+.hs{background:var(--ox);color:var(--cream)}.hs .intro{flex:0 0 620px}.hs .intro h2{font-size:104px}.hs .intro .n{font:400 170px/1.1 'Holtwood One SC';color:var(--neon);text-shadow:0 0 34px #ff463277}
+.hs-track{align-items:center}
+.tk{flex:0 0 480px;min-height:470px;background:var(--cream);color:var(--ink);padding:60px 42px 38px;display:flex;flex-direction:column;justify-content:space-between;gap:24px;clip-path:polygon(0 20px,5% 0,10% 20px,15% 0,20% 20px,25% 0,30% 20px,35% 0,40% 20px,45% 0,50% 20px,55% 0,60% 20px,65% 0,70% 20px,75% 0,80% 20px,85% 0,90% 20px,95% 0,100% 20px,100% 100%,0 100%)}
+.tk p{font:italic 500 33px/1.3 Bitter}.tk:nth-child(odd){background:#f3d9a6}
+.ph{flex:0 0 520px;height:470px;overflow:hidden;border-radius:12px}.ph img{width:100%;height:100%;object-fit:cover}
+.visit{position:relative;background:#1a1a1c;color:var(--cream)}
+.sky{height:660px;overflow:hidden;position:relative}.sky img{width:100%;height:120%;object-fit:cover;object-position:50% 100%}
+.vb{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:50px;padding:70px 4.5vw 60px;border-top:6px solid var(--grn)}
+.vb h2{font-size:4.6vw;color:var(--neon)}.vb h3{font:800 italic 28px Bitter;color:var(--grn);margin-bottom:12px}.vb p{line-height:1.6}
+.light{display:inline-flex;gap:12px;align-items:center;margin-top:18px;font-weight:700}.light i{width:14px;height:14px;border-radius:50%;background:#a55}.light.on i{background:var(--grn);box-shadow:0 0 18px var(--grn)}
+.btn{display:inline-block;margin-top:16px;background:var(--neon);color:#200;padding:16px 26px;border-radius:6px;font-weight:800}
+footer{background:#1a1a1c;color:var(--cream);padding:20px 4.5vw 110px;font-size:17px}
+@media(max-width:820px){
+ body{font-size:18px}nav{left:0!important;right:0!important;top:0!important;padding:8px 12px 8px 16px!important}nav .logo{font-size:19px}
+ .loader .H{font-size:13vw!important}
+ .hero{height:auto;min-height:100svh;padding:88px 18px 90px;display:flex;flex-direction:column;gap:16px}
+ .hero h1{position:relative;left:auto;top:auto;font-size:21.5vw}.hero .sub{position:relative;left:auto;top:auto;font-size:30px}
+ .pl{position:relative;right:auto;top:auto;width:92vw;height:92vw;align-self:center;margin-right:-34vw;border-width:9px;flex:none}
+ .hero .info{position:relative;left:auto;bottom:auto;width:100%;font-size:17px}
+ .badge{right:auto;left:20px;bottom:auto;top:calc(88px + 43vw + 100px + 36vw);width:120px;height:120px}.badge b{font-size:30px}
+ .zig{height:44px;background-size:44px 44px!important}
+ .say{grid-template-columns:1fr;padding:74px 18px;gap:30px}.say h2{font-size:13.5vw}.say blockquote{font-size:29px}
+ .tab{display:flex;flex-direction:column;padding:0 18px 80px;gap:16px}.tab figure{height:68vw!important;margin:0!important}
+ .carta{grid-template-columns:1fr;padding:74px 18px;gap:30px}.carta .side{position:static}.carta h2{font-size:14vw}.row{flex-direction:column;gap:4px}.row .H{font-size:25px}.row span:last-child{text-align:left}
+ .room{grid-template-columns:1fr}.room .im{height:88vw}.room .tx{padding:56px 18px}.room h2{font-size:12.5vw}.room .B{font-size:24px}
+ .hs .intro h2{font-size:13vw}.hs .intro .n{font-size:30vw}.tk{min-height:400px!important;padding:52px 26px 30px}.tk p{font-size:25px}.ph{height:400px!important}
+ .sky{height:62vw}.sky img{height:100%;object-position:50% 70%}.vb{grid-template-columns:1fr;padding:50px 18px 30px;gap:34px}.vb h2{font-size:12vw}
+}
+</style></head><body data-book="book.html" data-pvlabel="A preview made for Farmer Boy Restaurant">
+<div class="loader"><div class="H">Farmer Boy</div></div>
+<nav><div class="logo">Farmer Boy</div><div class="links s"><a href="#menu">Menu</a><a href="#room">The room</a><a href="#rev">Reviews</a><a href="#visit">Hours</a></div><a class="call s" href="tel:3307844052" data-cursor="CALL">(330) 784-4052</a></nav>
+<section class="hero"><div class="glow"></div><div class="pl"><img src="img/plate.jpg" alt="Steak, eggs and hash browns"></div>
+<h1 class="H" data-cursor="YUM"><span class="split foodtext" data-food="img/hash.jpg" style="--foodsize:640px">Farmer</span><span class="split foodtext" data-food="img/hash.jpg" style="--foodsize:640px">Boy</span></h1>
+<p class="sub B">Homestyle American plates<br>on South Canton Road.</p>
+<div class="info glass">Open from 7 AM every day. Skillets, hash browns, hamburgers and chicken noodle soup in a country-style dining room.</div>
+<div class="badge"><svg viewBox="0 0 200 200"><circle cx="100" cy="100" r="98" fill="#12382a"/><defs><path id="bp" d="M100 100m-76 0a76 76 0 1 1 152 0a76 76 0 1 1-152 0"/></defs><text fill="#fbf1de" font-family="Barlow" font-weight="800" font-size="17" textLength="465"><textPath href="#bp" textLength="465">2,574 GOOGLE REVIEWS ★ AKRON, OHIO ★ </textPath></text></svg><b>4.3</b></div></section>
+<div class="zig z1"></div>
+<section class="say"><h2 class="H">A simple<em>home feeling.</em></h2><blockquote class="B" data-reveal>"First time here, and it's a simple home feeling restaurant."<cite>Tim Maselli, ★★★★★ on Google</cite></blockquote></section>
+<section class="tab">
+<figure class="a1" data-reveal><img src="img/gm02.jpg" alt="Grilled sandwich with melted cheese"><figcaption>Stacked, grilled, melted</figcaption></figure>
+<figure class="a2" data-reveal><img src="img/gm09.jpg" alt="Scrambled eggs, bacon, potatoes and toast"><figcaption>Eggs, bacon, potatoes, toast</figcaption></figure>
+<figure class="a3" data-reveal><img src="img/gm03.jpg" alt="Golden fried plate with french fries"><figcaption>Golden, with fries</figcaption></figure>
+<figure class="a4" data-reveal><img src="img/gm04.jpg" alt="Fried strips, fries and two dips"><figcaption>Two dips on the side</figcaption></figure></section>
+<div class="zig z2"></div>
+<section class="carta" id="menu"><div class="side"><h2 class="H">What folks order</h2><p>Plates named by guests in their Google reviews, and a few from their photos.</p></div><div class="hoverlist">
+<div class="g"><h3>Breakfast</h3>
+<div class="row"><span class="H">Farmer Boy Skillet</span><span>Bacon, sausage, ham, onions, green peppers, mushrooms, cheddar and 2 eggs</span></div>
+<div class="row" data-img="img/hash.jpg"><span class="H">Hash Browns</span><span>named in 15 reviews</span></div>
+<div class="row" data-img="img/plate.jpg"><span class="H">Steak &amp; Eggs</span><span>with hash browns</span></div>
+<div class="row" data-img="img/gm09.jpg"><span class="H">Bacon &amp; Eggs</span><span>with potatoes and toast</span></div></div>
+<div class="g"><h3>Lunch and supper</h3>
+<div class="row"><span class="H">Chicken Noodle Soup</span><span>named in 11 reviews</span></div>
+<div class="row"><span class="H">All You Can Eat Fish</span><span>named in 9 reviews</span></div>
+<div class="row"><span class="H">Liver &amp; Onions</span><span>named in 8 reviews</span></div>
+<div class="row"><span class="H">Hamburgers</span><span>a five-star reviewer's pick</span></div></div></div></section>
+<section class="room" id="room"><div class="im"><img src="img/room.jpg" alt="The dining room with wooden chairs and zigzag wall" data-speed=".05"></div><div class="tx"><h2 class="H">Pull up a chair.</h2><p class="B">"Homestyle American plates served in a modest, country-style setting with a warm atmosphere."</p><span class="s">From the Google listing</span></div></section>
+<section class="hs" id="rev"><div class="hs-sticky"><div class="hs-track">
+<div class="intro"><h2 class="H">Akron says</h2><div class="n">4.3</div><span class="s">from 2,574 Google reviews</span></div>
+<div class="tk"><p>"Great chicken noodle soup!"</p><span class="s">Tim Maselli ★★★★★</span></div>
+<div class="ph"><img src="img/gm02.jpg" alt="Grilled sandwich"></div>
+<div class="tk"><p>"breakfast is always great and I think that the Hamburger's Are the best in the Akron area"</p><span class="s">James Mauller ★★★★★</span></div>
+<div class="tk"><p>"Service was very good. I would recommend."</p><span class="s">Steve Chimera ★★★★★</span></div>
+<div class="ph"><img src="img/gm01.jpg" alt="Steak, eggs and hash browns"></div>
+<div class="tk"><p>"Great service and every employee I encountered with was extremely pleasant."</p><span class="s">Tim Maselli ★★★★★</span></div>
+</div></div></section>
+<div class="zig z3"></div>
+<section class="visit" id="visit"><div class="sky"><img src="img/gm00.jpg" alt="The Farmer Boy sign glowing red and green at dusk"></div><div class="vb"><div><h2 class="H">Look for the red sign.</h2><div class="light" id="lt"><i></i><span></span></div></div>
+<div><h3>Hours</h3><p>Sunday, Monday, Tuesday<br><b>7 AM to 3 PM</b></p><p>Wednesday to Saturday<br><b>7 AM to 8 PM</b></p></div>
+<div><h3>Find us</h3><p>1324 S Canton Rd<br>Akron, OH 44312</p><a class="btn" href="tel:3307844052" data-cursor="CALL">(330) 784-4052</a></div></div></section>
+<footer>Farmer Boy Restaurant, Akron, Ohio</footer>
+<script src="../fx/fx.js"></script>
+<script>
+(()=>{const n=new Date(new Date().toLocaleString('en-US',{timeZone:'America/New_York'})),h=n.getHours(),d=n.getDay(),c=d>=3?20:15,on=h>=7&&h<c,l=document.getElementById('lt');
+l.classList.toggle('on',on);l.lastElementChild.textContent=on?'Open now until '+(c-12)+' PM':'Closed now, opens 7 AM';})();
+</script></body></html>
