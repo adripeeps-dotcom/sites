@@ -46,16 +46,16 @@ nav .call{background:var(--pink);color:var(--coal);padding:11px 20px;border-radi
 .d span{font-size:17px}
 .menu .float{width:350px;height:350px;border-radius:50%;border:12px solid #f8dcd0}
 /* quote room */
-.in{display:grid;grid-template-columns:1fr 1.15fr;background:var(--coal);color:#fff;align-items:center}
-.in .im{height:900px;overflow:hidden;border-radius:0 450px 0 0}.in .im img{width:100%;height:112%;object-fit:cover}
-.in .tx{padding:70px 6vw}.in blockquote{font-size:74px;line-height:1.22}.in cite{display:block;font-style:normal;margin-top:26px;color:var(--pink)}
+.upst{display:grid;grid-template-columns:1fr 1.15fr;background:var(--coal);color:#fff;align-items:center}
+.upst .im{height:900px;overflow:hidden;border-radius:0 450px 0 0}.upst .im img{width:100%;height:112%;object-fit:cover}
+.upst .tx{padding:70px 6vw}.upst blockquote{font-size:74px;line-height:1.22}.upst cite{display:block;font-style:normal;margin-top:26px;color:var(--pink)}
 /* reviews */
 .hs{background:var(--paper)}.hs-track{align-items:flex-end!important}
 .hs .intro{flex:0 0 520px;align-self:center}.hs .intro h2{font-size:150px;line-height:1.05}
 .hs .intro p{font-size:22px;margin-top:20px}
-.r{flex:0 0 470px;height:640px;border-radius:260px 260px 0 0;padding:150px 50px 46px;background:var(--pink);display:flex;flex-direction:column;justify-content:space-between;text-align:center}
-.r:nth-child(odd){background:var(--coal);color:#fff}.r p{font-size:31px;line-height:1.3}
-.r.pic{padding:0;overflow:hidden}.r.pic img{width:100%;height:100%;object-fit:cover}
+.rv{flex:0 0 470px;height:640px;border-radius:260px 260px 0 0;padding:150px 50px 46px;background:var(--pink);display:flex;flex-direction:column;justify-content:space-between;text-align:center}
+.rv:nth-child(odd){background:var(--coal);color:#fff}.rv p{font-size:31px;line-height:1.3}
+.rv.pic{padding:0;overflow:hidden}.rv.pic img{width:100%;height:100%;object-fit:cover}
 /* visit */
 .visit{position:relative;min-height:1000px;padding:130px 6vw 150px;display:flex;justify-content:flex-end;align-items:center;overflow:hidden;background:var(--coal)}
 .visit>img{position:absolute;left:0;top:-8%;width:100%;height:116%;object-fit:cover;object-position:50% 22%}
@@ -72,14 +72,15 @@ footer{background:var(--coal);color:#fff;padding:40px 6vw 110px;display:flex;jus
  .open{height:auto}.stage{position:relative;height:auto;min-height:100svh;padding:90px 20px 90px;display:flex;flex-direction:column;gap:18px}
  .name{position:relative;top:0;font-size:36vw;opacity:1;transform:none}
  .win{position:relative;inset:auto;clip-path:none;height:104vw;border-radius:50vw 50vw 0 0;overflow:hidden}.win img{transform:none}.win::after{display:none}
+ .name{order:-1}
  .side{position:relative;left:auto!important;right:auto!important;bottom:auto;width:100%;opacity:1;text-align:center!important;font-size:18px}.side b{font-size:58px}
  .after{position:relative;left:auto;right:auto;bottom:auto;opacity:1;flex-direction:column;align-items:center;text-align:center;gap:8px}.after h2{font-size:15vw}.after p{font-size:18px}
  .marq span{font-size:30px}
  .walk{height:auto;padding:60px 20px;display:flex;flex-direction:column;gap:18px}.walk .wd1{position:relative;left:auto!important;top:auto!important;font-size:20vw}
  .walk figure{position:relative;left:auto!important;top:auto!important;width:100%!important;height:92vw!important}
  .menu{padding:90px 22px 80px;border-radius:50vw 50vw 0 0/70px 70px 0 0}.menu header{margin-bottom:20px}.menu header h2{font-size:19vw}.cols{grid-template-columns:1fr}.d b{font-size:36px}
- .in{grid-template-columns:1fr}.in .im{height:110vw;border-radius:0 50vw 0 0}.in .tx{padding:54px 24px 70px}.in blockquote{font-size:40px}
- .hs .intro h2{font-size:20vw}.r{padding:110px 32px 34px;min-height:470px!important}.r p{font-size:25px}.r.pic{height:470px!important}
+ .upst{grid-template-columns:1fr}.upst .im{height:110vw;border-radius:0 50vw 0 0}.upst .tx{padding:54px 24px 70px}.upst blockquote{font-size:40px}
+ .hs .intro h2{font-size:20vw}.rv{padding:110px 32px 34px;min-height:470px!important}.rv p{font-size:25px}.rv.pic{height:470px!important}
  .visit{padding:60vw 14px 60px;min-height:0}.visit>img{top:0;height:110vw}.card{width:100%;padding:90px 24px 40px;border-radius:50vw 50vw 24px 24px;background:#1d1c20f2}.card h2{font-size:15vw}.hr{font-size:18px}.card .ad{font-size:19px}
  footer{flex-direction:column;gap:12px;text-align:center}
 }
@@ -94,7 +95,7 @@ footer{background:var(--coal);color:#fff;padding:40px 6vw 110px;display:flex;jus
 <div class="side r">181 Margaret St<br>Toowoomba City, open seven days</div>
 <div class="after"><h2 class="K">Come in under<br>the arch.</h2><p>A cafe on Margaret Street for breakfast, coffee, smoothies and something sweet.</p></div>
 </div></section>
-<div class="marq t"><div><span>hash smash</span><i>◗</i><span>eggs benedict</span><i>◗</i><span>lamington french toast</span><i>◗</i><span>steak sandwich</span><i>◗</i><span>zucchini pancakes</span><i>◗</i><span>fresh juice</span><i>◗</i><span>hash smash</span><i>◗</i><span>eggs benedict</span><i>◗</i><span>lamington french toast</span><i>◗</i><span>steak sandwich</span><i>◗</i><span>zucchini pancakes</span><i>◗</i><span>fresh juice</span><i>◗</i></div></div>
+<div class="marq"><div><span>hash smash</span><i>◗</i><span>eggs benedict</span><i>◗</i><span>lamington french toast</span><i>◗</i><span>steak sandwich</span><i>◗</i><span>zucchini pancakes</span><i>◗</i><span>fresh juice</span><i>◗</i><span>hash smash</span><i>◗</i><span>eggs benedict</span><i>◗</i><span>lamington french toast</span><i>◗</i><span>steak sandwich</span><i>◗</i><span>zucchini pancakes</span><i>◗</i><span>fresh juice</span><i>◗</i></div></div>
 <section class="walk">
 <h2 class="wd1 K split" style="left:80px;top:80px">Pretty</h2>
 <figure data-speed=".16" style="left:760px;top:110px;width:560px;height:660px"><img src="img/waffle.jpg" alt="Waffle with strawberries on a pink plate"><figcaption>Waffle and strawberries</figcaption></figure>
@@ -106,24 +107,25 @@ footer{background:var(--coal);color:#fff;padding:40px 6vw 110px;display:flex;jus
 </section>
 <section class="menu" id="menu"><header><h2 class="K split">On the plate</h2><p>The dishes people talk about in their reviews.</p></header>
 <div class="cols hoverlist"><div><h3>Breakfast</h3>
-<div class="d" data-img="img/gm03.jpg"><b>Hash smash</b><span>"fantastic!" says a Google review</span></div>
-<div class="d" data-img="img/gm08.jpg"><b>Avo toast</b><span>with beetroot hummus and poached egg</span></div>
-<div class="d" data-img="img/gm09.jpg"><b>Eggs benedict</b><span>named in eight Google reviews</span></div>
-<div class="d" data-img="img/gm09.jpg"><b>Lamb's fry &amp; bacon</b><span>"Brilliant breakfast"</span></div></div>
+<div class="d"><b>Hash smash</b><span>"fantastic!" says a Google review</span></div>
+<div class="d"><b>Avo toast</b><span>with beetroot hummus and poached egg</span></div>
+<div class="d"><b>Eggs benedict</b><span>named in eight Google reviews</span></div>
+<div class="d"><b>Lamb's fry &amp; bacon</b><span>"Brilliant breakfast"</span></div></div>
 <div><h3>And the rest</h3>
-<div class="d" data-img="img/waffle.jpg"><b>Lamington french toast</b><span>for a sweet start</span></div>
-<div class="d" data-img="img/gm06.jpg"><b>Steak sandwich</b><span>a name that comes up in reviews</span></div>
-<div class="d" data-img="img/gm09.jpg"><b>Zucchini pancakes</b><span>another reviewer mention</span></div>
-<div class="d" data-img="img/gm02.jpg"><b>Coffee, juice &amp; smoothies</b><span>"Fresh juice &amp; smoothie were delicious."</span></div></div></div></section>
-<section class="in"><div class="im"><img src="img/gm01.jpg" alt="Inside the cafe" data-speed=".05"></div><div class="tx"><blockquote class="K" data-reveal>"Very cool little coffee shop that even has its own function room upstairs."</blockquote><cite class="t">Michael, ★★★★★ on Google</cite></div></section>
+<div class="d"><b>Lamington french toast</b><span>for a sweet start</span></div>
+<div class="d"><b>Steak sandwich</b><span>a name that comes up in reviews</span></div>
+<div class="d"><b>Zucchini pancakes</b><span>another reviewer mention</span></div>
+<div class="d"><b>Coffee, juice &amp; smoothies</b><span>"Fresh juice &amp; smoothie were delicious."</span></div></div>
+<div style="grid-column:1/-1"><h3>From the photos</h3><div class="d" data-img="img/waffle.jpg"><b>Waffle with strawberries</b></div><div class="d" data-img="img/gm06.jpg"><b>Burger with chips</b></div><div class="d" data-img="img/gm02.jpg"><b>Tall iced drinks, whipped cream on top</b></div></div></div></section>
+<section class="upst"><div class="im"><img src="img/gm01.jpg" alt="Inside the cafe" data-speed=".05"></div><div class="tx"><blockquote class="K" data-reveal>"Very cool little coffee shop that even has its own function room upstairs."</blockquote><cite class="t">Michael, ★★★★★ on Google</cite></div></section>
 <section class="hs" id="say"><div class="hs-sticky"><div class="hs-track">
 <div class="intro"><h2 class="K">Kind words</h2><p>4.5 stars across 468 Google reviews.</p></div>
-<div class="r"><p>"Lovely, clean decor, friendly staff, quick service and hearty tasty food."</p><span class="t">Google review</span></div>
-<div class="r pic"><img src="img/gm06.jpg" alt="Burger and chips on a pink plate"></div>
-<div class="r"><p>"Great coffee, awesome customer service and great selection of treats and meals"</p><span class="t">Google review</span></div>
-<div class="r"><p>"Lovely meals, generous serves."</p><span class="t">Diana Hinton ★★★★</span></div>
-<div class="r pic"><img src="img/gm08.jpg" alt="Toast with tomatoes on a pink plate"></div>
-<div class="r"><p>"Amazing food and the staff was friendly."</p><span class="t">Ruth Mavroleon ★★★★★</span></div>
+<div class="rv"><p>"Lovely, clean decor, friendly staff, quick service and hearty tasty food."</p><span class="t">Google review</span></div>
+<div class="rv pic"><img src="img/gm06.jpg" alt="Burger and chips on a pink plate"></div>
+<div class="rv"><p>"Great coffee, awesome customer service and great selection of treats and meals"</p><span class="t">Google review</span></div>
+<div class="rv"><p>"Lovely meals, generous serves."</p><span class="t">Diana Hinton ★★★★</span></div>
+<div class="rv pic"><img src="img/gm08.jpg" alt="Toast with tomatoes on a pink plate"></div>
+<div class="rv"><p>"Amazing food and the staff was friendly."</p><span class="t">Ruth Mavroleon ★★★★★</span></div>
 </div></div></section>
 <section class="visit" id="visit"><img src="img/front.jpg" alt="Jillys arched awning with climbing greenery">
 <div class="card"><h2 class="K">See you soon</h2><div class="light" id="lt"><i></i><span></span></div>
