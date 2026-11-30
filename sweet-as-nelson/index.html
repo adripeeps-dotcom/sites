@@ -43,7 +43,7 @@ nav .logo{font:900 26px Fraunces;letter-spacing:-.02em}nav .links{display:flex;g
 .g{display:grid;grid-template-columns:320px 1fr;border-top:2px solid rgba(255,248,234,.2);padding:38px 0;margin-top:34px}
 .g .h{font:italic 600 40px Fraunces;color:#ff8fa0}
 .d{display:flex;justify-content:space-between;align-items:baseline;gap:30px;padding:7px 0}
-.d b{font:900 48px/1.2 Fraunces;letter-spacing:-.02em;transition:.35s}.d:hover b{color:var(--yel);translate:20px 0}.d span{text-align:right;opacity:.85}
+.d b{font:900 48px/1.2 Fraunces;letter-spacing:-.02em;transition:.35s}.d:hover b{color:var(--yel);translate:20px 0}.d span{white-space:nowrap;text-align:right;opacity:.85}
 .room{position:relative;height:100vh;min-height:720px;overflow:hidden}
 .room>img{position:absolute;inset:-12% 0;width:100%;height:124%;object-fit:cover}
 .room div{position:absolute;left:60px;bottom:90px;background:var(--milk);padding:40px 46px;border-radius:28px;width:620px}
@@ -66,11 +66,11 @@ footer{background:var(--yel);text-align:center;padding:50px 20px 110px}footer .F
  .hero .eb,.hero h1,.hero .it,.hero .card{position:relative;left:auto;top:auto;bottom:auto}
  .hero h1{font-size:33vw;margin:10px 0 14px}.hero .it{font-size:8vw}
  .plate{position:relative;right:auto;top:auto;width:78vw;height:78vw;margin:34px auto 30px;box-shadow:0 0 0 10px var(--rose)}
- .hero .card{width:100%}.seal{left:auto;right:12px;bottom:auto;top:500px;width:112px;height:112px}.seal b{font-size:34px}
+ .hero .card{width:100%}.seal{left:auto;right:12px;bottom:auto;top:330px;width:112px;height:112px}.seal b{font-size:34px}
  .say{grid-template-columns:1fr;padding:84px 20px;gap:34px}.say h2{font-size:21vw}.say blockquote{font-size:29px}
  .game{grid-template-columns:1fr;padding:84px 20px;gap:60px}.game h2{font-size:17vw}.game p{font-size:18px}
- .board{width:84vw;height:84vw;margin:0 auto;background-size:28vw 28vw;rotate:-4deg}.pc{width:11.6vw;height:11.6vw;margin:1.2vw;border-width:3px}
- .carta{padding:80px 20px}.carta h2{font-size:18vw}.g{grid-template-columns:1fr;gap:10px;padding:28px 0;margin-top:20px}.d{flex-direction:column;gap:0}.d b{font-size:31px}.d span{text-align:left}
+ .board{width:78vw;height:78vw;margin:0 auto;background-size:26vw 26vw;rotate:-4deg}.pc{width:10.8vw;height:10.8vw;margin:1.1vw;border-width:3px}
+ .carta{padding:80px 20px}.carta h2{font-size:18vw}.col .ph[style*="50%;"],.col .ph[style$="50%"]{height:calc(100vw - 40px)!important}.hs-track{scroll-padding-left:20px}.g{grid-template-columns:1fr;gap:10px;padding:28px 0;margin-top:20px}.d{flex-direction:column;gap:0}.d span{white-space:normal}.d b{font-size:31px}.d span{text-align:left}
  .room{height:auto;min-height:0}.room>img{position:static;height:66vw;display:block}.room div{position:static;width:auto;border-radius:0;padding:34px 20px}.room h2{font-size:14vw}
  .hs .intro h2{font-size:18vw}.q{padding:32px}.q p{font-size:28px}.hs-track .qi{height:100vw!important}.sc{font-size:38vw}
  .visit{grid-template-columns:1fr;padding:84px 20px;gap:44px}.visit h2{font-size:17vw}.vg{gap:22px}.vg p{font-size:20px}
@@ -80,9 +80,9 @@ footer{background:var(--yel);text-align:center;padding:50px 20px 110px}footer .F
 <nav><div class="logo">Sweet As</div><div class="links k"><a href="#menu">Menu</a><a href="#room">The cafe</a><a href="#reviews">Reviews</a><a href="#visit">Visit</a></div><a class="order k" href="#" data-cursor="CALL">+64 3 548 4732</a></nav>
 <section class="hero"><div class="blob"></div><div class="plate"><img src="img/waffle.jpg" alt="Waffles with bacon, banana, orange, strawberry and cream"></div>
 <div class="eb k">Trafalgar Street, Nelson</div>
-<h1><span class="split foodtext" data-food="img/gm09.jpg" style="--foodsize:800px">Sweet</span><span class="split foodtext" data-food="img/gm09.jpg" style="--foodsize:800px">As</span></h1>
+<h1><span class="split foodtext" data-food="img/fruit.jpg" style="--foodsize:900px">Sweet</span><span class="split foodtext" data-food="img/fruit.jpg" style="--foodsize:900px">As</span></h1>
 <div class="it">Waffles, corn fritters and a cabinet full of baking.</div>
-<div class="card glass">A cafe beside the Nelson Provincial Museum, with a back door straight into it.</div>
+<div class="card glass">A cafe at the Nelson Provincial Museum, with a back door straight into it.</div>
 <div class="seal"><svg viewBox="0 0 190 190"><defs><path id="c" d="M95,95 m-72,0 a72,72 0 1,1 144,0 a72,72 0 1,1 -144,0"/></defs><text><textPath href="#c">247 GOOGLE REVIEWS ● NELSON ● </textPath></text></svg><b>4.6</b></div></section>
 <div class="chk"></div>
 <section class="say"><h2><span class="split">Good</span><span class="split">morning.</span></h2><blockquote data-reveal>"Freshly made breakfast, Good coffee, Friendly staff. Love this place"<cite class="k">Thananun T. ★★★★★</cite></blockquote></section>
@@ -95,14 +95,14 @@ footer{background:var(--yel);text-align:center;padding:50px 20px 110px}footer .F
 <figure class="ph" data-speed="-.1" style="left:800px;top:860px;width:520px;height:390px"><img src="img/plate.jpg" alt="Scrambled eggs on toast with tomato, mushrooms and bacon"></figure>
 <div class="w split" style="left:500px;top:1160px">table.</div>
 </section>
-<section class="game"><div><h2 class="split">Your move.</h2><p>There is a board painted right on the yellow table outside. Coffee first, then checkers.</p></div>
+<section class="game"><div><h2 class="split">Your move.</h2><p>There is a checkerboard on the yellow table outside. Coffee first, then checkers.</p></div>
 <div class="board" id="board"></div></section>
 <section class="carta" id="menu"><h2 class="split">The menu</h2><div class="hoverlist">
 <div class="g"><div class="h">Breakfast</div><div>
 <div class="d" data-img="img/gm02.jpg"><b>Sweet As Waffles</b><span>pictured with bacon, banana and fruit</span></div>
 <div class="d" data-img="img/gm07.jpg"><b>Corn Fritters</b><span>with bacon or mushrooms</span></div>
 <div class="d" data-img="img/gm06.jpg"><b>Eggs Benedict</b><span>pictured with bacon and spinach</span></div>
-<div class="d" data-img="img/plate.jpg"><b>All Day Breakfast</b><span>"Delicious food!"</span></div></div></div>
+<div class="d"><b>All Day Breakfast</b><span>"Delicious food!"</span></div></div></div>
 <div class="g"><div class="h">Pies &amp; savoury</div><div>
 <div class="d"><b>Mushroom &amp; Blue Cheese Pie</b><span>"tasty"</span></div>
 <div class="d"><b>Beef &amp; Red Wine Pie</b><span>with salad</span></div>
