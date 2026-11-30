@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en-GB"><head><meta name="robots" content="noindex,nofollow"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>One Shoe Cafe | King Edward Road, Swansea</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,900;1,9..144,600&family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../fx/fx.css">
+<style>
+:root{--ink:#15100e;--soot:#231a16;--cu:#d9854f;--pet:#e0226d;--sun:#f6c33c;--milk:#fbf0e4;--leaf:#8fae3a}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--ink);color:var(--milk);font-family:Outfit,sans-serif;overflow-x:clip}
+a{color:inherit;text-decoration:none}
+.F{font-family:Fraunces,serif;font-weight:900;letter-spacing:-.035em;line-height:.95}
+.it{font-family:Fraunces,serif;font-style:italic;font-weight:600}
+.k{font-size:14px;font-weight:800;letter-spacing:.12em;color:var(--cu)}
+.loader{background:var(--pet);color:var(--milk)}.loader .F{font-size:130px}
+.bar{position:fixed;z-index:800;top:0;left:0;right:0;display:flex;justify-content:space-between;align-items:center;padding:20px 44px;background:linear-gradient(var(--ink),rgba(21,16,14,0))}
+.bar b{font-family:Fraunces;font-size:24px}.bar a{border:2px solid var(--cu);padding:11px 22px;border-radius:8px;font-weight:800;background:var(--ink)}
+.hero{position:relative;height:100vh;min-height:820px;overflow:hidden;background:var(--ink)}
+.blob{position:absolute;left:var(--cx,42%);top:var(--cy,60%);width:760px;height:760px;translate:-50% -50%;border-radius:50%;background:radial-gradient(circle,rgba(224,34,109,.75),transparent 65%);transition:left .6s ease-out,top .6s ease-out}
+.lamp{position:absolute;right:-150px;top:50%;width:840px;height:840px;margin-top:-400px;border-radius:50%;padding:20px;background:conic-gradient(#8a4322,#f3b083,#b8623a,#ffd0a8,#7c3a1c,#e79a66,#8a4322)}
+.lamp div{width:100%;height:100%;border-radius:50%;overflow:hidden;animation:spin 70s linear infinite}
+.lamp img{width:100%;height:100%;object-fit:cover}
+.hero h1{position:absolute;left:44px;top:150px;z-index:3;font-size:290px;line-height:.86;font-family:Fraunces;font-weight:900;letter-spacing:-.04em;width:820px}
+.hero .sub{position:absolute;left:54px;top:672px;font-size:44px;z-index:3;line-height:1.05;color:var(--sun)}
+.hero .card{position:absolute;left:54px;bottom:34px;z-index:4;width:540px;font-size:17px;line-height:1.5;padding:16px 22px;border-radius:12px;background:rgba(35,26,22,.9);border-left:6px solid var(--cu)}
+.seal{position:absolute;right:560px;bottom:70px;width:180px;height:180px;z-index:6}
+.seal svg{position:absolute;inset:0;animation:spin 18s linear infinite}
+.seal b{position:absolute;inset:0;display:grid;place-items:center;font:900 60px Fraunces;color:#fff}
+.say{background:var(--pet);padding:130px 54px;display:grid;grid-template-columns:1.1fr 1fr;gap:60px;align-items:center}
+.say h2{font-size:150px}.say h2 i{display:block;font-style:normal;color:#ffd75e}
+.say blockquote{font-size:50px;line-height:1.1}.say cite{display:block;margin-top:24px;font:600 17px Outfit}
+.pics{padding:130px 54px;display:grid;grid-template-columns:repeat(12,1fr);gap:24px;align-items:end;position:relative}
+.pics figure{overflow:hidden;border-radius:12px;position:relative;background:var(--soot)}
+.pics img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .9s}.pics figure:hover img{transform:scale(1.06)}
+.pics figcaption{position:absolute;left:12px;bottom:12px;background:var(--milk);color:var(--ink);padding:8px 14px;border-radius:6px;font-weight:600;font-size:15px}
+.a{grid-column:1/6;height:660px}.b{grid-column:6/13;height:500px}.c{grid-column:1/5;height:480px}.d{grid-column:5/9;height:560px}.e{grid-column:9/13;height:480px}
+.pics h2{grid-column:1/-1;font-size:130px;color:var(--cu);margin-bottom:20px}
+.menu{background:var(--milk);color:var(--ink);padding:130px 54px}
+.menu>h2{font-size:150px;text-align:center}.menu>p{text-align:center;font-size:22px;margin:10px 0 60px}
+.shoe{position:relative;max-width:1240px;margin:auto;display:grid;grid-template-columns:1fr 260px 1fr;row-gap:0}
+.lace{grid-column:2;grid-row:1/5;position:relative}
+.lace svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.lace .draw{clip-path:inset(0 -30px calc(100% - var(--k,0)*100%) -30px)}
+.g{min-height:270px;padding:12px 0}.g.l{text-align:right;grid-column:1}.g.r{grid-column:3}
+.g h3{font-size:54px;color:var(--pet)}.g p{font-size:21px;line-height:1.45;margin-top:8px}.g small{font-size:16px;color:#6d4a36;font-weight:600}
+.out{position:relative;height:100vh;min-height:780px;overflow:hidden}
+.out>img{position:absolute;inset:-8% 0;width:100%;height:116%;object-fit:cover}
+.out .t{position:absolute;right:54px;bottom:70px;width:560px;padding:44px;background:var(--ink);border-radius:16px}
+.out h2{font-size:84px;color:var(--sun)}.out p{font-size:22px;line-height:1.5;margin-top:18px}
+.hs{background:var(--cu);color:var(--ink)}.hs-track{align-items:center}
+.hs .intro{flex:0 0 600px}.hs .intro .F{font-size:140px}
+.q{flex:0 0 520px;min-height:420px;padding:44px;background:var(--ink);color:var(--milk);border-radius:16px;display:flex;flex-direction:column;justify-content:space-between;gap:30px}
+.q .it{font-size:38px;line-height:1.15}.qi{flex:0 0 400px;height:560px;border-radius:16px;overflow:hidden}.qi img{width:100%;height:100%;object-fit:cover}
+.score{flex:0 0 660px;font-size:360px}.score small{display:block;font:600 26px Outfit;letter-spacing:0}
+.visit{display:grid;grid-template-columns:1.15fr 1fr;background:var(--soot)}
+.visit .t{padding:120px 54px}.visit h2{font-size:120px}.visit dl{display:grid;grid-template-columns:140px 1fr;gap:20px;font-size:24px;line-height:1.4;margin-top:44px}.visit dt{color:var(--cu);font-weight:800}
+#op{display:inline-block;margin-top:34px;padding:14px 24px;border-radius:8px;background:#3a2c25;font-weight:800;font-size:18px}#op.on{background:var(--leaf);color:var(--ink)}
+.visit .p{position:relative;min-height:560px}.visit .p img{position:absolute;width:100%;height:100%;object-fit:cover}
+footer{padding:50px 54px 110px;text-align:center}footer .F{font-size:15vw;color:var(--pet)}
+.static .hs{height:auto}
+@media(max-width:820px){
+.bar{padding:14px 16px}.bar b{font-size:20px}.bar a{padding:9px 14px;font-size:13px}
+.hero{height:auto;padding:90px 18px 40px;display:flex;flex-direction:column;gap:18px}.hero>*{position:relative!important;left:auto!important;top:auto!important;right:auto!important;bottom:auto!important}
+.hero .blob{position:absolute!important;top:30%!important;left:50%!important;width:130vw;height:130vw}
+.hero h1{font-size:31vw;width:auto}.hero .sub{font-size:30px}.hero .card{width:100%;order:5}.lamp{width:78vw;height:78vw;margin:0 auto;padding:10px;order:4;z-index:2}
+.hero .seal{position:absolute!important;right:10px!important;bottom:170px!important;width:110px;height:110px}.seal b{font-size:36px}
+.say{grid-template-columns:1fr;padding:80px 18px}.say h2{font-size:21vw}.say blockquote{font-size:31px}
+.pics{padding:70px 18px;gap:14px}.pics h2{font-size:17vw}.pics figure{grid-column:1/-1!important;height:92vw}
+.menu{padding:80px 18px}.menu>h2{font-size:18vw}.menu>p{font-size:18px;margin-bottom:34px}.shoe{grid-template-columns:54px 1fr;column-gap:24px}.lace{grid-column:1;grid-row:1/9}.g.l,.g.r{grid-column:2;text-align:left;min-height:0;padding:12px 0 30px}.g h3{font-size:38px}.g p{font-size:18px}
+.out{height:auto;min-height:0}.out>img{position:relative;inset:auto;height:80vw}.out .t{position:relative;right:auto;bottom:auto;width:auto;border-radius:0;padding:40px 18px}.out h2{font-size:15vw}.out p{font-size:18px}
+.hs .intro .F{font-size:19vw}.q{padding:28px;min-height:360px!important}.q .it{font-size:28px}.qi{height:100vw!important}.score{font-size:46vw}.score small{font-size:20px}
+.visit{grid-template-columns:1fr}.visit .t{padding:80px 18px}.visit h2{font-size:17vw}.visit dl{grid-template-columns:80px 1fr;font-size:18px}.visit .p{min-height:90vw}footer{padding:40px 18px 100px}
+}
+</style></head>
+<body data-book="book.html" data-pvlabel="A preview made for One Shoe Cafe">
+<div class="loader"><div class="F split">One Shoe</div></div>
+<div class="bar"><b>One Shoe Cafe</b><a href="#" data-cursor="CALL">01792 447205</a></div>
+<section class="hero"><div class="blob"></div>
+<div class="lamp"><div><img src="img/plate.jpg" alt="Baguette with bacon, white cheese, cranberry sauce and green leaves on a blue plate"></div></div>
+<h1><span class="split foodtext" data-food="img/topping.jpg" style="--foodsize:880px">One</span><span class="split foodtext" data-food="img/topping.jpg" style="--foodsize:880px">Shoe</span></h1>
+<p class="sub it">small but hearty, in Swansea.</p>
+<div class="seal"><svg viewBox="0 0 200 200"><circle cx="100" cy="100" r="98" fill="#e0226d"/><path id="r" d="M100 100m-78 0a78 78 0 1 1 156 0a78 78 0 1 1 -156 0" fill="none"/><text fill="#fff" font-family="Outfit" font-weight="800" font-size="19"><textPath href="#r" textLength="478">113 GOOGLE REVIEWS ✿ KING EDWARD ROAD ✿ </textPath></text></svg><b>4.8</b></div>
+<p class="card">Panini, hotdogs, bakes and coffee on King Edward Road, with flowers overhead and tables out on the pavement.</p></section>
+<section class="say"><h2 class="F">Quaint<i>and qwerky</i></h2><blockquote class="it">"Such a quaint and qwerky place servicing incredible sandwiches and bakes!!"<cite>Tom Denham, Google review, 5 stars</cite></blockquote></section>
+<section class="pics"><h2 class="F split">Big fillings, tall bakes</h2>
+<figure class="a" data-reveal><img src="img/gm01.jpg" alt="Brownies topped with pretzels, popcorn and marshmallows"><figcaption>Pretzels, popcorn, marshmallows</figcaption></figure>
+<figure class="b" data-reveal><img src="img/gm08.jpg" alt="Toasted sandwich with bacon, melted cheese and red sauce"><figcaption>Toasted and packed</figcaption></figure>
+<figure class="c" data-reveal><img src="img/gm05.jpg" alt="Two hotdogs with crispy onions and mustard"><figcaption>Hotdogs, crispy onions</figcaption></figure>
+<figure class="d" data-reveal><img src="img/stack.jpg" alt="A stack of crumb-topped brownies"><figcaption>Stacked</figcaption></figure>
+<figure class="e" data-reveal><img src="img/ham.jpg" alt="Crusty rolls with ham and mustard on a metal tray"><figcaption>Ham and mustard</figcaption></figure></section>
+<section class="menu"><h2 class="F">Lace up</h2><p>Scroll and the shoelace ties the menu together.</p>
+<div class="shoe" id="shoe"><div class="lace"><svg viewBox="0 0 100 1000" preserveAspectRatio="none"><g class="draw" fill="none" stroke-linecap="round"><path d="M0 40L100 280L0 520L100 760L0 960" stroke="#b8623a" stroke-width="12" vector-effect="non-scaling-stroke"/><path d="M100 40L0 280L100 520L0 760L100 960" stroke="#e0226d" stroke-width="12" vector-effect="non-scaling-stroke"/></g></svg></div>
+<div class="g l" style="grid-row:1"><h3 class="F">Panini</h3><p>The word that turns up in <b>29</b> Google reviews.</p><small>One guest's pick: panini, crisps and a soft drink.</small></div>
+<div class="g r" style="grid-row:1"><h3 class="F">Hotdogs</h3><p>Pictured with crispy onions and mustard.</p><small>"they were great!" Tom Denham</small></div>
+<div class="g l" style="grid-row:2"><h3 class="F">Sandwiches</h3><p>Baguette with bacon, white cheese, cranberry sauce and leaves<br>Crusty rolls with ham and mustard<br>Bacon sandwich</p></div>
+<div class="g r" style="grid-row:2"><h3 class="F">Brownies</h3><p>Pretzel, popcorn and marshmallow<br>Biscuit-crumb topped<br>Topped with chocolate eggs</p><small>In 17 Google reviews</small></div>
+<div class="g l" style="grid-row:3"><h3 class="F">Cakes</h3><p>Look in the counter. They get a mention in 8 reviews.</p></div>
+<div class="g r" style="grid-row:3"><h3 class="F">Coffee</h3><p>"Best coffee in Swansea."</p><small>Armaj Ali, 5 stars</small></div></div></section>
+<section class="out"><img src="img/gm02.jpg" alt="Hanging flowers over the pavement tables" data-speed=".1"><div class="t" data-reveal><h2 class="F">Sit under the flowers</h2><p class="it">"it was great to sit outside and enjoy the world passing by"</p><p>Andy Hall, Google review, 5 stars</p></div></section>
+<section class="hs"><div class="hs-sticky"><div class="hs-track"><div class="intro"><div class="F">Word on the road</div></div>
+<div class="q"><p class="it">"Best coffee in Swansea. Small but hearty place and always welcoming."</p><b>Armaj Ali ★★★★★</b></div><div class="qi"><img src="img/gm09.jpg" alt="Brownie topped with chocolate eggs"></div>
+<div class="q"><p class="it">"Amazing sandwiches, cakes and coffee as well as lovely staff and quick service."</p><b>Google review summary</b></div>
+<div class="q"><p class="it">"I love this place, it’s great for a quick lunch break!"</p><b>Tom Denham ★★★★★</b></div>
+<div class="score F">4.8<small>from 113 Google reviews</small></div></div></div></section>
+<section class="visit"><div class="t"><h2 class="F">Walk this way</h2><dl><dt>Find</dt><dd>1 King Edward Rd<br>Swansea SA1 4LH</dd><dt>Open</dt><dd>Tuesday to Saturday, 10 AM to 4 PM<br>Sunday and Monday, closed</dd><dt>Call</dt><dd>01792 447205<br>+44 1792 447205</dd></dl><span id="op"></span></div><div class="p"><img src="img/counter.jpg" alt="Wooden cafe counter and glass display case"></div></section>
+<footer><div class="F">One Shoe</div><p>King Edward Road, Swansea</p></footer>
+<script src="../fx/fx.js"></script><script>
+const sh=document.getElementById('shoe');function lace(){const r=sh.getBoundingClientRect();sh.style.setProperty('--k',Math.max(0,Math.min(1,(innerHeight*.72-r.top)/r.height)))}addEventListener('scroll',lace,{passive:true});lace();
+(()=>{const n=new Date(new Date().toLocaleString('en-US',{timeZone:'Europe/London'})),d=n.getDay(),m=n.getHours()*60+n.getMinutes(),on=d>1&&m>=600&&m<960,e=document.getElementById('op');e.classList.toggle('on',on);e.textContent=on?'Open now, until 4 PM':'Closed right now'})();
+</script></body></html>
