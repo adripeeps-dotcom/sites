@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en"><head><meta name="robots" content="noindex,nofollow"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Café 7-10 | Coffee, Sweets, Cakes &amp; Bread | Downtown Erie</title>
+<link href="https://fonts.googleapis.com/css2?family=Rozha+One&family=Playfair+Display:ital,wght@0,900;1,600&family=Barlow+Condensed:wght@400;500;600;700&family=Lobster&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../fx/fx.css">
+<style>
+:root{--pk:#f0307f;--blush:#ffd7e6;--k:#141114;--w:#fffafc;--choc:#5b2b22}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--w);color:var(--k);font-family:'Barlow Condensed',sans-serif;font-size:22px;overflow-x:clip}
+h1,h2,h3{font-family:'Rozha One',serif;font-weight:400}
+.cap{font-weight:600;letter-spacing:.2em;text-transform:uppercase;font-size:17px}
+.sc{font-family:'Lobster',cursive}
+.loader{background:var(--pk)}.loader img{width:300px;border-radius:50%;animation:spin 5s linear infinite}
+.awn{position:absolute;left:0;right:0;top:0;height:84px;z-index:6;background:repeating-linear-gradient(90deg,var(--k) 0 45px,#fff 45px 90px);-webkit-mask:radial-gradient(circle 22.5px at 22.5px 61px,#000 98%,transparent) 0 0/45px 100%,linear-gradient(#000 0 0) 0 0/100% 61px no-repeat;mask:radial-gradient(circle 22.5px at 22.5px 61px,#000 98%,transparent) 0 0/45px 100%,linear-gradient(#000 0 0) 0 0/100% 61px no-repeat}
+.bar{position:fixed;right:28px;top:100px;z-index:700;background:var(--k);color:#fff;padding:13px 24px;border-radius:40px;font-weight:600;letter-spacing:.08em;text-decoration:none}
+.hero{position:relative;height:100vh;min-height:840px;background:var(--pk);overflow:hidden}
+.glow{position:absolute;width:760px;height:760px;border-radius:50%;left:var(--cx,30%);top:var(--cy,60%);transform:translate(-50%,-50%);background:radial-gradient(circle,rgba(255,231,160,.75),rgba(255,231,160,0) 65%);transition:left .6s ease-out,top .6s ease-out;pointer-events:none}
+.plate{position:absolute;right:-150px;top:130px;width:780px;height:780px;border-radius:50%;overflow:hidden;animation:spin 70s linear infinite;border:16px solid #fff;box-shadow:0 0 0 12px var(--k),0 30px 90px rgba(90,0,40,.5)}
+.plate img{width:100%;height:100%;object-fit:cover;transform:scale(1.1)}
+.hero .kick{position:absolute;left:56px;top:124px;color:#fff;z-index:3}
+.hero h1{position:absolute;left:46px;z-index:4;line-height:.95;white-space:nowrap}
+.hero .a{top:146px;font-size:120px;color:#fff;padding-right:.1em}
+.hero .b{top:215px;font-size:400px;font-variant-numeric:lining-nums;font-family:'Playfair Display',serif;font-weight:900;letter-spacing:-.02em}
+.hero .b .ch{-webkit-text-stroke:3px #fff}
+.hero .sub{position:absolute;left:56px;top:586px;z-index:4;color:#fff;font:italic 600 46px/1.1 'Playfair Display',serif}
+.hero .sub b{font-family:'Lobster';font-weight:400;font-style:normal;font-size:66px}
+.card{position:absolute;left:56px;bottom:40px;z-index:4;width:500px;background:rgba(20,17,20,.78);backdrop-filter:blur(14px);color:#fff;padding:18px 26px;border-radius:18px;line-height:1.3}
+.seal{position:absolute;right:540px;bottom:64px;z-index:5;width:210px}.seal img{width:100%;border-radius:50%;display:block;animation:spin 24s linear infinite}
+.marq{background:var(--k);color:#fff;padding:20px 0 22px}.marq span{font-family:'Rozha One';font-size:38px;padding-right:26px}.marq i{font-style:normal;color:var(--pk);font-size:30px;padding-right:26px}
+.mom cite,.mom .cap{font-family:"Barlow Condensed"}.mom{padding:140px 56px;display:grid;grid-template-columns:1.15fr 1fr;gap:70px;align-items:center}
+.mom h2{font-size:122px;line-height:.95}.mom h2 .p{color:var(--pk)}
+.mom blockquote{font:italic 600 44px/1.2 'Playfair Display',serif}.mom cite{display:block;margin-top:24px;font:600 18px "Barlow Condensed"}
+.gal{background:repeating-linear-gradient(0deg,#fff 0 46px,var(--blush) 46px 92px);padding:110px 56px;display:grid;grid-template-columns:1fr 1.25fr 1fr;gap:34px;align-items:center}
+.gal figure{overflow:hidden;background:#fff;padding:14px;box-shadow:0 18px 50px rgba(120,0,60,.16)}.gal img{display:block;width:100%;height:100%;object-fit:cover}
+.gal .x{height:620px}.gal .y{height:400px}.gal .stk{display:grid;gap:34px}.gal .z{height:580px;border-radius:50% 50% 0 0}.gal .z img{border-radius:50% 50% 0 0}
+.gal .wd2{font-family:'Lobster';font-size:74px;line-height:1.05;color:var(--pk);background:#fff;padding:26px;text-align:center}
+.carta{padding:120px 56px;background:var(--k);color:#fff}
+.carta .tt{display:flex;justify-content:space-between;align-items:end;margin-bottom:46px}.carta h2{font-size:150px;line-height:1}.tt p{max-width:420px;font-size:25px;color:var(--blush)}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);border:2px solid #fff}
+.grid>div{padding:32px 28px;border-right:2px solid #fff;transition:background .3s}.grid>div:last-child{border:0}.grid>div:hover{background:var(--pk)}
+.grid h3{font-size:46px;color:var(--pk);margin-bottom:18px;transition:color .3s}.grid>div:hover h3{color:#fff}
+.grid li{list-style:none;font-size:27px;line-height:1.15;padding:13px 0;border-bottom:2px dotted rgba(255,255,255,.35)}.grid small{display:block;font-size:18px;color:var(--blush);margin-top:3px}
+.clock{background:var(--blush);padding:100px 56px;display:grid;grid-template-columns:560px 1fr;gap:90px;align-items:center}
+.clock svg{width:100%;display:block}.clock h2{font-size:104px;line-height:.95}.clock p{font-size:30px;line-height:1.35;margin-top:22px;max-width:560px}
+.lite{display:inline-flex;gap:12px;align-items:center;background:#fff;padding:12px 22px;border-radius:40px;font-weight:600;margin-top:26px}.lite i{width:14px;height:14px;border-radius:50%;background:#8c8388}.lite.on i{background:#1fb35b;box-shadow:0 0 12px #1fb35b}
+.room{position:relative;height:820px;overflow:hidden}.room>img{position:absolute;left:0;top:-12%;width:100%;height:124%;object-fit:cover}
+.room div{position:absolute;right:56px;bottom:90px;width:600px;background:#fff;padding:44px}.room h2{font-size:82px;line-height:1;color:var(--pk)}.room p{font-size:27px;margin-top:16px;line-height:1.3}
+.hs{background:var(--pk);color:#fff}.hs-track{align-items:center}.hs .intro{flex:0 0 560px}.hs .intro h2{font-size:150px;line-height:.95}
+.q{flex:0 0 540px;height:380px;background:#fff;color:var(--k);padding:50px 46px;border-radius:50px;display:flex;flex-direction:column;justify-content:space-between;outline:4px dotted var(--k);outline-offset:-20px}
+.q p{font:italic 600 37px/1.22 'Playfair Display',serif}.q .cap{color:#c3165f}
+.score{flex:0 0 640px;font-family:'Rozha One';font-size:300px;line-height:1;text-align:center}.score small{display:block;font-size:30px;font-family:'Barlow Condensed';font-weight:600}
+.visit{display:grid;grid-template-columns:1.2fr 1fr;background:#fff}.visit .t{padding:110px 56px}.visit h2{font-size:130px;line-height:.95}.visit h2 .p{color:var(--pk)}
+.vg{display:grid;grid-template-columns:1fr 1fr;gap:34px;margin:46px 0}.vg .cap{color:#c3165f;margin-bottom:6px}.vg p{font-size:29px;line-height:1.25}
+.btn{display:inline-block;background:var(--pk);color:#fff;text-decoration:none;font-weight:700;font-size:26px;padding:20px 38px;border-radius:50px}
+.visit .im img{width:100%;height:100%;min-height:780px;object-fit:cover;display:block}
+footer{background:var(--k);color:#fff;text-align:center;padding:46px 20px 110px}footer .sc{font-size:74px;color:var(--pk)}
+.static .hs{height:auto}
+@media(max-width:820px){
+ .hs-track{scroll-padding-left:20px}.bar{position:absolute;right:14px;top:76px;font-size:17px;padding:10px 16px}
+ .hero{height:auto;min-height:100svh;padding:140px 20px 100px}.hero .kick,.hero h1,.hero .sub,.card{position:relative;left:auto;top:auto;bottom:auto}
+ .hero .kick,.hero h1.a,.hero h1.b{top:auto;left:auto}.hero .kick{font-size:13px;letter-spacing:.14em}.hero .a{font-size:21vw}.hero .b{font-size:39vw;margin-left:-4px}.hero .b .ch{-webkit-text-stroke-width:2px}.hero .sub{font-size:8vw;margin-top:12px}.hero .sub b{font-size:11vw}
+ .plate{position:relative;right:auto;top:auto;width:80vw;height:80vw;margin:26px auto;border-width:8px;box-shadow:0 0 0 6px var(--k)}
+ .seal{width:108px;right:8px;bottom:240px}.card{width:100%;font-size:20px}
+ .marq span{font-size:26px}
+ .mom,.gal,.clock,.visit{grid-template-columns:1fr;gap:34px;padding:70px 20px}.mom h2{font-size:18vw}.mom blockquote{font-size:30px}
+ .gal .x,.gal .z{height:112vw}.gal .y{height:70vw}.gal .wd2{font-size:52px}
+ .carta{padding:70px 20px}.carta .tt{display:block}.carta h2{font-size:19vw}.grid{grid-template-columns:1fr}.grid>div{border-right:0;border-bottom:2px solid #fff}
+ .clock h2{font-size:17vw}.clock p{font-size:24px}
+ .room{height:auto}.room>img{position:static;height:72vw}.room div{position:relative;right:auto;bottom:auto;width:auto;padding:36px 20px}.room h2{font-size:15vw}
+ .hs .intro h2{font-size:19vw}.q{padding:44px 38px;gap:24px}.q p{font-size:27px}.score{font-size:42vw}
+ .visit{padding:0;gap:0}.visit .t{padding:70px 20px}.visit h2{font-size:18vw}.vg{gap:22px}.vg p{font-size:23px}.visit .im img{min-height:0;height:110vw}
+ footer .sc{font-size:50px}
+}
+</style></head>
+<body data-book="book.html" data-pvlabel="A preview made for Café 7-10">
+<div class="loader"><img src="img/gm03.jpg" alt=""></div>
+<a class="bar" href="#" data-cursor="CALL">(814) 572-0985</a>
+<section class="hero"><div class="awn"></div><div class="glow"></div>
+<p class="cap kick">Coffee · Sweets · Cakes · Bread</p>
+<h1 class="a split">Café</h1>
+<div class="plate"><img src="img/gm06.jpg" alt="A plate of brownies and cookies"></div>
+<h1 class="b split foodtext" data-food="img/gm06.jpg" style="--foodsize:520px" data-cursor="SWEET">7·10</h1>
+<p class="sub">Making Downtown Erie<br><b>More Sweet!</b></p>
+<div class="seal"><img src="img/gm03.jpg" alt="Café 7-10 seal"></div>
+<p class="card">Brownies, cheesecake, loaf breads and coffee at 7 W 10th St. <b>4.8 stars from 48 Google reviews.</b></p>
+</section>
+<div class="marq"><div><span>Biscoff caramel cheesecake</span><i>●</i><span>Brownies</span><i>●</i><span>Peach cobbler</span><i>●</i><span>Molasses cookies</span><i>●</i><span>Banana pudding</span><i>●</i><span>Maple Bourbon iced coffee</span><i>●</i><span>Biscoff caramel cheesecake</span><i>●</i><span>Brownies</span><i>●</i><span>Peach cobbler</span><i>●</i><span>Molasses cookies</span><i>●</i><span>Banana pudding</span><i>●</i><span>Maple Bourbon iced coffee</span><i>●</i></div></div>
+<section class="mom"><h2><span class="split">Mabel</span><span class="split p">&amp; Thelma.</span></h2>
+<blockquote data-reveal>"Thelma makes the most scrumptious muffins and breads."<cite class="cap">Google review · 5 stars</cite></blockquote></section>
+<section class="gal"><figure class="x" data-speed=".08"><img src="img/window.jpg" alt="The window on West 10th Street"></figure>
+<div class="stk"><figure class="y"><img src="img/cups.jpg" alt="Coffee and sliced loaf"></figure><div class="wd2">Stop on in.</div><figure class="y"><img src="img/gm04.jpg" alt="Two loaves"></figure></div>
+<figure class="z" data-speed="-.08"><img src="img/gm01.jpg" style="object-position:50% 100%" alt="Nut-topped loaves"></figure></section>
+<section class="carta" id="menu"><div class="tt"><h2 class="split">The case</h2><p>The menu changes weekly, unless you pre-order something specific. Call and ask what's in.</p></div>
+<div class="grid">
+<div><h3>Cheesecake</h3><ul><li>Biscoff caramel<small>"our absolute favorite"</small></li><li>Chocolate pecan</li></ul></div>
+<div><h3>Breads</h3><ul><li>Banana chocolate chip</li><li>Peanut butter banana chocolate</li><li>Banana blueberry muffins</li></ul></div>
+<div><h3>Sweets</h3><ul><li>Brownies<small>"absolutely luscious and decadent"</small></li><li>Cookie brownies</li><li>Molasses cookies</li><li>Peach cobbler</li><li>Banana pudding</li><li>Cake</li><li>Sweet potato pie<small>a 2 day advance order</small></li></ul></div>
+<div><h3>Coffee &amp; more</h3><ul><li>Coffee</li><li>Maple Bourbon iced coffee</li><li>Wraps</li><li>Salads</li></ul></div>
+</div></section>
+<section class="clock"><svg viewBox="-260 -260 520 520" id="ck" aria-hidden="true"></svg>
+<div><h2><span class="split">Sweet until</span><span class="split" style="color:var(--pk)">7:10 PM.</span></h2><p>Tuesday to Saturday, right up to ten past seven. The hands are on Erie time.</p><div class="lite" id="lite"><i></i><span>Erie time</span></div></div></section>
+<section class="room"><img src="img/gm08.jpg" alt="Inside the cafe" data-speed=".06"><div data-reveal><h2>Come sit a while</h2><p>"The atmosphere was relaxing, bright and cheerful and has a really nice vibe."</p></div></section>
+<section class="hs"><div class="hs-sticky"><div class="hs-track">
+<div class="intro"><h2><span class="split">Sweet</span><span class="split">talk</span></h2></div>
+<div class="q"><p>"Great coffee and super friendly service!"</p><span class="cap">Google review</span></div>
+<div class="q"><p>"Mabel greeted us like we were a part of her family!"</p><span class="cap">★★★★★ Google review</span></div>
+<div class="q"><p>"...so delicious and you can tell it's made with love"</p><span class="cap">★★★★★ Google review</span></div>
+<div class="q"><p>"...everything looked and tasted fresh"</p><span class="cap">★★★★★ Google review</span></div>
+<div class="score">4.8<small>stars · 48 Google reviews</small></div>
+</div></div></section>
+<section class="visit"><div class="t"><h2><span class="split">7 West</span><span class="split p">10th Street.</span></h2>
+<div class="vg"><div><div class="cap">Tuesday</div><p>2:30 to 7:10 PM</p></div><div><div class="cap">Wed to Sat</div><p>10 AM to 7:10 PM</p></div><div><div class="cap">Sunday &amp; Monday</div><p>Closed</p></div><div><div class="cap">Find us</div><p>7 W 10th St<br>Erie, PA 16501</p></div></div>
+<a class="btn" href="#" data-cursor="CALL">Call (814) 572-0985</a></div><div class="im"><img src="img/sign.jpg" alt="The round Café 7-10 sign on the stone wall"></div></section>
+<footer><div class="sc">Café 7·10</div><p class="cap">Downtown Erie, Pennsylvania</p></footer>
+<script src="../fx/fx.js"></script>
+<script>
+(()=>{const n=document.getElementById('ck');let s='';
+for(let i=0;i<24;i++){const a=i*Math.PI/12;s+=`<circle cx="${Math.sin(a)*222}" cy="${-Math.cos(a)*222}" r="32" fill="#f0307f"/>`}
+s+='<circle r="226" fill="#fff"/>';for(let i=0;i<60;i++){const a=i*Math.PI/30;s+=`<circle cx="${Math.sin(a)*208}" cy="${-Math.cos(a)*208}" r="${i%5?3:7}" fill="#141114"/>`}
+for(let i=1;i<=12;i++){const a=i*Math.PI/6,h=i==7||i==2;s+=`<text x="${Math.sin(a)*164}" y="${-Math.cos(a)*164+17}" text-anchor="middle" font-family="Rozha One" font-size="${h?64:46}" fill="${h?'#f0307f':'#141114'}">${i==2?'10':i==10?'10':i}</text>`}
+s=s.replace(/(font-size="64"[^>]*>)10</,'$12<');
+s+='<text y="80" text-anchor="middle" font-family="Lobster" font-size="38" fill="#f0307f">Café 7·10</text><rect id="hh" x="-7" y="-118" width="14" height="130" rx="7" fill="#141114"/><rect id="mm" x="-5" y="-185" width="10" height="200" rx="5" fill="#f0307f"/><circle r="14" fill="#141114"/>';n.innerHTML=s;
+const t=new Date(new Date().toLocaleString('en-US',{timeZone:'America/New_York'})),d=t.getDay(),m=t.getHours()*60+t.getMinutes();
+const c={transition:'transform 2.4s cubic-bezier(.3,1.2,.5,1)'};['hh','mm'].forEach(i=>Object.assign(document.getElementById(i).style,c));
+const set=x=>{hh.style.transform=`rotate(${x/2}deg)`;mm.style.transform=`rotate(${x%60*6}deg)`};const hh=document.getElementById('hh'),mm=document.getElementById('mm');set(430);
+new IntersectionObserver((e,o)=>{if(e[0].isIntersecting){o.disconnect();setTimeout(()=>set(m%720),900)}},{threshold:.4}).observe(n);
+const o=d==2?870:600,on=d>=2&&d<=6&&m>=o&&m<1150,l=document.getElementById('lite');l.classList.toggle('on',on);
+l.lastChild.textContent=on?'Open now, until 7:10 PM':(d>=2&&d<=6&&m<o)?'Opens today at '+(d==2?'2:30 PM':'10 AM'):(d==6||d<1||d==1)?'Closed now. Back Tuesday at 2:30 PM':'Closed now. Back tomorrow at 10 AM';
+})();
+</script></body></html>
