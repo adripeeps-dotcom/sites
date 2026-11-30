@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en"><head><meta name="robots" content="noindex,nofollow"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cafe Jacko | George Street, Palmerston North</title>
+<link href="https://fonts.googleapis.com/css2?family=Saira+Extra+Condensed:wght@300;500;700;800&family=Saira:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../fx/fx.css">
+<style>
+:root{--ye:#ffd60a;--co:#10128f;--dp:#080a4a;--wh:#fffdf2;--gl:#8fd0b0}
+*{box-sizing:border-box;margin:0;padding:0}body{background:var(--dp);color:var(--wh);font-family:'Saira',sans-serif;overflow-x:clip}a{color:inherit;text-decoration:none}
+.S{font-family:'Saira Extra Condensed',sans-serif;font-weight:800;line-height:.86;text-transform:lowercase;letter-spacing:-.02em}
+.lab{font-size:13px;letter-spacing:.18em;text-transform:uppercase;font-weight:700}
+.br{position:relative;padding:0 .18em .04em}.br:before,.br:after{content:"";position:absolute;top:8%;bottom:8%;width:.1em;border:.035em solid currentColor}.br:before{left:-.06em;border-right:0}.br:after{right:-.06em;border-left:0}
+.loader{background:var(--ye);color:var(--co)}.loader .S{font-size:130px}
+nav{position:fixed;top:0;left:0;right:0;z-index:800;display:flex;justify-content:space-between;align-items:center;padding:12px 40px;background:rgba(8,10,74,.92)}
+nav .logo{font-size:38px;color:var(--ye)}nav .links{display:flex;gap:36px}nav .call{background:var(--ye);color:var(--co);padding:13px 22px}
+.hero{position:relative;height:100vh;min-height:820px;overflow:hidden;background:var(--dp)}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(8,10,74,.95) 12%,rgba(8,10,74,.62) 52%,rgba(8,10,74,.15));z-index:1}
+.sun{position:absolute;left:58%;bottom:-640px;width:760px;height:760px;border-radius:50%;background:var(--ye);z-index:2;transform:translateY(calc(var(--sy,0)*-.35px))}
+.hero .hin{position:absolute;left:56px;bottom:100px;z-index:3;width:960px}
+.hero h1{font-size:330px;color:var(--ye)}.hero .tag{font-size:74px;font-weight:300;text-transform:none;margin-top:6px}
+.hero .m{display:flex;gap:30px;align-items:center;margin-top:26px}.clock{font-size:58px;background:var(--co);padding:10px 22px 14px;color:var(--ye);min-width:230px;text-align:center}
+.lt{display:flex;gap:10px;align-items:center}.lt i{width:12px;height:12px;border-radius:50%;background:#99a}.lt.on i{background:var(--ye);box-shadow:0 0 14px var(--ye)}
+.marq{background:var(--ye);color:var(--co);padding:14px 0 20px}.marq span{font-size:84px;padding-right:56px}.marq span:nth-child(even){font-weight:300}
+.six{background:var(--co);padding:150px 56px 60px;display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:end}
+.six h2{font-size:260px;color:var(--ye)}.six p{font-size:27px;line-height:1.45;max-width:560px}
+.col{position:relative;height:1800px;background:var(--co)}.col .w{position:absolute;font-size:290px;z-index:3;color:var(--ye);pointer-events:none;text-shadow:0 4px 40px rgba(8,10,74,.45)}
+.col .ph{position:absolute;overflow:hidden;z-index:1}.col .ph img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s}.col .ph:hover img{transform:scale(1.06)}
+.menu{background:var(--ye);color:var(--co);padding:140px 56px}.menu h2{font-size:220px;margin-bottom:40px}
+.it{display:grid;grid-template-columns:1fr auto;align-items:baseline;gap:30px;border-top:3px solid var(--co);padding:10px 0 18px;position:relative;z-index:2}.it .S{font-size:92px;transition:.35s}.it:hover .S{transform:translateX(34px);font-weight:300}.it span{font-size:19px;font-weight:500;text-align:right}
+.hs{background:var(--dp)}.hs .hs-track{align-items:center}.hs .intro{flex:0 0 560px}.hs .intro h2{font-size:210px;color:var(--ye)}
+.q{flex:0 0 600px;height:500px;border:3px solid var(--ye);padding:42px;display:flex;flex-direction:column;justify-content:space-between}.q p{font-size:38px;line-height:1.22;font-weight:500}.q:nth-child(even){background:var(--ye);color:var(--co)}.score{flex:0 0 620px;font-size:380px;color:var(--ye)}
+.visit{position:relative;min-height:100vh;display:flex;align-items:center;padding:110px 56px 120px;overflow:hidden}.visit>img{position:absolute;inset:-8% 0;width:100%;height:116%;object-fit:cover;object-position:50% 62%}
+.pan{position:relative;z-index:2;width:700px;padding:50px;background:rgba(8,10,74,.84)}.pan h2{font-size:150px;color:var(--ye)}.vg{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin:34px 0}.vg .lab{color:var(--ye);display:block;margin-bottom:4px}.vg p{font-size:22px;line-height:1.35}.btn{display:inline-block;background:var(--ye);color:var(--co);padding:19px 28px}
+footer{background:var(--ye);color:var(--co);padding:30px 56px 110px;text-align:center}footer .S{font-size:25vw}
+@media(max-width:820px){
+ nav{background:rgba(8,10,74,.88)!important}nav .logo{font-size:28px}nav .call{font-size:11px}
+ .hero{min-height:100svh}.hero:after{background:linear-gradient(0deg,rgba(8,10,74,.97) 35%,rgba(8,10,74,.25))}.hero .hin{left:20px;right:20px;width:auto;bottom:100px}.hero h1{font-size:34vw}.hero .tag{font-size:11.5vw}.hero .m{flex-wrap:wrap;gap:14px}.clock{font-size:34px;min-width:0}.sun{width:110vw;height:110vw;left:10vw;bottom:-100vw;z-index:1}
+ .marq span{font-size:44px;padding-right:30px}.six{grid-template-columns:1fr;padding:80px 20px 20px;gap:26px}.six h2{font-size:32vw}.six p{font-size:20px}
+ .col .w{font-size:27vw!important}.col .ph{height:92vw!important}
+ .hs-track{scroll-padding:20px}.menu{padding:70px 20px}.menu h2{font-size:27vw;margin-bottom:24px}.it{grid-template-columns:1fr;gap:6px}.it .S{font-size:13.5vw}.it span{text-align:left;font-size:16px}
+ .hs .intro h2{font-size:26vw}.q{padding:26px;gap:40px}.q p{font-size:25px}.score{font-size:46vw}
+ .visit{display:block;padding:0}.visit>img{position:relative;inset:auto;height:80vw;display:block}.pan{width:auto;padding:54px 20px 60px;background:var(--dp)}.pan h2{font-size:24vw}.vg p{font-size:18px}
+ footer{padding:26px 16px 100px}
+}
+</style></head><body data-book="book.html" data-pvlabel="A preview made for Cafe Jacko">
+<div class="loader"><div class="S br">cafe-jacko</div></div>
+<nav><div class="logo S br">cafe-jacko</div><div class="links lab"><a href="#menu">Menu</a><a href="#reviews">Reviews</a><a href="#visit">Visit</a></div><a class="call lab" href="#" data-cursor="CALL">06 359 3303</a></nav>
+<section class="hero"><div class="kb"><img src="img/gm03.jpg" alt="Big breakfast plate"><img src="img/gm07.jpg" alt="French toast with berries"><img src="img/gm09.jpg" alt="Steak with chips"></div><div class="sun"></div>
+<div class="hin"><h1 class="S split">jacko</h1><div class="S tag">up early on George Street.</div><div class="m"><div class="clock S" id="clk">6:00</div><div class="lt" id="lt"><i></i><span class="lab" id="ltx">Palmerston North</span></div></div></div></section>
+<div class="marq S"><div><span>eggs benedict</span><span>lambs fry and bacon</span><span>mince on toast</span><span>steak open sandwich</span><span>eggs benedict</span><span>lambs fry and bacon</span><span>mince on toast</span><span>steak open sandwich</span></div></div>
+<section class="six"><h2 class="S"><span class="split">doors at</span><span class="split">six.</span></h2><p data-reveal>Monday to Friday the doors open at 6 AM, and 7 AM on the weekend. Yellow walls, timber tables, a cobalt counter and 4.7 stars from 1,190 Google reviews.</p></section>
+<section class="col"><div class="w S split" style="left:56px;top:40px">eggs,</div><figure class="ph" data-speed=".14" style="left:720px;top:40px;width:620px;height:470px"><img src="img/gm03.jpg" alt="Big breakfast plate"></figure><figure class="ph" data-speed="-.1" style="left:110px;top:430px;width:440px;height:600px"><img src="img/gm04.jpg" alt="Mince on toast with fried eggs"></figure><div class="w S split" style="left:420px;top:640px">bacon</div><figure class="ph" data-speed=".16" style="left:880px;top:860px;width:450px;height:580px"><img src="img/gm08.jpg" alt="Coffees and a scone" style="object-position:50% 80%"></figure><figure class="ph" data-speed="-.08" style="left:170px;top:1210px;width:620px;height:430px"><img src="img/gm07.jpg" alt="French toast"></figure><div class="w S split" style="left:560px;top:1440px">&amp; coffee.</div></section>
+<section class="menu" id="menu"><h2 class="S split">the menu</h2><div class="hoverlist">
+<div class="it" data-img="img/gm05.jpg"><div class="S">Eggs benedict</div><span>named in 27 Google reviews</span></div><div class="it" data-img="img/gm05.jpg"><div class="S">Lambs fry and bacon</div><span>named in 16 Google reviews</span></div><div class="it" data-img="img/gm04.jpg"><div class="S">Mince on toast</div><span>with eggs on top</span></div><div class="it" data-img="img/gm09.jpg"><div class="S">Steak open sandwich</div><span>with chips</span></div><div class="it" data-img="img/gm01.jpg"><div class="S">The big breakfast</div><span>eggs, sausage, hash brown, mushrooms</span></div><div class="it" data-img="img/gm07.jpg"><div class="S">French toast</div><span>berries, cream and bacon</span></div><div class="it" data-img="img/gm08.jpg"><div class="S">Cappuccino and mocha</div><span>"richly flavoured"</span></div></div></section>
+<section class="hs" id="reviews"><div class="hs-sticky"><div class="hs-track"><div class="intro"><h2 class="S"><span class="split">good</span><span class="split">word.</span></h2><span class="lab">keep scrolling →</span></div>
+<div class="q"><p>"Eggs benni was very good, half portion was a generous size."</p><span class="lab">Sam · ★★★★</span></div><div class="q"><p>"Absolutely love this place."</p><span class="lab">Arebe Ben · ★★★★★</span></div><div class="q"><p>"Delicious! The cappuccino and mocha after the meal were also richly flavoured, leaving us thoroughly satisfied."</p><span class="lab">M Andy · ★★★★★</span></div><div class="q"><p>"Staff were great and food was delicious."</p><span class="lab">r aut · ★★★★★</span></div><div class="score S">4.7<div class="lab" style="letter-spacing:.1em">1,190 Google reviews</div></div></div></div></section>
+<section class="visit" id="visit"><img src="img/gm05.jpg" alt="Yellow dining room at Cafe Jacko" data-speed=".08"><div class="pan glass"><h2 class="S split">see you early.</h2><div class="vg"><div><span class="lab">Mon to Thu</span><p>6 AM to 2 PM</p></div><div><span class="lab">Friday</span><p>6 AM to 3 PM</p></div><div><span class="lab">Sat and Sun</span><p>7 AM to 3 PM</p></div><div><span class="lab">Find us</span><p>8 George Street<br>Palmerston North 4410</p></div></div><a class="btn lab" href="tel:+6463593303">Call +64 6 359 3303</a></div></section>
+<footer><span class="S br">cafe-jacko</span></footer>
+<script src="../fx/fx.js"></script>
+<script>(()=>{const go=()=>{const n=new Date(new Date().toLocaleString('en-US',{timeZone:'Pacific/Auckland'})),d=n.getDay(),m=n.getHours()*60+n.getMinutes(),we=x=>x===0||x===6,o=x=>we(x)?420:360,c=(d>=1&&d<=4)?840:900,on=m>=o(d)&&m<c;document.getElementById('clk').textContent=((n.getHours()%12)||12)+':'+String(n.getMinutes()).padStart(2,'0')+(n.getHours()<12?' am':' pm');document.getElementById('lt').classList.toggle('on',on);document.getElementById('ltx').textContent=on?'Open now, until '+(c/60-12)+' PM':m<o(d)?'Opens today at '+o(d)/60+' AM':'Opens tomorrow at '+o((d+1)%7)/60+' AM'};go();setInterval(go,20000)})();</script>
+</body></html>
