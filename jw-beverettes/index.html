@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en"><head><meta name="robots" content="noindex,nofollow"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>J.W. Beverette's Soul Food | Montgomery, Alabama</title>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100,900&family=Caprasimo&family=Italianno&family=Public+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../fx/fx.css">
+<style>
+:root{--red:#c41f2e;--wh:#fdfcf8;--grn:#1f5c47;--blue:#2459a6;--blk:#131313;--sid:#b7b2a4}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--blk);color:var(--blk);font-family:'Public Sans',sans-serif;overflow-x:clip}
+a{color:inherit;text-decoration:none}
+.X{font-family:'Archivo',sans-serif;font-weight:900;line-height:.95;letter-spacing:-.02em}
+.C{font-family:'Caprasimo',serif;font-weight:400;line-height:1.05}
+.J{font-family:'Italianno',cursive;font-weight:400;line-height:1}
+.split{padding-bottom:.2em;margin-bottom:-.16em}
+.chk{background:repeating-conic-gradient(#161616 0 25%,#f6f4ee 0 50%) 0 0/44px 44px}
+.loader{background:var(--wh);color:var(--red)}.loader .X{font-size:120px}
+.call{position:fixed;right:24px;top:20px;z-index:800;background:var(--grn);color:#fff;font-weight:800;font-size:17px;padding:14px 22px;border-radius:8px;box-shadow:0 6px 20px rgba(0,0,0,.3)}
+.sl{position:sticky;top:0;height:100vh;min-height:720px;overflow:hidden;transform-origin:50% 0;will-change:transform,filter}
+
+/* 1 the gable + lightbox sign */
+.a{background:linear-gradient(#6fa8dd,#cfe3f2 70%)}
+.a .roof{position:absolute;left:0;right:0;top:0;height:46%;background:repeating-linear-gradient(0deg,#c6c1b3 0 26px,#a9a394 26px 29px);clip-path:polygon(50% 8%,100% 100%,0 100%)}
+.a .trim{position:absolute;left:0;top:0;width:100%;height:46%}
+.a .trim path{fill:none;stroke:var(--grn);stroke-width:22}
+.a .wall{position:absolute;left:0;right:0;top:46%;bottom:0;background:#e4dfd2;border-top:24px solid var(--grn)}
+.box{position:absolute;left:50%;top:51%;width:min(1180px,86vw);transform:translate(-50%,-50%) rotate(-1.2deg);background:#26241f;padding:24px;box-shadow:0 40px 70px rgba(0,0,0,.4);z-index:3}
+.lit{background:var(--wh);padding:26px 40px 36px;text-align:center;animation:flick 2.4s 1.5s both;box-shadow:0 0 90px rgba(255,255,255,.7)}
+@keyframes flick{0%,8%,14%,30%{filter:brightness(.35)}5%,11%,20%,28%{filter:brightness(1.05)}36%,100%{filter:none}}
+.lit .J{font-size:100px}
+.lit h1{font-size:min(11.1vw,160px);color:var(--red);letter-spacing:-.025em;white-space:nowrap}
+.a .ft{display:block}
+.a .under{position:absolute;left:60px;right:60px;bottom:88px;z-index:3;display:flex;justify-content:space-between;align-items:flex-end;gap:40px;font-size:21px;line-height:1.45}
+.a .under p{max-width:560px}
+.a .neon{border:3px solid #55534e;border-radius:40px;padding:12px 24px;font-weight:800;color:#55534e;white-space:nowrap;background:#1b1b1b;color:#9d9a93}
+.a .neon.on{color:#ff6a5e;border-color:#ff4b3e;text-shadow:0 0 14px #ff4b3e;box-shadow:0 0 24px rgba(255,75,62,.6)}
+
+/* 2 storefront panes */
+.b{background:#17191b;display:grid;grid-template-columns:repeat(4,1fr);gap:16px;padding:16px;border-bottom:0}
+.pane{position:relative;overflow:hidden;background:#0b0d0f}
+.pane img{width:100%;height:100%;object-fit:cover;opacity:.9;transition:transform 1s}
+.pane:hover img{transform:scale(1.07)}
+.pane .C{position:absolute;left:0;right:0;top:104px;background:var(--blue);color:#fff;text-align:center;font-size:60px;padding:22px 8px 30px;z-index:2;box-shadow:inset 0 3px 0 #fff,inset 0 -3px 0 #fff}
+/* 3 reel */
+.c{background:var(--red);color:var(--wh);display:flex;flex-direction:column;justify-content:center}
+.c .hd{padding:50px 60px 22px;display:flex;align-items:baseline;gap:36px}.c .hd .X{font-size:104px}.c .hd .J{font-size:56px}
+.reel{display:flex;gap:26px;overflow-x:auto;padding:10px 60px 46px;scrollbar-width:none;cursor:grab}.reel::-webkit-scrollbar{display:none}
+.pt{flex:0 0 400px;background:var(--wh);color:var(--blk);padding:14px 14px 22px;box-shadow:0 18px 34px rgba(60,0,0,.4);transition:transform .4s}
+.pt:hover{transform:translateY(-8px)}
+.pt img{width:100%;height:410px;object-fit:cover;display:block;pointer-events:none}
+.pt p{font-weight:800;font-size:22px;margin-top:16px;line-height:1.2}
+/* 4 the to-go tray */
+.d{display:flex;align-items:center;justify-content:center;padding:80px 60px 90px}
+.tray{width:100%;max-width:1240px;height:100%;max-height:730px;background:#1a1a1a;border-radius:54px;padding:24px;display:grid;grid-template:1fr 1.15fr/1fr 1fr;gap:20px;box-shadow:0 0 0 5px #2e2e2e,0 40px 80px rgba(0,0,0,.5),inset 0 2px 0 #444;color:var(--wh)}
+.w{border-radius:36px;background:linear-gradient(160deg,#262626,#111);box-shadow:inset 0 10px 30px #000,0 1px 0 #444;padding:30px 42px}
+.w h2{font-size:46px;color:#ff5a63}
+.w ul{list-style:none;margin-top:14px;columns:2;column-gap:30px}
+.w li{font-size:27px;font-weight:600;line-height:1.5;break-inside:avoid;transition:.25s}.w li:hover{color:#ffd9a0;transform:translateX(8px)}
+.w.big{grid-column:1/-1;display:grid;grid-template-columns:1fr 380px;gap:40px;align-items:center}
+.w.big ul{columns:1}.w.big h2{font-size:64px}.w.big li{font-size:38px;line-height:1.35;font-weight:800}
+.w.big li small{font-size:17px;font-weight:400;color:#cfc9bd;margin-left:14px}
+.w.big img{width:380px;height:300px;object-fit:cover;border-radius:24px}
+/* 5 notes */
+.e{background:var(--grn);color:#fff;padding:90px 60px 80px;display:flex;flex-direction:column;justify-content:center}
+.e .top{display:flex;justify-content:space-between;align-items:flex-end}.e .X{font-size:96px}.e .num{text-align:right;font-size:22px;line-height:1.3}.e .num b{display:block;font:400 92px/1 'Caprasimo'}
+.notes{display:grid;grid-template-columns:repeat(4,1fr);gap:26px;margin-top:54px}
+.n{background:#fff6c9;color:#222;padding:34px 28px 28px;font-family:'Caprasimo';font-size:29px;line-height:1.22;box-shadow:0 18px 26px rgba(0,0,0,.35);position:relative;transition:scale .3s;display:flex;flex-direction:column;justify-content:space-between;min-height:350px}
+.n small{font:600 15px 'Public Sans';margin-top:20px}
+.n::before{content:"";position:absolute;left:50%;top:-14px;width:110px;height:30px;margin-left:-55px;background:rgba(255,255,255,.5);rotate:-2deg}
+.n:nth-child(1){rotate:-2.5deg}.n:nth-child(2){rotate:1.8deg;background:#ffd3cf}.n:nth-child(3){rotate:-1.2deg;background:#cfe0fb}.n:nth-child(4){rotate:2.6deg;background:#dff0d8}.n:hover{scale:1.05;z-index:4}
+/* 6 visit */
+.f{background:var(--wh);display:grid;grid-template-columns:1.25fr 1fr}
+.f .l{padding:80px 60px 90px;display:flex;flex-direction:column;justify-content:center}
+.f h2{font-size:104px;color:var(--red)}
+.days{display:grid;grid-template-columns:repeat(7,1fr);gap:8px;margin:34px 0 14px}
+.days span{height:104px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:21px;background:#e4dfd2;color:#77715f}
+.days .o{background:var(--blue);color:#fff;box-shadow:inset 0 3px 0 #fff,inset 0 -3px 0 #fff,0 0 0 3px var(--blue)}
+.days .t{background:var(--red);box-shadow:inset 0 3px 0 #fff,inset 0 -3px 0 #fff,0 0 0 3px var(--red);color:#fff}
+.f p{font-size:24px;line-height:1.45}.f .two{display:grid;grid-template-columns:1fr 1fr;gap:30px;margin-top:26px}
+.f .two b{display:block;font-size:34px;line-height:1.15}
+.f .r{position:relative}.f .r img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 34%}
+footer{position:relative;z-index:5;height:150px}
+@media (max-width:820px){
+ .sl{position:relative;height:auto;min-height:0}
+ .call{position:absolute;right:14px;top:14px;font-size:15px;padding:12px 16px}
+ .a{min-height:100svh;height:100svh}.a .roof,.a .trim{height:30%}.a .wall{top:30%}.a .trim path{stroke-width:34}
+ .box{top:43%;width:92vw;padding:12px}.lit{padding:18px 8px 24px}.lit .J{font-size:15vw}.lit h1{font-size:12.3vw}
+ .a .under{left:20px;right:20px;bottom:92px;flex-direction:column;align-items:flex-start;gap:20px;font-size:18px}
+ .b{grid-template-columns:1fr 1fr;gap:10px;padding:10px}.pane{height:88vw}.pane .C{font-size:8.2vw;top:22px;padding:12px 4px 18px}
+ .c{padding:60px 0 40px}.c .hd{padding:0 20px 20px;display:block}.c .hd .X{font-size:15vw}.c .hd .J{font-size:38px}.reel{padding:0 20px 20px;gap:16px}.pt{flex-basis:78vw}.pt img{height:88vw}
+ .d{padding:40px 14px}.tray{display:block;max-height:none;border-radius:34px;padding:14px}.w{border-radius:24px;padding:28px 22px;margin-bottom:14px}.w:last-child{margin:0}.w ul{columns:1}.w li{font-size:24px}
+ .w.big{display:block}.w.big h2{font-size:48px}.w.big li{font-size:31px;line-height:1.2;padding:6px 0}.w.big li small{display:block;margin:2px 0 0;font-size:16px}.w.big img{width:100%;height:56vw;margin-top:20px}
+ .e{padding:70px 20px}.e .top{display:block}.e .X{font-size:14vw}.e .num{text-align:left;margin-top:20px}.notes{grid-template-columns:1fr;gap:34px}.n{min-height:0;font-size:27px}
+ .f{display:block}.f .l{padding:64px 20px}.f h2{font-size:15vw}.days{gap:5px}.days span{height:62px;font-size:14px}.f p{font-size:20px}.f .two{grid-template-columns:1fr}.f .r{height:120vw}
+ footer{height:84px}
+}
+</style></head>
+<body data-book="book.html" data-pvlabel="A preview made for J.W. Beverette's">
+<div class="loader"><div class="X split">SOUL FOOD</div></div>
+<a class="call" href="#">(334) 313-2457</a>
+
+<section class="sl a"><div class="roof"></div><svg class="trim" viewBox="0 0 1440 414" preserveAspectRatio="none" aria-hidden="true"><path d="M-10 420L720 33L1450 420"/></svg><div class="wall"></div>
+<div class="box"><div class="lit"><div class="J">J.W. Beverette's</div><h1 class="X">SOUL FOOD</h1></div></div>
+<div class="under"><p>Fried chicken, oxtails, yams and black eyed peas on South Decatur Street in Montgomery, Alabama.</p><span class="neon" id="neon">Thursday to Sunday</span></div></section>
+
+<section class="sl b"><div class="pane"><img src="img/gm05.jpg" alt="Fried chicken wings, greens and a cornbread muffin"><div class="C">Food,<br>Friends</div></div><div class="pane"><img src="img/gm07.jpg" alt="Meat and gravy over rice with mac and cheese"><div class="C">Family,<br>and Fables</div></div><div class="pane"><img src="img/gm03.jpg" alt="Fried chicken with greens in checkered paper"><div class="C">Gather<br>Our</div></div><div class="pane"><img src="img/gm09.jpg" alt="Golden fried plate with a cornbread muffin"><div class="C">Around<br>Table</div></div></section>
+
+<section class="sl c"><div class="hd"><h2 class="X">Pick a plate</h2><span class="J">drag it along</span></div><div class="reel" id="reel">
+<div class="pt"><img src="img/gm05.jpg" alt="" style="object-position:50% 90%"><p>Fried chicken, yams, greens and cornbread</p></div>
+<div class="pt"><img src="img/gm06.jpg" alt=""><p>Gravy over rice, with mac and cheese</p></div>
+<div class="pt"><img src="img/gm03.jpg" alt=""><p>Fried chicken and collard greens</p></div>
+<div class="pt"><img src="img/gm04.jpg" alt=""><p>Smothered in gravy, with mac and cheese</p></div>
+<div class="pt"><img src="img/gm09.jpg" alt="" style="object-position:45% 60%"><p>Golden fried, with a cornbread muffin</p></div>
+<div class="pt"><img src="img/gm01.jpg" alt=""><p>Fried up, with crinkle fries</p></div>
+</div></section>
+
+<section class="sl d chk"><div class="tray">
+<div class="w"><h2 class="X">Sides</h2><ul><li>Yams</li><li>Collard greens</li><li>Black eyed peas</li><li>Mac and cheese</li><li>Fried okra</li><li>Dressing</li><li>Rice</li></ul></div>
+<div class="w"><h2 class="X">On the plate too</h2><ul style="columns:1"><li>Cornbread muffin</li><li>Crinkle fries</li><li>Brown gravy</li></ul></div>
+<div class="w big"><div><h2 class="X">The main thing</h2><ul><li>Oxtails<small>named in 66 reviews</small></li><li>Fried chicken<small>"cooked just right"</small></li><li>Baked chicken<small>"Absolutely delicious!"</small></li><li>Catfish nuggets<small>named in 16 reviews</small></li></ul></div><img src="img/gm05.jpg" alt="Fried chicken with cornbread" style="object-position:50% 80%"></div>
+</div></section>
+
+<section class="sl e"><div class="top"><h2 class="X">Word on<br>Decatur Street</h2><div class="num"><b>4.5 ★</b>831 Google reviews</div></div>
+<div class="notes">
+<div class="n">"This place is fantastic! Best food I've had so far in the south."<small>Kristy Kreifels</small></div>
+<div class="n">"Every dish was perfectly seasoned and full of flavor."<small>Montrell 562</small></div>
+<div class="n">"The yams hit that ideal balance without being overly sweet, and the fried chicken was cooked just right."<small>Montrell 562</small></div>
+<div class="n">"baked chicken with two sides -stuffing, collard greens and fried okra. Absolutely delicious!"<small>Kristy Kreifels</small></div>
+</div></section>
+
+<section class="sl f"><div class="l"><h2 class="X">Four days<br>a week.</h2><div class="days" id="days"></div><p>Thursday to Sunday, 11 AM to 6 PM</p>
+<div class="two"><p><b>1172 S Decatur St</b>Montgomery, AL 36104</p><p><b>(334) 313-2457</b>Dine in, carry out, or sit at an outdoor table</p></div></div><div class="r"><img src="img/gm00.jpg" alt="The J.W. Beverette's Soul Food sign"></div></section>
+<footer class="chk"></footer>
+<script src="../fx/fx.js"></script>
+<script>
+(()=>{
+const P=[...document.querySelectorAll('.sl')],mob=()=>innerWidth<=820;
+function go(){P.forEach((p,i)=>{const n=P[i+1];if(mob()||!n){p.style.transform=p.style.filter='';return}
+ const k=Math.min(1,Math.max(0,1-n.getBoundingClientRect().top/innerHeight));p.style.transform=k?`scale(${1-k*.07}) rotate(${-k*.8}deg)`:'';p.style.filter=k?`brightness(${1-k*.6})`:''})}
+addEventListener('scroll',go,{passive:true});addEventListener('resize',go);go();
+const r=document.getElementById('reel');let dn=0,x,l;
+r.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse')return;e.preventDefault();window.__dragged=false;dn=1;x=e.clientX;l=r.scrollLeft});
+addEventListener('pointermove',e=>{if(!dn)return;r.scrollLeft=l-(e.clientX-x);if(Math.abs(e.clientX-x)>5)window.__dragged=true});
+addEventListener('pointerup',()=>{dn=0;setTimeout(()=>window.__dragged=false,60)});
+const n=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Chicago'})),d=n.getDay(),m=n.getHours()*60+n.getMinutes(),od=x=>x===0||x>=4;
+const on=od(d)&&m>=660&&m<1080,e=document.getElementById('neon');e.classList.toggle('on',on);
+const nm=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];let t='Open now until 6 PM';
+if(!on){if(od(d)&&m<660)t='Opens today at 11 AM';else{let k=(d+1)%7;while(!od(k))k=(k+1)%7;t='Opens '+nm[k]+' at 11 AM'}}e.textContent=t;
+document.getElementById('days').innerHTML=[1,2,3,4,5,6,0].map(i=>`<span class="${od(i)?'o':''} ${od(i)&&i===d?'t':''}">${nm[i].slice(0,3)}</span>`).join('');
+})();
+</script></body></html>
