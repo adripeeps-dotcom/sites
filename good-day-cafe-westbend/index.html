@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en"><head><meta name="robots" content="noindex,nofollow"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Good Day Cafe | Breakfast and lunch | West Bend, WI</title>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;700&family=DM+Serif+Display:ital@1&family=Nunito:wght@400;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="../fx/fx.css">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}html,body{overflow-x:clip}a{color:inherit;text-decoration:none}img{display:block}table{border-collapse:collapse}
+:root{--sl:#3d4248;--sd:#25292d;--sun:#f29a1f;--yk:#ffc83d;--cr:#fbf3e4;--sky:#ffe7c2}
+body{font-family:Nunito,sans-serif;background:var(--sd);color:var(--sd)}
+.R{font-family:Fredoka,sans-serif;font-weight:700;letter-spacing:-.02em}.I{font-family:'DM Serif Display',serif;font-style:italic;font-weight:400}
+.split{padding-bottom:.18em;margin-bottom:-.14em}
+.pn{position:sticky;top:0;min-height:100vh;overflow:hidden;transform-origin:50% 30%}
+.op{display:inline-flex;align-items:center;gap:10px;background:var(--cr);color:var(--sd);font-weight:700;padding:12px 22px;border-radius:40px;font-size:17px}.op:before{content:"";width:10px;height:10px;border-radius:50%;background:#b8b2a6}.op.on:before{background:#3fbf6a;box-shadow:0 0 0 4px rgba(63,191,106,.25)}
+/* 1 hero: slate facade, arched parapet window, sun climbing */
+.hero{background:var(--sl);color:var(--cr);display:grid;grid-template-columns:1.05fr .95fr;align-items:center;padding:0 64px;gap:40px}
+.hero .sun{position:absolute;left:8%;top:52%;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,var(--yk) 0 38%,var(--sun) 39% 52%,transparent 53%);transform:translateY(calc(180px - var(--rise,0)*1px));opacity:.95}
+.hero .sun:before{content:"";position:absolute;inset:-60px;border-radius:50%;background:repeating-conic-gradient(rgba(242,154,31,.55) 0 4deg,transparent 4deg 15deg);-webkit-mask:radial-gradient(circle,transparent 0 46%,#000 47% 70%,transparent 71%);mask:radial-gradient(circle,transparent 0 46%,#000 47% 70%,transparent 71%);animation:spin 60s linear infinite}
+.hero .t{position:relative;z-index:2}
+.hero small{font-weight:700;letter-spacing:.32em;text-transform:uppercase;font-size:14px;color:var(--yk)}
+.hero h1{font-size:min(15vw,210px);line-height:.92;margin-top:16px}
+.hero h1 .I{display:block;font-size:.5em;color:var(--yk);margin-top:6px}
+.hero p{font-size:24px;line-height:1.5;max-width:520px;margin:26px 0 22px;color:#e9e2d5}
+.arch{position:relative;z-index:2;height:min(78vh,720px);clip-path:polygon(0 18%,8% 18%,8% 9%,22% 9%,30% 3%,50% 0,70% 3%,78% 9%,92% 9%,92% 18%,100% 18%,100% 100%,0 100%);background:var(--sd);padding:14px 14px 0}
+.arch img{width:100%;height:100%;object-fit:cover;clip-path:inherit}
+.arch b{position:absolute;left:50%;top:13%;transform:translateX(-50%);background:var(--sd);color:var(--cr);padding:8px 20px;border-radius:30px;font:700 15px Fredoka;letter-spacing:.2em;white-space:nowrap}
+/* 2 sunrise numbers */
+.rise{background:linear-gradient(var(--sky),var(--cr) 70%);display:grid;grid-template-columns:1fr 1fr;align-items:center;padding:70px 64px;gap:50px}
+.dial{position:relative;width:min(38vw,520px);aspect-ratio:1;margin:auto}
+.dial .hz{position:absolute;left:-10%;right:-10%;bottom:0;height:42%;background:var(--sl);border-radius:12px 12px 0 0;z-index:2;display:flex;align-items:center;justify-content:center;color:var(--cr);font:700 22px Fredoka;letter-spacing:.2em}
+.dial .orb{position:absolute;left:12%;right:12%;top:12%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 40% 35%,#ffe08a,var(--sun) 70%);transform:translateY(calc((1 - var(--k,0))*55%));display:grid;place-items:center}
+.dial .orb span{font:700 min(10vw,140px) Fredoka;color:#fff;text-shadow:0 3px 16px rgba(160,80,0,.45);margin-top:-18%}
+.dial .ray{position:absolute;inset:-6%;border-radius:50%;background:repeating-conic-gradient(var(--sun) 0 3deg,transparent 3deg 12deg);-webkit-mask:radial-gradient(circle,transparent 0 58%,#000 59% 68%,transparent 69%);mask:radial-gradient(circle,transparent 0 58%,#000 59% 68%,transparent 69%);transform:rotate(calc(var(--k,0)*90deg));opacity:calc(var(--k,0))}
+.rise h2{font-size:104px;line-height:1}.rise h2 em{font-style:normal;color:var(--sun)}
+.rise ul{list-style:none;margin-top:30px;display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.rise li{background:#fff;border-radius:22px;padding:22px 24px;box-shadow:0 12px 30px rgba(120,70,0,.1)}.rise li b{display:block;font:700 46px Fredoka;color:var(--sl)}.rise li span{font-size:17px}
+/* 3 reel */
+.reel{background:var(--sun);padding:80px 0 60px}.reel h2{font-size:96px;line-height:1;padding:0 64px;color:var(--sd)}.reel h2 .I{color:#fff}
+.reel p.hint{padding:12px 64px 0;font-weight:700;font-size:18px;color:var(--sd)}
+#rl{display:flex;gap:26px;overflow-x:auto;padding:40px 64px 30px;scrollbar-width:none;cursor:grab}#rl::-webkit-scrollbar{display:none}
+.dish{flex:none;width:400px}.dish .ph{height:480px;border-radius:200px 200px 26px 26px;overflow:hidden;border:10px solid var(--cr);background:var(--cr)}.dish img{width:100%;height:100%;object-fit:cover;pointer-events:none;transition:transform .6s}.dish:hover img{transform:scale(1.07)}
+.dish b{display:block;font:700 28px Fredoka;margin-top:16px;color:var(--sd)}.dish span{font-size:17px;color:#4a2c05}
+/* 4 menu board */
+.menu{background:var(--sd);color:var(--cr);padding:90px 64px}.menu h2{font-size:110px;line-height:1}.menu h2 .I{color:var(--yk)}
+.menu .lede{font-size:21px;color:#c9c2b4;margin-top:14px}
+.cols{display:grid;grid-template-columns:repeat(3,1fr);gap:46px;margin-top:56px}
+.cols h3{font:700 18px Fredoka;letter-spacing:.3em;text-transform:uppercase;color:var(--sun);padding-bottom:14px;border-bottom:3px solid var(--sun);margin-bottom:8px}
+.m{display:block;position:relative;padding:16px 0 16px 28px;border-bottom:1px dashed #5a5f66;font:500 27px Fredoka;transition:.25s}
+.m:before{content:"";position:absolute;left:0;top:27px;width:14px;height:14px;border-radius:50%;background:var(--sl);transition:.3s}
+.m:hover{color:var(--yk);padding-left:36px}.m:hover:before{background:var(--sun);box-shadow:0 0 0 6px rgba(242,154,31,.3)}
+.m small{display:block;font:400 15px Nunito;color:#a9a397;margin-top:3px}
+/* 5 eggs reviews */
+.eggs{background:var(--cr);padding:90px 64px}.eggs h2{font-size:92px;line-height:1.02}.eggs h2 em{font-style:normal;color:var(--sun)}
+.eg{display:grid;grid-template-columns:repeat(3,1fr);gap:34px;margin-top:50px}
+.egg{background:#fff;border-radius:48% 52% 45% 55%/55% 48% 52% 45%;padding:58px 46px 50px;box-shadow:0 18px 40px rgba(90,60,10,.12);position:relative;font-size:27px;line-height:1.3;min-height:320px;display:flex;flex-direction:column;justify-content:center;transition:transform .4s}
+.egg:nth-child(2n){border-radius:55% 45% 52% 48%/46% 55% 45% 54%;rotate:2deg}.egg:nth-child(3n){rotate:-2deg}.egg:hover{transform:scale(1.04) rotate(-1deg)}
+.egg i{position:absolute;right:26px;top:-22px;width:76px;height:76px;border-radius:50%;background:radial-gradient(circle at 38% 35%,#ffe48f,var(--yk) 45%,var(--sun));box-shadow:0 6px 16px rgba(200,110,0,.35)}
+.egg small{display:block;font:700 16px Nunito;color:#8a6a3c;margin-top:18px;letter-spacing:.04em}
+/* 6 visit */
+.visit{background:var(--sl);color:var(--cr);display:grid;grid-template-columns:1fr 1fr;gap:60px;padding:90px 64px 150px;align-items:center}
+.visit h2{font-size:100px;line-height:1}.visit h2 .I{color:var(--yk)}.visit p{font-size:25px;line-height:1.55;margin:24px 0}
+.visit .ph{border-radius:24px;overflow:hidden;height:300px;margin-top:10px}.visit .ph img{width:100%;height:100%;object-fit:cover}
+table{width:100%;font-size:22px}td{padding:14px 0;border-bottom:1px solid #5b6168}td:last-child{text-align:right}tr.n{color:var(--yk);font-weight:700}
+@media(max-width:820px){
+.pn{position:relative;min-height:0}
+.hero{display:block;padding:96px 20px 50px}.hero .sun{left:-25vw;top:auto;bottom:-45vw;width:120vw;height:120vw;transform:none}.hero h1{font-size:23vw}.hero p{font-size:19px}.arch{height:118vw;margin-top:36px;padding:10px 10px 0}.arch b{font-size:12px;top:12%}
+.rise{grid-template-columns:1fr;padding:64px 20px}.dial{width:78vw}.dial .orb{transform:none}.dial .ray{opacity:1}.rise h2{font-size:15vw}.rise li b{font-size:34px}
+.reel{padding:60px 0 40px}.reel h2{font-size:14vw;padding:0 20px}.reel p.hint{padding:10px 20px 0}#rl{padding:28px 20px;gap:16px}.dish{width:74vw}.dish .ph{height:90vw}
+.menu{padding:64px 20px}.menu h2{font-size:15vw}.cols{grid-template-columns:1fr;gap:34px}.m{font-size:23px}
+.eggs{padding:64px 20px}.eggs h2{font-size:12vw}.eg{grid-template-columns:1fr;gap:30px}.egg{font-size:23px;min-height:0;padding:46px 34px}
+.visit{grid-template-columns:1fr;padding:64px 20px 120px;gap:30px}.visit h2{font-size:15vw}.visit p{font-size:20px}table{font-size:18px}
+}
+</style></head>
+<body data-book="book.html" data-pvlabel="A preview made for Good Day Cafe">
+
+<section class="pn hero"><div class="sun" id="sun"></div>
+ <div class="t"><small>Breakfast &middot; Lunch &middot; West Bend</small><h1 class="R split">Good Day</h1><div class="I" style="font-size:min(7.5vw,104px);line-height:1;color:var(--yk);margin-top:-6px">Caf&eacute;</div>
+ <p>Pancakes, skillets and big plates, seven days a week from 7 AM on W Washington St.</p><span class="op"></span></div>
+ <div class="arch"><img src="img/gm03.jpg" alt="Pancakes with banana slices, chocolate drizzle and whipped cream"><b>GOOD MORNING</b></div>
+</section>
+
+<section class="pn rise">
+ <div class="dial" id="dial"><div class="ray"></div><div class="orb"><span>4.3</span></div><div class="hz">STARS ON GOOGLE</div></div>
+ <div><h2 class="R" data-reveal>Up with<br>the <em>sun.</em></h2>
+ <ul data-reveal><li><b>686</b><span>Google reviews</span></li><li><b>7 AM</b><span>doors open, every day</span></li><li><b>27</b><span>reviews talk about the pancakes</span></li><li><b>7 days</b><span>breakfast and lunch</span></li></ul></div>
+</section>
+
+<section class="pn reel"><h2 class="R">Fresh off <span class="I">the griddle</span></h2><p class="hint">Drag the plates sideways &rarr;</p>
+ <div id="rl">
+  <div class="dish"><div class="ph"><img src="img/gm01.jpg" alt="Pancakes with a scoop of butter and powdered sugar"></div><b>Pancakes</b><span>butter melting on top</span></div>
+  <div class="dish"><div class="ph"><img src="img/gm07.jpg" alt="French toast with strawberry topping and icing drizzle"></div><b>Strawberry French toast</b><span>with a sweet white drizzle</span></div>
+  <div class="dish"><div class="ph"><img src="img/gm05.jpg" alt="A skillet topped with scrambled eggs and melted cheese"></div><b>The skillet</b><span>scrambled eggs, peppers, melted cheese</span></div>
+  <div class="dish"><div class="ph"><img src="img/gm02.jpg" alt="Avocado toast with feta, tomato, cucumber and olives"></div><b>Avocado toast</b><span>feta, tomato, cucumber, olives</span></div>
+  <div class="dish"><div class="ph"><img src="img/gm09.jpg" alt="Avocado toast with chili flakes, two sunny side up eggs and tomato"></div><b>Avo and eggs</b><span>sunny side up, sliced tomato</span></div>
+  <div class="dish"><div class="ph"><img src="img/gm04.jpg" alt="A table with pancakes, hashbrowns and a wrap"></div><b>The whole table</b><span>pancakes, hashbrowns, OJ</span></div>
+ </div>
+</section>
+
+<section class="pn menu"><h2 class="R">On the <span class="I">menu</span></h2><p class="lede">A taste of what guests order, straight from their reviews and photos.</p>
+ <div class="cols">
+  <div><h3>The griddle</h3><div class="m">Pancakes<small>named in 27 reviews</small></div><div class="m">Chocolate banana pancakes<small>with whipped cream</small></div><div class="m">Strawberry French toast</div><div class="m">Avocado toast<small>feta, tomato, cucumber, olives</small></div></div>
+  <div><h3>Eggs &amp; skillets</h3><div class="m">Eggs Benedict<small>"made to perfection"</small></div><div class="m">Irish Skillet</div><div class="m">Country fried steak</div><div class="m">Hashbrowns</div><div class="m">Baby red potatoes<small>"lived up to the review hype"</small></div></div>
+  <div><h3>Lunch &amp; a cup</h3><div class="m">Meat loaf and mash<small>with gravy</small></div><div class="m">Chicken broccoli Alfredo<small>with garlic toast</small></div><div class="m">Coffee<small>"kept the coffee coming"</small></div></div>
+ </div>
+</section>
+
+<section class="pn eggs"><h2 class="R">Sunny side <em>up</em> reviews</h2>
+ <div class="eg">
+  <div class="egg I"><i></i>"By far this has to be my top diner."<small>DIANE CENTENO, 5 STARS</small></div>
+  <div class="egg I"><i></i>"Baby Red Potatoes lived up to the review hype."<small>TRAVIS NIENHAUS, 5 STARS</small></div>
+  <div class="egg I"><i></i>"My wife loves eggs Benedict, and she said that these were made to perfection."<small>BRIAN BRIGGS, 5 STARS</small></div>
+  <div class="egg I"><i></i>"Food was mouth watering and big proportions."<small>BRIAN BRIGGS, 5 STARS</small></div>
+  <div class="egg I"><i></i>"Food was delicious, and we&rsquo;ll definitely be back!"<small>STEVEN, 5 STARS</small></div>
+  <div class="egg I"><i></i>"The restaurant itself is comfy"<small>DIANE CENTENO, 5 STARS</small></div>
+ </div>
+</section>
+
+<section class="pn visit"><div><h2 class="R">Have a <span class="I">good day.</span></h2><p>2400 W Washington St<br>West Bend, WI 53095<br>(262) 326-6000</p><span class="op"></span><div class="ph"><img src="img/gm08.jpg" alt="Good Day Cafe from the parking lot"></div></div><table id="tb"></table></section>
+
+<script src="../fx/fx.js"></script>
+<script>(()=>{
+const HRS={0:[420,900],1:[420,900],2:[420,900],3:[420,900],4:[420,900],5:[420,900],6:[420,900]},DN=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+const now=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Chicago'})),d=now.getDay(),mn=now.getHours()*60+now.getMinutes();
+const fm=x=>{let h=Math.floor(x/60),q=x%60;return (h>12?h-12:h)+(q?':'+String(q).padStart(2,'0'):'')+(x<720?' AM':' PM')};
+const o=HRS[d],open=o&&mn>=o[0]&&mn<o[1];let msg;
+if(open)msg='Open now until '+fm(o[1]);else if(o&&mn<o[0])msg='Opens today at '+fm(o[0]);else{let k=(d+1)%7;while(!HRS[k])k=(k+1)%7;msg='Opens '+(k===(d+1)%7?'tomorrow':DN[k])+' at '+fm(HRS[k][0])}
+document.querySelectorAll('.op').forEach(e=>{e.textContent=msg;e.classList.toggle('on',open)});
+document.getElementById('tb').innerHTML=[1,2,3,4,5,6,0].map(i=>`<tr class="${i===d?'n':''}"><td>${DN[i]}</td><td>${HRS[i]?fm(HRS[i][0])+' to '+fm(HRS[i][1]):'Closed'}</td></tr>`).join('');
+const P=[...document.querySelectorAll('.pn')],sun=document.getElementById('sun'),dial=document.getElementById('dial');
+function tick(){const mob=innerWidth<=820;
+ P.forEach((p,i)=>{const nx=P[i+1];if(mob||!nx){p.style.transform=p.style.filter='';return}const k=Math.min(1,Math.max(0,1-nx.getBoundingClientRect().top/innerHeight));p.style.transform=k?`scale(${1-k*.08}) translateY(${-k*30}px)`:'';p.style.filter=k?`brightness(${1-k*.6})`:''});
+ sun.style.setProperty('--rise',Math.min(scrollY*.5,360));
+ const r=dial.getBoundingClientRect(),k=Math.min(1,Math.max(0,1-(r.top-innerHeight*.15)/(innerHeight*.8)));dial.style.setProperty('--k',k.toFixed(3));}
+addEventListener('scroll',tick,{passive:true});addEventListener('resize',tick);tick();
+if(document.documentElement.classList.contains('static'))dial.style.setProperty('--k',1);
+const rl=document.getElementById('rl');let dn=0,x0,l0;
+rl.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse')return;e.preventDefault();window.__dragged=false;dn=1;x0=e.clientX;l0=rl.scrollLeft});
+addEventListener('pointermove',e=>{if(!dn)return;rl.scrollLeft=l0-(e.clientX-x0);if(Math.abs(e.clientX-x0)>5)window.__dragged=true});
+addEventListener('pointerup',()=>{dn=0;setTimeout(()=>window.__dragged=false,60)});
+})();</script></body></html>
