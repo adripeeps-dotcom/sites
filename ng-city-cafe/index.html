@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en"><head><meta name="robots" content="noindex,nofollow"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>City Cafe | Breakfast, burgers and pie | Newman Grove, Nebraska</title>
+<link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,900;1,400;1,700&family=Work+Sans:wght@400;600;800&family=Caveat:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../fx/fx.css">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}html,body{overflow-x:clip}a{color:inherit;text-decoration:none}img{display:block}table{border-collapse:collapse}
+.static .hs{height:auto}.static .hs-sticky{position:relative}
+:root{--tl:#23705f;--td:#123d34;--rd:#8f2b2f;--nv:#1e2240;--cr:#f5efe2;--wd:#6b4a32}
+body{font-family:'Work Sans',sans-serif;background:var(--cr);color:var(--nv)}
+.M{font-family:Merriweather,serif;font-weight:900;letter-spacing:-.02em}.MI{font-family:Merriweather,serif;font-style:italic;font-weight:400}
+.split{padding-bottom:.2em;margin-bottom:-.16em}
+
+/* hero */
+.hero{position:relative;height:100vh;min-height:780px;background:var(--tl);color:#fff;overflow:hidden}
+.hero:after{content:"";position:absolute;left:0;right:0;bottom:0;height:46px;background:repeating-linear-gradient(90deg,var(--nv) 0 46px,var(--cr) 46px 92px);opacity:.9}
+.blob{position:absolute;width:760px;height:760px;left:var(--cx,40%);top:var(--cy,45%);transform:translate(-50%,-50%);background:radial-gradient(circle,rgba(242,200,120,.42),transparent 64%);pointer-events:none}
+.plate{position:absolute;right:-210px;top:50%;margin-top:-330px;width:660px;height:660px;border-radius:50%;overflow:hidden;animation:spin 80s linear infinite;box-shadow:0 0 0 16px var(--cr),0 0 0 24px var(--rd),0 40px 80px rgba(0,0,0,.35)}
+.plate img{width:100%;height:100%;object-fit:cover;transform:scale(1.25)}
+.tagbox{position:absolute;left:60px;top:54px;display:inline-block;border:4px solid #fff;padding:8px 18px;font:800 15px 'Work Sans';letter-spacing:.32em;z-index:3}
+.tagbox span{color:#ffd7a8}
+.hero h1{position:absolute;left:50px;top:110px;font-size:min(14.4vw,212px);line-height:1.12;z-index:2}
+.hero h1 .ch{filter:brightness(1.35) saturate(1.4)}
+.sub{position:absolute;left:62px;top:min(calc(150px + 20vw),440px);font-size:44px;line-height:1.15;max-width:600px;z-index:2}
+.gl{position:absolute;left:62px;bottom:100px;padding:22px 28px;font-size:19px;line-height:1.55;border-radius:18px;z-index:3}
+.op{font-weight:800;color:#ffd7a8}.op.on{color:#b9f5c9}
+.seal{position:absolute;right:56px;top:48px;width:168px;height:168px;z-index:3}.seal svg{width:100%;height:100%;animation:spin 24s linear infinite}
+.seal b{position:absolute;inset:0;display:grid;place-items:center;font:900 48px Merriweather,serif;color:#fff}
+
+/* two-tone + pull quote */
+.two{padding:140px 60px;display:grid;grid-template-columns:1.1fr 1fr;gap:70px;align-items:center}
+.two h2{font-size:118px;line-height:1.04}.two .r{color:var(--rd)}
+.two .lede{font-size:22px;line-height:1.55;margin-top:28px;max-width:560px}
+blockquote{font:400 italic 40px/1.3 Merriweather,serif;background:#fff;padding:50px 52px;border-left:14px solid var(--tl);box-shadow:0 30px 60px rgba(30,34,64,.12)}
+cite{display:block;font:600 17px 'Work Sans';font-style:normal;margin-top:22px;color:var(--tl)}
+
+/* collage */
+.cl{padding:20px 60px 120px;display:grid;grid-template-columns:1.3fr 1fr 1fr;grid-template-rows:300px 300px;gap:20px}
+.cl figure{position:relative;overflow:hidden;border-radius:6px}.cl figure:first-child{grid-row:span 2}
+.cl img{width:100%;height:100%;object-fit:cover;transition:transform .8s}.cl figure:hover img{transform:scale(1.06)}
+.cl figcaption{position:absolute;left:14px;bottom:14px;background:var(--cr);padding:7px 13px;font-weight:600;font-size:15px}
+
+/* carta */
+.carta{background:var(--nv);color:var(--cr);padding:110px 60px}
+.carta .hd{display:flex;justify-content:space-between;align-items:end;gap:40px;flex-wrap:wrap}
+.carta h2{font-size:104px;line-height:1.02;color:#fff}.carta .hd p{font-size:20px;max-width:440px;line-height:1.5;opacity:.85}
+.carta .g{display:grid;grid-template-columns:1.25fr 1fr;gap:70px;margin-top:50px}
+.carta h3{font:800 15px 'Work Sans';letter-spacing:.28em;text-transform:uppercase;color:#ffd7a8;border-bottom:2px solid rgba(255,255,255,.25);padding-bottom:12px;margin-bottom:6px}
+.it{padding:16px 0;border-bottom:1px dotted rgba(255,255,255,.28)}.it b{font:900 27px Merriweather,serif;display:block}
+.it span{font:400 italic 16px/1.45 Merriweather,serif;opacity:.78;display:block;margin-top:5px}
+.it:hover b{color:#ffd7a8}
+
+/* pie board: signature */
+.pie{background:var(--wd);background-image:repeating-linear-gradient(90deg,rgba(0,0,0,.18) 0 3px,transparent 3px 120px),linear-gradient(#7a5639,#5c3e28);padding:110px 60px;display:grid;grid-template-columns:1fr 1.1fr;gap:60px;align-items:center;color:#fff}
+.pie h2{font-size:92px;line-height:1.04}.pie p{font-size:21px;line-height:1.55;margin-top:22px;max-width:520px}
+.board{background:#1c1f1d;border:18px solid #9c7650;border-radius:6px;padding:36px 44px 40px;box-shadow:0 30px 70px rgba(0,0,0,.45);rotate:1.2deg}
+.board .d{font:700 64px/1 Caveat,cursive;color:#9fd3f0;border-bottom:3px solid rgba(255,255,255,.5);padding-bottom:8px}
+.board ul{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:6px 30px;margin-top:22px}
+.board li{font:700 46px/1.15 Caveat,cursive;clip-path:inset(0 100% 0 0);transition:clip-path 1.1s ease calc(var(--k)*.28s)}
+.board.in li{clip-path:inset(0 0 0 0)}.static .board li{clip-path:none}
+.board li:nth-child(6n+1){color:#8fd0ff}.board li:nth-child(6n+2){color:#fff}.board li:nth-child(6n+3){color:#f6f0e6}.board li:nth-child(6n+4){color:#7fb6ff}.board li:nth-child(6n+5){color:#9fe7ff}.board li:nth-child(6n){color:#ffffff}
+.board small{display:block;font:600 14px 'Work Sans';color:#b8b8b8;margin-top:20px;letter-spacing:.04em}
+
+/* room */
+.room{display:grid;grid-template-columns:1.2fr 1fr;min-height:90vh;background:var(--td);color:#fff}
+.room .p{overflow:hidden}.room img{width:100%;height:100%;object-fit:cover}
+.room .t{padding:70px;align-self:center}.room h2{font-size:84px;line-height:1.06}.room p{font-size:22px;line-height:1.55;margin-top:22px}
+
+/* reviews */
+.hs{background:var(--rd);color:#fff}.hs-track{align-items:center}
+.intro{flex:0 0 480px;font:400 italic 40px/1.2 Merriweather,serif}.intro b{display:block;font:900 220px/1 Merriweather,serif;font-style:normal}
+.rv{flex:0 0 540px;min-height:400px;background:var(--cr);color:var(--nv);padding:54px 50px;font:400 italic 36px/1.3 Merriweather,serif;border-radius:4px;display:flex;flex-direction:column;justify-content:space-between;box-shadow:12px 12px 0 var(--nv)}
+.rv:nth-child(odd){background:#fff}.rv small{font:600 17px 'Work Sans';font-style:normal;color:var(--tl);margin-top:24px}
+
+/* visit */
+.vis{background:var(--tl);color:#fff;padding:110px 60px 160px;display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+.vis h2{font-size:100px;line-height:1.02}.vis p{font-size:25px;line-height:1.55;margin:22px 0}
+.vis .card{padding:30px 36px;border-radius:20px}
+table{width:100%;font-size:22px}td{padding:13px 0;border-bottom:1px solid rgba(255,255,255,.22)}td:last-child{text-align:right}tr.n{color:#ffd7a8;font-weight:800}
+
+@media(max-width:820px){
+ .hero{height:auto;min-height:100svh;padding:70px 20px 120px;display:flex;flex-direction:column}
+ .tagbox,.hero h1,.sub,.plate,.gl{position:relative;left:auto;right:auto;top:auto;bottom:auto;margin-top:0}
+ .tagbox{align-self:flex-start;font-size:12px}
+ .hero h1{font-size:23vw;--foodsize:520px!important;margin-top:14px}
+ .sub{font-size:28px;margin-top:6px}
+ .plate{order:3;width:80vw;height:80vw;margin:36px auto 30px;flex:none;box-shadow:0 0 0 9px var(--cr),0 0 0 14px var(--rd)}
+ .gl{order:4}.seal{width:100px;height:100px;right:14px;top:62px}.seal b{font-size:28px}
+ .two,.vis,.pie{grid-template-columns:1fr;padding:70px 20px;gap:36px}
+ .two h2,.carta h2,.vis h2,.pie h2,.room h2{font-size:13vw}
+ blockquote{font-size:26px;padding:32px 28px}
+ .cl{grid-template-columns:1fr;grid-template-rows:none;padding:0 20px 70px}.cl figure{height:72vw}.cl figure:first-child{grid-row:auto}
+ .carta{padding:70px 20px}.carta .g{grid-template-columns:1fr;gap:40px}.it b{font-size:22px}
+ .board{padding:24px 22px;border-width:12px}.board .d{font-size:46px}.board li{font-size:34px}.board ul{gap:2px 16px}.board li{clip-path:none}
+ .room{grid-template-columns:1fr;min-height:0}.room .p{height:75vw}.room .t{padding:50px 20px 70px}.room p{font-size:19px}
+ .rv{font-size:24px;padding:36px 30px;min-height:0}.intro{font-size:28px}.intro b{font-size:34vw}
+ .vis{padding-bottom:130px}.vis .card{padding:20px}table{font-size:18px}
+}
+</style></head>
+<body data-book="book.html" data-pvlabel="A preview made for City Cafe">
+
+<section class="hero">
+ <div class="blob"></div>
+ <div class="plate"><img src="img/gm05.jpg" alt="Burger with melted cheese and grilled onions on a white plate"></div>
+ <div class="tagbox">NEWMAN <span>GROVE</span></div>
+ <h1 class="M split foodtext" data-food="img/gm08.jpg" style="--foodsize:1100px">City Cafe</h1>
+ <div class="sub MI">breakfast, burgers and pie on Hale Avenue.</div>
+ <div class="gl glass"><span class="op"></span><br>511 Hale Ave, Newman Grove<br>(402) 447-6446</div>
+ <div class="seal"><svg viewBox="0 0 200 200"><circle cx="100" cy="100" r="98" fill="#8f2b2f" stroke="#f5efe2" stroke-width="4"/><path id="c" d="M100 100m-74 0a74 74 0 1 1 148 0a74 74 0 1 1 -148 0" fill="none"/><text font-family="Work Sans" font-weight="800" font-size="17" fill="#f5efe2" letter-spacing="2"><textPath href="#c" textLength="455">125 GOOGLE REVIEWS &#9733; 125 GOOGLE REVIEWS &#9733; </textPath></text></svg><b>4.8</b></div>
+</section>
+
+<section class="two">
+ <div>
+  <h2 class="M"><span class="split">You could share.</span><span class="split r">But why?</span></h2>
+  <p class="lede">That's the menu talking about the hashbrowns: a whole hand-grated potato, cooked lacey thin and golden. Crispy takes time, so they ask you to allow 15 minutes.</p>
+ </div>
+ <blockquote data-reveal>"Come in a stranger and leave well treated, well fed and 'invited' back."<cite>Linda Gilmore, Google review</cite></blockquote>
+</section>
+
+<section class="cl">
+ <figure data-reveal><img src="img/gm01.jpg" alt="Burger smothered in gravy with a heap of shoestring fries"><figcaption>Burger, gravy and a heap of fries</figcaption></figure>
+ <figure data-reveal><img src="img/gm00.jpg" alt="City Cafe sign over the Hale Avenue sidewalk with a bench and table out front"><figcaption>The sign on Hale Ave</figcaption></figure>
+ <figure data-reveal><img src="img/gm08.jpg" alt="Lunch plate with ham, green beans and a roll"><figcaption>A full lunch plate</figcaption></figure>
+ <figure data-reveal><img src="img/gm05.jpg" alt="Burger with grilled onions and cheese"><figcaption>Grilled onions on top</figcaption></figure>
+ <figure data-reveal><img src="img/gm07.jpg" alt="Wood paneled dining room with round tables"><figcaption>Pull up a chair</figcaption></figure>
+</section>
+
+<section class="carta">
+ <div class="hd"><h2 class="M">The menu</h2><p>Breakfast is served Monday to Friday, 7 to 10 AM. Order at the counter; menus are on the tables.</p></div>
+ <div class="g">
+  <div><h3>Eggs and griddle classics</h3>
+   <div class="it"><b>Hashbrowns</b><span>a whole hand-grated potato, lacey thin and golden</span></div>
+   <div class="it"><b>The "Delores"</b><span>petite one-egg omelette with cheese and crispy bacon, named for their employee of the month, ten years running</span></div>
+   <div class="it"><b>Omelette</b><span>ham, onion and green pepper folded into melty cheese</span></div>
+   <div class="it"><b>Spinach Scramble</b><span>spinach, peppers and onions with two eggs and salsa</span></div>
+   <div class="it"><b>French Toast</b><span>thick Texas Toast, dipped in egg and seared golden</span></div>
+   <div class="it"><b>Pancakes</b><span>solo or a short stack</span></div>
+   <div class="it"><b>Breakfast Sandwich</b><span>sausage or bacon, egg and cheese on buttered toast</span></div>
+  </div>
+  <div><h3>Lunch and dessert</h3>
+   <div class="it"><b>Western Burger</b><span>"So much flavor in the meat."</span></div>
+   <div class="it"><b>Burgers and fries</b></div>
+   <div class="it"><b>Cheese curds</b><span>with herbs and garlic</span></div>
+   <div class="it"><b>Pepperjelly Burger</b><span>a chalkboard special: bacon, whipped cream cheese and pepper jelly</span></div>
+   <div class="it"><b>Pie</b><span>flavors change, see the board</span></div>
+   <div class="it"><b>Coffee</b></div>
+  </div>
+ </div>
+</section>
+
+<section class="pie">
+ <div>
+  <h2 class="M">Check the pie board.</h2>
+  <p>The desserts change often, so the chalkboard by the counter is where to look. "And the pies were outstanding!" says Andrew Manz on Google.</p>
+ </div>
+ <div class="board" id="board">
+  <div class="d">Pie board</div>
+  <ul><li style="--k:0">Tollhouse</li><li style="--k:1">Cherry</li><li style="--k:2">Peanut Butter</li><li style="--k:3">Strawberry Rhubarb</li><li style="--k:4">Peach Crumb</li><li style="--k:5">Lemon Meringue</li></ul>
+  <small>Flavors from one day on their real chalkboard.</small>
+ </div>
+</section>
+
+<section class="room">
+ <div class="p"><img src="img/gm02.jpg" alt="The counter end of the dining room with round tables"></div>
+ <div class="t"><h2 class="M">Order at the counter.</h2><p>Wood panels, round tables and a counter by the display case. "This is a sweet small town place that the locals seem to love."</p><p style="font-size:16px;opacity:.8">Kristy Stille, Google review</p></div>
+</section>
+
+<section class="hs"><div class="hs-sticky"><div class="hs-track">
+ <div class="intro"><b>4.8</b>from 125 Google reviews</div>
+ <div class="rv">"best cafe I've been to in nebraska"<small>Louis Eads</small></div>
+ <div class="rv">"What a little gem!"<small>Linda Gilmore</small></div>
+ <div class="rv">"My burger and fries were delicious. And the pies were outstanding!"<small>Andrew Manz</small></div>
+ <div class="rv">"Great food, staff is Awsome and the desserts are so good."<small>Christina Carstens</small></div>
+ <div class="rv">"Good food, served quickly, great service...will be back"<small>Google review</small></div>
+</div></div></section>
+
+<section class="vis">
+ <div><h2 class="M">511 Hale Avenue.</h2><p>Newman Grove, NE 68758<br>(402) 447-6446</p><span class="op" style="font-size:24px"></span></div>
+ <div class="card glass"><table id="tb"></table></div>
+</section>
+
+<script src="../fx/fx.js"></script>
+<script>(()=>{const H={1:[[420,840]],2:[[420,840]],3:[[420,840]],4:[[420,840]],5:[[420,840]],6:[],0:[]},nm=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+const n=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Chicago'})),d=n.getDay(),m=n.getHours()*60+n.getMinutes();
+const f=x=>{const h=Math.floor(x/60),q=x%60;return (h>12?h-12:h)+(q?':'+String(q).padStart(2,'0'):'')+(x<720?' AM':' PM')};
+const D=i=>H[i]||[];let t;const c=D(d).find(r=>m>=r[0]&&m<r[1]),l=D(d).find(r=>m<r[0]);
+if(c)t='Open now until '+f(c[1]);else if(l)t='Opens today at '+f(l[0]);else{let k=(d+1)%7;while(!D(k).length)k=(k+1)%7;t='Opens '+nm[k]+' at '+f(D(k)[0][0])}
+document.querySelectorAll('.op').forEach(e=>{e.textContent=t;e.classList.toggle('on',!!c)});
+document.getElementById('tb').innerHTML=[1,2,3,4,5,6,0].map(i=>`<tr class="${i===d?'n':''}"><td>${nm[i]}</td><td>${D(i).length?D(i).map(r=>f(r[0])+' to '+f(r[1])).join('<br>'):'Closed'}</td></tr>`).join('');
+const b=document.getElementById('board');new IntersectionObserver((e,o)=>{if(e[0].isIntersecting){b.classList.add('in');o.disconnect()}},{threshold:.3}).observe(b);})();</script>
+</body></html>
