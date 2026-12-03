@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en"><head><meta name="robots" content="noindex,nofollow"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bacca Bakery | Motupipi Street, Takaka</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Instrument+Serif:ital@0;1&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="../fx/fx.css">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}html,body{overflow-x:clip}a{color:inherit;text-decoration:none}img{display:block}table{border-collapse:collapse}
+:root{--rye:#2b1d15;--fl:#f7efdf;--pk:#d9a596;--sk:#9db9cb;--cr:#b9692c;--ch:#4a2a1c}
+body{font-family:'Bricolage Grotesque',sans-serif;background:var(--fl);color:var(--rye)}
+.G{font-family:'Bricolage Grotesque',sans-serif;font-weight:800;letter-spacing:-.03em}.S{font-family:'Instrument Serif',serif;font-style:italic;font-weight:400}.M{font-family:'Space Mono',monospace}
+.open{display:inline-flex;align-items:center;gap:10px;font:700 15px 'Space Mono'}.open:before{content:"";width:11px;height:11px;border-radius:50%;background:#a99a8c}.open.on:before{background:#4fdc86;box-shadow:0 0 0 5px rgba(79,220,134,.25)}
+.hero{position:relative;height:100vh;min-height:780px;overflow:hidden;background:var(--rye);color:#fff}
+.hero .kb:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(43,29,21,.6),rgba(43,29,21,.15) 40%,rgba(43,29,21,.9))}
+.hero h1{position:absolute;left:56px;top:80px;z-index:3;font-size:min(17vw,290px);line-height:.85;text-shadow:0 6px 40px rgba(0,0,0,.4)}
+.steps{position:absolute;left:62px;bottom:200px;z-index:3;font:800 min(5vw,74px)/1 'Bricolage Grotesque';letter-spacing:-.02em;height:1.05em;overflow:hidden}
+.steps span{display:block;height:1.05em;animation:roll 9s cubic-bezier(.7,0,.2,1) infinite}
+.steps.w{display:block}.steps .col{display:block;animation:roll 9s cubic-bezier(.7,0,.2,1) infinite}.steps .col b{display:block;height:1.05em;font-weight:800}.steps .col b i{font-style:italic;font-family:'Instrument Serif';font-weight:400;color:var(--pk)}
+@keyframes roll{0%,26%{transform:translateY(0)}33%,59%{transform:translateY(-1.05em)}66%,92%{transform:translateY(-2.1em)}100%{transform:translateY(-3.15em)}}
+.card{position:absolute;left:62px;bottom:64px;z-index:3;padding:18px 26px;border-radius:16px;display:flex;gap:30px;align-items:center;font-size:18px;line-height:1.5}.card b{font:400 54px/1 'Instrument Serif';color:var(--pk)}.card small{display:block;font-size:14px;opacity:.85}
+.mq{background:var(--pk);color:var(--rye);padding:20px 0;font:800 42px/1 'Bricolage Grotesque';letter-spacing:-.02em}.mq span{padding:0 26px;white-space:nowrap}.mq em{font-style:normal;color:var(--cr)}
+.mq.rev{background:var(--sk);font:400 28px/1 'Space Mono';letter-spacing:0;padding:16px 0}
+.cl{position:relative;height:1750px;background:var(--fl);overflow:hidden}.cl>*{position:absolute}
+.cl figure{overflow:hidden;border-radius:200px 200px 8px 8px;box-shadow:0 26px 60px rgba(43,29,21,.25)}.cl figure.sq{border-radius:8px}.cl figure img{width:100%;height:100%;object-fit:cover}
+.cl figcaption{position:absolute;left:14px;bottom:14px;background:var(--fl);font:700 12px 'Space Mono';letter-spacing:.1em;padding:6px 10px}
+.cl .w{font:800 250px/1 'Bricolage Grotesque';letter-spacing:-.05em;z-index:3}.cl .w.o{color:transparent;-webkit-text-stroke:3px var(--cr)}
+.cl .note{font:400 38px/1.1 'Instrument Serif';font-style:italic;max-width:420px;z-index:3}.cl .note b{display:block;font:700 13px 'Space Mono';font-style:normal;letter-spacing:.14em;margin-top:12px;color:var(--cr)}
+.pull{background:var(--sk);color:var(--rye);padding:150px 64px;text-align:center;position:relative;overflow:hidden}
+.pull:before{content:"";position:absolute;left:var(--cx,50%);top:var(--cy,40%);width:900px;height:900px;transform:translate(-50%,-50%);background:radial-gradient(circle,rgba(247,239,223,.6),transparent 60%);pointer-events:none}
+.pull blockquote{position:relative;font:800 min(9vw,140px)/.95 'Bricolage Grotesque';letter-spacing:-.04em}.pull blockquote i{font:400 1em 'Instrument Serif';font-style:italic;color:var(--ch)}
+.pull cite{display:block;position:relative;margin-top:34px;font:700 15px 'Space Mono';letter-spacing:.2em;font-style:normal}
+.menu{background:var(--rye);color:var(--fl);padding:120px 64px 130px;position:relative}
+.menu .hd{display:flex;justify-content:space-between;align-items:end;gap:40px;margin-bottom:56px}.menu h2{font-size:130px;line-height:.9}.menu h2 i{color:var(--pk)}.menu .hd p{max-width:420px;font-size:20px;line-height:1.5;color:#e4d6c0}
+.row{display:grid;grid-template-columns:90px 1fr 1.1fr;gap:30px;align-items:baseline;padding:28px 0;border-top:1px solid rgba(247,239,223,.22);transition:padding .4s,color .3s}.row:last-child{border-bottom:1px solid rgba(247,239,223,.22)}.row:hover{padding-left:18px;color:var(--pk)}
+.row b{font:700 15px 'Space Mono';color:var(--sk)}.row h3{font:800 58px/1 'Bricolage Grotesque';letter-spacing:-.03em}.row p{font-size:19px;line-height:1.5;color:#e4d6c0}.row p q{font-family:'Instrument Serif';font-style:italic;font-size:22px;color:var(--pk)}
+.hs{background:var(--pk)}.hs-track{align-items:center}
+.intro{flex:0 0 520px;color:var(--rye)}.intro b{display:block;font:800 240px/.9 'Bricolage Grotesque';letter-spacing:-.06em}.intro span{font:400 44px/1.05 'Instrument Serif';font-style:italic}
+.tag{flex:0 0 460px;min-height:420px;background:var(--fl);padding:56px 40px 40px;position:relative;font:400 42px/1.1 'Instrument Serif';font-style:italic;border-radius:10px;box-shadow:0 20px 44px rgba(43,29,21,.2)}
+.tag:before{content:"";position:absolute;left:34px;top:22px;width:18px;height:18px;border-radius:50%;background:var(--pk);box-shadow:inset 0 0 0 4px #fff}
+.tag:nth-child(odd){transform:rotate(-1.6deg)}.tag:nth-child(even){transform:rotate(1.4deg) translateY(24px);background:var(--sk)}
+.tag small{display:block;margin-top:26px;font:700 14px 'Space Mono';letter-spacing:.14em;font-style:normal}.tag .st{font:400 20px 'Space Mono';color:var(--cr);letter-spacing:.2em;margin-bottom:12px}
+.visit{position:relative;min-height:100vh;display:flex;align-items:center;padding:110px 64px 130px;color:#fff;overflow:hidden}
+.visit>img{position:absolute;inset:-10% 0;width:100%;height:120%;object-fit:cover;object-position:50% 50%}.visit:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(43,29,21,.84),rgba(43,29,21,.3))}
+.panel{position:relative;z-index:2;display:grid;grid-template-columns:1fr 1fr;gap:60px;padding:54px 56px;border-radius:26px;max-width:1160px;width:100%;background:rgba(43,29,21,.45)}
+.panel h2{font:800 84px/.95 'Bricolage Grotesque';letter-spacing:-.04em}.panel .addr{font:400 36px/1.15 'Instrument Serif';font-style:italic;margin:20px 0 22px}.panel p{font-size:19px;line-height:1.6;color:#f0e4cf}
+td{padding:12px 4px;border-bottom:1px solid rgba(255,255,255,.22);font-size:19px}td:last-child{text-align:right}table{width:100%}tr.n{color:var(--pk);font-weight:800}
+@media(max-width:820px){
+.hero h1{left:20px;top:70px;font-size:25vw}.steps{left:20px;font-size:10.5vw;bottom:230px}.card{left:16px;right:16px;bottom:36px;flex-direction:column;align-items:flex-start;gap:6px;font-size:15px;padding:14px 18px}.card b{font-size:40px}
+.mq{font-size:28px}.mq.rev{font-size:16px}
+.cl{height:auto;padding:70px 20px;display:block}.cl>*{position:relative!important;left:auto!important;top:auto!important;right:auto!important;width:100%!important}.cl figure{height:100vw!important;margin-bottom:20px}.cl .w{font-size:19vw!important;margin:10px 0}.cl .note{font-size:30px;margin:14px 0 26px}
+.pull{padding:90px 20px}.menu{padding:80px 20px 90px}.menu .hd{flex-direction:column;align-items:flex-start;margin-bottom:30px}.menu h2{font-size:19vw}.row{grid-template-columns:1fr;gap:6px;padding:22px 0}.row:hover{padding-left:0}.row h3{font-size:38px}.row p{font-size:17px}
+.intro b{font-size:36vw}.intro span{font-size:32px}.tag{font-size:30px;padding:56px 26px 30px;min-height:330px}.tag:nth-child(n){transform:none}
+.visit{padding:70px 16px 110px}.panel{grid-template-columns:1fr;gap:28px;padding:34px 22px}.panel h2{font-size:15vw}.panel .addr{font-size:28px}td{font-size:17px}
+}
+</style></head>
+<body data-book="book.html" data-pvlabel="A preview made for Bacca Bakery">
+
+<section class="hero">
+ <div class="kb"><img src="img/gm03.jpg" alt="A plate with a cinnamon-style roll and chocolate-drizzled pastries outside the Bacca shopfront"><img src="img/gm00.jpg" alt="The bakery counter with pastries, loaves and handwritten price cards"><img src="img/gm07.jpg" alt="A custard pastry with flaked almonds, bitten into"><img src="img/gm05.jpg" alt="Trays of sugar-dusted rolls and chocolate-drizzled pastries"></div>
+ <h1 class="G">BACCA</h1>
+ <div class="steps"><div class="col"><b>Grown here.</b><b>Milled here.</b><b>Baked here.</b><b>Grown <i>here.</i></b></div></div>
+ <div class="card glass"><div><b>4.7</b><small>98 Google reviews</small></div><div><span class="open"></span><small>2 Motupipi Street, Takaka</small></div></div>
+</section>
+
+<div class="mq marq"><div><span>Sourdough</span><em>✦</em><span>Spelt croissants</span><em>✦</em><span>Wholemeal danishes</span><em>✦</em><span>Rye brownies</span><em>✦</em><span>Baguettes</span><em>✦</em><span>Pies</span><em>✦</em><span>Sourdough</span><em>✦</em><span>Spelt croissants</span><em>✦</em><span>Wholemeal danishes</span><em>✦</em><span>Rye brownies</span><em>✦</em><span>Baguettes</span><em>✦</em><span>Pies</span><em>✦</em></div></div>
+<div class="mq marq rev"><div><span>100% local, organic sourdough</span><em>●</em><span>filter coffee</span><em>●</em><span>local soft drinks</span><em>●</em><span>100% local, organic sourdough</span><em>●</em><span>filter coffee</span><em>●</em><span>local soft drinks</span><em>●</em><span>100% local, organic sourdough</span><em>●</em><span>filter coffee</span><em>●</em><span>local soft drinks</span><em>●</em></div></div>
+
+<section class="cl">
+ <div class="w" data-speed=".16" style="left:60px;top:60px">GRAIN,</div>
+ <figure data-speed="-.08" style="left:48%;top:70px;width:420px;height:580px"><img src="img/gm08.jpg" alt="A shelf of sourdough loaves with handwritten tags under a yellow pendant lamp"><figcaption>THE BREAD SHELF</figcaption></figure>
+ <figure class="sq" data-speed=".1" style="right:60px;top:400px;width:300px;height:380px"><img src="img/gm02.jpg" alt="A round pie and a glass of filter coffee on a tray in the sunshine"></figure>
+ <div class="w o" data-speed="-.12" style="left:120px;top:540px">FLOUR,</div>
+ <figure data-speed=".06" style="left:70px;top:830px;width:480px;height:560px"><img src="img/gm07.jpg" alt="A custard pastry with flaked almonds, bitten into"><figcaption>LAMINATED</figcaption></figure>
+ <div class="note" data-speed="-.05" style="left:650px;top:870px">"The baking is beautifully different."<b>ZUBAYR ZAMAN, GOOGLE REVIEW</b></div>
+ <figure data-speed="-.1" style="right:80px;top:1000px;width:360px;height:480px"><img src="img/gm05.jpg" alt="Trays of sugar-dusted rolls and chocolate-drizzled pastries"><figcaption>FRESH OUT</figcaption></figure>
+ <div class="w" data-speed=".14" style="left:60px;top:1440px">LOAF.</div>
+</section>
+
+<section class="pull">
+ <blockquote><i>"What a gem!</i> Young, friendly people with a vision!"</blockquote>
+ <cite>PETRONELLA60 · 5-STAR GOOGLE REVIEW</cite>
+</section>
+
+<section class="menu">
+ <div class="hd"><h2 class="G">THE <i>SHELF</i></h2><p>A bakery in Takaka working with organic ingredients and local, stone-milled grains. Open Wednesday to Saturday.</p></div>
+ <div class="hoverlist">
+  <div class="row" data-img="img/gm08.jpg"><b>01</b><h3>Sourdough</h3><p>Traditional breads and baguettes, loaf after loaf. <q>Love the laminated pastries and sourdough</q></p></div>
+  <div class="row" data-img="img/gm07.jpg"><b>02</b><h3>Croissants &amp; danishes</h3><p>Naturally leavened spelt croissants and wholemeal danishes. <q>Sourdough in a croissant, wow!</q></p></div>
+  <div class="row" data-img="img/gm02.jpg"><b>03</b><h3>Pies</h3><p>A round, golden pie, best with a coffee in the sun. <q>the pies are very different, but very good</q></p></div>
+  <div class="row" data-img="img/gm05.jpg"><b>04</b><h3>Sweet things</h3><p>Sugar-dusted rolls and chocolate-drizzled pastries. <q>try the intense rye choc brownie!</q></p></div>
+  <div class="row" data-img="img/gm02.jpg"><b>05</b><h3>Coffee &amp; drinks</h3><p>Filter coffee and local soft drinks.</p></div>
+ </div>
+</section>
+
+<section class="hs"><div class="hs-sticky"><div class="hs-track">
+ <div class="intro"><b>4.7</b><span>from 98 Google reviews</span></div>
+ <div class="tag"><div class="st">★★★★★</div>"Amazing! Friendly people, lovely service"<small>SAM BEATTIE</small></div>
+ <div class="tag"><div class="st">★★★★★</div>"Great concept and atmosphere"<small>DORIAN DUBOIS</small></div>
+ <div class="tag"><div class="st">★★★★★</div>"Sourdough in a croissant, wow!"<small>PETRONELLA60</small></div>
+ <div class="tag"><div class="st">★★★★★</div>"The inside of the shop is laid back and stylish with lots of lovely touches."<small>ZUBAYR ZAMAN</small></div>
+</div></div></section>
+
+<section class="visit">
+ <img data-speed=".08" src="img/gm06.jpg" alt="The bakery dining room with pine tables, a bench seat and pendant lamps by the window">
+ <div class="panel glass">
+  <div><h2>COME<br>BY</h2><div class="addr">2 Motupipi Street<br>Takaka 7110, Golden Bay</div><span class="open"></span><p style="margin-top:18px">Pull up a pine table, or take the loaf home.</p></div>
+  <table id="tb"></table>
+ </div>
+</section>
+
+<script src="../fx/fx.js"></script>
+<script>(()=>{const A=[[480,900]],H={3:A,4:A,5:A,6:A,0:[],1:[],2:[]},nm=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+const n=new Date(new Date().toLocaleString('en-US',{timeZone:'Pacific/Auckland'})),d=n.getDay(),m=n.getHours()*60+n.getMinutes();
+const f=x=>{const h=Math.floor(x/60),q=x%60;return (h>12?h-12:h)+(q?':'+String(q).padStart(2,'0'):'')+(x<720?' AM':' PM')};
+const D=i=>H[i]||[];let t;const c=D(d).find(r=>m>=r[0]&&m<r[1]),l=D(d).find(r=>m<r[0]);
+if(c)t='Open now until '+f(c[1]);else if(l)t='Opens today at '+f(l[0]);else{let k=(d+1)%7;while(!D(k).length)k=(k+1)%7;t='Closed now · opens '+nm[k]+' '+f(D(k)[0][0])}
+document.querySelectorAll('.open').forEach(e=>{e.textContent=t;e.classList.toggle('on',!!c)});
+document.getElementById('tb').innerHTML=[1,2,3,4,5,6,0].map(i=>`<tr class="${i===d?'n':''}"><td>${nm[i]}</td><td>${D(i).length?D(i).map(r=>f(r[0])+' to '+f(r[1])).join(', '):'Closed'}</td></tr>`).join('');})();</script>
+</body></html>
