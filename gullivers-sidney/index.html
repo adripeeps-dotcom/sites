@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en"><head><meta name="robots" content="noindex,nofollow"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gulliver's | Soups, Subs, Salads and more | Sidney, Montana</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,900&family=Yellowtail&family=Nunito+Sans:wght@400;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../fx/fx.css">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}body{overflow-x:clip}a{color:inherit;text-decoration:none}img{display:block}table{border-collapse:collapse}
+.static .hs{height:auto}.static .hs-sticky{position:relative}.split{padding-bottom:.18em;margin-bottom:-.14em}
+:root{--pine:#c98a4b;--plank:#8a5a2e;--deep:#3b2414;--sea:#1f6f9f;--lagoon:#7cc6c7;--tile:#b4513a;--bulb:#ffd98c;--sand:#f6ecd9}
+body{font-family:'Nunito Sans',sans-serif;background:var(--sand);color:var(--deep)}
+.F{font-family:Fraunces,serif;font-weight:900;font-variation-settings:"SOFT" 100}
+.Y{font-family:Yellowtail,cursive;font-weight:400}
+/* string lights */
+.lights{position:absolute;left:0;right:0;top:0;height:110px;z-index:4;pointer-events:none}
+.lights svg{width:100%;height:100%;overflow:visible}
+.lights path{fill:none;stroke:#f3efe6;stroke-width:2;opacity:.8}
+.lights circle{fill:var(--bulb);filter:drop-shadow(0 0 6px #ffc65c) drop-shadow(0 0 16px rgba(255,190,80,.8));animation:tw 3.2s ease-in-out infinite;animation-delay:calc(var(--d)*-.37s)}
+@keyframes tw{0%,100%{opacity:1}50%{opacity:.55}}
+/* hero */
+.hero{position:relative;height:100vh;min-height:700px;overflow:hidden;color:#fff;background:var(--deep)}
+.hero .kb{position:absolute;inset:0}.hero .kb img{object-position:50% 45%}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(30,16,6,.55) 0%,rgba(30,16,6,.2) 35%,rgba(20,10,4,.82) 100%);z-index:1}
+.plank{position:absolute;z-index:3;top:120px;left:64px;transform-origin:50% -40px;animation:sw 5s ease-in-out infinite}
+.plank:before,.plank:after{content:"";position:absolute;top:-46px;width:2px;height:46px;background:#e8dcc4}.plank:before{left:22%}.plank:after{right:22%}
+.plank div{background:linear-gradient(180deg,#2f86bd,var(--sea));color:#f8f1df;font:800 22px 'Nunito Sans';letter-spacing:.32em;padding:14px 34px 14px 40px;border-radius:40px;border:3px solid #c9dde8;box-shadow:0 10px 30px rgba(0,0,0,.4)}
+@keyframes sw{0%,100%{transform:rotate(-2.5deg)}50%{transform:rotate(2.5deg)}}
+.hero .t{position:absolute;z-index:3;left:64px;right:64px;bottom:90px}
+.hero h1{font-size:min(19vw,300px);line-height:.95;letter-spacing:-.02em;color:#fff7e8;text-shadow:0 6px 40px rgba(0,0,0,.45)}
+.hero .Y{font-size:54px;color:var(--bulb);margin:10px 0 0 6px;text-shadow:0 2px 18px rgba(0,0,0,.6)}
+.hero .row{display:flex;gap:14px;flex-wrap:wrap;margin-top:26px}
+.op,.tel{display:inline-flex;align-items:center;gap:10px;font-weight:800;font-size:18px;padding:13px 24px;border-radius:40px}
+.op{background:var(--lagoon);color:#0f2f3f}.op:before{content:"";width:10px;height:10px;border-radius:50%;background:#b4513a}.op.on:before{background:#1d8a3a;box-shadow:0 0 0 4px rgba(29,138,58,.25)}
+.tel{border:2px solid rgba(255,255,255,.7);color:#fff}
+.seal{position:absolute;z-index:3;right:64px;bottom:96px;width:190px;height:190px;border-radius:50%;background:var(--tile);color:#fff7e8;display:grid;place-items:center;text-align:center;box-shadow:0 12px 40px rgba(0,0,0,.45)}
+.seal svg{position:absolute;inset:0;animation:spin 22s linear infinite}.seal text{font:800 13px 'Nunito Sans';letter-spacing:.24em;fill:#fff7e8}
+.seal b{display:block;font:900 60px/1 Fraunces,serif}.seal small{font-weight:800;font-size:12px;letter-spacing:.12em}
+/* marquee */
+.marq{background:var(--sea);color:#f8f1df;padding:22px 0;font-size:40px}.marq span{font-family:Fraunces,serif;font-weight:600}.marq i{font-style:normal;color:var(--bulb);padding:0 26px}
+/* statement */
+.two{padding:170px 64px 120px;max-width:1340px;margin:auto}
+.two .Y{font-size:44px;color:var(--tile)}
+.two h2{font-size:104px;line-height:1.04;margin-top:10px}.two h2 em{font-style:normal;color:var(--sea)}
+.two p{font-size:24px;line-height:1.55;max-width:760px;margin-top:34px;color:#5a3d26}
+/* collage */
+.col{position:relative;height:1780px;background:linear-gradient(180deg,var(--sand),#efdcbc)}
+.col>*{position:absolute}.col figure{border-radius:20px;overflow:hidden;box-shadow:0 24px 60px rgba(59,36,20,.25);transform:translateY(var(--py,0))}
+.col figure img{width:100%;height:100%;object-fit:cover}
+.col .w{font-family:Fraunces,serif;font-weight:900;font-size:220px;line-height:1;z-index:3;color:var(--tile);transform:translateY(var(--py,0))}
+.col .w.s{color:var(--sea)}.col .w.l{color:#4d8a3c}
+/* mural zoom */
+#zm{height:220vh;background:var(--deep)}#zm>div{position:sticky;top:0;height:100vh;overflow:hidden;display:grid;place-items:center}
+#zm img{width:calc(42% + var(--k,0)*58%);height:calc(56% + var(--k,0)*44%);object-fit:cover;border-radius:calc(28px - var(--k,0)*28px)}
+#zm blockquote{position:absolute;text-align:center;color:#fff7e8;font-size:118px;line-height:1.02;text-shadow:0 4px 34px rgba(0,0,0,.75);padding:0 40px}
+#zm small{display:block;font:800 20px 'Nunito Sans';letter-spacing:.14em;margin-top:22px;text-transform:uppercase;color:var(--bulb)}
+/* menu */
+.menu{padding:150px 64px 130px;background:var(--sand);position:relative}
+.menu .hd{display:flex;justify-content:space-between;align-items:end;gap:40px;margin-bottom:40px}
+.menu h2{font-size:120px;line-height:1}.menu .hd p{max-width:440px;font-size:20px;line-height:1.5;color:#5a3d26}
+.grp{font:800 15px 'Nunito Sans';letter-spacing:.3em;color:var(--tile);text-transform:uppercase;margin:46px 0 6px}
+.it{font-family:Fraunces,serif;font-weight:600;font-size:66px;border-bottom:2px dashed #d3b98f;padding:14px 0 18px;transition:.3s;display:flex;justify-content:space-between;align-items:baseline;gap:30px}
+.it:hover{padding-left:36px;color:var(--sea)}
+.it small{font:400 20px 'Nunito Sans';color:#6b4c33;text-align:right;max-width:46%}
+.hoverlist .float{width:340px;height:260px;object-fit:cover;border-radius:18px;border:6px solid #fff;box-shadow:0 20px 50px rgba(0,0,0,.3)}
+.cater{margin-top:56px;display:flex;align-items:center;gap:26px;background:var(--lagoon);color:#0f2f3f;border-radius:24px;padding:30px 36px;font-size:22px;line-height:1.45}
+.cater b{font-family:Fraunces,serif;font-size:34px;white-space:nowrap}
+/* reviews */
+.hs{background:var(--tile)}.hs-track{align-items:center;gap:44px;padding:0 64px}
+.intro{flex:0 0 620px;color:#fff7e8;font-size:104px;line-height:1.02}.intro .Y{display:block;font-size:46px;color:var(--bulb);margin-top:16px}
+.pc{flex:0 0 560px;min-height:400px;background:#fffaf0;border-radius:6px;padding:46px 48px 40px;position:relative;box-shadow:0 18px 40px rgba(0,0,0,.25);font-family:Fraunces,serif;font-weight:600;font-size:34px;line-height:1.25;color:var(--deep)}
+.pc:nth-child(odd){transform:rotate(-1.6deg)}.pc:nth-child(even){transform:rotate(1.4deg)}
+.pc:before{content:"";position:absolute;top:28px;right:30px;width:74px;height:88px;border:3px dashed var(--sea);border-radius:4px;background:repeating-linear-gradient(135deg,#e6f3f3 0 8px,#d2ebeb 8px 16px)}
+.pc:after{content:"SIDNEY MT";position:absolute;top:70px;right:62px;width:110px;height:110px;border-radius:50%;border:3px solid rgba(180,81,58,.6);color:rgba(180,81,58,.75);font:800 13px/110px 'Nunito Sans';letter-spacing:.14em;text-align:center;transform:rotate(-18deg)}
+.pc p{padding-right:120px}.pc small{display:block;font:800 16px 'Nunito Sans';letter-spacing:.12em;text-transform:uppercase;color:var(--sea);margin-top:28px}
+/* visit */
+.vis{position:relative;min-height:100vh;display:grid;place-items:center;padding:150px 20px 150px;overflow:hidden;background:var(--deep)}
+.vis>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:brightness(.55)}
+.vis .glass{position:relative;color:#fff7e8;padding:60px;width:min(980px,100%);background:rgba(40,22,10,.55);border-radius:28px;display:grid;grid-template-columns:1fr 1fr;gap:50px}
+.vis h2{font-size:92px;line-height:1}.vis .Y{font-size:36px;color:var(--bulb)}
+.vis p{font-size:22px;line-height:1.55;margin:20px 0 22px}
+table{width:100%;font-size:20px}td{padding:11px 0;border-bottom:1px solid rgba(255,255,255,.22)}td:last-child{text-align:right}tr.n{color:var(--bulb);font-weight:800}
+@media(max-width:820px){
+ .lights{height:70px}
+ .plank{top:84px;left:20px}.plank div{font-size:15px;padding:10px 22px 10px 26px}
+ .hero .t{left:20px;right:20px;bottom:150px}.hero h1{font-size:21vw}.hero .Y{font-size:34px}
+ .op,.tel{font-size:16px;padding:11px 18px}
+ .seal{width:120px;height:120px;right:20px;bottom:auto;top:150px}.seal b{font-size:38px}.seal small{font-size:9px}.seal text{font-size:11px}
+ .marq{font-size:26px}
+ .two{padding:100px 20px 70px}.two h2{font-size:12vw}.two .Y{font-size:32px}.two p{font-size:19px}
+ .col{height:auto;padding:30px 20px}.col .w{font-size:22vw;transform:none}.col figure{height:110vw!important;transform:none}
+ #zm{height:auto}#zm>div{position:relative;height:120vw}#zm img{width:100%;height:100%;border-radius:0}#zm blockquote{font-size:11vw}#zm small{font-size:14px}
+ .menu{padding:90px 20px}.menu .hd{display:block}.menu h2{font-size:17vw}.menu .hd p{font-size:18px;margin-top:14px}
+ .it{font-size:34px;display:block}.it small{display:block;text-align:left;max-width:none;font-size:17px;margin-top:6px}
+ .cater{display:block;padding:24px;font-size:18px}.cater b{display:block;font-size:28px;margin-bottom:8px;white-space:normal}
+ .hs-track{padding:0 20px}.intro{font-size:15vw}.pc{font-size:26px;padding:34px 26px;min-height:0;transform:none!important}.pc p{padding-right:70px}.pc:before{width:52px;height:62px;top:20px;right:18px}.pc:after{width:76px;height:76px;line-height:76px;font-size:10px;top:50px;right:36px}
+ .vis{padding:100px 16px 130px}.vis .glass{grid-template-columns:1fr;gap:20px;padding:34px 22px}.vis h2{font-size:15vw}table{font-size:17px}
+}
+</style></head>
+<body data-book="book.html" data-pvlabel="A preview made for Gulliver's">
+
+<section class="hero">
+  <div class="kb">
+    <img src="img/gm03.jpg" alt="Gulliver's dining room with string lights, pine ceiling and beach murals">
+    <img src="img/gm08.jpg" alt="A row of subs with roast beef, ham, lettuce and tomato">
+    <img src="img/gm00.jpg" alt="The Welcome Aboard sign over the doorway into Gulliver's">
+  </div>
+  <div class="lights" aria-hidden="true"><svg viewBox="0 0 1440 110" preserveAspectRatio="none" id="lt"></svg></div>
+  <div class="plank"><div>WELCOME ABOARD</div></div>
+  <div class="t">
+    <h1 class="F split">Gulliver's</h1>
+    <div class="Y">Soups, Subs, Salads and more</div>
+    <div class="row"><span class="op">Checking today's hours</span><a class="tel" href="tel:+14064335175">(406) 433-5175</a></div>
+  </div>
+  <div class="seal" aria-label="4.7 stars from 104 Google reviews">
+    <svg viewBox="0 0 190 190" aria-hidden="true"><defs><path id="sr" d="M95,95 m-78,0 a78,78 0 1,1 156,0 a78,78 0 1,1 -156,0"/></defs><text><textPath href="#sr">120 E MAIN ST &#9733; SIDNEY MT &#9733; GOOGLE &#9733;</textPath></text></svg>
+    <div><b>4.7</b><small>104 REVIEWS</small></div>
+  </div>
+</section>
+
+<div class="marq"><div>
+  <span>Ron's sandwich<i>&#9679;</i>Caramel rolls<i>&#9679;</i>Dumpling soup<i>&#9679;</i>French onion<i>&#9679;</i>Roasted red pepper &amp; tomato<i>&#9679;</i>Subs<i>&#9679;</i>Salads<i>&#9679;</i></span>
+  <span>Ron's sandwich<i>&#9679;</i>Caramel rolls<i>&#9679;</i>Dumpling soup<i>&#9679;</i>French onion<i>&#9679;</i>Roasted red pepper &amp; tomato<i>&#9679;</i>Subs<i>&#9679;</i>Salads<i>&#9679;</i></span>
+</div></div>
+
+<section class="two">
+  <div class="Y" data-reveal>Hidden inside a small mall on Main Street</div>
+  <h2 class="F" data-reveal>Pine planks, string lights and a <em>beach on the wall</em>, right in Sidney, Montana.</h2>
+  <p data-reveal>Soups, subs and salads with soft bread and friendly faces, Monday through Friday. A caramel roll if they have one when you're there.</p>
+</section>
+
+<section class="col">
+  <figure data-speed=".05" style="left:5%;top:40px;width:42%;height:820px"><img src="img/gm06.jpg" alt="A stacked sandwich with chips"></figure>
+  <div class="w" data-speed=".09" style="left:40%;top:150px">soups</div>
+  <figure data-speed="-.05" style="left:57%;top:360px;width:36%;height:520px"><img src="img/gm09.jpg" alt="Salad with pepperoni, banana peppers, black olives and red onion"></figure>
+  <div class="w s" data-speed="-.07" style="left:8%;top:900px">subs</div>
+  <figure data-speed=".06" style="left:12%;top:1110px;width:34%;height:560px"><img src="img/gm05.jpg" alt="Salad with roast beef, ham and cubes of cheese"></figure>
+  <figure data-speed="-.04" style="left:52%;top:1020px;width:40%;height:480px"><img src="img/gm04.jpg" alt="Salad with bacon, feta and sunflower seeds"></figure>
+  <div class="w l" data-speed=".05" style="left:44%;top:1500px">salads</div>
+</section>
+
+<section id="zm"><div>
+  <img src="img/gm03.jpg" alt="Tables under the string lights, with ocean murals on the far wall">
+  <blockquote class="F">"awesome vibes and a beachy feel"<small>Caitlynn Hasvold on Google</small></blockquote>
+</div></section>
+
+<section class="menu">
+  <div class="hd"><h2 class="F split">The menu</h2><p>Hover a dish to see it. Every plate here is from their own photos and reviews.</p></div>
+  <div class="hoverlist">
+    <div class="grp">Sandwiches &amp; subs</div>
+    <div class="it" data-img="img/gm06.jpg">Ron's Sandwich<small>"My favorite is Ron's sandwich, give it a try!"</small></div>
+    <div class="it" data-img="img/gm08.jpg">Subs<small>Roast beef, ham, lettuce and tomato</small></div>
+    <div class="it" data-img="img/gm07.jpg">Sandwich &amp; chips<small>With salsa and sour cream on the side</small></div>
+    <div class="grp">Soups</div>
+    <div class="it">Dumpling<small>Named in their reviews</small></div>
+    <div class="it">French Onion<small>Named in their reviews</small></div>
+    <div class="it">Roasted Red Pepper &amp; Tomato<small>Named in their reviews</small></div>
+    <div class="grp">Salads</div>
+    <div class="it" data-img="img/gm02.jpg">Egg &amp; Cheddar<small>Boiled egg and shredded cheddar on greens</small></div>
+    <div class="it" data-img="img/gm09.jpg">Pepperoni &amp; Banana Pepper<small>Black olives and red onion</small></div>
+    <div class="it" data-img="img/gm04.jpg">Bacon &amp; Feta<small>Sunflower seeds and dressing on the side</small></div>
+    <div class="grp">Sweet</div>
+    <div class="it">Caramel Rolls<small>"scrumptious Carmel Rolls"</small></div>
+  </div>
+  <div class="cater"><b>Catering</b><span>Sandwiches and soups for your meeting, delivered during business hours. Call (406) 433-5175.</span></div>
+</section>
+
+<section class="hs"><div class="hs-sticky"><div class="hs-track">
+  <div class="intro F">4.7 stars, 104 Google reviews.<span class="Y">postcards from regulars</span></div>
+  <div class="pc"><p>"Great sandwiches with really good soft bread, and friendly service."</p><small>Google review</small></div>
+  <div class="pc"><p>"AMAZING hidden lil gem of Sidney!"</p><small>Caitlynn Hasvold</small></div>
+  <div class="pc"><p>"Gulliver has the nicest people along with the best soup and sandwiches in the area."</p><small>Jason Brothen</small></div>
+  <div class="pc"><p>"Hidden inside a small mall is a true gem."</p><small>L caro</small></div>
+  <div class="pc"><p>"This restaurant is the best place to eat."</p><small>Marilyn Halvorson</small></div>
+</div></div></section>
+
+<section class="vis">
+  <img src="img/gm00.jpg" alt="The doorway into Gulliver's">
+  <div class="glass">
+    <div>
+      <div class="Y">come aboard</div>
+      <h2 class="F">Find us on Main.</h2>
+      <p>120 E Main St<br>Sidney, MT 59270<br>(406) 433-5175</p>
+      <span class="op">Checking today's hours</span>
+    </div>
+    <div><table id="tb"></table></div>
+  </div>
+</section>
+
+<script src="../fx/fx.js"></script>
+<script>(()=>{
+const H={"1":[[540,900]],"2":[[540,900]],"3":[[540,900]],"4":[[540,900]],"5":[[540,900]]},nm=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+const n=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Denver'})),d=n.getDay(),m=n.getHours()*60+n.getMinutes();
+const f=x=>{const h=Math.floor(x/60),q=x%60;return (h>12?h-12:h)+(q?':'+String(q).padStart(2,'0'):'')+(x<720?' AM':' PM')};
+const D=i=>H[i]||[];let t='';const c=D(d).find(r=>m>=r[0]&&m<r[1]),l=D(d).find(r=>m<r[0]);
+if(c)t='Open now until '+f(c[1]);else if(l)t='Opens today at '+f(l[0]);else{let k=(d+1)%7;while(!D(k).length)k=(k+1)%7;t='Opens '+nm[k]+' at '+f(D(k)[0][0])}
+document.querySelectorAll('.op').forEach(e=>{e.textContent=t;e.classList.toggle('on',!!c)});
+const T=document.getElementById('tb');T.innerHTML=[1,2,3,4,5,6,0].map(i=>`<tr class="${i===d?'n':''}"><td>${nm[i]}</td><td>${D(i).length?D(i).map(r=>f(r[0])+' to '+f(r[1])).join('<br>'):'Closed'}</td></tr>`).join('');
+// string lights
+const s=document.getElementById('lt');let p='',b='';const N=22;
+for(let j=0;j<3;j++){const x0=j*480,x1=x0+480;p+=`<path d="M${x0},8 Q${x0+240},120 ${x1},8"/>`;}
+for(let i=0;i<N;i++){const x=(i+.5)*1440/N,seg=Math.floor(x/480),u=(x-seg*480)/480,y=8+(1-u)*u*2*112*.5*2*.5*2;b+=`<circle style="--d:${i}" cx="${x.toFixed(1)}" cy="${(y+10).toFixed(1)}" r="7"/>`;}
+s.innerHTML=p+b;
+const z=document.getElementById('zm');addEventListener('scroll',()=>{if(innerWidth<=820)return;const k=Math.min(1,Math.max(0,-z.getBoundingClientRect().top/(z.offsetHeight-innerHeight)));z.firstElementChild.style.setProperty('--k',k.toFixed(3))},{passive:true});
+})();</script>
+</body></html>
