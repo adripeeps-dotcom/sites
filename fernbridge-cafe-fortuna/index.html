@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en"><head><meta name="robots" content="noindex,nofollow"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fernbridge Cafe &amp; Coffee Barn | Farmhouse breakfast on Fernbridge Drive | Fortuna, CA</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,900;1,400;1,700;1,900&family=Jost:wght@300;400;500;600&family=Bebas+Neue&family=Cormorant+Garamond:ital,wght@0,500;1,500;1,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../fx/fx.css">
+<style>
+:root{--blk:#1f3a2e;--ch:#1b1f1c;--gold:#c8a15a;--corn:#e6d6b4;--brick:#8a4a2b;--col:#3f5a47;--cr:#f6f0e3;--ink:#1f1411}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--cr);color:var(--ink);font-family:Jost,sans-serif;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block}table{border-collapse:collapse}
+.P{font-family:'Playfair Display',serif}.S{font-family:Cormorant Garamond,cursive;font-weight:400}.N{font-family:'Bebas Neue',sans-serif;letter-spacing:.06em}
+.lab{font-size:12px;letter-spacing:.32em;text-transform:uppercase;font-weight:800}
+.split{padding-bottom:.14em;margin-bottom:-.1em}
+nav{position:fixed;top:18px;left:24px;right:24px;z-index:800;background:rgba(16,28,22,.72)!important;display:flex;justify-content:space-between;align-items:center;padding:10px 12px 10px 26px;border-radius:60px;color:var(--cr)}
+nav .logo{font-family:'Bebas Neue';font-size:30px;letter-spacing:.08em}nav .logo i{font-family:'Cormorant Garamond';font-style:italic;font-size:30px;letter-spacing:0;color:var(--corn);margin-left:6px}
+nav .links{display:flex;gap:34px;font-weight:600;font-size:15px}
+nav .order{background:var(--gold);color:var(--blk);padding:12px 22px;border-radius:40px;font-weight:800;font-size:14px;letter-spacing:.06em}
+/* HERO */
+.hero{position:relative;height:100vh;min-height:860px;overflow:hidden;background:var(--blk);color:var(--cr)}
+.hero:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,rgba(255,255,255,.025) 0 2px,transparent 2px 9px);pointer-events:none}
+.hero .blob{position:absolute;width:860px;height:860px;border-radius:50%;background:radial-gradient(circle,var(--gold) 0%,rgba(232,169,58,0) 62%);left:var(--cx,32%);top:var(--cy,45%);transform:translate(-50%,-50%);filter:blur(34px);opacity:.42;pointer-events:none;transition:left .6s ease-out,top .6s ease-out}
+.hero .plate{position:absolute;right:-180px;top:50%;width:880px;height:880px;margin-top:-420px;border-radius:50%;overflow:hidden;animation:spin 80s linear infinite;box-shadow:0 40px 120px rgba(0,0,0,.7),0 0 0 16px rgba(247,241,230,.1),0 0 0 34px rgba(200,161,90,.35)}
+.hero .plate img{width:100%;height:100%;object-fit:cover;transform:scale(1.2)}
+.hero .pre{position:absolute;left:52px;top:126px;z-index:3;color:var(--corn)}
+.hero h1{position:absolute;left:40px;top:150px;z-index:3;font-family:'Playfair Display';font-weight:900;font-size:min(12.5vw,196px);line-height:.86;letter-spacing:-.035em}
+.hero .sub{position:absolute;left:56px;top:350px;z-index:3;font-family:'Playfair Display';font-style:italic;font-weight:400;font-size:min(6.4vw,88px);line-height:1}
+.hero .sub b{font-family:Cormorant Garamond;font-weight:400;color:var(--corn);font-size:1.25em}
+.hero .card{position:absolute;left:52px;bottom:52px;z-index:4;width:560px;padding:26px 30px;border-radius:20px;font-size:16px;line-height:1.65}
+.hero .card .op{display:inline-block;margin-top:12px;background:var(--cr);color:var(--blk);padding:8px 16px;border-radius:30px;font-weight:800;font-size:14px}.op.on{background:var(--gold)!important;color:var(--blk)!important}
+.seal{position:absolute;left:650px;top:590px;width:210px;height:210px;z-index:5}
+.seal svg{position:absolute;inset:0;animation:spin 18s linear infinite}
+.seal .c{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;font-family:'Playfair Display';font-weight:900;font-style:italic;font-size:62px;color:var(--blk);line-height:.9}
+.seal .c small{font-family:Jost;font-style:normal;font-size:8.5px;letter-spacing:.14em;font-weight:800;margin-top:6px}
+.marq{background:var(--gold);color:var(--blk);padding:22px 0;border-top:4px solid var(--blk);border-bottom:4px solid var(--blk)}
+.marq span{font-family:'Playfair Display';font-style:italic;font-weight:700;font-size:50px;padding-right:30px}
+.marq b{font-family:'Bebas Neue';font-weight:400;padding-right:30px;font-size:44px;color:var(--brick)}
+/* STORY */
+.wait{padding:160px 60px 130px;display:grid;grid-template-columns:1fr 1.05fr;gap:80px;align-items:center}
+.wait h2{font-family:'Playfair Display';font-weight:900;font-size:min(12vw,180px);line-height:.86;letter-spacing:-.035em;color:var(--blk)}
+.wait h2 .it{font-weight:400;font-style:italic;color:var(--brick);display:block}
+.wait blockquote{font-family:'Playfair Display';font-style:italic;font-size:38px;line-height:1.22;border-left:6px solid var(--gold);padding-left:34px}
+.wait cite{display:block;font-family:Jost;font-style:normal;font-size:12px;letter-spacing:.3em;text-transform:uppercase;margin-top:22px;font-weight:800;color:var(--brick)}
+.wait p.st{font-size:20px;line-height:1.7;margin-top:30px;max-width:620px}
+/* COLLAGE */
+.col{position:relative;height:1520px}.col>*{position:absolute}
+.col .w{font-family:'Playfair Display';font-weight:900;font-size:220px;line-height:.85;letter-spacing:-.04em;z-index:3;pointer-events:none;color:var(--blk)}
+.col .w.i{font-family:Cormorant Garamond;font-weight:400;letter-spacing:0;color:var(--brick);font-size:240px}
+.col .ph{overflow:hidden;z-index:1;border-radius:10px}.col .ph img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.2,.8,.2,1)}.col .ph:hover img{transform:scale(1.08)}
+.col .round{border-radius:50%}.col .tilt{transform:rotate(-3deg)}
+/* CARTA */
+.carta{padding:140px 60px 160px;background:var(--blk);color:var(--cr)}
+.carta .ttl{display:flex;align-items:baseline;justify-content:space-between;margin-bottom:60px;gap:20px;flex-wrap:wrap}
+.carta .ttl h2{font-family:'Playfair Display';font-size:min(13vw,170px);font-weight:400;font-style:italic;line-height:.85;letter-spacing:-.03em}.carta .ttl h2 b{font-weight:900;font-style:normal;color:var(--gold)}
+.carta .ttl .lab{color:var(--corn)}
+.grp{display:grid;grid-template-columns:300px 1fr;border-top:1px solid rgba(247,241,230,.2);padding:34px 0;gap:30px}
+.grp .h{font-family:'Bebas Neue';font-size:44px;letter-spacing:.05em;color:var(--gold)}.grp .h small{display:block;font:400 15px Jost;letter-spacing:0;color:rgba(247,241,230,.7);margin-top:6px;line-height:1.5}
+.grp ul{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:18px 40px}
+.grp li{font-family:'Playfair Display';font-size:29px;font-weight:700;font-style:italic}.grp li small{display:block;font:400 15px Jost;font-style:normal;opacity:.75;margin-top:4px}
+/* ATMOSPHERE: FISH FRY FRIDAY */
+.atm{display:grid;grid-template-columns:1.05fr .95fr;min-height:100vh;background:var(--corn)}
+.atm .ph{overflow:hidden;position:relative}.atm .ph img{width:100%;height:100%;object-fit:cover}
+.atm .t{padding:100px 60px;display:flex;flex-direction:column;justify-content:center}
+.atm h2{font-family:'Playfair Display';font-weight:900;font-size:min(9vw,128px);line-height:.88;letter-spacing:-.03em;color:var(--blk)}.atm h2 em{font-weight:400;color:var(--brick)}
+.atm p{font-size:21px;line-height:1.65;margin-top:26px;max-width:520px}
+.fry{display:flex;gap:10px;margin-top:30px;flex-wrap:wrap}.fry span{font:400 26px 'Bebas Neue';letter-spacing:.08em;padding:8px 18px;border:2px solid var(--blk);border-radius:40px}.fry span.now{background:var(--blk);color:var(--corn)}
+/* REVIEWS */
+.hs{background:var(--cr)}
+.hs .score{flex:0 0 470px;font-family:'Playfair Display';color:var(--blk)}.hs .score b{display:block;font-size:220px;font-weight:900;line-height:.8;letter-spacing:-.05em}.hs .score span{font-size:30px;font-style:italic;display:block;margin-top:14px}
+.rv{flex:0 0 480px;min-height:400px;background:#fff;border-radius:24px;padding:44px 40px;display:flex;flex-direction:column;justify-content:space-between;font-family:'Playfair Display';font-style:italic;font-size:30px;line-height:1.25;border-top:10px solid var(--gold);box-shadow:0 20px 50px rgba(16,28,22,.12)}.rv:nth-child(odd){border-color:var(--brick)}
+.rv small{font:800 13px Jost;font-style:normal;letter-spacing:.24em;text-transform:uppercase;color:var(--brick)}
+/* VISIT */
+.vis{display:grid;grid-template-columns:1fr 1fr;gap:60px;padding:120px 60px 150px;background:var(--blk);color:var(--cr);align-items:center}
+.vis h2{font-family:'Playfair Display';font-weight:900;font-size:min(9vw,130px);line-height:.86;letter-spacing:-.04em}.vis h2 em{font-weight:400;color:var(--gold)}
+.vis p{font-size:22px;line-height:1.6;margin-top:24px}
+.vis .op{display:inline-block;margin-top:18px;background:var(--cr);color:var(--blk);padding:10px 20px;border-radius:30px;font-weight:800}
+table{width:100%;font-size:21px;border-radius:20px;overflow:hidden;background:rgba(247,241,230,.07);border:1px solid rgba(247,241,230,.25)}
+td{padding:15px 24px;border-bottom:1px solid rgba(247,241,230,.15)}td:last-child{text-align:right}tr.n{background:var(--gold);color:var(--blk);font-weight:800}
+@media(max-width:820px){
+nav .links{display:none}nav{left:12px;right:12px;padding:8px 8px 8px 18px}nav .logo{font-size:22px}nav .logo i{font-size:22px}nav .order{padding:10px 14px;font-size:12px}
+.hero{height:auto;min-height:0;padding:120px 20px 60px;display:flex;flex-direction:column}.hero .pre{order:0}.hero h1{order:1}.hero .sub{order:2}.hero .plate{order:3}.hero .seal{order:4}.hero .card{order:5}
+.hero .pre,.hero h1,.hero .sub,.hero .card{position:relative;left:auto;top:auto;bottom:auto}
+.hero h1{font-size:18.5vw;margin-top:8px}.hero .sub{font-size:10vw;margin-top:10px}
+.hero .plate{position:relative;right:auto;top:auto;margin:30px auto 0;width:86vw;height:86vw}
+.seal{position:relative;left:auto;top:auto;width:130px;height:130px;margin:-80px 0 0 auto}.seal .c{font-size:38px}.seal .c small{font-size:8px}
+.hero .card{width:auto;margin-top:20px}
+.marq span{font-size:30px}.marq b{font-size:28px}
+.wait{grid-template-columns:1fr;padding:80px 20px;gap:40px}.wait h2{font-size:16vw}.wait blockquote{font-size:26px;padding-left:20px}.wait p.st{font-size:18px}
+.col{height:auto;padding:20px}.col>*{position:relative!important;left:auto!important;top:auto!important;width:100%!important;height:90vw!important;margin-bottom:16px}.col .w,.col .w.i{height:auto!important;font-size:20vw!important}.col .tilt{transform:none}
+.carta{padding:80px 20px}.grp{grid-template-columns:1fr;gap:16px}.grp ul{grid-template-columns:1fr}.grp li{font-size:24px}
+.atm{grid-template-columns:1fr}.atm .ph{height:100vw}.atm .t{padding:60px 20px}.atm h2{font-size:14vw}.atm p{font-size:18px}.fry span{font-size:20px}
+.hs .score b{font-size:90px}.hs .score span{font-size:22px}.hs .score{flex-basis:70vw}.rv{flex-basis:82vw;font-size:23px;min-height:0;padding:30px 26px}
+.vis{grid-template-columns:1fr;padding:80px 20px 120px;gap:36px}.vis h2{font-size:15vw}.vis p{font-size:19px}table{font-size:18px}td{padding:13px 16px}
+}
+</style><style>
+body{font-weight:300}
+.marq{background:var(--blk)!important;color:#e6d6b4!important}
+.wait blockquote{border-left:1px solid var(--gold)!important}
+.fry span{border-width:1px!important;font-family:'Jost'!important;font-size:14px!important;letter-spacing:.2em!important;font-weight:400!important}
+.rv{border-radius:3px!important}
+nav .order,.hero .card .op,.vis .op{font-weight:500!important;letter-spacing:.2em!important;text-transform:uppercase;font-size:12px!important}
+.hero .plate{box-shadow:0 40px 120px rgba(0,0,0,.7),0 0 0 1px rgba(200,161,90,.6),0 0 0 18px rgba(16,28,22,.6),0 0 0 19px rgba(200,161,90,.35)!important}
+
+/* REFINED LAYER (Adrianna 12-10): thin bands, hairline borders, light type, quiet buttons */
+.marq{padding:14px 0!important;border-top:1px solid rgba(200,161,90,.55)!important;border-bottom:1px solid rgba(200,161,90,.55)!important;font-size:13px!important}
+.marq span,.marq b,.marq em{font-family:'Jost',sans-serif!important;font-style:normal!important;font-weight:400!important;font-size:13px!important;letter-spacing:.34em!important;text-transform:uppercase!important;padding-right:22px!important}
+.marq b,.marq em{color:#c8a15a!important;font-size:9px!important}
+.marq>div{animation-duration:48s!important}
+.w.i,.sub b,nav .logo i,.S{font-style:italic;font-weight:500}.sub b{font-size:1.1em}@media(max-width:820px){nav .logo i{display:none}nav .logo{white-space:nowrap}}</style></head>
+<body data-book="book.html" data-pvlabel="A preview made for Fernbridge Cafe &amp; Coffee Barn">
+<nav class="glass"><span class="logo">Fernbridge<i>Cafe &amp; Coffee Barn</i></span><div class="links"><a href="#carta">Menu</a><a href="#reviews">Reviews</a><a href="#visit">Visit</a></div><a class="order" href="tel:+17076826019">Call (707) 682-6019</a></nav>
+<header class="hero">
+ <div class="blob"></div>
+ <div class="plate"><img src="img/gm05.jpg" alt="Two eggs benedict with roasted potatoes on a turquoise plate"></div>
+ <h1 class="split foodtext" data-food="img/gm05.jpg" style="--foodsize:720px">Fernbridge</h1>
+ <div class="sub">farmhouse breakfast, <b>coffee &amp; a barn.</b></div>
+ <div class="seal"><svg viewBox="0 0 200 200" aria-hidden="true"><defs><path id="sp" d="M100,100 m-80,0 a80,80 0 1,1 160,0 a80,80 0 1,1 -160,0"/></defs><circle cx="100" cy="100" r="99" fill="#c8a15a"/><circle cx="100" cy="100" r="62" fill="#f6f0e3"/><text font-family="Jost" font-weight="600" font-size="14.5" letter-spacing="4.6" fill="#1f3a2e"><textPath href="#sp">FERNBRIDGE DRIVE &middot; FORTUNA &middot; CALIFORNIA &middot;</textPath></text></svg><div class="c">4.6<small>315 GOOGLE REVIEWS</small></div></div>
+ <div class="card glass">Home-cooked breakfast and lunch in a rustic farmhouse-style cafe and coffee barn on Fernbridge Drive in Fortuna, with outdoor seating and fresh pastries at the counter.<br><span class="op">Checking today's hours</span></div>
+</header>
+<div class="marq"><div><span>Biscuits &amp; gravy</span><b>&#9733;</b><span>Chicken fried steak</span><b>&#9733;</b><span>Eggs benedict</span><b>&#9733;</b><span>French toast</span><b>&#9733;</b><span>Belgian waffle</span><b>&#9733;</b><span>The Barn Burger</span><b>&#9733;</b><span>Fresh pastries</span><b>&#9733;</b><span>Iced americano</span><b>&#9733;</b><span>Biscuits &amp; gravy</span><b>&#9733;</b><span>Chicken fried steak</span><b>&#9733;</b><span>Eggs benedict</span><b>&#9733;</b><span>French toast</span><b>&#9733;</b><span>Belgian waffle</span><b>&#9733;</b><span>The Barn Burger</span><b>&#9733;</b><span>Fresh pastries</span><b>&#9733;</b><span>Iced americano</span><b>&#9733;</b></div></div>
+<section class="wait">
+ <h2 data-reveal>A farmhouse stop <span class="it">worth the detour.</span></h2>
+ <div data-reveal>
+  <blockquote>&ldquo;We absolutely love Fernbridge Cafe! My husband and I stop here about once a month for breakfast or lunch when we&rsquo;re traveling along 101, and every visit has been wonderful.&rdquo;<cite>Leslie Peoples, Google review</cite></blockquote>
+  <p class="st">Fernbridge Cafe &amp; Coffee Barn sits on Fernbridge Drive just off Highway 101, with flags on the porch, a rustic dining room and a pastry case by the espresso bar. Reviewers call out the biscuits and gravy, the chicken fried steak, the eggs benedict and the friendly, family-run welcome.</p>
+ </div>
+</section>
+<section class="col"><div class="ph " data-speed=".05" style="left:5%;top:40px;width:36%;height:740px"><img src="img/gm08.jpg" alt="Chicken fried steak with gravy, hash browns and scrambled eggs"></div><div class="w" data-speed="-.08" style="left:36%;top:150px">biscuits</div><div class="ph round" data-speed="-.04" style="left:58%;top:320px;width:470px;height:470px"><img src="img/gm04.jpg" alt="Cinnamon-dusted French toast on a green plate"></div><div class="w i" data-speed=".06" style="left:10%;top:830px">&amp; gravy</div><div class="ph tilt" data-speed=".07" style="left:7%;top:1080px;width:34%;height:380px"><img src="img/gm07.jpg" alt="The espresso counter and pastry case"></div><div class="ph " data-speed="-.03" style="left:46%;top:1010px;width:22%;height:440px"><img src="img/gm09.jpg" alt="The Barn Burger with a branded bun and slaw"></div><div class="ph round" data-speed=".04" style="left:72%;top:1110px;width:300px;height:300px"><img src="img/gm01.jpg" alt="A plated dinner special with green beans"></div></section>
+<section class="carta" id="carta">
+ <div class="ttl"><h2>the <b>menu</b></h2><span class="lab">from the barn, as named by reviewers</span></div>
+ <div class="grp"><div class="h">Breakfast<small>served all morning</small></div><ul><li>Biscuits &amp; Gravy<small>&ldquo;He loved it&rdquo;</small></li><li>Eggs Benedict<small>&ldquo;the benedict was just perfect&rdquo;</small></li><li>French Toast<small>with cinnamon and syrup</small></li><li>Belgian Waffle<small>with eggs and bacon</small></li><li>Feta Omelette<small>&ldquo;excellent&rdquo;</small></li></ul></div><div class="grp"><div class="h">Plates<small>home cooked</small></div><ul><li>Chicken Fried Steak<small>named in 11 reviews</small></li><li>Steak &amp; Eggs<small>&ldquo;cooked medium rare&rdquo;</small></li><li>The Barn Burger<small>on a house-branded bun</small></li><li>Chicken Ranch Wrap<small>with sweet potato fries</small></li></ul></div><div class="grp"><div class="h">Coffee &amp; counter</div><ul><li>Espresso &amp; Iced Americano<small>&ldquo;perfectly made&rdquo;</small></li><li>Fresh Pastries<small>from the case by the register</small></li></ul></div>
+</section>
+<section class="atm">
+ <div class="ph"><img src="img/gm06.jpg" alt="The farmhouse dining room with wood floors and store sign"></div>
+ <div class="t">
+  <span class="lab" style="color:var(--brick)">Rustic and welcoming</span>
+  <h2 style="margin-top:16px">Flags on the porch, <em>coffee on.</em></h2>
+  <p>Guests describe great decor with lots of flags, a clean, quiet dining room and a warm farmhouse feel. Cyclists on the coast route and travelers on 101 make it a regular stop.</p>
+  <div class="fry" id="fry"><span data-d="1">Mon 6:30 to 2:30</span><span data-d="2">Tue 6:30 to 2:30</span><span data-d="3">Wed 6:30 to 2:30</span><span data-d="4">Thu 6:30 to 2:30</span><span data-d="5">Fri 6:30 to 2:30</span><span data-d="6">Sat 8 to 2:30</span><span data-d="0">Sun 8 to 2:30</span></div>
+ </div>
+</section>
+<section class="hs" id="reviews"><div class="hs-sticky"><div class="hs-track">
+ <div class="score"><b>4.6</b><span>from 315 Google reviews</span></div>
+ <div class="rv">&ldquo;Family oriented extremely friendly staff home cooked meal love this place.&rdquo;<small>Google review</small></div><div class="rv">&ldquo;Great food, excellent service and homey decor.&rdquo;<small>Google review</small></div><div class="rv">&ldquo;Amazing woman-owned &amp; family-run gem to stop for a quick bite. Fast service, fresh food.&rdquo;<small>Regina Sung</small></div><div class="rv">&ldquo;Every bite tasted homemade and top-notch.&rdquo;<small>Kevin Burkhardt</small></div><div class="rv">&ldquo;Fantastic coffee and great high-quality menu! We even got greeted by the owner!&rdquo;<small>Daniel Mezo</small></div>
+</div></div></section>
+<section class="vis" id="visit">
+ <div>
+  <h2>Come hungry <em>to Fernbridge.</em></h2>
+  <p>623 Fernbridge Dr<br>Fortuna, CA 95540<br>(707) 682-6019</p>
+  <span class="op">Checking today's hours</span>
+ </div>
+ <table id="tb"></table>
+</section>
+<script src="../fx/fx.js"></script>
+<script>(()=>{const H={"0":[[480,870]],"1":[[390,870]],"2":[[390,870]],"3":[[390,870]],"4":[[390,870]],"5":[[390,870]],"6":[[480,870]]},nm=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+const n=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Los_Angeles'})),d=n.getDay(),m=n.getHours()*60+n.getMinutes();
+const f=x=>{const h=Math.floor(x/60),q=x%60;return (h>12?h-12:h)+(q?':'+String(q).padStart(2,'0'):'')+(x<720?' AM':' PM')};
+const D=i=>H[i]||[];let t='';const c=D(d).find(r=>m>=r[0]&&m<r[1]),l=D(d).find(r=>m<r[0]);
+if(c)t='Open now until '+f(c[1]);else if(l)t='Opens today at '+f(l[0]);else{let k=(d+1)%7;while(!D(k).length)k=(k+1)%7;t='Opens '+nm[k]+' at '+f(D(k)[0][0])}
+document.querySelectorAll('.op').forEach(e=>{e.textContent=t;e.classList.toggle('on',!!c)});
+document.querySelectorAll('#fry span').forEach(e=>{if(+e.dataset.d===d)e.classList.add('now')});
+const T=document.getElementById('tb');if(T)T.innerHTML=[1,2,3,4,5,6,0].map(i=>`<tr class="${i===d?'n':''}"><td>${nm[i]}</td><td>${D(i).length?D(i).map(r=>f(r[0])+' to '+f(r[1])).join('<br>'):'Closed'}</td></tr>`).join('');
+})();</script>
+</body></html>
