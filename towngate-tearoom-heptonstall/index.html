@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en"><head><meta name="robots" content="noindex,nofollow"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Towngate Tearoom | Homemade cakes on the cobbles | Heptonstall, West Yorkshire</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,900;1,9..144,400;1,9..144,600&family=Cormorant+Garamond:ital,wght@0,500;1,500;1,600&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../fx/fx.css">
+<style>
+:root{--sl:#222c35;--sl2:#161d24;--gold:#b89a5e;--hea:#6c4a5c;--grit:#d9cdb8;--cr:#f3eee5;--ink:#1d1f22}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--cr);color:var(--ink);font-family:Jost,sans-serif;font-weight:300;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block}table{border-collapse:collapse}
+.F{font-family:Fraunces,serif}.C{font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:500}
+.lab{font-size:12px;letter-spacing:.34em;text-transform:uppercase;font-weight:400}
+nav{position:fixed;top:18px;left:24px;right:24px;z-index:800;background:rgba(22,29,36,.7)!important;display:flex;justify-content:space-between;align-items:center;padding:10px 12px 10px 26px;border-radius:3px;color:var(--cr)}
+nav .logo{font-family:Fraunces;font-weight:600;font-size:22px;letter-spacing:.02em}nav .logo i{font-family:'Cormorant Garamond';font-style:italic;font-weight:500;color:var(--gold);margin-left:8px;font-size:22px}
+nav .links{display:flex;gap:34px;font-size:12px;letter-spacing:.3em;text-transform:uppercase;font-weight:400}
+nav .order{border:1px solid var(--gold);color:var(--gold);padding:11px 20px;border-radius:2px;font-weight:500;font-size:12px;letter-spacing:.22em;text-transform:uppercase}
+/* HERO: slate like their hanging sign */
+.hero{position:relative;height:100vh;min-height:860px;overflow:hidden;background:var(--sl);color:var(--cr)}
+.hero:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,rgba(255,255,255,.022) 0 1px,transparent 1px 64px),repeating-linear-gradient(90deg,rgba(255,255,255,.018) 0 1px,transparent 1px 96px);pointer-events:none}
+.hero .blob{position:absolute;width:820px;height:820px;border-radius:50%;background:radial-gradient(circle,rgba(184,154,94,.9) 0%,rgba(108,74,92,.5) 36%,rgba(34,44,53,0) 64%);left:var(--cx,30%);top:var(--cy,45%);transform:translate(-50%,-50%);filter:blur(40px);opacity:.38;pointer-events:none;transition:left .7s ease-out,top .7s ease-out}
+.hero .plate{position:absolute;right:-260px;top:50%;width:820px;height:820px;margin-top:-380px;border-radius:50%;overflow:hidden;animation:spin 90s linear infinite;box-shadow:0 40px 120px rgba(0,0,0,.6),0 0 0 1px rgba(184,154,94,.7),0 0 0 20px rgba(22,29,36,.55),0 0 0 21px rgba(184,154,94,.35)}
+.hero .plate img{width:100%;height:100%;object-fit:cover;transform:scale(1.25)}
+.hero .pre{position:absolute;left:58px;top:132px;z-index:3;color:var(--grit)}
+.hero h1{position:absolute;left:44px;top:158px;z-index:3;font-family:Fraunces;font-weight:900;font-size:min(13vw,200px);line-height:.86;letter-spacing:-.04em}
+.hero .sub{position:absolute;left:60px;top:360px;max-width:640px;z-index:3;font-family:Fraunces;font-style:italic;font-weight:400;font-size:min(4.4vw,62px);line-height:1.05}
+.hero .sub b{font-family:'Cormorant Garamond';font-weight:500;color:var(--gold);font-size:1.12em}
+.hero .card{position:absolute;left:58px;bottom:56px;z-index:4;width:540px;padding:26px 30px;border-radius:3px;font-size:16px;line-height:1.7;background:rgba(22,29,36,.45)}
+.op{display:inline-block;margin-top:14px;border:1px solid var(--gold);color:var(--gold);padding:8px 16px;border-radius:2px;font-weight:500;font-size:12px;letter-spacing:.22em;text-transform:uppercase}.op.on{background:var(--gold);color:var(--sl2)}
+.seal{position:absolute;left:640px;top:600px;width:200px;height:200px;z-index:5}
+.seal svg{position:absolute;inset:0;animation:spin 20s linear infinite}
+.seal .c{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;font-family:Fraunces;font-weight:900;font-style:italic;font-size:58px;color:var(--sl);line-height:.9}
+.seal .c small{font-family:Jost;font-style:normal;font-size:8px;letter-spacing:.18em;font-weight:500;margin-top:6px}
+.marq{background:var(--sl2);color:var(--grit);padding:14px 0;border-top:1px solid rgba(184,154,94,.55);border-bottom:1px solid rgba(184,154,94,.55)}
+.marq span{font-size:13px;letter-spacing:.34em;text-transform:uppercase;font-weight:400;padding-right:22px}.marq b{color:var(--gold);font-size:9px;padding-right:22px;font-weight:400}
+.marq>div{animation-duration:48s}
+/* TWO-TONE + QUOTE */
+.two{padding:160px 60px 130px;display:grid;grid-template-columns:1fr 1.05fr;gap:80px;align-items:center}
+.two h2{font-family:Fraunces;font-weight:900;font-size:min(11vw,170px);line-height:.86;letter-spacing:-.04em;color:var(--sl)}
+.two h2 .it{font-weight:400;font-style:italic;color:var(--hea);display:block}
+.two blockquote{font-family:'Cormorant Garamond';font-style:italic;font-weight:500;font-size:42px;line-height:1.18;border-left:1px solid var(--gold);padding-left:34px}
+.two cite{display:block;font-family:Jost;font-style:normal;font-size:12px;letter-spacing:.32em;text-transform:uppercase;margin-top:22px;font-weight:400;color:var(--hea)}
+.two p.st{font-size:20px;line-height:1.75;margin-top:30px;max-width:620px}
+/* COLLAGE */
+.col{position:relative;height:1480px}.col>*{position:absolute}
+.col .w{font-family:Fraunces;font-weight:900;font-size:210px;line-height:.85;letter-spacing:-.045em;z-index:3;pointer-events:none;color:var(--sl)}
+.col .w.i{font-family:'Cormorant Garamond';font-style:italic;font-weight:500;letter-spacing:0;color:var(--hea);font-size:230px}
+.col .ph{overflow:hidden;z-index:1;border-radius:3px;box-shadow:0 30px 70px rgba(22,29,36,.18)}.col .ph img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.2,.8,.2,1)}.col .ph:hover img{transform:scale(1.07)}
+.col .round{border-radius:50%}
+.col .cap{font-size:12px;letter-spacing:.3em;text-transform:uppercase;color:var(--hea);z-index:2}
+/* CAKE COUNTER (their signature) */
+.cake{background:var(--grit);padding:130px 60px;display:grid;grid-template-columns:.9fr 1.1fr;gap:70px;align-items:center}
+.cake h2{font-family:Fraunces;font-weight:900;font-size:min(9vw,130px);line-height:.88;letter-spacing:-.035em;color:var(--sl)}.cake h2 em{font-weight:400;color:var(--hea)}
+.cake p{font-size:20px;line-height:1.7;margin-top:24px;max-width:520px}
+.slices{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.sl{background:var(--cr);border:1px solid rgba(34,44,53,.18);border-radius:3px;padding:28px 26px;min-height:170px;position:relative;overflow:hidden;box-shadow:0 18px 40px rgba(22,29,36,.08);transition:transform .5s cubic-bezier(.2,.8,.2,1),background .5s}
+.sl b{display:block;font-family:Fraunces;font-weight:600;font-style:italic;font-size:30px;line-height:1.05;color:var(--sl)}
+.sl small{display:block;margin-top:12px;font-size:15px;line-height:1.5;opacity:.8}
+.sl .n{position:absolute;right:18px;top:14px;font-size:11px;letter-spacing:.3em;color:var(--hea);font-weight:500}
+.sl:hover{transform:translateY(-6px) rotate(-1deg);background:var(--sl);color:var(--cr)}.sl:hover b{color:var(--gold)}
+/* CARTA */
+.carta{padding:140px 60px 160px;background:var(--sl);color:var(--cr)}
+.carta .ttl{display:flex;align-items:baseline;justify-content:space-between;margin-bottom:60px;gap:20px;flex-wrap:wrap}
+.carta .ttl h2{font-family:Fraunces;font-size:min(13vw,170px);font-weight:400;font-style:italic;line-height:.85;letter-spacing:-.03em}.carta .ttl h2 b{font-weight:900;font-style:normal;color:var(--gold)}
+.carta .ttl .lab{color:var(--grit)}
+.grp{display:grid;grid-template-columns:300px 1fr;border-top:1px solid rgba(243,238,229,.18);padding:34px 0;gap:30px}
+.grp .h{font-size:13px;letter-spacing:.34em;text-transform:uppercase;color:var(--gold);font-weight:400}.grp .h small{display:block;font-size:15px;letter-spacing:0;text-transform:none;color:rgba(243,238,229,.65);margin-top:10px;line-height:1.5;font-weight:300}
+.grp ul{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:20px 40px}
+.grp li{font-family:Fraunces;font-size:29px;font-weight:400;font-style:italic}.grp li small{display:block;font:300 15px Jost;font-style:normal;opacity:.72;margin-top:5px}
+/* ATMOSPHERE */
+.atm{display:grid;grid-template-columns:.8fr 1.2fr;min-height:100vh;background:var(--cr)}
+.atm .ph{overflow:hidden;position:relative}.atm .ph img{width:100%;height:100%;object-fit:cover;object-position:50% 30%}
+.atm .t{padding:100px 70px;display:flex;flex-direction:column;justify-content:center}
+.atm h2{font-family:Fraunces;font-weight:900;font-size:min(8.5vw,124px);line-height:.88;letter-spacing:-.035em;color:var(--sl)}.atm h2 em{font-weight:400;color:var(--hea)}
+.atm p{font-size:21px;line-height:1.7;margin-top:26px;max-width:540px}
+.days{display:flex;gap:10px;margin-top:30px;flex-wrap:wrap}.days span{font-size:13px;letter-spacing:.22em;text-transform:uppercase;padding:10px 16px;border:1px solid rgba(34,44,53,.45);border-radius:2px;font-weight:400}.days span.off{opacity:.38;text-decoration:line-through}.days span.now{background:var(--sl);color:var(--gold);border-color:var(--sl)}
+/* REVIEWS */
+.hs{background:var(--cr)}
+.hs .score{flex:0 0 460px;font-family:Fraunces;color:var(--sl)}.hs .score b{display:block;font-size:210px;font-weight:900;line-height:.8;letter-spacing:-.05em}.hs .score span{font-size:28px;font-style:italic;display:block;margin-top:16px}
+.rv{flex:0 0 470px;min-height:380px;background:#fff;border-radius:3px;padding:44px 40px;display:flex;flex-direction:column;justify-content:space-between;font-family:'Cormorant Garamond';font-style:italic;font-weight:500;font-size:34px;line-height:1.2;border:1px solid rgba(34,44,53,.12);border-top:1px solid var(--gold);box-shadow:0 22px 50px rgba(22,29,36,.1)}
+.rv small{font:400 12px Jost;font-style:normal;letter-spacing:.3em;text-transform:uppercase;color:var(--hea)}
+/* VISIT */
+.vis{display:grid;grid-template-columns:1fr 1fr;gap:60px;padding:120px 60px 150px;background:var(--sl2);color:var(--cr);align-items:center}
+.vis h2{font-family:Fraunces;font-weight:900;font-size:min(9vw,128px);line-height:.86;letter-spacing:-.04em}.vis h2 em{font-weight:400;color:var(--gold)}
+.vis p{font-size:21px;line-height:1.65;margin-top:24px}
+table{width:100%;font-size:20px;border-radius:3px;overflow:hidden;background:rgba(243,238,229,.05);border:1px solid rgba(184,154,94,.35)}
+td{padding:15px 24px;border-bottom:1px solid rgba(243,238,229,.12)}td:last-child{text-align:right}tr.n{color:var(--gold);font-weight:500}
+@media(max-width:820px){
+nav .logo i{display:none}nav .logo{white-space:nowrap;font-size:19px}
+.hero{height:auto;min-height:0;padding:120px 20px 60px;display:flex;flex-direction:column}.hero .pre{order:0}.hero h1{order:1}.hero .sub{order:2}.hero .plate{order:3;flex:0 0 auto;aspect-ratio:1}.hero .seal{order:4}.hero .card{order:5}.col .ph.round{height:calc(100vw - 40px)!important}
+.hero .pre,.hero h1,.hero .sub,.hero .card{position:relative;left:auto;top:auto;bottom:auto}
+.hero h1{font-size:19vw;margin-top:8px}.hero .sub{font-size:10vw;margin-top:10px}
+.hero .plate{position:relative;right:auto;top:auto;margin:30px auto 0;width:86vw;height:86vw}
+.seal{position:relative;left:auto;top:auto;width:128px;height:128px;margin:-80px 0 0 auto}.seal .c{font-size:36px}.seal .c small{font-size:7px}
+.hero .card{width:auto;margin-top:20px}
+.two{grid-template-columns:1fr;padding:80px 20px;gap:40px}.two h2{font-size:16vw}.two blockquote{font-size:28px;padding-left:20px}.two p.st{font-size:18px}
+.col .w.i{font-size:17vw!important}.col .cap{display:none}
+.cake{grid-template-columns:1fr;padding:80px 20px;gap:36px}.cake h2{font-size:14vw}.cake p{font-size:18px}.slices{grid-template-columns:1fr}.sl{min-height:0}
+.carta{padding:80px 20px}.grp{grid-template-columns:1fr;gap:16px}.grp ul{grid-template-columns:1fr}.grp li{font-size:24px}
+.atm{grid-template-columns:1fr}.atm .ph{height:120vw}.atm .t{padding:60px 20px}.atm h2{font-size:14vw}.atm p{font-size:18px}
+.hs .score b{font-size:90px}.hs .score span{font-size:22px}.rv{font-size:26px;min-height:0;padding:30px 26px}
+.vis{grid-template-columns:1fr;padding:80px 20px 120px;gap:36px}.vis h2{font-size:15vw}.vis p{font-size:19px}table{font-size:17px}td{padding:13px 16px}
+}
+</style></head>
+<body data-book="book.html" data-pvlabel="A preview made for Towngate Tearoom">
+<nav class="glass"><span class="logo">Towngate<i>Tea Room</i></span><div class="links"><a href="#carta">Menu</a><a href="#cakes">Cakes</a><a href="#reviews">Reviews</a><a href="#visit">Visit</a></div><a class="order" href="tel:+441422648868">Call 01422 648868</a></nav>
+<header class="hero">
+ <div class="blob"></div>
+ <div class="plate"><img src="img/gm02.jpg" alt="A whole meringue-topped pie from the Towngate counter"></div>
+ <span class="pre lab">On the cobbles of Heptonstall</span>
+ <h1 class="split foodtext" data-food="img/gm08.jpg" style="--foodsize:760px">Towngate</h1>
+ <div class="sub">a tea room up the hill,<br><b>cakes all homemade.</b></div>
+ <div class="seal"><svg viewBox="0 0 200 200" aria-hidden="true"><defs><path id="sp" d="M100,100 m-80,0 a80,80 0 1,1 160,0 a80,80 0 1,1 -160,0"/></defs><circle cx="100" cy="100" r="99" fill="#b89a5e"/><circle cx="100" cy="100" r="62" fill="#f3eee5"/><text font-family="Jost" font-weight="500" font-size="14" letter-spacing="4.4" fill="#222c35"><textPath href="#sp">34 TOWN GATE &middot; HEPTONSTALL &middot; YORKSHIRE &middot;</textPath></text></svg><div class="c">4.8<small>363 GOOGLE REVIEWS</small></div></div>
+ <div class="card glass">Breakfasts, quiche of the day and a counter full of homemade cakes and cheesecakes, at 34 Town Gate in the old hilltop village of Heptonstall, above Hebden Bridge. Tables can be booked ahead.<br><span class="op">Checking today's hours</span></div>
+</header>
+<div class="marq"><div><span>Ginger cheesecake</span><b>&#10022;</b><span>Raspberry scone cheesecake</span><b>&#10022;</b><span>Quiche of the day</span><b>&#10022;</b><span>Full breakfast</span><b>&#10022;</b><span>Mushrooms on toast</span><b>&#10022;</b><span>Meringue pie</span><b>&#10022;</b><span>Homemade slices</span><b>&#10022;</b><span>Tea in a proper mug</span><b>&#10022;</b><span>Ginger cheesecake</span><b>&#10022;</b><span>Raspberry scone cheesecake</span><b>&#10022;</b><span>Quiche of the day</span><b>&#10022;</b><span>Full breakfast</span><b>&#10022;</b><span>Mushrooms on toast</span><b>&#10022;</b><span>Meringue pie</span><b>&#10022;</b><span>Homemade slices</span><b>&#10022;</b><span>Tea in a proper mug</span><b>&#10022;</b></div></div>
+<section class="two">
+ <h2 data-reveal>Worth the climb <span class="it">from Hebden Bridge.</span></h2>
+ <div data-reveal>
+  <blockquote>&ldquo;Best cheesecake ever, served by lovely people in a fine, relaxed space.&rdquo;<cite>From a Google review</cite></blockquote>
+  <p class="st">Towngate Tea Room sits on the cobbled main street of Heptonstall, with a hanging sign, a bright window table and a menu of breakfasts, savoury lunches and vegan and vegetarian options. Reviewers come back for the ginger cheesecake, the quiche of the day and a proper mug of tea, and walkers call it the perfect post-hike treat.</p>
+ </div>
+</section>
+<section class="col">
+ <div class="ph" data-speed=".05" style="left:5%;top:40px;width:34%;height:720px"><img src="img/gm08.jpg" alt="Full breakfast with sausages, beans, egg, hash brown, tomato and mushrooms"></div>
+ <div class="w" data-speed="-.08" style="left:35%;top:140px">proper</div>
+ <div class="ph round" data-speed="-.04" style="left:60%;top:300px;width:460px;height:460px"><img src="img/gm02.jpg" alt="Meringue pie fresh from the kitchen"></div>
+ <div class="w i" data-speed=".06" style="left:12%;top:820px">breakfasts</div>
+ <div class="ph" data-speed=".07" style="left:8%;top:1060px;width:38%;height:360px"><img src="img/gm00.jpg" alt="The window table inside the tea room"></div>
+ <div class="ph" data-speed="-.03" style="left:52%;top:980px;width:24%;height:450px"><img src="img/gm05.jpg" alt="Quiche of the day with salad, coleslaw and bread"></div>
+ <span class="cap" data-speed=".02" style="left:79%;top:1180px">quiche of the day,<br>with salad</span>
+</section>
+<section class="cake" id="cakes">
+ <div data-reveal>
+  <span class="lab" style="color:var(--hea)">The cake counter</span>
+  <h2 style="margin-top:16px">Baked here, <em>sliced to order.</em></h2>
+  <p>&ldquo;All the cakes are homemade,&rdquo; one reviewer wrote, &ldquo;I was overwhelmed by all the options in a good way.&rdquo; These are the ones your guests keep naming.</p>
+ </div>
+ <div class="slices" data-reveal>
+  <div class="sl"><span class="n">No. 1</span><b>Ginger cheesecake</b><small>named in 18 Google reviews</small></div>
+  <div class="sl"><span class="n">No. 2</span><b>Raspberry scone cheesecake</b><small>&ldquo;What a tasty cake!&rdquo;</small></div>
+  <div class="sl"><span class="n">No. 3</span><b>Meringue pie</b><small>piled high with golden meringue</small></div>
+  <div class="sl"><span class="n">No. 4</span><b>Cakes &amp; slices</b><small>&ldquo;lovingly homemade&rdquo;, changing on the counter</small></div>
+ </div>
+</section>
+<section class="carta" id="carta">
+ <div class="ttl"><h2>the <b>menu</b></h2><span class="lab">as named by your reviewers</span></div>
+ <div class="grp"><div class="h">Breakfast<small>served hot and prompt</small></div><ul><li>Full Breakfast<small>sausages, egg, beans, hash brown, tomato, mushrooms</small></li><li>Mushrooms on Toast<small>a Sunday morning favourite</small></li></ul></div>
+ <div class="grp"><div class="h">Lunch<small>meat, vegetarian and vegan</small></div><ul><li>Quiche of the Day<small>&ldquo;the caramelised onion quiche was delicious&rdquo;</small></li><li>Savoury plates<small>with salad, coleslaw and bread</small></li></ul></div>
+ <div class="grp"><div class="h">Cakes<small>all homemade</small></div><ul><li>Ginger Cheesecake<small>the regulars' pick</small></li><li>Raspberry Scone Cheesecake<small>tried and loved</small></li><li>Cakes, cheesecakes &amp; slices<small>&ldquo;lovingly homemade&rdquo;</small></li><li>Meringue Pie<small>piled high</small></li></ul></div>
+ <div class="grp"><div class="h">To drink</div><ul><li>Tea<small>&ldquo;no fuss of a teapot, just a proper mug!&rdquo;</small></li><li>Lattes &amp; coffee<small>served hot</small></li></ul></div>
+</section>
+<section class="atm">
+ <div class="ph"><img src="img/gm03.jpg" alt="The Towngate Tea Room sign over the cobbled street"></div>
+ <div class="t">
+  <span class="lab" style="color:var(--hea)">On the cobbles</span>
+  <h2 style="margin-top:16px">Look for the sign <em>on Town Gate.</em></h2>
+  <p>Up the hill from Hebden Bridge, on the old stone main street of Heptonstall. Guests talk about a spotlessly clean, friendly room, warm owners and a village setting that keeps them coming back, even from Australia.</p>
+  <div class="days" id="days"><span data-d="1" class="off">Mon</span><span data-d="2" class="off">Tue</span><span data-d="3">Wed 9 to 4</span><span data-d="4">Thu 9 to 4</span><span data-d="5">Fri 9 to 4</span><span data-d="6">Sat 9 to 4</span><span data-d="0">Sun 9 to 4</span></div>
+ </div>
+</section>
+<section class="hs" id="reviews"><div class="hs-sticky"><div class="hs-track">
+ <div class="score"><b>4.8</b><span>from 363 Google reviews</span></div>
+ <div class="rv">&ldquo;The most amazing choice of (again home made) cakes.&rdquo;<small>Manuela Unger</small></div>
+ <div class="rv">&ldquo;I tried the raspberry Scone cheesecake in the end. What a tasty cake!&rdquo;<small>Abhijit Tase</small></div>
+ <div class="rv">&ldquo;The owner was warm and welcoming, the service was quick, and the caramelised onion quiche of the day was delicious.&rdquo;<small>Shreya Shively</small></div>
+ <div class="rv">&ldquo;Tea with no fuss of a teapot, just a proper mug!&rdquo;<small>Meg</small></div>
+ <div class="rv">&ldquo;The gorgeous village setting just adds to the charm which keeps us returning.&rdquo;<small>Stewart Edwards</small></div>
+</div></div></section>
+<section class="vis" id="visit">
+ <div>
+  <span class="lab" style="color:var(--gold)">Visit</span>
+  <h2 style="margin-top:14px">Come up <em>for cake.</em></h2>
+  <p>34 Town Gate, Heptonstall<br>Hebden Bridge HX7 7LW<br>01422 648868</p>
+  <span class="op">Checking today's hours</span>
+ </div>
+ <table id="tb"></table>
+</section>
+<script src="../fx/fx.js"></script>
+<script>(()=>{const H={"3": [[540, 960]], "4": [[540, 960]], "5": [[540, 960]], "6": [[540, 960]], "0": [[540, 960]]},nm=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+const n=new Date(new Date().toLocaleString('en-US',{timeZone:'Europe/London'})),d=n.getDay(),m=n.getHours()*60+n.getMinutes();
+const f=x=>{const h=Math.floor(x/60),q=x%60;return ((h%12)||12)+(q?':'+String(q).padStart(2,'0'):'')+(x<720?' am':' pm')};
+const D=i=>H[i]||[];let t='';const c=D(d).find(r=>m>=r[0]&&m<r[1]),l=D(d).find(r=>m<r[0]);
+if(c)t='Open now until '+f(c[1]);else if(l)t='Opens today at '+f(l[0]);else{let k=(d+1)%7;while(!D(k).length)k=(k+1)%7;t='Opens '+nm[k]+' at '+f(D(k)[0][0])}
+document.querySelectorAll('.op').forEach(e=>{e.textContent=t;e.classList.toggle('on',!!c)});
+document.querySelectorAll('#days span').forEach(e=>{if(+e.dataset.d===d)e.classList.add('now')});
+const T=document.getElementById('tb');if(T)T.innerHTML=[1,2,3,4,5,6,0].map(i=>`<tr class="${i===d?'n':''}"><td>${nm[i]}</td><td>${D(i).length?D(i).map(r=>f(r[0])+' to '+f(r[1])).join('<br>'):'Closed'}</td></tr>`).join('');
+})();</script>
+</body></html>
