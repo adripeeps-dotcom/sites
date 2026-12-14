@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en"><head><meta name="robots" content="noindex,nofollow"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A-Ray's Desserts | Cheesecakes, cinnamon rolls, ice cream and coffee | Neosho, Missouri</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,900;1,400;1,500&family=Pinyon+Script&family=Cormorant+Garamond:ital,wght@0,500;1,500;1,600&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../fx/fx.css">
+<style>
+:root{--br:#1f2536;--brd:#151a27;--cd:#a85f74;--gd:#d1a7b4;--cr:#f7f1ec;--ws:#ece2dc;--ink:#1a1820;--sl:#6f8aa6}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--cr);color:var(--ink);font-family:Jost,sans-serif;font-weight:300;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block}table{border-collapse:collapse}
+.S{font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:500}
+.lab{font-size:12px;letter-spacing:.34em;text-transform:uppercase;font-weight:400}
+.split{padding-bottom:.14em;margin-bottom:-.1em}
+nav{position:fixed;top:18px;left:24px;right:24px;z-index:800;background:rgba(21,26,39,.72)!important;display:flex;justify-content:space-between;align-items:center;padding:10px 12px 10px 26px;border-radius:60px;color:var(--cr)}
+nav .logo{font-family:'Playfair Display';font-weight:500;font-size:23px}nav .logo i{font-family:'Cormorant Garamond';font-style:italic;font-size:23px;color:var(--gd);margin-left:6px}
+nav .links{display:flex;gap:34px;font-weight:400;font-size:13px;letter-spacing:.24em;text-transform:uppercase}
+nav .order{border:1px solid var(--gd);color:var(--gd);padding:11px 20px;border-radius:40px;font-weight:500;font-size:12px;letter-spacing:.2em;text-transform:uppercase}
+.hero{position:relative;height:100vh;min-height:860px;overflow:hidden;background:var(--br);color:var(--cr)}
+.hero:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,rgba(255,255,255,.025) 0 1px,transparent 1px 46px);pointer-events:none}
+.hero .blob{position:absolute;width:820px;height:820px;border-radius:50%;background:radial-gradient(circle,rgba(209,167,180,.9) 0%,rgba(209,167,180,0) 62%);left:var(--cx,30%);top:var(--cy,45%);transform:translate(-50%,-50%);filter:blur(36px);opacity:.34;pointer-events:none;transition:left .6s ease-out,top .6s ease-out}
+.hero .plate{position:absolute;right:-240px;top:50%;width:840px;height:840px;margin-top:-400px;border-radius:50%;overflow:hidden;animation:spin 100s linear infinite;box-shadow:0 40px 120px rgba(0,0,0,.55),0 0 0 1px rgba(209,167,180,.7),0 0 0 18px rgba(21,26,39,.55),0 0 0 19px rgba(209,167,180,.35)}
+.hero .plate img{width:100%;height:100%;object-fit:cover;object-position:50% 45%;transform:scale(1.2)}
+.hero .pre{position:absolute;left:56px;top:128px;z-index:3;color:var(--gd)}
+.hero h1{position:absolute;left:44px;top:150px;z-index:3;font-family:'Playfair Display';font-weight:900;font-size:min(12vw,186px);line-height:.86;letter-spacing:-.035em}
+.hero .sub{position:absolute;left:58px;top:345px;z-index:3;font-family:'Playfair Display';font-style:italic;font-weight:400;font-size:min(5.4vw,74px);line-height:1.02}
+.hero .sub b{font-family:'Cormorant Garamond';font-weight:500;color:var(--gd);font-size:1.12em}
+.hero .card{position:absolute;left:56px;bottom:56px;z-index:4;width:560px;padding:26px 30px;border-radius:4px;font-size:17px;line-height:1.65}
+.op{display:inline-block;margin-top:14px;border:1px solid var(--cr);padding:9px 18px;border-radius:2px;font-weight:500;font-size:12px;letter-spacing:.22em;text-transform:uppercase}.op.on{background:var(--gd);border-color:var(--gd);color:var(--brd)}
+.seal{position:absolute;left:660px;top:585px;width:196px;height:196px;z-index:5}
+.seal svg{position:absolute;inset:0;animation:spin 22s linear infinite}
+.seal .c{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;font-family:'Playfair Display';font-weight:500;font-style:italic;font-size:54px;color:var(--brd);line-height:.9}
+.seal .c small{font-family:Jost;font-style:normal;font-size:8.5px;letter-spacing:.16em;font-weight:500;margin-top:6px}
+.marq{background:var(--brd);color:var(--ws);padding:14px 0;border-top:1px solid rgba(209,167,180,.55);border-bottom:1px solid rgba(209,167,180,.55);font-size:13px}
+.marq span,.marq b{font-family:Jost,sans-serif;font-style:normal;font-weight:400;font-size:13px;letter-spacing:.34em;text-transform:uppercase;padding-right:22px}.marq b{color:var(--gd);font-size:9px}.marq>div{animation-duration:48s}
+.wait{padding:160px 60px 130px;display:grid;grid-template-columns:1fr 1.05fr;gap:80px;align-items:center}
+.wait h2{font-family:'Playfair Display';font-weight:900;font-size:min(10.5vw,156px);line-height:.88;letter-spacing:-.035em;color:var(--br)}
+.wait h2 .it{font-weight:400;font-style:italic;color:var(--cd);display:block}
+.wait blockquote{font-family:'Playfair Display';font-style:italic;font-size:36px;line-height:1.25;border-left:1px solid var(--gd);padding-left:34px}
+.wait cite{display:block;font-family:Jost;font-style:normal;font-size:12px;letter-spacing:.3em;text-transform:uppercase;margin-top:22px;font-weight:400;color:var(--br)}
+.wait p.st{font-size:20px;line-height:1.7;margin-top:30px;max-width:620px}
+.col{position:relative;height:1500px}.col>*{position:absolute}
+.col .w{font-family:'Playfair Display';font-weight:900;font-size:210px;line-height:.85;letter-spacing:-.04em;z-index:3;pointer-events:none;color:var(--br)}
+.col .w.i{font-family:'Cormorant Garamond';font-style:italic;font-weight:500;letter-spacing:0;color:var(--cd);font-size:230px}
+.col .ph{overflow:hidden;z-index:1;border-radius:3px;box-shadow:0 30px 60px rgba(21,26,39,.18)}.col .ph img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.2,.8,.2,1)}.col .ph:hover img{transform:scale(1.07)}
+.col .round{border-radius:50%}.col .tilt{transform:rotate(-3deg)}
+.carta{padding:140px 60px 160px;background:var(--brd);color:var(--cr)}
+.carta .ttl{display:flex;align-items:baseline;justify-content:space-between;margin-bottom:60px;gap:20px;flex-wrap:wrap}
+.carta .ttl h2{font-family:'Playfair Display';font-size:min(12vw,160px);font-weight:400;font-style:italic;line-height:.85;letter-spacing:-.03em}.carta .ttl h2 b{font-weight:900;font-style:normal;color:var(--gd)}
+.carta .ttl .lab{color:var(--ws)}
+.grp{display:grid;grid-template-columns:300px 1fr;border-top:1px solid rgba(245,238,226,.2);padding:34px 0;gap:30px}
+.grp .h{font-family:'Playfair Display';font-weight:500;font-size:34px;color:var(--gd)}.grp .h small{display:block;font:300 15px Jost;color:rgba(245,238,226,.7);margin-top:6px;line-height:1.5}
+.grp ul{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:18px 40px}
+.grp li{font-family:'Playfair Display';font-size:28px;font-weight:400;font-style:italic;transition:padding .3s,color .3s}.grp li:hover{padding-left:10px;color:var(--gd)}.grp li small{display:block;font:300 15px Jost;font-style:normal;opacity:.75;margin-top:4px}
+.atm{display:grid;grid-template-columns:1.05fr .95fr;min-height:100vh;background:var(--ws)}
+.atm .ph{overflow:hidden;position:relative}.atm .ph img{width:100%;height:100%;object-fit:cover}
+.atm .t{padding:100px 60px;display:flex;flex-direction:column;justify-content:center}
+.atm h2{font-family:'Playfair Display';font-weight:900;font-size:min(8.5vw,116px);line-height:.9;letter-spacing:-.03em;color:var(--br)}.atm h2 em{font-weight:400;color:var(--cd)}
+.atm p{font-size:21px;line-height:1.65;margin-top:26px;max-width:520px}
+.days{display:flex;gap:10px;margin-top:30px;flex-wrap:wrap}.days span{font:400 13px Jost;letter-spacing:.2em;text-transform:uppercase;padding:9px 16px;border:1px solid var(--br);border-radius:30px;transition:.3s}.days span.now{background:var(--br);color:var(--ws)}.days span.fish{border-color:var(--cd);color:var(--cd)}.days span.fish.now{background:var(--cd);color:var(--cr)}.days span:hover{background:var(--sl);border-color:var(--sl);color:var(--cr)}
+.hs{background:var(--cr)}
+.hs .score{flex:0 0 470px;font-family:'Playfair Display';color:var(--br)}.hs .score b{display:block;font-size:210px;font-weight:900;line-height:.8;letter-spacing:-.05em}.hs .score span{font-size:30px;font-style:italic;display:block;margin-top:14px}
+.rv{flex:0 0 480px;min-height:400px;background:#fffdf9;border-radius:3px;padding:44px 40px;display:flex;flex-direction:column;justify-content:space-between;font-family:'Playfair Display';font-style:italic;font-size:28px;line-height:1.3;border:1px solid rgba(31,37,54,.18);border-top:2px solid var(--gd);box-shadow:0 20px 50px rgba(21,26,39,.1)}.rv:nth-child(odd){border-top-color:var(--br)}
+.rv small{font:400 12px Jost;font-style:normal;letter-spacing:.24em;text-transform:uppercase;color:var(--br)}
+.vis{display:grid;grid-template-columns:1fr 1fr;gap:60px;padding:120px 60px 150px;background:var(--br);color:var(--cr);align-items:center}
+.vis h2{font-family:'Playfair Display';font-weight:900;font-size:min(8.5vw,124px);line-height:.88;letter-spacing:-.04em}.vis h2 em{font-weight:400;color:var(--gd)}
+.vis p{font-size:22px;line-height:1.6;margin-top:24px}
+table{width:100%;font-size:21px;border-radius:3px;overflow:hidden;background:rgba(245,238,226,.06);border:1px solid rgba(245,238,226,.25)}
+td{padding:15px 24px;border-bottom:1px solid rgba(245,238,226,.15)}td:last-child{text-align:right}tr.n{background:rgba(209,167,180,.9);color:var(--brd);font-weight:500}
+@media(max-width:820px){
+nav .links{display:none}nav{left:12px;right:12px;padding:8px 8px 8px 18px}nav .logo{font-size:19px;white-space:nowrap}nav .logo i{display:none}nav .order{padding:9px 12px;font-size:10px;letter-spacing:.14em}
+.hero{height:auto;min-height:0;padding:120px 20px 60px;display:flex;flex-direction:column}.hero .pre{order:0}.hero h1{order:1}.hero .sub{order:2}.hero .plate{order:3}.hero .seal{order:4}.hero .card{order:5}
+.hero .pre,.hero h1,.hero .sub,.hero .card{position:relative;left:auto;top:auto;bottom:auto}
+.hero h1{font-size:17vw;margin-top:8px}.hero .sub{font-size:9vw;margin-top:10px}
+.hero .plate{position:relative;right:auto;top:auto;margin:30px auto 0;width:86vw;height:86vw}
+.seal{position:relative;left:auto;top:auto;width:130px;height:130px;margin:-80px 0 0 auto}.seal .c{font-size:36px}.seal .c small{font-size:7.5px}
+.hero .card{width:auto;margin-top:20px;font-size:16px}
+.wait{grid-template-columns:1fr;padding:80px 20px;gap:40px}.wait h2{font-size:15vw}.wait blockquote{font-size:25px;padding-left:20px}.wait p.st{font-size:18px}
+.col{height:auto;padding:20px}.col>*{position:relative!important;left:auto!important;top:auto!important;width:100%!important;height:90vw!important;margin-bottom:16px}.col .w,.col .w.i{height:auto!important;font-size:19vw!important}.col .tilt{transform:none}.col .round{width:86vw!important;height:86vw!important;margin-left:auto!important;margin-right:auto!important}
+.carta{padding:80px 20px}.grp{grid-template-columns:1fr;gap:16px}.grp ul{grid-template-columns:1fr}.grp li{font-size:23px}
+.atm{grid-template-columns:1fr}.atm .ph{height:100vw}.atm .t{padding:60px 20px}.atm h2{font-size:13vw}.atm p{font-size:18px}
+.hs .score b{font-size:90px}.hs .score span{font-size:22px}.rv{font-size:22px;min-height:0;padding:30px 26px}
+.vis{grid-template-columns:1fr;padding:80px 20px 120px;gap:36px}.vis h2{font-size:14vw}.vis p{font-size:19px}table{font-size:18px}td{padding:13px 16px}
+}
+.hero .sub b{font-family:'Pinyon Script',cursive;font-weight:400;font-style:normal;font-size:1.1em}.neon{font-family:'Pinyon Script',cursive;color:var(--gd);text-shadow:0 0 18px rgba(209,167,180,.55);animation:nn 4s ease-in-out infinite}@keyframes nn{50%{text-shadow:0 0 4px rgba(209,167,180,.2);opacity:.85}}.case{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:30px}.case span{border:1px solid rgba(31,37,54,.35);border-radius:2px;padding:12px 10px;text-align:center;font:400 13px Jost;letter-spacing:.16em;text-transform:uppercase;transition:.3s;cursor:default}.case span:hover,.case span.on{background:var(--br);color:var(--gd);border-color:var(--br)}@media(max-width:820px){.case{grid-template-columns:1fr 1fr}}
+</style></head>
+<body data-book="book.html" data-pvlabel="A preview made for A-Ray's Desserts">
+<nav class="glass"><span class="logo">A-Ray's<i>Desserts</i></span><div class="links"><a href="#carta">Menu</a><a href="#reviews">Reviews</a><a href="#visit">Visit</a></div><a class="order" href="tel:+14176298021">Call (417) 629-8021</a></nav>
+<header class="hero">
+ <div class="blob"></div>
+ <div class="plate"><img src="img/gm00.jpg" alt="The pink and blue neon A-Ray's sign glowing over the dessert case" style="object-position:50% 30%"></div>
+ <div class="pre lab">105 South Washington Street &middot; Neosho, Missouri</div>
+ <h1 class="split foodtext" data-food="img/ft.jpg" style="--foodsize:1100px">A-Ray's</h1>
+ <div class="sub">cheesecakes, ice cream,<br><b>and strong coffee.</b></div>
+ <div class="seal"><svg viewBox="0 0 200 200" aria-hidden="true"><defs><path id="sp" d="M100,100 m-80,0 a80,80 0 1,1 160,0 a80,80 0 1,1 -160,0"/></defs><circle cx="100" cy="100" r="99" fill="#d1a7b4"/><circle cx="100" cy="100" r="62" fill="#f7f1ec"/><text font-family="Jost" font-weight="500" font-size="14" letter-spacing="4.6" fill="#151a27"><textPath href="#sp">A-RAY'S DESSERTS &middot; NEOSHO &middot; MISSOURI &middot;</textPath></text></svg><div class="c">4.9<small>159 GOOGLE REVIEWS</small></div></div>
+ <div class="card glass">A dessert shop and coffee bar on the square in Neosho, with a case full of cheesecakes and cakes, cinnamon rolls, hand-dipped ice cream and shakes, open seven days a week.<br><span class="op">Checking today's hours</span></div>
+</header>
+<div class="marq"><div><span>Oreo cheesecake</span><b>&#10022;</b><span>Mini cheesecakes</span><b>&#10022;</b><span>Cinnamon rolls</span><b>&#10022;</b><span>Coconut pie</span><b>&#10022;</b><span>Blueberry lemon cake</span><b>&#10022;</b><span>Strawberry gooey butter</span><b>&#10022;</b><span>Sweet honey bee iced coffee</span><b>&#10022;</b><span>Iced white chocolate velvet</span><b>&#10022;</b><span>Oreo cheesecake</span><b>&#10022;</b><span>Mini cheesecakes</span><b>&#10022;</b><span>Cinnamon rolls</span><b>&#10022;</b><span>Coconut pie</span><b>&#10022;</b><span>Blueberry lemon cake</span><b>&#10022;</b><span>Strawberry gooey butter</span><b>&#10022;</b><span>Sweet honey bee iced coffee</span><b>&#10022;</b><span>Iced white chocolate velvet</span><b>&#10022;</b></div></div>
+<section class="wait">
+ <h2 data-reveal>One of <span class="it">everything.</span></h2>
+ <div data-reveal>
+  <blockquote>&ldquo;We had ordered chocolate ice cream, a cinnamon roll and a piece of coconut pie. Overall, everything was delicious. We wanted to try one of everything.&rdquo;<cite>Twyla King, Google review</cite></blockquote>
+  <p class="st">Teens after school, young moms with little ones, an older couple on their afternoon out: reviewers say the whole town comes through. Pick a shelf of the case below.</p>
+  <div class="case" id="case"><span>Cheesecakes</span><span>Cinnamon rolls</span><span>Pies</span><span>Cakes</span><span>Ice cream</span><span>Shakes</span><span>Iced coffee</span><span>Cold brew</span></div>
+ </div>
+</section>
+<section class="col"><div class="ph" data-speed=".05" style="left:5%;top:40px;width:30%;height:720px"><img src="img/gm05.jpg" alt="The dessert case stacked with cheesecakes, cakes and treats"></div><div class="w" data-speed="-.08" style="left:31%;top:150px">sweet</div><div class="ph round" data-speed="-.04" style="left:60%;top:300px;width:440px;height:440px"><img src="img/gm09.jpg" alt="A long freezer case of colorful ice cream tubs"></div><div class="w i neon" data-speed=".06" style="left:9%;top:820px">&amp; strong</div><div class="ph tilt" data-speed=".07" style="left:7%;top:1060px;width:30%;height:380px"><img src="img/gm06.jpg" alt="The A-Ray's Desserts storefront with its neon script sign and white chairs"></div><div class="ph" data-speed="-.03" style="left:43%;top:1000px;width:22%;height:440px"><img src="img/gm02.jpg" alt="A whipped shake with chocolate drizzle in an A-Ray's cup"></div><div class="ph round" data-speed=".04" style="left:70%;top:1090px;width:300px;height:300px"><img src="img/gm00.jpg" alt="The neon A-Ray's sign above the dessert case"></div></section>
+<section class="carta" id="carta">
+ <div class="ttl"><h2>the <b>case</b></h2><span class="lab">as named by reviewers</span></div>
+ <div class="grp"><div class="h">Cheesecakes &amp; cakes<small>&ldquo;best cheesecake this side of the Mississippi&rdquo;</small></div><ul><li>Oreo Cheesecake<small>picked up whole to take home</small></li><li>Mini Cheesecakes<small>three is a good start</small></li><li>Blueberry Lemon Cake<small>by the piece</small></li><li>Strawberry Gooey Butter<small>&ldquo;something I&rsquo;d purchase again&rdquo;</small></li></ul></div>
+ <div class="grp"><div class="h">Rolls &amp; pies<small>from the bakery shelf</small></div><ul><li>Cinnamon Rolls<small>&ldquo;highly recommend the cinnamon bun&rdquo;</small></li><li>Oreo Cinnamon Roll<small>a reviewer favorite</small></li><li>Coconut Pie<small>by the slice</small></li></ul></div>
+ <div class="grp"><div class="h">Ice cream &amp; shakes<small>hand dipped from the case</small></div><ul><li>Chocolate Ice Cream<small>a scoop or two</small></li><li>Espresso Shake<small>with salted caramel cold brew</small></li></ul></div>
+ <div class="grp"><div class="h">Coffee bar<small>&ldquo;coffee that actually has strong flavor&rdquo;</small></div><ul><li>Sweet Honey Bee Iced Coffee<small>&ldquo;delicious&rdquo;</small></li><li>Iced White Chocolate Velvet<small>highly recommended</small></li><li>Salted Caramel Cold Brew<small>&ldquo;so delicious!!!&rdquo;</small></li></ul></div>
+</section>
+<section class="atm">
+ <div class="ph"><img src="img/gm04.jpg" alt="The seating area with a brick wall, framed posters and cafe tables"></div>
+ <div class="t">
+  <span class="lab" style="color:var(--cd)">On the square in Neosho</span>
+  <h2 style="margin-top:16px">Brick walls, <em>neon glow.</em></h2>
+  <p>Grab a table by the brick wall or one of the white chairs out front. Morning coffee from 7, something sweet until 9 at night, and Sunday afternoons too.</p>
+  <div class="days" id="days"><span data-d="1">Mon 7 to 9</span><span data-d="2">Tue 7 to 9</span><span data-d="3">Wed 7 to 9</span><span data-d="4">Thu 7 to 9</span><span data-d="5">Fri 7 to 9</span><span data-d="6">Sat 7 to 9</span><span data-d="0">Sun 9 to 5</span></div>
+ </div>
+</section>
+<section class="hs" id="reviews"><div class="hs-sticky"><div class="hs-track">
+ <div class="score"><b>4.9</b><span>from 159 Google reviews</span></div>
+ <div class="rv">&ldquo;Best cheesecake this side of the Mississippi. A treat worth traveling for.&rdquo;<small>TheAssistant</small></div><div class="rv">&ldquo;The staff is amazing. It&rsquo;s a cute place. I got the sweet honey bee iced coffee and it&rsquo;s delicious.&rdquo;<small>Josephine Conway</small></div><div class="rv">&ldquo;Every single item was something I&rsquo;d purchase again. It was hard to choose because everything looked so good!&rdquo;<small>Lindsay A</small></div><div class="rv">&ldquo;If you&rsquo;re wanting something sweet you MUST stop by!&rdquo;<small>Natalie Gillming</small></div><div class="rv">&ldquo;A-Ray&rsquo;s Desserts is the place to be when in Neosho, Missouri.&rdquo;<small>Twyla King</small></div>
+</div></div></section>
+<section class="vis" id="visit">
+ <div>
+  <h2>Come in for <em>something sweet.</em></h2>
+  <p>105 S Washington St<br>Neosho, MO 64850<br>(417) 629-8021<br>Order ahead or stop in</p>
+  <span class="op">Checking today's hours</span>
+ </div>
+ <table id="tb"></table>
+</section>
+<script src="../fx/fx.js"></script>
+<script>(()=>{const A=[[420,1260]],B=[[540,1020]],H={"1":A,"2":A,"3":A,"4":A,"5":A,"6":A,"0":B},nm=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+const n=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Chicago'})),d=n.getDay(),m=n.getHours()*60+n.getMinutes();
+const f=x=>{const h=Math.floor(x/60),q=x%60;return ((h%12)||12)+(q?':'+String(q).padStart(2,'0'):'')+(x<720?' AM':' PM')};
+const D=i=>H[i]||[];let t='';const c=D(d).find(r=>m>=r[0]&&m<r[1]),l=D(d).find(r=>m<r[0]);
+if(c)t='Open now until '+f(c[1]);else if(l)t='Opens today at '+f(l[0]);else{let k=(d+1)%7;while(!D(k).length)k=(k+1)%7;t='Opens '+nm[k]+' at '+f(D(k)[0][0])}
+document.querySelectorAll('.op').forEach(e=>{e.textContent=t;e.classList.toggle('on',!!c)});
+document.querySelectorAll('#days span').forEach(e=>{if(+e.dataset.d===d)e.classList.add('now')});
+const T=document.getElementById('tb');if(T)T.innerHTML=[1,2,3,4,5,6,0].map(i=>`<tr class="${i===d?'n':''}"><td>${nm[i]}</td><td>${D(i).length?D(i).map(r=>f(r[0])+' to '+f(r[1])).join('<br>'):'Closed'}</td></tr>`).join('');
+const h=document.querySelector('.hero');if(h)h.addEventListener('mousemove',e=>{const r=h.getBoundingClientRect();h.style.setProperty('--cx',(e.clientX-r.left)+'px');h.style.setProperty('--cy',(e.clientY-r.top)+'px')});
+const K=[...document.querySelectorAll('#case span')];let man=0,k=0;K.forEach(x=>x.addEventListener('mouseenter',()=>{man=1;K.forEach(y=>y.classList.remove('on'));x.classList.add('on')}));setInterval(()=>{if(man)return;K.forEach(y=>y.classList.remove('on'));K[k%K.length].classList.add('on');k++},1400);
+})();</script>
+</body></html>
