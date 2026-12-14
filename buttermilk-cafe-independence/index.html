@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en"><head><meta name="robots" content="noindex,nofollow"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Buttermilk Cafe | Small-town family restaurant on 1st Street West | Independence, Iowa</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,900;1,400;1,500&family=Cormorant+Garamond:ital,wght@0,500;1,500;1,600&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../fx/fx.css">
+<style>
+:root{--tl:#1d4743;--tld:#12302d;--ox:#6c2a2a;--br:#c29a55;--bm:#f4eddd;--oat:#e7dcc4;--ink:#1d1715}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bm);color:var(--ink);font-family:Jost,sans-serif;font-weight:300;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block}table{border-collapse:collapse}
+.S{font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:500}
+.lab{font-size:12px;letter-spacing:.34em;text-transform:uppercase;font-weight:400}
+.split{padding-bottom:.14em;margin-bottom:-.1em}
+nav{position:fixed;top:18px;left:24px;right:24px;z-index:800;background:rgba(18,48,45,.72)!important;display:flex;justify-content:space-between;align-items:center;padding:10px 12px 10px 26px;border-radius:60px;color:var(--bm)}
+nav .logo{font-family:'Playfair Display';font-weight:500;font-size:24px;letter-spacing:.02em}nav .logo i{font-family:'Cormorant Garamond';font-style:italic;font-size:24px;color:var(--br);margin-left:6px}
+nav .links{display:flex;gap:34px;font-weight:400;font-size:13px;letter-spacing:.24em;text-transform:uppercase}
+nav .order{border:1px solid var(--br);color:var(--br);padding:11px 20px;border-radius:40px;font-weight:500;font-size:12px;letter-spacing:.2em;text-transform:uppercase}
+.hero{position:relative;height:100vh;min-height:860px;overflow:hidden;background:var(--tl);color:var(--bm)}
+.hero:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,rgba(255,255,255,.02) 0 1px,transparent 1px 7px);pointer-events:none}
+.hero .blob{position:absolute;width:820px;height:820px;border-radius:50%;background:radial-gradient(circle,rgba(194,154,85,.9) 0%,rgba(194,154,85,0) 62%);left:var(--cx,30%);top:var(--cy,45%);transform:translate(-50%,-50%);filter:blur(36px);opacity:.38;pointer-events:none;transition:left .6s ease-out,top .6s ease-out}
+.hero .plate{position:absolute;right:-190px;top:50%;width:860px;height:860px;margin-top:-410px;border-radius:50%;overflow:hidden;animation:spin 90s linear infinite;box-shadow:0 40px 120px rgba(0,0,0,.6),0 0 0 1px rgba(194,154,85,.7),0 0 0 18px rgba(18,48,45,.55),0 0 0 19px rgba(194,154,85,.35)}
+.hero .plate img{width:100%;height:100%;object-fit:cover;transform:scale(1.25)}
+.hero .pre{position:absolute;left:56px;top:128px;z-index:3;color:var(--br)}
+.hero h1{position:absolute;left:42px;top:150px;z-index:3;font-family:'Playfair Display';font-weight:900;font-size:min(12vw,190px);line-height:.86;letter-spacing:-.035em}
+.hero .sub{position:absolute;left:58px;top:345px;z-index:3;font-family:'Playfair Display';font-style:italic;font-weight:400;font-size:min(5.6vw,78px);line-height:1}
+.hero .sub b{font-family:'Cormorant Garamond';font-weight:500;color:var(--br);font-size:1.15em}
+.hero .card{position:absolute;left:56px;bottom:56px;z-index:4;width:560px;padding:26px 30px;border-radius:4px;font-size:17px;line-height:1.65}
+.op{display:inline-block;margin-top:14px;border:1px solid var(--bm);padding:9px 18px;border-radius:2px;font-weight:500;font-size:12px;letter-spacing:.22em;text-transform:uppercase}.op.on{background:var(--br);border-color:var(--br);color:var(--tld)}
+.seal{position:absolute;left:660px;top:585px;width:200px;height:200px;z-index:5}
+.seal svg{position:absolute;inset:0;animation:spin 20s linear infinite}
+.seal .c{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;font-family:'Playfair Display';font-weight:500;font-style:italic;font-size:56px;color:var(--tld);line-height:.9}
+.seal .c small{font-family:Jost;font-style:normal;font-size:8.5px;letter-spacing:.16em;font-weight:500;margin-top:6px}
+.marq{background:var(--tld);color:var(--oat);padding:14px 0;border-top:1px solid rgba(194,154,85,.55);border-bottom:1px solid rgba(194,154,85,.55);font-size:13px}
+.marq span,.marq b{font-family:Jost,sans-serif;font-style:normal;font-weight:400;font-size:13px;letter-spacing:.34em;text-transform:uppercase;padding-right:22px}.marq b{color:var(--br);font-size:9px}.marq>div{animation-duration:48s}
+.wait{padding:160px 60px 130px;display:grid;grid-template-columns:1fr 1.05fr;gap:80px;align-items:center}
+.wait h2{font-family:'Playfair Display';font-weight:900;font-size:min(10.5vw,160px);line-height:.88;letter-spacing:-.035em;color:var(--tl)}
+.wait h2 .it{font-weight:400;font-style:italic;color:var(--ox);display:block}
+.wait blockquote{font-family:'Playfair Display';font-style:italic;font-size:36px;line-height:1.25;border-left:1px solid var(--br);padding-left:34px}
+.wait cite{display:block;font-family:Jost;font-style:normal;font-size:12px;letter-spacing:.3em;text-transform:uppercase;margin-top:22px;font-weight:400;color:var(--ox)}
+.wait p.st{font-size:20px;line-height:1.7;margin-top:30px;max-width:620px}
+.col{position:relative;height:1500px}.col>*{position:absolute}
+.col .w{font-family:'Playfair Display';font-weight:900;font-size:210px;line-height:.85;letter-spacing:-.04em;z-index:3;pointer-events:none;color:var(--tl)}
+.col .w.i{font-family:'Cormorant Garamond';font-style:italic;font-weight:500;letter-spacing:0;color:var(--ox);font-size:230px}
+.col .ph{overflow:hidden;z-index:1;border-radius:3px;box-shadow:0 30px 60px rgba(18,48,45,.18)}.col .ph img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.2,.8,.2,1)}.col .ph:hover img{transform:scale(1.07)}
+.col .round{border-radius:50%}.col .tilt{transform:rotate(-3deg)}
+.carta{padding:140px 60px 160px;background:var(--tld);color:var(--bm)}
+.carta .ttl{display:flex;align-items:baseline;justify-content:space-between;margin-bottom:60px;gap:20px;flex-wrap:wrap}
+.carta .ttl h2{font-family:'Playfair Display';font-size:min(12vw,160px);font-weight:400;font-style:italic;line-height:.85;letter-spacing:-.03em}.carta .ttl h2 b{font-weight:900;font-style:normal;color:var(--br)}
+.carta .ttl .lab{color:var(--oat)}
+.grp{display:grid;grid-template-columns:300px 1fr;border-top:1px solid rgba(244,237,221,.2);padding:34px 0;gap:30px}
+.grp .h{font-family:'Playfair Display';font-weight:500;font-size:34px;color:var(--br)}.grp .h small{display:block;font:300 15px Jost;color:rgba(244,237,221,.7);margin-top:6px;line-height:1.5}
+.grp ul{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:18px 40px}
+.grp li{font-family:'Playfair Display';font-size:28px;font-weight:500;font-style:italic;transition:padding .3s,color .3s}.grp li:hover{padding-left:10px;color:var(--br)}.grp li small{display:block;font:300 15px Jost;font-style:normal;opacity:.75;margin-top:4px}
+.atm{display:grid;grid-template-columns:1.05fr .95fr;min-height:100vh;background:var(--oat)}
+.atm .ph{overflow:hidden;position:relative}.atm .ph img{width:100%;height:100%;object-fit:cover}
+.atm .t{padding:100px 60px;display:flex;flex-direction:column;justify-content:center}
+.atm h2{font-family:'Playfair Display';font-weight:900;font-size:min(8.5vw,120px);line-height:.9;letter-spacing:-.03em;color:var(--tl)}.atm h2 em{font-weight:400;color:var(--ox)}
+.atm p{font-size:21px;line-height:1.65;margin-top:26px;max-width:520px}
+.days{display:flex;gap:10px;margin-top:30px;flex-wrap:wrap}.days span{font:400 13px Jost;letter-spacing:.2em;text-transform:uppercase;padding:9px 16px;border:1px solid var(--tl);border-radius:30px;transition:.3s}.days span.now{background:var(--tl);color:var(--oat)}.days span:hover{background:var(--ox);border-color:var(--ox);color:var(--bm)}
+.hs{background:var(--bm)}
+.hs .score{flex:0 0 470px;font-family:'Playfair Display';color:var(--tl)}.hs .score b{display:block;font-size:210px;font-weight:900;line-height:.8;letter-spacing:-.05em}.hs .score span{font-size:30px;font-style:italic;display:block;margin-top:14px}
+.rv{flex:0 0 480px;min-height:400px;background:#fff;border-radius:3px;padding:44px 40px;display:flex;flex-direction:column;justify-content:space-between;font-family:'Playfair Display';font-style:italic;font-size:29px;line-height:1.28;border:1px solid rgba(29,71,67,.18);border-top:2px solid var(--br);box-shadow:0 20px 50px rgba(18,48,45,.1)}.rv:nth-child(odd){border-top-color:var(--ox)}
+.rv small{font:400 12px Jost;font-style:normal;letter-spacing:.24em;text-transform:uppercase;color:var(--ox)}
+.vis{display:grid;grid-template-columns:1fr 1fr;gap:60px;padding:120px 60px 150px;background:var(--tl);color:var(--bm);align-items:center}
+.vis h2{font-family:'Playfair Display';font-weight:900;font-size:min(8.5vw,124px);line-height:.88;letter-spacing:-.04em}.vis h2 em{font-weight:400;color:var(--br)}
+.vis p{font-size:22px;line-height:1.6;margin-top:24px}
+table{width:100%;font-size:21px;border-radius:3px;overflow:hidden;background:rgba(244,237,221,.06);border:1px solid rgba(244,237,221,.25)}
+td{padding:15px 24px;border-bottom:1px solid rgba(244,237,221,.15)}td:last-child{text-align:right}tr.n{background:rgba(194,154,85,.9);color:var(--tld);font-weight:500}
+@media(max-width:820px){
+nav .links{display:none}nav{left:12px;right:12px;padding:8px 8px 8px 18px}nav .logo{font-size:20px;white-space:nowrap}nav .logo i{display:none}nav .order{padding:9px 12px;font-size:10px;letter-spacing:.14em}
+.hero{height:auto;min-height:0;padding:120px 20px 60px;display:flex;flex-direction:column}.hero .pre{order:0}.hero h1{order:1}.hero .sub{order:2}.hero .plate{order:3}.hero .seal{order:4}.hero .card{order:5}
+.hero .pre,.hero h1,.hero .sub,.hero .card{position:relative;left:auto;top:auto;bottom:auto}
+.hero h1{font-size:17vw;margin-top:8px}.hero .sub{font-size:9vw;margin-top:10px}
+.hero .plate{position:relative;right:auto;top:auto;margin:30px auto 0;width:86vw;height:86vw}
+.seal{position:relative;left:auto;top:auto;width:130px;height:130px;margin:-80px 0 0 auto}.seal .c{font-size:36px}.seal .c small{font-size:7.5px}
+.hero .card{width:auto;margin-top:20px;font-size:16px}
+.wait{grid-template-columns:1fr;padding:80px 20px;gap:40px}.wait h2{font-size:15vw}.wait blockquote{font-size:25px;padding-left:20px}.wait p.st{font-size:18px}
+.col{height:auto;padding:20px}.col>*{position:relative!important;left:auto!important;top:auto!important;width:100%!important;height:90vw!important;margin-bottom:16px}.col .w,.col .w.i{height:auto!important;font-size:19vw!important}.col .tilt{transform:none}
+.carta{padding:80px 20px}.grp{grid-template-columns:1fr;gap:16px}.grp ul{grid-template-columns:1fr}.grp li{font-size:23px}
+.atm{grid-template-columns:1fr}.atm .ph{height:100vw}.atm .t{padding:60px 20px}.atm h2{font-size:13vw}.atm p{font-size:18px}
+.hs .score b{font-size:90px}.hs .score span{font-size:22px}.rv{font-size:22px;min-height:0;padding:30px 26px}
+.vis{grid-template-columns:1fr;padding:80px 20px 120px;gap:36px}.vis h2{font-size:14vw}.vis p{font-size:19px}table{font-size:18px}td{padding:13px 16px}
+}
+</style></head>
+<body data-book="book.html" data-pvlabel="A preview made for Buttermilk Cafe">
+<nav class="glass"><span class="logo">Buttermilk<i>Cafe</i></span><div class="links"><a href="#carta">Menu</a><a href="#reviews">Reviews</a><a href="#visit">Visit</a></div><a class="order" href="tel:+13193344285">Call (319) 334-4285</a></nav>
+<header class="hero">
+ <div class="blob"></div>
+ <div class="plate"><img src="img/gm03.jpg" alt="Fried chicken strips with mashed potatoes and gravy, corn and a biscuit"></div>
+ <div class="pre lab">1st Street West &middot; Independence, Iowa</div>
+ <h1 class="split foodtext" data-food="img/gm02.jpg" style="--foodsize:760px">Buttermilk</h1>
+ <div class="sub">home-style cooking, <b>every meal of the day.</b></div>
+ <div class="seal"><svg viewBox="0 0 200 200" aria-hidden="true"><defs><path id="sp" d="M100,100 m-80,0 a80,80 0 1,1 160,0 a80,80 0 1,1 -160,0"/></defs><circle cx="100" cy="100" r="99" fill="#c29a55"/><circle cx="100" cy="100" r="62" fill="#f4eddd"/><text font-family="Jost" font-weight="500" font-size="14" letter-spacing="4.4" fill="#12302d"><textPath href="#sp">BUTTERMILK CAFE &middot; INDEPENDENCE &middot; IOWA &middot;</textPath></text></svg><div class="c">4.5<small>448 GOOGLE REVIEWS</small></div></div>
+ <div class="card glass">A small-town family restaurant with a friendly, comfortable room and big plates of breakfast, lunch and dinner, served like you&rsquo;re family.<br><span class="op">Checking today's hours</span></div>
+</header>
+<div class="marq"><div><span>Hash browns</span><b>&#10022;</b><span>Country fried steak</span><b>&#10022;</b><span>Stuffed French toast</span><b>&#10022;</b><span>Biscuits &amp; gravy</span><b>&#10022;</b><span>Breakfast skillets</span><b>&#10022;</b><span>Belgian waffles</span><b>&#10022;</b><span>Pork tenderloin</span><b>&#10022;</b><span>American fries</span><b>&#10022;</b><span>Hash browns</span><b>&#10022;</b><span>Country fried steak</span><b>&#10022;</b><span>Stuffed French toast</span><b>&#10022;</b><span>Biscuits &amp; gravy</span><b>&#10022;</b><span>Breakfast skillets</span><b>&#10022;</b><span>Belgian waffles</span><b>&#10022;</b><span>Pork tenderloin</span><b>&#10022;</b><span>American fries</span><b>&#10022;</b></div></div>
+<section class="wait">
+ <h2 data-reveal>No strangers <span class="it">in our cafe.</span></h2>
+ <div data-reveal>
+  <blockquote>&ldquo;There are no strangers in our caf&eacute;, just friends we haven&rsquo;t met yet!&rdquo;<cite>Printed on the Buttermilk Cafe menu</cite></blockquote>
+  <p class="st">Teal booths, a long dining room and coffee that keeps coming. Reviewers talk about the hash browns, the country fried steak, the stuffed French toast and the homemade biscuits and gravy, and about servers who make sure you want for nothing.</p>
+ </div>
+</section>
+<section class="col"><div class="ph" data-speed=".05" style="left:5%;top:40px;width:34%;height:720px"><img src="img/gm02.jpg" alt="A breakfast skillet topped with a fried egg, with toast on the side"></div><div class="w" data-speed="-.08" style="left:34%;top:150px">hash</div><div class="ph round" data-speed="-.04" style="left:58%;top:300px;width:460px;height:460px"><img src="img/gm04.jpg" alt="Biscuits smothered in sausage gravy with fries on the side"></div><div class="w i" data-speed=".06" style="left:9%;top:820px">&amp; browns</div><div class="ph tilt" data-speed=".07" style="left:7%;top:1060px;width:30%;height:380px"><img src="img/gm00.jpg" alt="The dining room with teal booths and wooden tables"></div><div class="ph" data-speed="-.03" style="left:43%;top:1000px;width:22%;height:440px"><img src="img/gm09.jpg" alt="A breaded pork tenderloin sandwich with fries and pickles"></div><div class="ph round" data-speed=".04" style="left:70%;top:1090px;width:300px;height:300px"><img src="img/gm05.jpg" alt="Breakfast plates and a mug of coffee at a Buttermilk table"></div></section>
+<section class="carta" id="carta">
+ <div class="ttl"><h2>the <b>menu</b></h2><span class="lab">breakfast, lunch &amp; dinner, as named by reviewers</span></div>
+ <div class="grp"><div class="h">Breakfast<small>served from 6 AM</small></div><ul><li>Hash Browns<small>named in 10 reviews</small></li><li>Stuffed French Toast<small>a reviewer favorite</small></li><li>Biscuits &amp; Gravy<small>&ldquo;delicious homemade&rdquo;</small></li><li>Breakfast Skillets<small>with an egg on top</small></li><li>Fluffy Pancakes<small>&ldquo;awesome&rdquo;</small></li><li>Belgian Waffles<small>&ldquo;the best Belgian waffles ever&rdquo;</small></li><li>Omelets<small>made to order</small></li><li>American Fries<small>hard to find, right here</small></li></ul></div>
+ <div class="grp"><div class="h">Lunch &amp; dinner<small>home cooked</small></div><ul><li>Country Fried Steak<small>named in the reviews</small></li><li>Pork Tenderloin<small>with fries and pickles</small></li><li>Chicken Strips<small>with mashed potatoes and gravy</small></li><li>Jalape&ntilde;o Popper Burger<small>from the specials board</small></li><li>Chicken Club Panini<small>from the specials board</small></li><li>Crispy Chicken Ranch Wrap<small>from the specials board</small></li></ul></div>
+ <div class="grp"><div class="h">Specials<small>on the board</small></div><ul><li>Chicken Fettuccini Alfredo<small>a Thursday special</small></li><li>Scalloped Potatoes &amp; Ham<small>a Thursday special</small></li></ul></div>
+</section>
+<section class="atm">
+ <div class="ph"><img src="img/gm00.jpg" alt="The Buttermilk Cafe dining room with teal booths"></div>
+ <div class="t">
+  <span class="lab" style="color:var(--ox)">An old-school diner room</span>
+  <h2 style="margin-top:16px">Teal booths, <em>coffee on.</em></h2>
+  <p>Breakfast after a concert, lunch on the way through town, or a booth with the grandkids. Guests say the servings are extra large and the service comes fast and with a smile.</p>
+  <div class="days" id="days"><span data-d="1">Mon 6 to 2</span><span data-d="2">Tue 6 to 2</span><span data-d="3">Wed 6 to 2</span><span data-d="4">Thu 6 to 2</span><span data-d="5">Fri 6 to 2</span><span data-d="6">Sat 6 to 2</span><span data-d="0">Sun 6 to 2</span></div>
+ </div>
+</section>
+<section class="hs" id="reviews"><div class="hs-sticky"><div class="hs-track">
+ <div class="score"><b>4.5</b><span>from 448 Google reviews</span></div>
+ <div class="rv">&ldquo;What a hidden gem! We stopped by Buttermilk Cafe for breakfast, and it exceeded every expectation.&rdquo;<small>Todd Moser</small></div><div class="rv">&ldquo;Fluffy pancakes, delicious homemade biscuits and gravy, great breakfast skillet and omelet.&rdquo;<small>Dee Dee Lehigh</small></div><div class="rv">&ldquo;Good food at a good price served by very polite people.&rdquo;<small>Google review</small></div><div class="rv">&ldquo;Extra large servings and fast service with a smile.&rdquo;<small>Zachary Moye</small></div><div class="rv">&ldquo;My 10 yr old grandson told the cashier they had the best Belgian waffles ever!&rdquo;<small>Gail Northness</small></div>
+</div></div></section>
+<section class="vis" id="visit">
+ <div>
+  <h2>Pull up <em>a booth.</em></h2>
+  <p>1008 1st St W<br>Independence, IA 50644<br>(319) 334-4285</p>
+  <span class="op">Checking today's hours</span>
+ </div>
+ <table id="tb"></table>
+</section>
+<script src="../fx/fx.js"></script>
+<script>(()=>{const A=[[360,840]],H={"0":A,"1":A,"2":A,"3":A,"4":A,"5":A,"6":A},nm=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+const n=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Chicago'})),d=n.getDay(),m=n.getHours()*60+n.getMinutes();
+const f=x=>{const h=Math.floor(x/60),q=x%60;return ((h%12)||12)+(q?':'+String(q).padStart(2,'0'):'')+(x<720?' AM':' PM')};
+const D=i=>H[i]||[];let t='';const c=D(d).find(r=>m>=r[0]&&m<r[1]),l=D(d).find(r=>m<r[0]);
+if(c)t='Open now until '+f(c[1]);else if(l)t='Opens today at '+f(l[0]);else{let k=(d+1)%7;while(!D(k).length)k=(k+1)%7;t='Opens '+nm[k]+' at '+f(D(k)[0][0])}
+document.querySelectorAll('.op').forEach(e=>{e.textContent=t;e.classList.toggle('on',!!c)});
+document.querySelectorAll('#days span').forEach(e=>{if(+e.dataset.d===d)e.classList.add('now')});
+const T=document.getElementById('tb');if(T)T.innerHTML=[1,2,3,4,5,6,0].map(i=>`<tr class="${i===d?'n':''}"><td>${nm[i]}</td><td>${D(i).length?D(i).map(r=>f(r[0])+' to '+f(r[1])).join('<br>'):'Closed'}</td></tr>`).join('');
+const h=document.querySelector('.hero');if(h)h.addEventListener('mousemove',e=>{const r=h.getBoundingClientRect();h.style.setProperty('--cx',(e.clientX-r.left)+'px');h.style.setProperty('--cy',(e.clientY-r.top)+'px')});
+})();</script>
+</body></html>
