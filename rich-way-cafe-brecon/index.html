@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en"><head><meta name="robots" content="noindex,nofollow"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rich Way Cafe | Breakfasts cooked to order | Rich Way, Brecon</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,900;1,9..144,500&family=Cormorant+Garamond:ital,wght@1,500;1,600&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../fx/fx.css">
+<style>
+:root{--bl:#243552;--bld:#18243a;--k:#15171c;--rd:#8a2f2b;--oc:#c9a65e;--ocl:#e6d3a3;--cr:#f6f1e6;--pa:#ece3cf}
+*{box-sizing:border-box;margin:0;padding:0}body{background:var(--cr);color:var(--k);font-family:Jost,sans-serif;font-weight:300;overflow-x:clip}a{color:inherit;text-decoration:none}img{display:block}table{border-collapse:collapse}
+.S{font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:500}
+.lab{font:400 12px Jost;letter-spacing:.34em;text-transform:uppercase}.split{padding-bottom:.14em;margin-bottom:-.1em}
+.op{display:inline-block;margin-top:14px;border:1px solid currentColor;padding:11px 20px;border-radius:2px;font:500 12px Jost;letter-spacing:.22em;text-transform:uppercase}.op.on{background:var(--oc);border-color:var(--oc);color:var(--k)!important}
+nav{position:fixed;top:18px;left:24px;right:24px;z-index:800;display:flex;justify-content:space-between;align-items:center;padding:10px 12px 10px 24px;border-radius:3px;color:var(--cr);background:rgba(24,36,58,.6)!important;border:1px solid rgba(246,241,230,.16)}
+nav .logo{font:italic 500 24px 'Cormorant Garamond'}nav .logo b{font:900 20px Fraunces;font-style:normal;margin-right:6px}nav .links{display:flex;gap:34px;font:400 12px Jost;letter-spacing:.26em;text-transform:uppercase}nav .call{border:1px solid var(--oc);color:var(--oc);padding:10px 18px;border-radius:2px;font:500 12px Jost;letter-spacing:.2em;text-transform:uppercase}
+.hero{position:relative;height:100vh;min-height:860px;overflow:hidden;background:var(--bl);color:var(--cr)}
+.hero:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,rgba(255,255,255,.025) 0 1px,transparent 1px 13px);pointer-events:none}
+.blob{position:absolute;width:840px;height:840px;border-radius:50%;background:radial-gradient(circle,rgba(201,166,94,.7) 0%,rgba(201,166,94,0) 62%);left:var(--cx,30%);top:var(--cy,45%);transform:translate(-50%,-50%);filter:blur(40px);opacity:.34;pointer-events:none;transition:left .6s ease-out,top .6s ease-out}
+.plate{position:absolute;right:-210px;top:50%;width:860px;height:860px;margin-top:-410px;border-radius:50%;overflow:hidden;animation:spin 100s linear infinite;box-shadow:0 40px 120px rgba(0,0,0,.55),0 0 0 1px rgba(201,166,94,.7),0 0 0 18px rgba(24,36,58,.45),0 0 0 19px rgba(201,166,94,.38)}
+.plate img{width:100%;height:100%;object-fit:cover;transform:scale(1.18)}@keyframes spin{to{transform:rotate(360deg)}}
+.hero .pre{position:absolute;left:56px;top:128px;z-index:3;color:var(--oc)}
+.hero h1{position:absolute;left:42px;top:150px;z-index:3;font-family:Fraunces;font-weight:900;font-size:min(12.4vw,196px);line-height:.88;letter-spacing:-.03em}
+.hero .sub{position:absolute;left:60px;top:390px;z-index:3;max-width:min(600px,44vw);font:italic 500 min(4.2vw,58px)/1.08 Fraunces}.hero .sub b{font:italic 500 1.14em 'Cormorant Garamond';color:var(--oc)}
+.card{position:absolute;left:56px;bottom:54px;z-index:4;width:560px;padding:26px 30px;border-radius:3px;font-size:16px;line-height:1.65;background:rgba(21,23,28,.3)!important;border:1px solid rgba(201,166,94,.45)!important}
+.seal{position:absolute;left:650px;top:620px;width:200px;height:200px;z-index:5}.seal svg{position:absolute;inset:0;animation:spin 24s linear infinite}.seal .c{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;font:900 54px/.9 Fraunces;color:var(--bld)}.seal .c small{font:500 8.5px Jost;letter-spacing:.16em;margin-top:8px}
+.marq{background:var(--bld);color:var(--pa);padding:14px 0;border-top:1px solid rgba(201,166,94,.5);border-bottom:1px solid rgba(201,166,94,.5)}.marq span,.marq em{font:300 13px Jost;font-style:normal;letter-spacing:.34em;text-transform:uppercase;padding-right:22px}.marq em{color:var(--oc);font-size:9px}.marq>div{animation-duration:52s}
+.big{padding:160px 60px 130px;display:grid;grid-template-columns:1fr 1.05fr;gap:80px;align-items:center}
+.big h2{font:900 min(10vw,156px)/.88 Fraunces;letter-spacing:-.03em;color:var(--bld)}.big h2 .it{font-weight:500;font-style:italic;color:var(--rd);display:block}
+.big blockquote{font:italic 500 38px/1.24 'Cormorant Garamond';border-left:1px solid var(--rd);padding-left:34px}.big cite{display:block;font:400 12px Jost;font-style:normal;letter-spacing:.3em;text-transform:uppercase;margin-top:22px;color:var(--rd)}
+.big p.st{font-size:20px;line-height:1.7;margin-top:30px;max-width:600px}
+.col{position:relative;height:1520px}.col>*{position:absolute}.col .w{font:900 196px/.85 Fraunces;letter-spacing:-.04em;z-index:3;pointer-events:none;color:var(--bld)}.col .w.i{font:italic 500 220px/.85 'Cormorant Garamond';letter-spacing:0;color:var(--rd)}
+.col .ph{overflow:hidden;z-index:1;border-radius:3px;box-shadow:0 30px 70px rgba(24,36,58,.18)}.col .ph img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.2,.8,.2,1)}.col .ph:hover img{transform:scale(1.07)}.col .round{border-radius:50%}
+.carta{padding:140px 60px 160px;background:var(--bld);color:var(--cr)}.carta .ttl{display:flex;align-items:baseline;justify-content:space-between;margin-bottom:60px;gap:20px;flex-wrap:wrap}.carta .ttl h2{font:italic 500 min(12vw,156px)/.85 Fraunces;letter-spacing:-.03em}.carta .ttl h2 b{font-style:normal;font-weight:900;color:var(--oc)}.carta .ttl .lab{color:var(--ocl)}
+.grp{display:grid;grid-template-columns:300px 1fr;border-top:1px solid rgba(246,241,230,.2);padding:34px 0;gap:30px}.grp .h{font:400 13px Jost;letter-spacing:.34em;text-transform:uppercase;color:var(--oc)}.grp .h small{display:block;font:300 15px Jost;letter-spacing:0;text-transform:none;color:rgba(246,241,230,.7);margin-top:10px;line-height:1.5}
+.grp ul{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:18px 40px}.grp li{font:italic 500 30px Fraunces;transition:color .3s,transform .3s;cursor:default}.grp li:hover{color:var(--oc);transform:translateX(8px)}.grp li small{display:block;font:300 15px Jost;font-style:normal;opacity:.75;margin-top:4px}
+.extras{display:flex;flex-wrap:wrap;gap:10px}.extras span{font:400 13px Jost;letter-spacing:.18em;text-transform:uppercase;padding:10px 16px;border:1px solid rgba(201,166,94,.55);border-radius:2px;transition:background .3s,color .3s;cursor:default}.extras span:hover{background:var(--oc);color:var(--k)}
+.atm{display:grid;grid-template-columns:1.05fr .95fr;min-height:100vh;background:var(--pa)}.atm .ph{overflow:hidden;position:relative}.atm .ph img{width:100%;height:100%;object-fit:cover}
+.atm .t{padding:100px 60px;display:flex;flex-direction:column;justify-content:center}.atm h2{font:900 min(7.6vw,112px)/.92 Fraunces;letter-spacing:-.03em;color:var(--bld)}.atm h2 em{font-weight:500;color:var(--rd)}.atm p{font-size:20px;line-height:1.7;margin-top:26px;max-width:520px}
+.cup{width:120px;height:120px;margin-bottom:10px}.cup .st{fill:none;stroke:var(--rd);stroke-width:1.2;stroke-linecap:round;stroke-dasharray:4 6;animation:steam 2.6s linear infinite}.cup .st:nth-child(2){animation-delay:-.9s}.cup .st:nth-child(3){animation-delay:-1.7s}@keyframes steam{to{stroke-dashoffset:-40}}
+.ticket{margin-top:30px;max-width:520px;border:1px solid rgba(21,23,28,.3);border-radius:3px;background:var(--cr);padding:22px 26px;box-shadow:0 20px 50px rgba(24,36,58,.08)}.ticket .lab{color:var(--rd);display:block;margin-bottom:8px}.ticket p{margin:0!important;font:italic 500 26px/1.3 'Cormorant Garamond'!important}
+.days{display:flex;gap:10px;margin-top:30px;flex-wrap:wrap}.days span{font:400 13px Jost;letter-spacing:.18em;text-transform:uppercase;padding:10px 16px;border:1px solid var(--k);border-radius:2px}.days span.now{background:var(--bl);color:var(--oc);border-color:var(--bl)}.days span.off{opacity:.35}
+.hs{background:var(--cr)}.hs .score{flex:0 0 460px}.hs .score b{display:block;font:900 210px/.8 Fraunces;letter-spacing:-.05em;color:var(--bl)}.hs .score span{font:italic 500 30px 'Cormorant Garamond';display:block;margin-top:18px}
+.rv{flex:0 0 480px;min-height:380px;background:#fffdf8;border-radius:3px;padding:44px 40px;display:flex;flex-direction:column;justify-content:space-between;font:italic 500 30px/1.28 'Cormorant Garamond';border:1px solid rgba(36,53,82,.28);box-shadow:0 20px 50px rgba(24,36,58,.1)}.rv small{font:400 12px Jost;font-style:normal;letter-spacing:.26em;text-transform:uppercase;color:var(--rd)}
+.vis{display:grid;grid-template-columns:1fr 1fr;gap:60px;padding:120px 60px 150px;background:var(--bl);color:var(--cr);align-items:center}.vis h2{font:900 min(8vw,116px)/.9 Fraunces;letter-spacing:-.03em}.vis h2 em{font-weight:500;color:var(--oc)}.vis p{font-size:22px;line-height:1.6;margin-top:24px}
+table{width:100%;font-size:20px;border-radius:3px;overflow:hidden;background:rgba(21,23,28,.2);border:1px solid rgba(201,166,94,.4)}td{padding:15px 24px;border-bottom:1px solid rgba(246,241,230,.15)}td:last-child{text-align:right}tr.n{background:var(--oc);color:var(--k);font-weight:500}
+@media(max-width:820px){nav .links{display:none}nav{left:12px;right:12px;padding:8px 8px 8px 16px}nav .logo{font-size:18px;white-space:nowrap}nav .logo b{font-size:16px}nav .call{padding:9px 12px;font-size:10px;letter-spacing:.14em}
+.hero{height:auto;min-height:0;padding:110px 20px 60px;display:flex;flex-direction:column}.hero .pre{order:0}.hero h1{order:1}.hero .sub{order:2}.plate{order:3}.seal{order:4}.card{order:5}.hero .pre,.hero h1,.hero .sub,.card{position:relative;left:auto;top:auto;bottom:auto}.hero .pre{font-size:10px;letter-spacing:.22em}
+.hero h1{font-size:19vw;margin-top:8px}.hero .sub{font-size:8.4vw;margin-top:12px;max-width:none}.plate{position:relative;right:auto;top:auto;margin:30px auto 0;width:86vw;height:86vw}.seal{position:relative;left:auto;top:auto;width:124px;height:124px;margin:-78px 0 0 auto}.seal .c{font-size:34px}.seal .c small{font-size:7px}.card{width:auto;margin-top:20px;padding:22px}
+.big{grid-template-columns:minmax(0,1fr);padding:80px 20px;gap:40px}.big h2{font-size:15vw}.big blockquote{font-size:26px;padding-left:20px}.big p.st{font-size:17px}
+.col{height:auto;padding:20px}.col>*{position:relative!important;left:auto!important;top:auto!important;width:100%!important;height:90vw!important;margin-bottom:16px}.col .w,.col .w.i{height:auto!important;font-size:19vw!important}
+.carta{padding:80px 20px}.grp{grid-template-columns:minmax(0,1fr);gap:16px}.grp ul{grid-template-columns:minmax(0,1fr)}.grp li{font-size:24px}.extras span{font-size:11px;padding:9px 12px}
+.atm{grid-template-columns:minmax(0,1fr)}.atm .ph{height:100vw}.atm .t{padding:60px 20px}.atm h2{font-size:13vw}.atm p{font-size:17px}.days span{font-size:11px}.ticket p{font-size:22px!important}
+.hs .score b{font-size:90px}.hs .score span{font-size:22px}.hs .score{flex-basis:70vw}.rv{flex-basis:82vw;font-size:23px;min-height:0;padding:30px 26px}
+.vis{grid-template-columns:minmax(0,1fr);padding:80px 20px 120px;gap:36px}.vis h2{font-size:14vw}.vis p{font-size:18px}table{font-size:17px}td{padding:13px 16px}}
+</style></head>
+<body data-book="book.html" data-pvlabel="A preview made for Rich Way Cafe">
+<nav class="glass"><span class="logo"><b>Rich Way</b>Cafe</span><div class="links"><a href="#carta">Menu</a><a href="#reviews">Reviews</a><a href="#visit">Visit</a></div><a class="call" href="tel:+447872910727">Call 07872 910727</a></nav>
+<header class="hero">
+ <div class="blob"></div>
+ <div class="plate"><img src="img/gm07.jpg" alt="Battered fish and chips with peas and a side salad"></div>
+ <div class="pre lab">4-5 Rich Way &middot; Brecon &middot; Powys</div>
+ <h1 class="split foodtext" data-food="img/gm03.jpg" style="--foodsize:760px">Rich Way</h1>
+ <div class="sub">a proper little cafe, <b>breakfast cooked to order.</b></div>
+ <div class="seal"><svg viewBox="0 0 200 200" aria-hidden="true"><defs><path id="sp" d="M100,100 m-80,0 a80,80 0 1,1 160,0 a80,80 0 1,1 -160,0"/></defs><circle cx="100" cy="100" r="99" fill="#c9a65e"/><circle cx="100" cy="100" r="62" fill="#f6f1e6"/><circle cx="100" cy="100" r="66" fill="none" stroke="#18243a" stroke-width=".8"/><text font-family="Jost" font-weight="500" font-size="13.4" letter-spacing="3.9" fill="#18243a"><textPath href="#sp">RUNNER UP &middot; BEST OF MID WALES &middot; BRECON &middot;</textPath></text></svg><div class="c">4.6<small>155 GOOGLE REVIEWS</small></div></div>
+ <div class="card glass">A homely little cafe under the blue shopfront on Rich Way. Full breakfasts with thick-cut bacon from the local butcher, golden hash browns, fish and chips, and a pot of tea, Monday to Saturday.<br><span class="op">Checking today&rsquo;s hours</span></div>
+</header>
+<div class="marq"><div><span>Full breakfast</span><em>&#10022;</em><span>Thick-cut bacon</span><em>&#10022;</em><span>Golden hash browns</span><em>&#10022;</em><span>Fish &amp; chips</span><em>&#10022;</em><span>Ham, egg &amp; chips</span><em>&#10022;</em><span>Jacket potatoes</span><em>&#10022;</em><span>Soup &amp; cheese on toast</span><em>&#10022;</em><span>Hot chocolate</span><em>&#10022;</em><span>Full breakfast</span><em>&#10022;</em><span>Thick-cut bacon</span><em>&#10022;</em><span>Golden hash browns</span><em>&#10022;</em><span>Fish &amp; chips</span><em>&#10022;</em><span>Ham, egg &amp; chips</span><em>&#10022;</em><span>Jacket potatoes</span><em>&#10022;</em><span>Soup &amp; cheese on toast</span><em>&#10022;</em><span>Hot chocolate</span><em>&#10022;</em></div></div>
+<section class="big">
+ <h2 data-reveal>The breakfast, <span class="it">done properly.</span></h2>
+ <div data-reveal>
+  <blockquote>&ldquo;The bacon is a proper thickness like old school butchers. Hash browns were perfect.&rdquo;<cite>Martyn Austin, Google review</cite></blockquote>
+  <p class="st">That bacon comes from Paddy Sweeney, the local butcher. Everything at Rich Way is cooked to order, so on a busy morning it might take a moment, and guests say it is worth it: a homely, spotless little cafe where the girls behind the counter are attentive and polite.</p>
+ </div>
+</section>
+<section class="col"><div class="ph" data-speed=".05" style="left:5%;top:40px;width:38%;height:600px"><img src="img/gm03.jpg" alt="A full breakfast with fried bread, beans, hash browns, sausage and a fried egg"></div><div class="w" data-speed="-.08" style="left:44%;top:130px">bacon,</div><div class="ph round" data-speed="-.04" style="left:58%;top:300px;width:460px;height:460px"><img src="img/gm08.jpg" alt="Scrambled eggs on toast with sausages and a hot chocolate"></div><div class="w i" data-speed=".06" style="left:8%;top:760px">beans</div><div class="ph" data-speed=".07" style="left:6%;top:1000px;width:30%;height:440px"><img src="img/gm04.jpg" alt="Ham, two fried eggs and chips"></div><div class="ph" data-speed="-.03" style="left:40%;top:960px;width:26%;height:480px"><img src="img/gm00.jpg" alt="The blue Rich Way Cafe shopfront with tables outside"></div><div class="w" data-speed=".04" style="left:68%;top:820px;font-size:130px">&amp; tea.</div><div class="ph round" data-speed=".04" style="left:70%;top:1060px;width:340px;height:340px"><img src="img/gm05.jpg" alt="A bowl of soup with cheese on toast beside the red Rich Way menu"></div></section>
+<section class="carta" id="carta">
+ <div class="ttl"><h2>the <b>menu</b></h2><span class="lab">as guests describe it, cooked to order</span></div>
+ <div class="grp"><div class="h">Breakfast<small>served all morning, Monday to Saturday</small></div><ul><li>Full Breakfast<small>bacon, sausage, egg, beans, hash browns, fried bread</small></li><li>Large &amp; Monster Breakfasts<small>&ldquo;a generous portion&rdquo;</small></li><li>Scrambled Eggs on Toast<small>with sausages</small></li><li>Hash Browns<small>&ldquo;a perfect golden brown&rdquo;</small></li></ul></div>
+ <div class="grp"><div class="h">Lunch<small>until 2 PM</small></div><ul><li>Fish &amp; Chips<small>battered, with peas and salad</small></li><li>Ham, Egg &amp; Chips<small>two fried eggs</small></li><li>Jacket Potatoes<small>with coleslaw and salad</small></li><li>Lasagne<small>with potatoes and salad</small></li><li>Hot Dinners<small>with mash, peas and greens</small></li><li>Soup<small>with cheese on toast</small></li></ul></div>
+ <div class="grp"><div class="h">Breakfast extras<small>one portion of, from their own menu</small></div><div class="extras"><span>Bacon</span><span>Hash brown</span><span>Beans</span><span>Tomatoes</span><span>Mushrooms</span><span>Toast</span><span>Bread &amp; butter</span></div></div>
+ <div class="grp"><div class="h">Drinks</div><ul><li>Pot of Tea<small>by the table</small></li><li>Hot Chocolate &amp; Coffees<small>mocha and more</small></li></ul></div>
+</section>
+<section class="atm">
+ <div class="ph"><img src="img/gm00.jpg" alt="The Rich Way Cafe shopfront in Brecon, blue with cream script lettering"></div>
+ <div class="t">
+  <svg class="cup" viewBox="0 0 120 120" aria-hidden="true"><path class="st" d="M44 40 C38 32 50 26 44 16"/><path class="st" d="M58 40 C52 32 64 26 58 16"/><path class="st" d="M72 40 C66 32 78 26 72 16"/><path d="M28 50 H88 V66 C88 84 76 94 58 94 C40 94 28 84 28 66Z" fill="none" stroke="#18243a" stroke-width="1.2"/><path d="M88 56 C100 56 102 72 88 74" fill="none" stroke="#18243a" stroke-width="1.2"/><path d="M18 100 H98" stroke="#c9a65e" stroke-width="1"/></svg>
+  <span class="lab" style="color:var(--rd)">Pull up a chair</span>
+  <h2 style="margin-top:16px">Under the <em>blue shopfront.</em></h2>
+  <p>Two little tables out front when the sun is out, a homely room inside, and the red Rich Way menu with the teacup on the front. Bikers passing through, families in for the Brecon Show and regulars from just around the corner all end up here.</p>
+  <div class="ticket"><span class="lab">From the menu</span><p>&ldquo;Food is cooked to order, therefore there may be a delay if the Cafe is busy.&rdquo;</p></div>
+  <div class="days" id="days"><span data-d="1">Mon 9 to 2</span><span data-d="2">Tue 9 to 2</span><span data-d="3">Wed 9 to 2</span><span data-d="4">Thu 9 to 2</span><span data-d="5">Fri 9 to 2</span><span data-d="6">Sat 9 to 2</span><span data-d="0">Sun</span></div>
+ </div>
+</section>
+<section class="hs" id="reviews"><div class="hs-sticky"><div class="hs-track">
+ <div class="score"><b>4.6</b><span>from 155 Google reviews</span></div>
+ <div class="rv">&ldquo;What a choice that was. Staff was very friendly and the food was excellent. Shame I live so far away!&rdquo;<small>Matt Legg</small></div>
+ <div class="rv">&ldquo;This lovely homely cafe is super clean and the girls are so attentive and polite.&rdquo;<small>Martyn Austin</small></div>
+ <div class="rv">&ldquo;Honestly the best breakfast we&rsquo;ve had in a long time. Its almost worth the drive from Essex.&rdquo;<small>Google review</small></div>
+ <div class="rv">&ldquo;Everyone in there was really friendly, the breakfast was delicious and fairly priced.&rdquo;<small>Ami Vincent</small></div>
+ <div class="rv">&ldquo;My favorite place to eat in town.&rdquo;<small>From the Google review highlights</small></div>
+</div></div></section>
+<section class="vis" id="visit">
+ <div><h2>Find us on <em>Rich Way.</em></h2><p>4-5 Rich Way<br>Brecon LD3 7EH<br>07872 910727</p><span class="op">Checking today&rsquo;s hours</span></div>
+ <table id="tb"></table>
+</section>
+<script src="../fx/fx.js"></script>
+<script>(()=>{const W=[[540,840]],H={"1":W,"2":W,"3":W,"4":W,"5":W,"6":W},nm=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+const n=new Date(new Date().toLocaleString('en-US',{timeZone:'Europe/London'})),d=n.getDay(),m=n.getHours()*60+n.getMinutes();
+const f=x=>{const h=Math.floor(x/60),q=x%60;return ((h%12)||12)+(q?':'+String(q).padStart(2,'0'):'')+(x<720?' AM':' PM')};
+const D=i=>H[i]||[];let t='';const c=D(d).find(r=>m>=r[0]&&m<r[1]),l=D(d).find(r=>m<r[0]);
+if(c)t='Open now until '+f(c[1]);else if(l)t='Opens today at '+f(l[0]);else{let k=(d+1)%7;while(!D(k).length)k=(k+1)%7;t='Opens '+nm[k]+' at '+f(D(k)[0][0])}
+document.querySelectorAll('.op').forEach(e=>{e.textContent=t;e.classList.toggle('on',!!c)});
+document.querySelectorAll('#days span').forEach(e=>{const k=+e.dataset.d;if(k===d)e.classList.add('now');if(!D(k).length){e.classList.add('off');e.textContent=e.textContent+' closed'}});
+const T=document.getElementById('tb');if(T)T.innerHTML=[1,2,3,4,5,6,0].map(i=>`<tr class="${i===d?'n':''}"><td>${nm[i]}</td><td>${D(i).length?D(i).map(r=>f(r[0])+' to '+f(r[1])).join('<br>'):'Closed'}</td></tr>`).join('');
+})();</script>
+</body></html>
