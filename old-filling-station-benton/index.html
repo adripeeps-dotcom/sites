@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en"><head><meta name="robots" content="noindex,nofollow"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Old Filling Station | Family owned small town restaurant + catering | Main Street, Benton PA</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,900;1,9..144,400;1,9..144,600&family=Cormorant+Garamond:ital,wght@1,500;1,600&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../fx/fx.css">
+<style>
+:root{--ol:#3f4a36;--old:#262d21;--k:#1c1a17;--rs:#8a4b2c;--br:#c7a76b;--sg:#c3c9b0;--cr:#f4efe3;--pa:#e7dfcc}
+*{box-sizing:border-box;margin:0;padding:0}body{background:var(--cr);color:var(--k);font-family:Jost,sans-serif;font-weight:300;overflow-x:clip}a{color:inherit;text-decoration:none}img{display:block}table{border-collapse:collapse}
+.F{font-family:'Fraunces',serif}.S{font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:500}
+.lab{font:400 12px Jost;letter-spacing:.34em;text-transform:uppercase}.split{padding-bottom:.14em;margin-bottom:-.1em}
+.op{display:inline-block;margin-top:14px;border:1px solid currentColor;padding:11px 20px;border-radius:2px;font:500 12px Jost;letter-spacing:.22em;text-transform:uppercase}.op.on{background:var(--br);border-color:var(--br);color:var(--k)!important}
+nav{position:fixed;top:18px;left:24px;right:24px;z-index:800;display:flex;justify-content:space-between;align-items:center;padding:10px 12px 10px 24px;border-radius:3px;color:var(--cr);background:rgba(28,26,23,.55)!important;border:1px solid rgba(199,167,107,.25)}
+nav .logo{font:900 21px 'Fraunces'}nav .logo i{font:italic 500 19px 'Cormorant Garamond';color:var(--br);margin-left:8px}nav .links{display:flex;gap:34px;font:400 12px Jost;letter-spacing:.26em;text-transform:uppercase}nav .call{border:1px solid var(--br);color:var(--br);padding:10px 18px;border-radius:2px;font:500 12px Jost;letter-spacing:.2em;text-transform:uppercase}
+.hero{position:relative;height:100vh;min-height:860px;overflow:hidden;background:var(--ol);color:var(--cr)}
+.hero:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,rgba(255,255,255,.03) 0 1px,transparent 1px 64px);pointer-events:none}
+.blob{position:absolute;width:820px;height:820px;border-radius:50%;background:radial-gradient(circle,rgba(199,167,107,.7) 0%,rgba(199,167,107,0) 62%);left:var(--cx,30%);top:var(--cy,45%);transform:translate(-50%,-50%);filter:blur(40px);opacity:.36;pointer-events:none;transition:left .6s ease-out,top .6s ease-out}
+.plate{position:absolute;right:-210px;top:50%;width:860px;height:860px;margin-top:-410px;border-radius:50%;overflow:hidden;animation:spin 100s linear infinite;box-shadow:0 40px 120px rgba(0,0,0,.5),0 0 0 1px rgba(199,167,107,.7),0 0 0 18px rgba(28,26,23,.3),0 0 0 19px rgba(199,167,107,.4)}
+.plate img{width:100%;height:100%;object-fit:cover;transform:scale(1.08)}@keyframes spin{to{transform:rotate(360deg)}}
+.hero .pre{position:absolute;left:54px;top:128px;z-index:3;color:var(--br)}
+.hero h1{position:absolute;left:40px;top:150px;z-index:3;font-family:'Fraunces';font-weight:900;font-size:min(11.4vw,184px);line-height:.88;letter-spacing:-.03em}
+.hero .sub{position:absolute;left:58px;top:370px;z-index:3;max-width:min(600px,46vw);font:italic 400 min(4.2vw,58px)/1.08 'Fraunces'}.hero .sub b{font:italic 500 1.14em 'Cormorant Garamond';color:var(--br)}
+.card{position:absolute;left:54px;bottom:54px;z-index:4;width:560px;padding:26px 30px;border-radius:3px;font-size:16px;line-height:1.65;background:rgba(28,26,23,.3)!important;border:1px solid rgba(199,167,107,.45)!important}
+.gauge{position:absolute;left:650px;top:600px;width:210px;height:210px;z-index:5}.gauge .ring{position:absolute;inset:0;animation:spin 26s linear infinite}
+.gauge .dial{position:absolute;inset:34px;border-radius:50%;background:var(--cr);color:var(--k);box-shadow:0 0 0 1px var(--k) inset}
+.gauge .dial svg{position:absolute;inset:0;width:100%;height:100%}.gauge .ndl{transform-origin:71px 82px;transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+.gauge .c{position:absolute;left:0;right:0;bottom:12px;text-align:center;font:900 34px/.9 'Fraunces'}.gauge .c small{display:block;font:500 7.5px Jost;letter-spacing:.16em;margin-top:5px}
+.marq{background:var(--k);color:var(--pa);padding:14px 0;border-top:1px solid rgba(199,167,107,.5);border-bottom:1px solid rgba(199,167,107,.5)}.marq span,.marq em{font:300 13px Jost;font-style:normal;letter-spacing:.34em;text-transform:uppercase;padding-right:22px}.marq em{color:var(--br);font-size:9px}.marq>div{animation-duration:52s}
+.big{padding:160px 60px 130px;display:grid;grid-template-columns:1fr 1.05fr;gap:80px;align-items:center}
+.big h2{font:900 min(10vw,156px)/.88 'Fraunces';letter-spacing:-.03em;color:var(--old)}.big h2 .it{font-weight:400;font-style:italic;color:var(--rs);display:block}
+.big blockquote{font:italic 500 38px/1.24 'Cormorant Garamond';border-left:1px solid var(--rs);padding-left:34px}.big cite{display:block;font:400 12px Jost;font-style:normal;letter-spacing:.3em;text-transform:uppercase;margin-top:22px;color:var(--rs)}
+.big p.st{font-size:20px;line-height:1.7;margin-top:30px;max-width:600px}
+.col{position:relative;height:1560px;background:linear-gradient(var(--cr),var(--pa))}.col>*{position:absolute}.col .w{font:900 196px/.85 'Fraunces';letter-spacing:-.04em;z-index:3;pointer-events:none;color:var(--old)}.col .w.i{font:italic 500 220px/.85 'Cormorant Garamond';letter-spacing:0;color:var(--rs)}
+.col .ph{overflow:hidden;z-index:1;border-radius:3px;border:1px solid rgba(28,26,23,.12);box-shadow:0 30px 70px rgba(38,45,33,.18)}.col .ph img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.2,.8,.2,1)}.col .ph:hover img{transform:scale(1.07)}.col .round{border-radius:50%}
+.carta{padding:140px 60px 160px;background:var(--old);color:var(--cr)}.carta .ttl{display:flex;align-items:baseline;justify-content:space-between;margin-bottom:60px;gap:20px;flex-wrap:wrap}.carta .ttl h2{font:italic 400 min(12vw,156px)/.85 'Fraunces';letter-spacing:-.03em}.carta .ttl h2 b{font-style:normal;font-weight:900;color:var(--br)}.carta .ttl .lab{color:var(--sg)}
+.grp{display:grid;grid-template-columns:300px 1fr;border-top:1px solid rgba(244,239,227,.2);padding:34px 0;gap:30px}.grp .h{font:400 13px Jost;letter-spacing:.34em;text-transform:uppercase;color:var(--br)}.grp .h small{display:block;font:300 15px Jost;letter-spacing:0;text-transform:none;color:rgba(244,239,227,.7);margin-top:10px;line-height:1.5}
+.grp ul{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:18px 40px}.grp li{font:italic 400 30px 'Fraunces';transition:color .3s,transform .3s;cursor:default}.grp li:hover{color:var(--br);transform:translateX(8px)}.grp li small{display:block;font:300 15px Jost;font-style:normal;opacity:.75;margin-top:4px}
+.atm{display:grid;grid-template-columns:1.05fr .95fr;min-height:100vh;background:var(--pa)}.atm .ph{overflow:hidden;position:relative}.atm .ph img{width:100%;height:100%;object-fit:cover}
+.atm .t{padding:100px 60px;display:flex;flex-direction:column;justify-content:center}.atm h2{font:900 min(8vw,112px)/.92 'Fraunces';letter-spacing:-.03em;color:var(--old)}.atm h2 em{font-weight:400;color:var(--rs)}.atm p{font-size:20px;line-height:1.7;margin-top:26px;max-width:520px}
+.days{display:flex;gap:10px;margin-top:30px;flex-wrap:wrap}.days span{font:400 13px Jost;letter-spacing:.18em;text-transform:uppercase;padding:10px 16px;border:1px solid var(--k);border-radius:2px}.days span.now{background:var(--ol);color:var(--br);border-color:var(--ol)}
+.hs{background:var(--cr)}.hs .score{flex:0 0 460px}.hs .score b{display:block;font:900 210px/.8 'Fraunces';letter-spacing:-.05em;color:var(--ol)}.hs .score span{font:italic 500 30px 'Cormorant Garamond';display:block;margin-top:18px}
+.rv{flex:0 0 480px;min-height:380px;background:#fffdf7;border-radius:3px;padding:44px 40px;display:flex;flex-direction:column;justify-content:space-between;font:italic 500 30px/1.28 'Cormorant Garamond';border:1px solid rgba(63,74,54,.3);box-shadow:0 20px 50px rgba(28,26,23,.1)}.rv small{font:400 12px Jost;font-style:normal;letter-spacing:.26em;text-transform:uppercase;color:var(--rs)}
+.vis{display:grid;grid-template-columns:1fr 1fr;gap:60px;padding:120px 60px 150px;background:var(--ol);color:var(--cr);align-items:center}.vis h2{font:900 min(8vw,112px)/.9 'Fraunces';letter-spacing:-.03em}.vis h2 em{font-weight:400;color:var(--br)}.vis p{font-size:22px;line-height:1.6;margin-top:24px}
+table{width:100%;font-size:20px;border-radius:3px;overflow:hidden;background:rgba(28,26,23,.2);border:1px solid rgba(199,167,107,.4)}td{padding:15px 24px;border-bottom:1px solid rgba(244,239,227,.15)}td:last-child{text-align:right}tr.n{background:var(--br);color:var(--k);font-weight:500}
+@media(max-width:820px){nav .links{display:none}nav{left:12px;right:12px;padding:8px 8px 8px 16px}nav .logo{font-size:17px;white-space:nowrap}nav .logo i{display:none}nav .call{padding:9px 12px;font-size:10px;letter-spacing:.14em}nav .call .cn{display:none}
+.hero{height:auto;min-height:0;padding:110px 20px 60px;display:flex;flex-direction:column}.hero .pre{order:0}.hero h1{order:1}.hero .sub{order:2}.plate{order:3}.gauge{order:4}.card{order:5}.hero .pre,.hero h1,.hero .sub,.card{position:relative;left:auto;top:auto;bottom:auto}.hero .pre{font-size:10px;letter-spacing:.22em}
+.hero h1{font-size:17vw;margin-top:8px}.hero .sub{font-size:8vw;margin-top:12px;max-width:none}.plate{position:relative;right:auto;top:auto;margin:30px auto 0;width:86vw;height:86vw}.gauge{position:relative;left:auto;top:auto;width:140px;height:140px;margin:-86px 0 0 auto}.gauge .dial{inset:22px}.gauge .c{font-size:20px;bottom:6px}.gauge .c small{font-size:6px}.card{width:auto;margin-top:20px;padding:22px}
+.big{grid-template-columns:minmax(0,1fr);padding:80px 20px;gap:40px}.big h2{font-size:15vw}.big blockquote{font-size:26px;padding-left:20px}.big p.st{font-size:17px}
+.col{height:auto;padding:20px}.col>*{position:relative!important;left:auto!important;top:auto!important;width:100%!important;height:90vw!important;margin-bottom:16px}.col .w,.col .w.i{height:auto!important;font-size:19vw!important}
+.carta{padding:80px 20px}.grp{grid-template-columns:minmax(0,1fr);gap:16px}.grp ul{grid-template-columns:minmax(0,1fr)}.grp li{font-size:24px}
+.atm{grid-template-columns:minmax(0,1fr)}.atm .ph{height:100vw}.atm .t{padding:60px 20px}.atm h2{font-size:13vw}.atm p{font-size:17px}.days span{font-size:11px}
+.hs .score b{font-size:90px}.hs .score span{font-size:22px}.hs .score{flex-basis:70vw}.rv{flex-basis:82vw;font-size:23px;min-height:0;padding:30px 26px}
+.vis{grid-template-columns:minmax(0,1fr);padding:80px 20px 120px;gap:36px}.vis h2{font-size:14vw}.vis p{font-size:18px}table{font-size:17px}td{padding:13px 16px}}
+</style></head>
+<body data-book="book.html" data-pvlabel="A preview made for The Old Filling Station">
+<nav class="glass"><span class="logo">The Old Filling Station<i>Benton, PA</i></span><div class="links"><a href="#carta">Menu</a><a href="#reviews">Reviews</a><a href="#visit">Visit</a></div><a class="call" href="tel:+15709256556">Call<span class="cn"> (570) 925-6556</span></a></nav>
+<header class="hero">
+ <div class="blob"></div>
+ <div class="plate"><img src="img/gm02.jpg" alt="A cheeseburger with fries and pickles"></div>
+ <div class="pre lab">Restaurant + catering &middot; 140 Main Street &middot; Benton, Pennsylvania</div>
+ <h1 class="split foodtext" data-food="img/gm03.jpg" style="--foodsize:760px">Filling Station</h1>
+ <div class="sub">come hungry, <b>leave happy.</b></div>
+ <div class="gauge" aria-hidden="true"><svg class="ring" viewBox="0 0 200 200"><defs><path id="gp" d="M100,100 m-82,0 a82,82 0 1,1 164,0 a82,82 0 1,1 -164,0"/></defs><circle cx="100" cy="100" r="99" fill="#c7a76b"/><text font-family="Jost" font-weight="500" font-size="13.5" letter-spacing="4.4" fill="#1c1a17"><textPath href="#gp">FAMILY OWNED + OPERATED &middot; BENTON PA &middot;</textPath></text></svg>
+  <div class="dial"><svg viewBox="0 0 142 142"><path d="M27 82 A44 44 0 0 1 115 82" fill="none" stroke="#1c1a17" stroke-width=".8"/><g stroke="#1c1a17" stroke-width=".8"><line x1="27" y1="82" x2="33" y2="82"/><line x1="40" y1="51" x2="44" y2="55"/><line x1="71" y1="38" x2="71" y2="44"/><line x1="102" y1="51" x2="98" y2="55"/><line x1="115" y1="82" x2="109" y2="82"/></g><text x="24" y="98" font-family="Jost" font-size="9" fill="#1c1a17">E</text><text x="112" y="98" font-family="Jost" font-size="9" fill="#8a4b2c">F</text><g class="ndl" id="ndl"><line x1="71" y1="82" x2="71" y2="46" stroke="#8a4b2c" stroke-width="1.4"/><circle cx="71" cy="82" r="2.6" fill="#8a4b2c"/></g></svg><div class="c">4.6<small>253 GOOGLE REVIEWS</small></div></div></div>
+ <div class="card glass">A family owned and operated small town restaurant and caterer on Main Street in Benton. Breakfast and lunch seven days a week: omelettes, hash browns, blueberry pancakes, hot roast beef and chicken and waffles.<br><span class="op">Checking today&rsquo;s hours</span></div>
+</header>
+<div class="marq"><div><span>Cheesesteak omelette</span><em>&#9670;</em><span>Crispy hash browns</span><em>&#9670;</em><span>Blueberry pancakes</span><em>&#9670;</em><span>Special French toast</span><em>&#9670;</em><span>Sourdough toast</span><em>&#9670;</em><span>Hot roast beef sandwich</span><em>&#9670;</em><span>Chicken &amp; waffles</span><em>&#9670;</em><span>Catering</span><em>&#9670;</em><span>Cheesesteak omelette</span><em>&#9670;</em><span>Crispy hash browns</span><em>&#9670;</em><span>Blueberry pancakes</span><em>&#9670;</em><span>Special French toast</span><em>&#9670;</em><span>Sourdough toast</span><em>&#9670;</em><span>Hot roast beef sandwich</span><em>&#9670;</em><span>Chicken &amp; waffles</span><em>&#9670;</em><span>Catering</span><em>&#9670;</em></div></div>
+<section class="big">
+ <h2 data-reveal>Fill up <span class="it">on Main Street.</span></h2>
+ <div data-reveal>
+  <blockquote>&ldquo;Excellent breakfast stop in Benton! Great food and service. The cheesesteak omelette was delicious, as were the hash browns.&rdquo;<cite>Michael Briggs, Google review</cite></blockquote>
+  <p class="st">A cozy dining room with sage walls, dark wood tables, a staircase and old photographs on the walls, plus a porch out front for warm mornings. Guests call it a cute, very clean place with super friendly staff, and &ldquo;cozy atmosphere&rdquo; comes up in a dozen Google reviews.</p>
+ </div>
+</section>
+<section class="col"><div class="ph" data-speed=".05" style="left:5%;top:40px;width:38%;height:600px"><img src="img/gm03.jpg" alt="Scrambled eggs with cheese, home fries, marble rye toast and coffee"></div><div class="w" data-speed="-.08" style="left:45%;top:130px">eggs,</div><div class="ph round" data-speed="-.04" style="left:58%;top:300px;width:460px;height:460px"><img src="img/gm06.jpg" alt="A grilled rye sandwich with corned beef, sauerkraut and fries"></div><div class="w i" data-speed=".06" style="left:8%;top:760px">rye</div><div class="ph" data-speed=".07" style="left:6%;top:1000px;width:30%;height:440px"><img src="img/gm05.jpg" alt="An open-faced toasted sandwich under gravy and melted cheese"></div><div class="ph" data-speed="-.03" style="left:40%;top:960px;width:26%;height:480px"><img src="img/gm00.jpg" alt="The sage green dining room with dark wood tables and a staircase"></div><div class="ph round" data-speed=".04" style="left:70%;top:1060px;width:340px;height:340px"><img src="img/gm08.jpg" alt="Blueberry pancakes with butter and syrup"></div><div class="w" data-speed=".03" style="left:44%;top:1460px;font-size:120px">&amp; coffee.</div></section>
+<section class="carta" id="carta">
+ <div class="ttl"><h2>the <b>menu</b></h2><span class="lab">as guests describe it</span></div>
+ <div class="grp"><div class="h">Breakfast<small>from 7 AM, every day</small></div><ul><li>Cheesesteak Omelette<small>&ldquo;delicious&rdquo;</small></li><li>Hash Browns<small>crispy, named in Google reviews</small></li><li>Blueberry Pancakes<small>a short stack with butter</small></li><li>Special French Toast<small>&ldquo;delightful&rdquo;</small></li><li>Eggs &amp; Home Fries<small>with marble rye toast</small></li><li>Sourdough Toast<small>thick cut</small></li></ul></div>
+ <div class="grp"><div class="h">Lunch<small>until 2 PM</small></div><ul><li>Hot Roast Beef Sandwich<small>with gravy</small></li><li>Reuben on Rye<small>with fries</small></li><li>Cheeseburger<small>with fries and a pickle</small></li><li>Chicken &amp; Waffles<small>&ldquo;awesome&rdquo;</small></li></ul></div>
+ <div class="grp"><div class="h">Catering<small>from the same kitchen</small></div><ul><li>Small Town Catering<small>call (570) 925-6556</small></li></ul></div>
+</section>
+<section class="atm">
+ <div class="ph"><img src="img/gm00.jpg" alt="Inside The Old Filling Station: sage walls, framed photographs and a wooden staircase"></div>
+ <div class="t">
+  <span class="lab" style="color:var(--rs)">Open seven days</span>
+  <h2 style="margin-top:16px">Pull in, <em>sit a while.</em></h2>
+  <p>Seven mornings a week from 7 to 2. Grab a table under the old photographs or a seat on the porch, order the omelette and the hash browns, and let the coffee keep coming.</p>
+  <div class="days" id="days"><span data-d="1">Mon</span><span data-d="2">Tue</span><span data-d="3">Wed</span><span data-d="4">Thu</span><span data-d="5">Fri</span><span data-d="6">Sat</span><span data-d="0">Sun</span></div>
+ </div>
+</section>
+<section class="hs" id="reviews"><div class="hs-sticky"><div class="hs-track">
+ <div class="score"><b>4.6</b><span>from 253 Google reviews</span></div>
+ <div class="rv">&ldquo;Cute place to eat, very clean, super friendly staff, and prices are reasonable!&rdquo;<small>From the Google review highlights</small></div>
+ <div class="rv">&ldquo;Excellent breakfast stop in Benton! Great food and service. Friendly and welcoming. Would definitely return.&rdquo;<small>Michael Briggs</small></div>
+ <div class="rv">&ldquo;Wonderful environment and awesome Chicken and Waffles.&rdquo;<small>From the Google review highlights</small></div>
+ <div class="rv">&ldquo;Lovely staff and environment.&rdquo;<small>Axios Burrows</small></div>
+ <div class="rv">&ldquo;The special French toast was delightful.&rdquo;<small>Sean Meehan</small></div>
+</div></div></section>
+<section class="vis" id="visit">
+ <div><h2>Find us on <em>Main Street.</em></h2><p>140 Main St<br>Benton, PA 17814<br>(570) 925-6556</p><span class="op">Checking today&rsquo;s hours</span></div>
+ <table id="tb"></table>
+</section>
+<script src="../fx/fx.js"></script>
+<script>(()=>{const W=[[420,840]],H={"0":W,"1":W,"2":W,"3":W,"4":W,"5":W,"6":W},nm=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+const n=new Date(new Date().toLocaleString('en-US',{timeZone:'America/New_York'})),d=n.getDay(),m=n.getHours()*60+n.getMinutes();
+const f=x=>{const h=Math.floor(x/60),q=x%60;return ((h%12)||12)+(q?':'+String(q).padStart(2,'0'):'')+(x<720?' AM':' PM')};
+const D=i=>H[i]||[];let t='';const c=D(d).find(r=>m>=r[0]&&m<r[1]),l=D(d).find(r=>m<r[0]);
+if(c)t='Open now until '+f(c[1]);else if(l)t='Opens today at '+f(l[0]);else{let k=(d+1)%7;while(!D(k).length)k=(k+1)%7;t='Opens '+nm[k]+' at '+f(D(k)[0][0])}
+document.querySelectorAll('.op').forEach(e=>{e.textContent=t;e.classList.toggle('on',!!c)});
+document.querySelectorAll('#days span').forEach(e=>{if(+e.dataset.d===d)e.classList.add('now')});
+const T=document.getElementById('tb');if(T)T.innerHTML=[1,2,3,4,5,6,0].map(i=>`<tr class="${i===d?'n':''}"><td>${nm[i]}</td><td>${D(i).length?D(i).map(r=>f(r[0])+' to '+f(r[1])).join('<br>'):'Closed'}</td></tr>`).join('');
+const N=document.getElementById('ndl');const g=()=>{const p=Math.min(1,scrollY/Math.max(1,document.documentElement.scrollHeight-innerHeight));N.style.transform='rotate('+(-90+180*p)+'deg)'};g();addEventListener('scroll',g,{passive:true});
+const B=document.querySelector('.blob'),Hd=document.querySelector('.hero');Hd.addEventListener('mousemove',e=>{const r=Hd.getBoundingClientRect();B.style.setProperty('--cx',(e.clientX-r.left)+'px');B.style.setProperty('--cy',(e.clientY-r.top)+'px')});
+})();</script>
+</body></html>
