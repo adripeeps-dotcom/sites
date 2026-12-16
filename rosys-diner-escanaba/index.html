@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en"><head><meta name="robots" content="noindex,nofollow"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rosy's Diner | Breakfast any hour on Ludington Street | Escanaba, MI</title>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;0,6..96,900;1,6..96,500;1,6..96,700&family=Cormorant+Garamond:ital,wght@0,500;1,500;1,600&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../fx/fx.css">
+<style>
+:root{--rd:#7a2027;--rdd:#4a1218;--rose:#c98f8f;--tl:#2f5653;--br:#c2a067;--cr:#f6efe4;--ink:#22161a;--or:#b8682f}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--cr);color:var(--ink);font-family:Jost,sans-serif;font-weight:300;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block}table{border-collapse:collapse}
+.B{font-family:'Bodoni Moda',serif}.C{font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:500}
+.lab{font-size:12px;letter-spacing:.34em;text-transform:uppercase;font-weight:400}
+nav{position:fixed;top:18px;left:28px;right:28px;z-index:800;display:flex;justify-content:space-between;align-items:center;padding:10px 12px 10px 26px;border-radius:2px;color:var(--cr);background:rgba(58,14,19,.62)!important;border:1px solid rgba(194,160,103,.35)!important}
+nav .logo{font-family:'Bodoni Moda';font-weight:500;font-size:24px;letter-spacing:.02em}nav .logo i{font-family:'Cormorant Garamond';font-size:22px;color:var(--rose);margin-left:8px}
+nav .links{display:flex;gap:34px;font-size:12px;letter-spacing:.3em;text-transform:uppercase;font-weight:400}
+nav .order{border:1px solid var(--br);color:var(--br);padding:11px 20px;font-size:12px;letter-spacing:.24em;text-transform:uppercase;font-weight:500}
+/* HERO */
+.hero{position:relative;height:100vh;min-height:860px;overflow:hidden;background:radial-gradient(120% 90% at 20% 30%,#86262e,var(--rd) 45%,var(--rdd));color:var(--cr)}
+.hero:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,rgba(255,255,255,.03) 0 1px,transparent 1px 7px);pointer-events:none}
+.hero .glow{position:absolute;width:760px;height:760px;border-radius:50%;background:radial-gradient(circle,rgba(201,143,143,.55),rgba(201,143,143,0) 64%);left:var(--cx,30%);top:var(--cy,45%);transform:translate(-50%,-50%);filter:blur(30px);pointer-events:none;transition:left .7s ease-out,top .7s ease-out}
+.hero .cake{position:absolute;right:-300px;top:50%;width:880px;height:880px;margin-top:-420px;border-radius:50%;overflow:hidden;animation:spin 90s linear infinite;box-shadow:0 50px 140px rgba(0,0,0,.6),0 0 0 1px rgba(194,160,103,.7),0 0 0 22px rgba(74,18,24,.55),0 0 0 23px rgba(194,160,103,.4)}
+.hero .cake img{width:100%;height:100%;object-fit:cover;transform:scale(1.25)}
+.hero .pre{position:absolute;left:58px;top:132px;z-index:3;color:var(--rose)}
+.hero h1{position:absolute;left:44px;top:160px;z-index:3;font-family:'Bodoni Moda';font-weight:900;font-size:min(16vw,236px);line-height:.9;letter-spacing:-.03em}
+.hero .sub{position:absolute;left:60px;top:410px;z-index:3;max-width:700px;font-family:'Cormorant Garamond';font-style:italic;font-weight:500;font-size:min(5.4vw,74px);line-height:1.02}
+.hero .sub b{font-weight:500;color:var(--br)}
+.hero .card{position:absolute;left:58px;bottom:56px;z-index:4;width:540px;padding:26px 30px;border-radius:3px;font-size:16px;line-height:1.7;border:1px solid rgba(194,160,103,.35)!important}
+.op{display:inline-block;margin-top:14px;border:1px solid var(--br);color:var(--br);padding:8px 16px;font-weight:500;font-size:12px;letter-spacing:.2em;text-transform:uppercase}.op.on{background:var(--br);color:var(--rdd)}
+.seal{position:absolute;left:640px;top:600px;width:200px;height:200px;z-index:5}
+.seal svg{position:absolute;inset:0;animation:spin 22s linear infinite}
+.seal .c{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;font-family:'Bodoni Moda';font-weight:900;font-size:56px;color:var(--rdd);line-height:.9}
+.seal .c small{font-family:Jost;font-size:8.5px;letter-spacing:.2em;font-weight:500;margin-top:7px}
+.marq{background:var(--rdd);color:var(--cr);padding:14px 0;border-top:1px solid rgba(194,160,103,.55);border-bottom:1px solid rgba(194,160,103,.55)}
+.marq span{font-family:Jost;font-weight:400;font-size:13px;letter-spacing:.34em;text-transform:uppercase;padding-right:24px}
+.marq b{color:var(--br);font-size:9px;padding-right:24px;font-weight:400}
+.marq>div{animation-duration:50s}
+/* TWO-TONE */
+.two{padding:160px 60px 130px;display:grid;grid-template-columns:1.05fr 1fr;gap:80px;align-items:center}
+.two h2{font-family:'Bodoni Moda';font-weight:900;font-size:min(10vw,150px);line-height:.92;letter-spacing:-.03em;color:var(--rd)}
+.two h2 em{display:block;font-weight:500;font-style:italic;color:var(--tl)}
+.two blockquote{font-family:'Cormorant Garamond';font-style:italic;font-weight:500;font-size:40px;line-height:1.2;border-left:1px solid var(--br);padding-left:34px}
+.two cite{display:block;font-family:Jost;font-style:normal;font-size:12px;letter-spacing:.3em;text-transform:uppercase;margin-top:22px;font-weight:400;color:var(--rd)}
+.two p.st{font-size:19px;line-height:1.75;margin-top:30px;max-width:600px}
+/* COLLAGE */
+.col{position:relative;height:1500px}.col>*{position:absolute}
+.col .w{font-family:'Bodoni Moda';font-weight:900;font-size:210px;line-height:.85;letter-spacing:-.04em;z-index:3;pointer-events:none;color:var(--rd)}
+.col .w.i{font-family:'Cormorant Garamond';font-style:italic;font-weight:500;letter-spacing:0;color:var(--tl);font-size:230px}
+.col .ph{overflow:hidden;z-index:1;border-radius:3px;box-shadow:0 40px 80px rgba(74,18,24,.2)}.col .ph img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.2,.8,.2,1)}.col .ph:hover img{transform:scale(1.07)}
+.col .round{border-radius:50%}
+/* MILES BOARD */
+.miles{background:var(--tl);color:var(--cr);padding:130px 60px;display:grid;grid-template-columns:1fr 1.1fr;gap:70px;align-items:center}
+.miles h2{font-family:'Bodoni Moda';font-weight:900;font-size:min(8vw,112px);line-height:.92;letter-spacing:-.03em}.miles h2 em{font-weight:500;font-style:italic;color:var(--br);display:block}
+.miles p{font-size:19px;line-height:1.7;margin-top:24px;max-width:520px;color:#dfe6e2}
+.dial{position:relative;border:1px solid rgba(194,160,103,.5);border-radius:3px;padding:40px 40px 34px;background:rgba(20,40,38,.35)}
+.dial .num{font-family:'Bodoni Moda';font-weight:900;font-size:150px;line-height:.9;color:var(--cr)}.dial .num small{font-family:'Cormorant Garamond';font-style:italic;font-weight:500;font-size:40px;color:var(--br);margin-left:10px}
+.dial .to{font-size:13px;letter-spacing:.32em;text-transform:uppercase;margin:10px 0 26px;color:var(--rose)}
+.road{height:1px;background:rgba(246,239,228,.3);position:relative;margin-bottom:30px}.road i{position:absolute;left:0;top:-4px;height:9px;width:9px;border-radius:50%;background:var(--br);transition:left .8s cubic-bezier(.2,.8,.2,1)}
+.cities{display:flex;flex-wrap:wrap;gap:10px}.cities span{border:1px solid rgba(246,239,228,.35);padding:8px 14px;font-size:12px;letter-spacing:.2em;text-transform:uppercase;font-weight:400;transition:.3s}.cities span.on,.cities span:hover{background:var(--cr);color:var(--tl);border-color:var(--cr)}
+/* CARTA */
+.carta{padding:140px 60px 150px;background:var(--rdd);color:var(--cr)}
+.carta .ttl{display:flex;align-items:baseline;justify-content:space-between;margin-bottom:60px;gap:20px;flex-wrap:wrap}
+.carta .ttl h2{font-family:'Bodoni Moda';font-size:min(12vw,160px);font-weight:500;font-style:italic;line-height:.85;letter-spacing:-.03em}.carta .ttl h2 b{font-weight:900;font-style:normal;color:var(--br)}
+.carta .ttl .lab{color:var(--rose)}
+.grp{display:grid;grid-template-columns:300px 1fr;border-top:1px solid rgba(246,239,228,.18);padding:34px 0;gap:30px}
+.grp .h{font-size:13px;letter-spacing:.34em;text-transform:uppercase;font-weight:400;color:var(--br)}.grp .h small{display:block;font-size:15px;letter-spacing:0;text-transform:none;color:rgba(246,239,228,.7);margin-top:8px;line-height:1.5;font-family:'Cormorant Garamond';font-style:italic;font-size:20px}
+.grp ul{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:20px 40px}
+.grp li{font-family:'Bodoni Moda';font-size:28px;font-weight:500;transition:transform .4s,color .4s}.grp li:hover{transform:translateX(12px);color:var(--rose)}.grp li small{display:block;font:300 15px Jost;opacity:.75;margin-top:5px}
+/* COUNTER */
+.atm{display:grid;grid-template-columns:1.05fr .95fr;min-height:100vh;background:#efe5d6}
+.atm .ph{overflow:hidden}.atm .ph img{width:100%;height:100%;object-fit:cover}
+.atm .t{padding:100px 64px;display:flex;flex-direction:column;justify-content:center}
+.atm h2{font-family:'Bodoni Moda';font-weight:900;font-size:min(8vw,116px);line-height:.92;letter-spacing:-.03em;color:var(--rd)}.atm h2 em{font-weight:500;color:var(--tl)}
+.atm p{font-size:19px;line-height:1.7;margin-top:26px;max-width:520px}
+.days{display:flex;gap:8px;margin-top:30px;flex-wrap:wrap}.days span{font-size:12px;letter-spacing:.2em;text-transform:uppercase;padding:9px 14px;border:1px solid rgba(34,22,26,.4);font-weight:400}.days span.now{background:var(--rd);color:var(--cr);border-color:var(--rd)}.days span.x{opacity:.45;text-decoration:line-through}
+/* REVIEWS */
+.hs{background:var(--cr)}
+.hs .score{flex:0 0 460px;font-family:'Bodoni Moda';color:var(--rd)}.hs .score b{display:block;font-size:210px;font-weight:900;line-height:.8;letter-spacing:-.05em}.hs .score span{font-family:'Cormorant Garamond';font-size:32px;font-style:italic;display:block;margin-top:16px;color:var(--ink)}
+.rv{flex:0 0 470px;min-height:380px;background:#fff;border-radius:3px;padding:44px 40px;display:flex;flex-direction:column;justify-content:space-between;font-family:'Cormorant Garamond';font-style:italic;font-weight:500;font-size:32px;line-height:1.22;border:1px solid rgba(122,32,39,.18);border-top:1px solid var(--br);box-shadow:0 24px 50px rgba(74,18,24,.1)}
+.rv small{font:400 12px Jost;font-style:normal;letter-spacing:.3em;text-transform:uppercase;color:var(--rd)}
+/* VISIT */
+.vis{display:grid;grid-template-columns:1fr 1fr;gap:60px;padding:120px 60px 150px;background:var(--rd);color:var(--cr);align-items:center}
+.vis h2{font-family:'Bodoni Moda';font-weight:900;font-size:min(8vw,120px);line-height:.9;letter-spacing:-.03em}.vis h2 em{font-weight:500;color:var(--br)}
+.vis p{font-size:21px;line-height:1.65;margin-top:24px}
+table{width:100%;font-size:19px;border:1px solid rgba(194,160,103,.45);background:rgba(74,18,24,.35)}
+td{padding:15px 24px;border-bottom:1px solid rgba(246,239,228,.15)}td:last-child{text-align:right}tr.n{color:var(--br);font-weight:500}
+@media(max-width:820px){
+nav .logo{font-size:19px}nav .logo i{display:none}
+.hero{height:auto;min-height:0;padding:120px 20px 60px;display:flex;flex-direction:column}.hero .pre{order:0}.hero h1{order:1}.hero .sub{order:2}.hero .cake{order:3}.seal{order:4}.hero .card{order:5}
+.hero .pre,.hero h1,.hero .sub,.hero .card{position:relative;left:auto;top:auto;bottom:auto}
+.hero h1{font-size:25vw;margin-top:8px}.hero .sub{font-size:9.5vw;margin-top:10px}
+.hero .cake{position:relative;right:auto;top:auto;margin:30px auto 0;width:84vw;height:84vw}
+.seal{position:relative;left:auto;top:auto;width:130px;height:130px;margin:-80px 0 0 auto}.seal .c{font-size:36px}.seal .c small{font-size:7.5px}
+.hero .card{width:auto;margin-top:20px}
+.two{grid-template-columns:1fr;padding:80px 20px;gap:40px}.two h2{font-size:15vw}.two blockquote{font-size:28px;padding-left:20px}.two p.st{font-size:17px}
+.miles{grid-template-columns:1fr;padding:80px 20px;gap:40px}.miles h2{font-size:14vw}.dial{padding:28px 22px}.dial .num{font-size:96px}.dial .num small{font-size:28px}
+.carta{padding:80px 20px}.grp{grid-template-columns:1fr;gap:16px}.grp ul{grid-template-columns:1fr}.grp li{font-size:23px}
+.atm{grid-template-columns:1fr}.atm .ph{height:100vw}.atm .t{padding:60px 20px}.atm h2{font-size:13vw}.atm p{font-size:17px}
+.hs .score b{font-size:96px}.hs .score span{font-size:24px}.rv{font-size:25px;min-height:0;padding:30px 26px}
+.vis{grid-template-columns:1fr;padding:80px 20px 120px;gap:36px}.vis h2{font-size:14vw}.vis p{font-size:18px}table{font-size:16px}td{padding:13px 16px}
+}
+</style></head>
+<body data-book="book.html" data-pvlabel="A preview made for Rosy's Diner">
+<nav class="glass"><span class="logo">Rosy's<i>Diner, Escanaba</i></span><div class="links"><a href="#carta">Menu</a><a href="#reviews">Reviews</a><a href="#visit">Visit</a></div><a class="order" href="tel:+19067861983">Call (906) 786-1983</a></nav>
+<header class="hero">
+ <div class="glow"></div>
+ <div class="cake"><img src="img/gm06.jpg" alt="A giant pancake with butter, bigger than a hand"></div>
+ <span class="pre lab">Ludington Street &middot; Escanaba, Michigan</span>
+ <h1 class="split foodtext" data-food="img/gm07.jpg" style="--foodsize:760px">Rosy's</h1>
+ <div class="sub">breakfast any hour, <b>plate lunches too.</b></div>
+ <div class="seal"><svg viewBox="0 0 200 200" aria-hidden="true"><defs><path id="sp" d="M100,100 m-80,0 a80,80 0 1,1 160,0 a80,80 0 1,1 -160,0"/></defs><circle cx="100" cy="100" r="99" fill="#c2a067"/><circle cx="100" cy="100" r="98" fill="none" stroke="#4a1218" stroke-width=".8"/><circle cx="100" cy="100" r="62" fill="#f6efe4"/><text font-family="Jost" font-weight="500" font-size="13.6" letter-spacing="4.4" fill="#4a1218"><textPath href="#sp">ROSY'S DINER &#10047; DOWNTOWN ESCANABA &#10047; </textPath></text></svg><div class="c">4.7<small>981 GOOGLE REVIEWS</small></div></div>
+ <div class="card glass">Made-to-order breakfast and lunch at a classic counter in downtown Escanaba. Stools at the grill, pancakes the size of the plate, and a cup of coffee waiting.<br><span class="op">Checking today's hours</span></div>
+</header>
+<div class="marq"><div><span>Corned beef hash</span><b>&#10047;</b><span>Giant pancakes</span><b>&#10047;</b><span>Biscuits &amp; gravy</span><b>&#10047;</b><span>Garbage skillet</span><b>&#10047;</b><span>French toast</span><b>&#10047;</b><span>Hot hamburger</span><b>&#10047;</b><span>Plate lunches</span><b>&#10047;</b><span>Corned beef hash</span><b>&#10047;</b><span>Giant pancakes</span><b>&#10047;</b><span>Biscuits &amp; gravy</span><b>&#10047;</b><span>Garbage skillet</span><b>&#10047;</b><span>French toast</span><b>&#10047;</b><span>Hot hamburger</span><b>&#10047;</b><span>Plate lunches</span><b>&#10047;</b></div></div>
+<section class="two">
+ <h2 data-reveal>Pull up a stool, <em>watch the griddle.</em></h2>
+ <div data-reveal>
+  <blockquote>&ldquo;Like stepping back in time! We sat at the counter and watched our food get cooked. The cook was a pro at flipping giant (really giant!) pancakes.&rdquo;<cite>Lisa Reitz, Google review</cite></blockquote>
+  <p class="st">Rosy's sits in the red building with the rose on the sign on Ludington Street, a downtown Escanaba institution with a long counter, chrome stools and a griddle in full view. Reviewers come back for the corned beef hash, the pancakes bigger than your head and staff who make everyone feel at home.</p>
+ </div>
+</section>
+<section class="col"><div class="ph" data-speed=".05" style="left:5%;top:40px;width:35%;height:720px"><img src="img/gm04.jpg" alt="Omelet with hash browns, rye toast and coffee on an orange table"></div><div class="w" data-speed="-.08" style="left:37%;top:150px">hash</div><div class="ph round" data-speed="-.04" style="left:60%;top:300px;width:460px;height:460px"><img src="img/gm07.jpg" alt="A golden pancake on a diner plate"></div><div class="w i" data-speed=".06" style="left:12%;top:820px">&amp; hotcakes</div><div class="ph" data-speed=".07" style="left:7%;top:1060px;width:34%;height:380px"><img src="img/gm01.jpg" alt="French toast with powdered sugar and syrup"></div><div class="ph" data-speed="-.03" style="left:46%;top:1000px;width:22%;height:440px"><img src="img/gm00.jpg" alt="The red Rosy's Diner storefront with the rose sign"></div><div class="ph round" data-speed=".04" style="left:72%;top:1100px;width:300px;height:300px"><img src="img/gm02.jpg" alt="A grilled chicken sandwich on a red checkered paper"></div></section>
+<section class="miles">
+ <div data-reveal>
+  <span class="lab" style="color:var(--rose)">From the board over the grill</span>
+  <h2 style="margin-top:16px">Miles from <em>Escanaba.</em></h2>
+  <p>Above the counter hangs a board with the miles from Escanaba to towns all around the Great Lakes, and travelers passing through the U.P. stop in too. Pick a town.</p>
+ </div>
+ <div class="dial" data-reveal>
+  <div class="num"><span id="mi">0</span><small>miles</small></div>
+  <div class="to" id="to">to Rosy's from right here</div>
+  <div class="road"><i id="dot"></i></div>
+  <div class="cities" id="cities"><span data-m="52">Iron Mountain</span><span data-m="54">Manistique</span><span data-m="55">Fayette</span><span data-m="66">Marquette</span><span data-m="111">Green Bay</span><span data-m="139">St. Ignace</span><span data-m="173">Sault Ste. Marie</span><span data-m="227">Milwaukee</span><span data-m="316">Chicago</span><span data-m="435">Detroit</span></div>
+ </div>
+</section>
+<section class="carta" id="carta">
+ <div class="ttl"><h2>the <b>menu</b></h2><span class="lab">as named by regulars and their own posts</span></div>
+ <div class="grp"><div class="h">Breakfast<small>served any hour</small></div><ul><li>Corned Beef Hash<small>homemade, the one reviewers name most</small></li><li>Giant Pancakes<small>&ldquo;bigger than your head&rdquo;</small></li><li>Biscuits &amp; Gravy<small>a customer favorite</small></li><li>Garbage Skillet<small>the famous one</small></li><li>French Toast<small>Texas toast, syrup, powdered sugar</small></li><li>Omelets<small>with hash browns and toast</small></li></ul></div>
+ <div class="grp"><div class="h">Lunch<small>plate lunches every day</small></div><ul><li>Hot Hamburger<small>fresh local ground beef, Texas bread, beef gravy</small></li><li>Grilled Chicken Sandwich<small>on a toasted bun</small></li><li>Plate Lunches<small>from the board</small></li></ul></div>
+ <div class="grp"><div class="h">This week<small>from their Facebook features</small></div><ul><li>French Toast Skillet<small>hash browns, American cheese, Texas French toast, sausage, two eggs</small></li><li>Weekly Features<small>posted every Monday</small></li></ul></div>
+</section>
+<section class="atm">
+ <div class="ph"><img src="img/gm03.jpg" alt="The long counter with orange stools under the Rosy's Diner sign"></div>
+ <div class="t">
+  <span class="lab" style="color:var(--rd)">Walk in, seat yourself</span>
+  <h2 style="margin-top:16px">A little counter <em>with a big heart.</em></h2>
+  <p>Guests describe a small, cozy, seat-yourself diner where the coffee is always on and the staff work together to get everyone served. It is cash only, with an ATM by the door.</p>
+  <div class="days" id="days"><span data-d="1">Mon</span><span data-d="2">Tue</span><span data-d="3" class="x">Wed</span><span data-d="4">Thu</span><span data-d="5">Fri</span><span data-d="6">Sat</span><span data-d="0">Sun</span></div>
+ </div>
+</section>
+<section class="hs" id="reviews"><div class="hs-sticky"><div class="hs-track">
+ <div class="score"><b>4.7</b><span>from 981 Google reviews</span></div>
+ <div class="rv">&ldquo;Cute, quaint, and delicious! Pancake is bigger than your head BTW!&rdquo;<small>Tracy Krueger</small></div>
+ <div class="rv">&ldquo;Great food takes time and TLC, both of which are served in abundance at Rosy's!&rdquo;<small>Charlie Goersch</small></div>
+ <div class="rv">&ldquo;Small place with great food and excellent service.&rdquo;<small>Google review</small></div>
+ <div class="rv">&ldquo;The food here is by far one of the greatest meals I've had.&rdquo;<small>Samuel Broten</small></div>
+ <div class="rv">&ldquo;Cute home town atmosphere with delicious food!&rdquo;<small>Google review</small></div>
+</div></div></section>
+<section class="vis" id="visit">
+ <div>
+  <h2>Come hungry <em>to Rosy's.</em></h2>
+  <p>1313 Ludington St<br>Escanaba, MI 49829<br>(906) 786-1983</p>
+  <span class="op">Checking today's hours</span>
+ </div>
+ <table id="tb"></table>
+</section>
+<script src="../fx/fx.js"></script>
+<script>(()=>{const o=[[360,780]],H={"0":o,"1":o,"2":o,"3":[],"4":o,"5":o,"6":o},nm=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+const n=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Detroit'})),d=n.getDay(),m=n.getHours()*60+n.getMinutes();
+const f=x=>{const h=Math.floor(x/60),q=x%60;return (h>12?h-12:h)+(q?':'+String(q).padStart(2,'0'):'')+(x<720?' AM':' PM')};
+const D=i=>H[i]||[];let t='';const c=D(d).find(r=>m>=r[0]&&m<r[1]),l=D(d).find(r=>m<r[0]);
+if(c)t='Open now until '+f(c[1]);else if(l)t='Opens today at '+f(l[0]);else{let k=(d+1)%7;while(!D(k).length)k=(k+1)%7;t='Opens '+nm[k]+' at '+f(D(k)[0][0])}
+document.querySelectorAll('.op').forEach(e=>{e.textContent=t;e.classList.toggle('on',!!c)});
+document.querySelectorAll('#days span').forEach(e=>{if(+e.dataset.d===d)e.classList.add('now')});
+const T=document.getElementById('tb');if(T)T.innerHTML=[1,2,3,4,5,6,0].map(i=>`<tr class="${i===d?'n':''}"><td>${nm[i]}</td><td>${D(i).length?D(i).map(r=>f(r[0])+' to '+f(r[1])).join('<br>'):'Closed'}</td></tr>`).join('');
+const cs=[...document.querySelectorAll('#cities span')],mi=document.getElementById('mi'),to=document.getElementById('to'),dot=document.getElementById('dot');let cur=0,k=0,raf;
+const go=el=>{cs.forEach(x=>x.classList.remove('on'));el.classList.add('on');const tgt=+el.dataset.m,st=cur,t0=performance.now();cancelAnimationFrame(raf);
+ const step=t=>{const p=Math.min(1,(t-t0)/900),v=Math.round(st+(tgt-st)*(1-Math.pow(1-p,3)));mi.textContent=v;cur=v;if(p<1)raf=requestAnimationFrame(step)};raf=requestAnimationFrame(step);
+ to.textContent='from '+el.textContent+' to Rosy’s';dot.style.left='calc('+(tgt/435*100)+'% - 4px)'};
+cs.forEach(e=>e.addEventListener('mouseenter',()=>{go(e);clearInterval(auto)}));
+go(cs[3]);const auto=setInterval(()=>{k=(k+1)%cs.length;go(cs[k])},2600);
+})();</script>
+</body></html>
