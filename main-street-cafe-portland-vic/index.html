@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="en-AU">
+<head><meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Main Street Cafe, Portland | Pies, sausage rolls and good coffee on Percy Street</title>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gloock&family=Hanken+Grotesk:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../fx/fx.css">
+<style>
+:root { --plate:#16110f; --claret:#74202e; --hessian:#cbaa7c; --flour:#f5efe4; --crust:#a8662c; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--flour); color:var(--plate); font:300 18px/1.7 "Hanken Grotesk",sans-serif; }
+h1,h2,h3,p,figure,dl,dd { margin:0; }
+img { display:block; }
+a { color:inherit; text-decoration:none; }
+.g { font-family:Gloock,serif; font-weight:400; }
+.tag { font-size:12.5px; font-weight:400; letter-spacing:.26em; text-transform:uppercase; }
+
+/* --- shopfront: three shutters and the plate from their coffee sack --- */
+.front { position:relative; height:100vh; min-height:680px; background:var(--plate); display:grid; grid-template-columns:1fr 1.25fr 1fr; gap:1px; }
+.shut { position:relative; overflow:hidden; }
+.shut img { width:100%; height:100%; object-fit:cover; animation:breathe 16s ease-in-out infinite alternate; }
+.shut:nth-child(2) img { animation-direction:alternate-reverse; }
+.shut::after { content:""; position:absolute; inset:0; background:repeating-linear-gradient(0deg,#221a17 0 22px,#2c221e 22px 23px); animation:rollup 1.5s cubic-bezier(.7,0,.2,1) forwards; }
+.shut:nth-child(2)::after { animation-delay:.22s; }
+.shut:nth-child(3)::after { animation-delay:.44s; }
+@keyframes rollup { to { transform:translateY(-101%); } }
+@keyframes breathe { from { scale:1; } to { scale:1.09; } }
+.plate { position:absolute; left:50%; bottom:104px; translate:-50% 0; width:min(880px,74vw); background:var(--plate); color:var(--flour); padding:12px; text-align:center; box-shadow:0 40px 90px rgba(0,0,0,.5); }
+.plate > div { border:1px solid var(--hessian); padding:28px 30px 26px; }
+.plate h1 { font-size:min(6.6vw,98px); line-height:1.05; white-space:nowrap; margin-top:10px; }
+.plate .tag { color:var(--hessian); display:flex; align-items:center; gap:18px; justify-content:center; }
+.plate .tag::before,.plate .tag::after { content:""; height:1px; width:70px; background:var(--hessian); opacity:.6; }
+.plate .foot { margin-top:20px; display:flex; justify-content:center; gap:34px; font-size:16px; font-weight:400; }
+
+.ribbon { border-block:1px solid rgba(22,17,15,.22); padding:14px 0; font-size:13px; letter-spacing:.24em; text-transform:uppercase; color:var(--claret); }
+.ribbon span { padding-inline:26px; border-right:1px solid rgba(116,32,46,.35); }
+.ribbon > div { animation-duration:44s; }
+
+/* --- collage: the tray --- */
+.tray { position:relative; height:1560px; max-width:1440px; margin:auto; }
+.tray figure { position:absolute; overflow:hidden; border-radius:3px; }
+.tray figure img { width:100%; height:100%; object-fit:cover; }
+.tray .word { position:absolute; font-size:min(19vw,280px); line-height:.8; color:var(--claret); white-space:nowrap; }
+.w1 { left:5%; top:110px; z-index:3; mix-blend-mode:multiply; }
+.w2 { right:4%; top:690px; z-index:3; mix-blend-mode:multiply; }
+.w3 { left:16%; top:1270px; z-index:1; }
+.f1 { left:43%; top:190px; width:430px; height:600px; z-index:2; }
+.f2 { left:6%; top:560px; width:380px; height:380px; z-index:2; }
+.f3 { right:8%; top:960px; width:400px; height:470px; z-index:2; }
+.said { position:absolute; left:7%; top:1010px; width:500px; z-index:4; }
+.said p { font-size:39px; line-height:1.18; }
+.said .tag { display:block; margin-top:18px; color:var(--claret); }
+
+/* --- the day: scroll turns the clock from seven to three --- */
+.day { height:460vh; background:var(--plate); color:var(--flour); }
+.dial { position:sticky; top:0; height:100vh; overflow:hidden; display:grid; grid-template-columns:46% 54%; }
+.dial .view { position:relative; border-right:1px solid rgba(203,170,124,.4); }
+.dial .view img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; clip-path:inset(100% 0 0 0); transition:clip-path .9s cubic-bezier(.7,0,.2,1); }
+.dial .view img.lit { clip-path:inset(0); }
+.dial .tell { display:flex; flex-direction:column; justify-content:center; padding:0 7vw; position:relative; }
+.hour { font-size:min(15vw,220px); line-height:.9; font-variant-numeric:tabular-nums; color:var(--hessian); }
+.lines { position:relative; height:190px; margin-top:34px; }
+.lines div { position:absolute; inset:0; opacity:0; translate:0 26px; transition:opacity .5s,translate .7s; }
+.lines div.lit { opacity:1; translate:0 0; }
+.lines h3 { font-size:42px; line-height:1.1; }
+.lines p { max-width:430px; margin-top:12px; opacity:.86; }
+.road { position:relative; height:1px; background:rgba(203,170,124,.45); margin-top:26px; }
+.road b { position:absolute; top:-6px; left:0; width:13px; height:13px; border-radius:50%; background:var(--hessian); box-shadow:0 0 34px 9px rgba(203,170,124,.5); }
+.road i { position:absolute; top:16px; font:400 12.5px "Hanken Grotesk"; letter-spacing:.14em; translate:-50% 0; opacity:.8; white-space:nowrap; }
+
+/* --- blackboard menu --- */
+.slate { padding:150px 6vw 160px; display:grid; grid-template-columns:330px 1fr; gap:7vw; align-items:start; }
+.slate header { position:sticky; top:120px; }
+.slate h2 { font-size:78px; line-height:.98; color:var(--claret); }
+.slate header p { margin-top:24px; }
+.slate ol { list-style:none; margin:0; padding:0; border-top:1px solid var(--plate); }
+.slate li { display:grid; grid-template-columns:1fr 250px; align-items:baseline; border-bottom:1px solid rgba(22,17,15,.2); padding:15px 0; transition:padding .4s,color .4s; }
+.slate li:hover { padding-left:22px; color:var(--claret); }
+.slate li b { font:400 37px/1.15 Gloock,serif; }
+.slate li em { font-style:normal; font-size:15.5px; text-align:right; }
+
+/* --- reviews as bakery dockets --- */
+.dock { background:var(--claret); color:var(--flour); }
+.dock .lead { flex:0 0 480px; align-self:center; }
+.dock .lead h2 { font-size:200px; line-height:.82; color:var(--hessian); }
+.dock .lead p { margin-top:26px; font-size:21px; max-width:340px; }
+.slip { flex:0 0 400px; min-height:430px; background:var(--flour); color:var(--plate); padding:38px 34px 34px; display:flex; flex-direction:column; justify-content:space-between; --z:radial-gradient(circle at 10px 0,transparent 7px,#000 7.5px); -webkit-mask:var(--z) 0 0/20px 100%; mask:var(--z) 0 0/20px 100%; }
+.slip:nth-child(odd) { margin-top:70px; }
+.slip p { font:400 27px/1.32 Gloock,serif; }
+.slip .tag { color:var(--claret); border-top:1px solid rgba(116,32,46,.35); padding-top:16px; margin-top:28px; }
+
+/* --- find the door --- */
+.door { position:relative; min-height:100vh; display:flex; align-items:center; justify-content:flex-end; padding:100px 6vw 140px; background:url(img/gm00.jpg) 50% 34%/cover; }
+.pane { width:560px; background:rgba(22,17,15,.8); backdrop-filter:blur(20px); -webkit-backdrop-filter:blur(20px); border:1px solid rgba(203,170,124,.5); border-radius:3px; color:var(--flour); padding:50px 46px; }
+.pane h2 { font-size:56px; line-height:1.04; }
+.pane address { font-style:normal; margin-top:18px; font-size:19px; }
+.pane dl { margin-top:28px; border-top:1px solid rgba(203,170,124,.4); }
+.pane dl div { display:flex; justify-content:space-between; padding:11px 0; border-bottom:1px solid rgba(203,170,124,.22); }
+.pane dl .now { color:var(--hessian); font-weight:500; }
+.ring { display:inline-block; margin-top:30px; border:1px solid var(--hessian); border-radius:2px; padding:15px 28px; font-size:13px; font-weight:500; letter-spacing:.2em; text-transform:uppercase; transition:background .3s,color .3s; }
+.ring:hover { background:var(--hessian); color:var(--plate); }
+
+@media (max-width:820px) {
+  .front { height:auto; min-height:0; grid-template-columns:1fr 1fr; grid-template-rows:37vw 37vw auto; }
+  .shut:nth-child(2) { grid-row:1/3; grid-column:2; }
+  .plate { position:relative; left:0; bottom:0; translate:none; width:auto; grid-column:1/3; }
+  .plate > div { padding:30px 14px 28px; }
+  .plate h1 { font-size:14.5vw; margin-top:12px; white-space:normal; line-height:1; }
+  .plate .tag { font-size:11px; letter-spacing:.16em; gap:10px; }
+  .plate .tag::before,.plate .tag::after { width:22px; }
+  .plate .foot { flex-direction:column; gap:4px; }
+  .tray { height:auto; padding:64px 20px 70px; display:grid; grid-template-columns:minmax(0,1fr); gap:18px; }
+  .tray figure,.tray .word,.said { position:static; width:100%; }
+  .tray figure { height:96vw; }
+  .tray .word { font-size:21vw; mix-blend-mode:normal; line-height:1; }
+  .said { padding:16px 0 10px; }
+  .said p { font-size:31px; }
+  .dial { grid-template-columns:1fr; grid-template-rows:46vh 1fr; }
+  .dial .view { border-right:0; border-bottom:1px solid rgba(203,170,124,.4); }
+  .dial .tell { padding:20px 26px 100px; justify-content:flex-start; }
+  .hour { font-size:21vw; }
+  .lines { margin-top:14px; height:130px; }
+  .lines h3 { font-size:27px; }
+  .lines p { font-size:16.5px; line-height:1.5; margin-top:6px; }
+  .road { margin-top:14px; }
+  .slate { display:block; padding:80px 20px; }
+  .slate header { position:static; margin-bottom:34px; }
+  .slate h2 { font-size:15vw; }
+  .slate li { display:block; }
+  .slate li b { font-size:29px; display:block; }
+  .slate li em { text-align:left; display:block; }
+  .dock .hs-track { scroll-padding-left:20px; }
+  .dock .lead h2 { font-size:38vw; }
+  .slip:nth-child(odd) { margin-top:0; }
+  .slip p { font-size:24px; }
+  .door { padding:78vw 14px 110px; background-size:100% auto; background-position:50% 0; background-repeat:no-repeat; background-color:var(--plate); }
+  .pane { padding:34px 24px; width:100%; background:rgba(22,17,15,.94); }
+  .pane h2 { font-size:42px; }
+}
+</style>
+</head>
+<body data-book="book.html" data-pvlabel="A preview made for Main Street Cafe">
+
+<section class="front">
+  <div class="shut"><img src="img/gm02.jpg" style="object-position:50% 78%" alt="Crimped pies topped with poppy seeds, lined up in their tins"></div>
+  <div class="shut"><img src="img/gm05.jpg" style="object-position:50% 20%" alt="A beef burger with melted cheese and sauce on a seeded bun"></div>
+  <div class="shut"><img src="img/gm04.jpg" alt="A box of muffins, brownies and slices on red gingham paper"></div>
+  <div class="plate"><div>
+    <span class="tag">Portland, Victoria</span>
+    <h1 class="g split">Main Street Cafe</h1>
+    <div class="foot"><span>54 Percy Street</span><span data-live>Mon to Sat</span><a href="tel:+61355233980">03 5523 3980</a></div>
+  </div></div>
+</section>
+
+<div class="marq ribbon"><div id="rib"><span>Pies</span><span>Sausage rolls</span><span>Bacon and egg rolls</span><span>Beraldo coffee</span><span>Burgers</span><span>Muffins and slices</span><span>Soup and a roll</span><span>Toasted sandwiches</span></div></div>
+
+<section class="tray">
+  <div class="word w1 g" data-speed=".05">Crimped,</div>
+  <figure class="f1" data-speed=".14"><img src="img/gm02.jpg" style="object-position:50% 100%" alt="Pies glazed and scattered with poppy seeds before baking"></figure>
+  <figure class="f2" data-speed=".08"><img src="img/gm08.jpg" alt="Flaky golden sausage rolls on a tray"></figure>
+  <div class="word w2 g" data-speed="-.06">glazed,</div>
+  <blockquote class="said" style="margin:0" data-reveal><p class="g">“...definitely the best food we ate on our holiday!”</p><span class="tag">Carmy Ski, Google review</span></blockquote>
+  <figure class="f3" data-speed=".16"><img src="img/gm06.jpg" alt="A cup of soup topped with ham and herbs, with a toasted roll"></figure>
+  <div class="word w3 g" data-speed=".05">gone by three.</div>
+</section>
+
+<section class="day" id="day">
+  <div class="dial">
+    <div class="view">
+      <img class="lit" src="img/gm01.jpg" alt="A Beraldo Coffee cup beside a hessian sack printed Main Street Cafe Portland">
+      <img src="img/gm07.jpg" alt="Poached eggs with mushrooms and spinach under hollandaise">
+      <img src="img/gm03.jpg" style="object-position:50% 80%" alt="Coffee and a brownie on an outdoor table on Percy Street, next to a bike helmet">
+      <img src="img/gm08.jpg" alt="A row of baked sausage rolls">
+      <img src="img/gm09.jpg" style="object-position:50% 60%" alt="A toasted flatbread sandwich cut in half">
+    </div>
+    <div class="tell">
+      <span class="tag">A weekday on Percy Street</span>
+      <div class="hour g" id="hour">7:00</div>
+      <div class="lines" id="lines">
+        <div class="lit"><h3 class="g">Lights on, coffee first</h3><p>Doors open at seven on weekdays and eight on Saturdays. The cups say Beraldo.</p></div>
+        <div><h3 class="g">Eggs, properly sauced</h3><p>Poached, over mushrooms and spinach. Or a bacon and egg roll if you are on the run.</p></div>
+        <div><h3 class="g">Something square and sweet</h3><p>A brownie or a slice with your coffee, at a table out on the footpath.</p></div>
+        <div><h3 class="g">Pie or sausage roll?</h3><p>The two things guests keep naming in their Google reviews. Nobody is stopping you having both.</p></div>
+        <div><h3 class="g">One last toastie</h3><p>Sit down or take it with you. The doors close at three.</p></div>
+      </div>
+      <div class="road"><b id="sun"></b><i style="left:0;translate:0 0">7 am</i><i style="left:62.5%">noon</i><i style="left:100%;translate:-100% 0">3 pm</i></div>
+    </div>
+  </div>
+</section>
+
+<section class="slate">
+  <header><h2 class="g">What’s in the warmer</h2><p>Hover a line to see the plate. These are the dishes in the cafe’s photos and the ones guests mention by name.</p></header>
+  <ol class="hoverlist">
+    <li data-img="img/gm02.jpg"><b>Pies</b><em>named in 7 Google reviews</em></li>
+    <li data-img="img/gm08.jpg"><b>Sausage rolls</b><em>named in 4 Google reviews</em></li>
+    <li><b>Bacon and egg rolls</b><em>“plenty of bacon”</em></li>
+    <li data-img="img/gm05.jpg"><b>Beef burger</b><em>melted cheese on a seeded bun</em></li>
+    <li data-img="img/gm07.jpg"><b>Poached eggs and mushrooms</b><em>with spinach</em></li>
+    <li data-img="img/gm09.jpg"><b>Toasted sandwiches</b><em>pressed and cut in half</em></li>
+    <li data-img="img/gm06.jpg"><b>Soup and a roll</b><em>ham and herbs on top</em></li>
+    <li data-img="img/gm04.jpg"><b>Muffins and slices</b><em>by the box, too</em></li>
+    <li data-img="img/gm01.jpg"><b>Coffee and hot chocolate</b><em>“great hot chocolate”</em></li>
+  </ol>
+</section>
+
+<section class="dock hs"><div class="hs-sticky"><div class="hs-track">
+  <div class="lead intro"><h2 class="g">4.4</h2><p>out of five, from 172 Google reviews.</p></div>
+  <article class="slip"><p>“Great spot to pick up breakfast on the run. Fantastic bacon and egg rolls (plenty of bacon which can never be a bad thing) and great hot chocolate.”</p><span class="tag">Cory Robertson</span></article>
+  <article class="slip"><p>“Excellent food, courteous service, great place to catch up with friends”</p><span class="tag">Jenni Smale</span></article>
+  <article class="slip"><p>“Great little cafe, perfect lunch stop. Great staff”</p><span class="tag">Step Review</span></article>
+  <article class="slip"><p>“Perfect place and food to satisfy you tummy and soul. Must visit.”</p><span class="tag">Akshaya V</span></article>
+  <article class="slip"><p>“Lovely food/coffee Caramel Slice n large Cappuccino yummy!!”</p><span class="tag">Google review highlight</span></article>
+</div></div></section>
+
+<section class="door">
+  <div class="pane" data-reveal>
+    <span class="tag" data-live>Mon to Sat</span>
+    <h2 class="g" style="margin-top:14px">Look for the coffee sack on Percy Street</h2>
+    <address>54 Percy Street<br>Portland VIC 3305</address>
+    <dl id="hrs"></dl>
+    <a class="ring" href="tel:+61355233980">Ring 03 5523 3980</a>
+  </div>
+</section>
+
+<script>
+(() => {
+  const rib = document.getElementById('rib'); rib.innerHTML += rib.innerHTML; rib.innerHTML += rib.innerHTML;
+  // live hours, Portland time
+  const days = ['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+  const hrs = d => d === 0 ? null : d === 6 ? [480, 690] : [420, 900];
+  const say = m => `${(m / 60 | 0) % 12 || 12}${m % 60 ? ':' + String(m % 60).padStart(2, '0') : ''} ${m < 720 ? 'am' : 'pm'}`;
+  const t = new Date(new Date().toLocaleString('en-US', { timeZone: 'Australia/Melbourne' })), d = t.getDay(), m = t.getHours() * 60 + t.getMinutes();
+  let msg, h = hrs(d);
+  if (h && m >= h[0] && m < h[1]) msg = 'Open until ' + say(h[1]);
+  else if (h && m < h[0]) msg = 'Opens ' + say(h[0]) + ' today';
+  else { let n = (d + 1) % 7; while (!hrs(n)) n = (n + 1) % 7; msg = 'Opens ' + days[n] + ' ' + say(hrs(n)[0]); }
+  document.querySelectorAll('[data-live]').forEach(e => e.textContent = msg);
+  document.getElementById('hrs').innerHTML = [[[1,2,3,4,5],'Monday to Friday'],[[6],'Saturday'],[[0],'Sunday']].map(([g, n]) => {
+    const r = hrs(g[0]); return `<div class="${g.includes(d) ? 'now' : ''}"><dt>${n}</dt><dd>${r ? say(r[0]) + ' to ' + say(r[1]) : 'Closed'}</dd></div>`; }).join('');
+  // the day clock
+  const day = document.getElementById('day'), hour = document.getElementById('hour'), sun = document.getElementById('sun');
+  const pics = day.querySelectorAll('.view img'), txt = document.querySelectorAll('#lines > div');
+  const tick = () => {
+    const r = day.getBoundingClientRect(), p = Math.min(1, Math.max(0, -r.top / (r.height - innerHeight)));
+    const mins = Math.round((420 + p * 480) / 5) * 5, i = Math.min(4, p * 5 | 0);
+    hour.textContent = `${(mins / 60 | 0) % 12 || 12}:${String(mins % 60).padStart(2, '0')}`;
+    sun.style.left = `calc(${p * 100}% - 6px)`;
+    pics.forEach((x, k) => x.classList.toggle('lit', k <= i)); txt.forEach((x, k) => x.classList.toggle('lit', k === i));
+  };
+  addEventListener('scroll', tick, { passive: true }); tick();
+})();
+</script>
+<script src="../fx/fx.js"></script>
+</body>
+</html>
