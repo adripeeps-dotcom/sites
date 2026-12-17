@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en"><head><meta name="robots" content="noindex,nofollow"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Glenlyon Tearoom | Shop &amp; Tea Room | Bridge of Balgie, Glen Lyon</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,900;1,400;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../fx/fx.css">
+<style>
+:root{--rv:#1f3b42;--rvd:#142a30;--ink:#15201f;--hr:#7a5a78;--oat:#f1ebdd;--pa:#e6dfcd;--br:#b5803a;--mist:#c9d6d2}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--oat);color:var(--ink);font-family:Jost,sans-serif;font-weight:300;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block}table{border-collapse:collapse}
+.P{font-family:'Playfair Display',serif}
+.lab{font:400 12px Jost;letter-spacing:.34em;text-transform:uppercase}
+.split{padding-bottom:.14em;margin-bottom:-.1em}
+.op{display:inline-block;margin-top:16px;border:1px solid currentColor;padding:11px 20px;border-radius:2px;font:500 12px Jost;letter-spacing:.22em;text-transform:uppercase}.op.on{background:var(--mist);border-color:var(--mist);color:var(--ink)!important}
+nav{position:fixed;top:18px;left:24px;right:24px;z-index:800;display:flex;justify-content:space-between;align-items:center;padding:10px 12px 10px 24px;border-radius:3px;color:var(--oat);background:rgba(20,42,48,.55)!important;border:1px solid rgba(201,214,210,.32)}
+nav .logo{font:500 21px 'Playfair Display';letter-spacing:.01em}nav .logo i{font:italic 400 15px 'Playfair Display';color:var(--mist);margin-left:10px}
+nav .links{display:flex;gap:34px;font:400 12px Jost;letter-spacing:.26em;text-transform:uppercase}
+nav .call{border:1px solid var(--mist);color:var(--mist);padding:10px 18px;border-radius:2px;font:500 12px Jost;letter-spacing:.2em;text-transform:uppercase}
+.hero{position:relative;height:100vh;min-height:860px;overflow:hidden;background:var(--rv);color:var(--oat)}
+.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,42,48,0) 55%,rgba(20,42,48,.55)),repeating-linear-gradient(115deg,transparent 0 38px,rgba(201,214,210,.045) 38px 39px);pointer-events:none}
+.blob{position:absolute;width:820px;height:820px;border-radius:50%;background:radial-gradient(circle,rgba(181,128,58,.85) 0%,rgba(181,128,58,0) 62%);left:var(--cx,30%);top:var(--cy,45%);transform:translate(-50%,-50%);filter:blur(40px);opacity:.3;pointer-events:none;transition:left .6s ease-out,top .6s ease-out}
+.plate{position:absolute;right:-230px;top:50%;width:860px;height:860px;margin-top:-400px;border-radius:50%;overflow:hidden;animation:spin 120s linear infinite;box-shadow:0 40px 120px rgba(0,0,0,.45),0 0 0 1px rgba(201,214,210,.7),0 0 0 18px rgba(20,42,48,.25),0 0 0 19px rgba(201,214,210,.4)}
+.plate img{width:100%;height:100%;object-fit:cover;transform:scale(1.2)}@keyframes spin{to{transform:rotate(360deg)}}
+.hero .pre{position:absolute;left:54px;top:128px;z-index:3;color:var(--mist)}
+.hero h1{position:absolute;left:40px;top:150px;z-index:3;font-family:'Playfair Display';font-weight:900;font-size:min(10.4vw,172px);line-height:.95;letter-spacing:-.02em}
+.hero .sub{position:absolute;left:58px;top:400px;z-index:3;max-width:min(640px,46vw);font:italic 400 min(4vw,54px)/1.12 'Playfair Display'}.hero .sub b{font-weight:500;color:var(--br)}
+.card{position:absolute;left:54px;bottom:54px;z-index:4;width:540px;padding:26px 30px;border-radius:3px;font-size:16px;line-height:1.65;background:rgba(20,42,48,.4)!important;border:1px solid rgba(201,214,210,.4)!important}
+.seal{position:absolute;left:650px;top:590px;width:210px;height:210px;z-index:5}.seal .ring{position:absolute;inset:0;animation:spin 30s linear infinite}
+.seal .dial{position:absolute;inset:34px;border-radius:50%;background:var(--oat);color:var(--ink);box-shadow:0 0 0 1px var(--ink) inset;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.seal .dial b{font:900 36px/.9 'Playfair Display'}.seal .dial small{display:block;font:500 7px Jost;letter-spacing:.16em;margin-top:6px}.seal .dial .st{font-size:9px;letter-spacing:.3em;color:var(--br);margin-bottom:5px}
+.marq{background:var(--ink);color:var(--pa);padding:14px 0;border-top:1px solid rgba(201,214,210,.5);border-bottom:1px solid rgba(201,214,210,.5)}.marq span,.marq em{font:300 13px Jost;font-style:normal;letter-spacing:.34em;text-transform:uppercase;padding-right:22px}.marq em{color:var(--br);font-size:9px}.marq>div{animation-duration:54s}
+.big{padding:160px 60px 130px;display:grid;grid-template-columns:1fr 1.05fr;gap:80px;align-items:center}
+.big h2{font:900 min(8.4vw,132px)/.95 'Playfair Display';letter-spacing:-.02em;color:var(--rvd)}.big h2 .it{font:italic 400 1em 'Playfair Display';color:var(--hr);display:block}
+.big blockquote{font:italic 400 38px/1.25 'Playfair Display';border-left:1px solid var(--hr);padding-left:34px}.big cite{display:block;font:400 12px Jost;font-style:normal;letter-spacing:.3em;text-transform:uppercase;margin-top:22px;color:var(--hr)}
+.big p.st{font-size:20px;line-height:1.7;margin-top:30px;max-width:600px}
+.col{position:relative;height:1500px;background:linear-gradient(var(--oat),var(--pa))}.col>*{position:absolute}
+.col .w{font:900 200px/.85 'Playfair Display';letter-spacing:-.02em;z-index:3;pointer-events:none;color:var(--rvd)}.col .w.i{font:italic 400 230px/.85 'Playfair Display';color:var(--hr)}
+.col .ph{overflow:hidden;z-index:1;border-radius:3px;border:1px solid rgba(21,32,31,.12);box-shadow:0 30px 70px rgba(20,42,48,.2)}.col .ph img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.2,.8,.2,1)}.col .ph:hover img{transform:scale(1.07)}.col .round{border-radius:50%}.col .arch{border-radius:300px 300px 3px 3px}
+.carta{padding:140px 60px 160px;background:var(--rvd);color:var(--oat)}
+.carta .ttl{display:flex;align-items:baseline;justify-content:space-between;margin-bottom:60px;gap:20px;flex-wrap:wrap}.carta .ttl h2{font:italic 400 min(12vw,150px)/.9 'Playfair Display'}.carta .ttl h2 b{font-weight:900;font-style:normal;color:var(--br)}.carta .ttl .lab{color:var(--mist)}
+.grp{display:grid;grid-template-columns:260px 1fr;border-top:1px solid rgba(241,235,221,.2);padding:34px 0;gap:30px}
+.grp .h{font:400 13px Jost;letter-spacing:.34em;text-transform:uppercase;color:var(--br)}.grp .h small{display:block;font:300 15px Jost;letter-spacing:0;text-transform:none;color:rgba(241,235,221,.7);margin-top:10px;line-height:1.5}
+.dish{display:flex;justify-content:space-between;align-items:baseline;gap:20px;padding:12px 0;position:relative;z-index:2}
+.dish .F{font:italic 400 46px 'Playfair Display';transition:color .35s,transform .45s cubic-bezier(.2,.85,.2,1);display:inline-block}.dish:hover .F{color:var(--br);transform:translateX(22px)}
+.dish .lab{color:rgba(241,235,221,.55);font-size:11px;text-align:right}
+.river{position:relative;height:110vh;min-height:860px;overflow:hidden}
+.river>img{position:absolute;inset:-12% 0;width:100%;height:124%;object-fit:cover;object-position:50% 60%}
+.river .panel{position:absolute;left:60px;bottom:80px;z-index:2;width:600px;padding:44px;border-radius:3px;color:var(--oat);background:rgba(20,42,48,.45)!important;border:1px solid rgba(201,214,210,.4)!important}
+.river h2{font:900 min(7vw,100px)/.95 'Playfair Display'}.river h2 em{font:italic 400 1em 'Playfair Display';color:var(--mist)}.river p{font-size:18px;line-height:1.65;margin-top:22px}
+.hs{background:var(--oat)}.hs .score{flex:0 0 500px}.hs .score b{display:block;font:900 220px/.8 'Playfair Display';letter-spacing:-.03em;color:var(--rv)}.hs .score span{font:italic 400 30px 'Playfair Display';display:block;margin-top:18px}
+.hs-track{align-items:center}
+.rv{flex:0 0 500px;min-height:380px;background:#fffdf8;border-radius:3px;padding:44px 40px;display:flex;flex-direction:column;justify-content:space-between;gap:26px;font:italic 400 29px/1.3 'Playfair Display';border:1px solid rgba(31,59,66,.3);box-shadow:0 20px 50px rgba(20,42,48,.1)}.rv small{font:400 12px Jost;font-style:normal;letter-spacing:.26em;text-transform:uppercase;color:var(--hr)}
+.rvi{flex:0 0 420px;height:600px;border-radius:300px 300px 3px 3px;overflow:hidden;border:1px solid rgba(21,32,31,.12)}.rvi img{width:100%;height:100%;object-fit:cover}
+.vis{display:grid;grid-template-columns:1fr 1fr;gap:60px;padding:120px 60px 150px;background:var(--rv);color:var(--oat);align-items:center}
+.vis h2{font:900 min(7vw,100px)/.95 'Playfair Display'}.vis h2 em{font:italic 400 1em 'Playfair Display';color:var(--mist)}.vis p{font-size:22px;line-height:1.6;margin-top:24px}
+table{width:100%;font-size:20px;border-radius:3px;overflow:hidden;background:rgba(20,42,48,.35);border:1px solid rgba(201,214,210,.4)}td{padding:15px 24px;border-bottom:1px solid rgba(241,235,221,.15)}td:last-child{text-align:right}tr.n{background:var(--mist);color:var(--ink);font-weight:500}
+.btn{display:inline-block;margin-top:28px;border:1px solid var(--mist);color:var(--mist);padding:14px 26px;border-radius:2px;font:500 12px Jost;letter-spacing:.24em;text-transform:uppercase;transition:.3s}.btn:hover{background:var(--mist);color:var(--ink)}
+footer{padding:40px 60px;background:var(--ink);color:var(--pa);display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+@media(max-width:820px){nav .links{display:none}nav{left:12px;right:12px;padding:8px 8px 8px 16px}nav .logo{font-size:16px;white-space:nowrap}nav .logo i{display:none}nav .call{padding:9px 12px;font-size:10px;letter-spacing:.14em}nav .call .cn{display:none}
+.hero{height:auto;min-height:0;padding:110px 20px 60px;display:flex;flex-direction:column}.hero .pre{order:0}.hero h1{order:1}.hero .sub{order:2}.plate{order:3}.seal{order:4}.card{order:5}.hero .pre,.hero h1,.hero .sub,.card{position:relative;left:auto;top:auto;bottom:auto}.hero .pre{font-size:10px;letter-spacing:.22em}
+.hero h1{font-size:15vw;margin-top:8px}.hero .sub{font-size:7.5vw;margin-top:12px;max-width:none}.plate{position:relative;right:auto;top:auto;margin:30px auto 0;width:86vw;height:86vw}.seal{position:relative;left:auto;top:auto;width:140px;height:140px;margin:-86px 0 0 auto}.seal .dial{inset:22px}.seal .dial b{font-size:24px}.seal .dial small{font-size:5px}.seal .dial .st{font-size:7px}.card{width:auto;margin-top:20px;padding:22px}
+.big{grid-template-columns:minmax(0,1fr);padding:80px 20px;gap:40px}.big h2{font-size:14vw}.big blockquote{font-size:26px;padding-left:20px}.big p.st{font-size:17px}
+.col{height:auto;padding:20px}.col>*{position:relative!important;left:auto!important;top:auto!important;width:100%!important;height:90vw!important;margin-bottom:16px}.col .w,.col .w.i{height:auto!important;font-size:19vw!important}.col .round{width:84vw!important;height:84vw!important;margin-left:auto;margin-right:auto}
+.carta{padding:80px 20px}.grp{grid-template-columns:minmax(0,1fr);gap:12px}.dish{flex-direction:column;gap:2px}.dish .F{font-size:28px}.dish .lab{text-align:left}
+.river{height:auto;min-height:0;display:flex;flex-direction:column}.river>img{position:relative;inset:auto;height:100vw;width:100%}.river .panel{position:relative;left:auto;bottom:auto;width:auto;margin:-40px 16px 30px;padding:26px}.river h2{font-size:11vw}.river p{font-size:16px}
+.hs .score b{font-size:90px}.hs .score span{font-size:22px}.hs .score{flex-basis:70vw}.rv{flex-basis:82vw;font-size:22px;min-height:0;padding:30px 26px}.rvi{flex-basis:70vw;height:96vw}
+.vis{grid-template-columns:minmax(0,1fr);padding:80px 20px 100px;gap:36px}.vis h2{font-size:13vw}.vis p{font-size:18px}table{font-size:17px}td{padding:13px 16px}footer{padding:30px 20px}}
+</style></head>
+<body data-book="book.html" data-pvlabel="A preview made for Glenlyon Tearoom">
+<nav class="glass"><span class="logo">Glenlyon Tearoom<i>Bridge of Balgie</i></span><div class="links"><a href="#carta">Menu</a><a href="#reviews">Reviews</a><a href="#visit">Visit</a></div><a class="call" href="tel:+441887866324">Call<span class="cn"> 01887 866324</span></a></nav>
+<header class="hero">
+ <div class="blob"></div>
+ <div class="plate"><img src="img/gm08.jpg" alt="A cappuccino and a traybake slice on a wooden table by the river"></div>
+ <div class="pre lab">Shop &amp; tea room &middot; Bridge of Balgie &middot; Glen Lyon, Perthshire</div>
+ <h1 class="split foodtext" data-food="img/gm02.jpg" style="--foodsize:760px">Glenlyon</h1>
+ <div class="sub">scones, soup <b>&amp; a seat by the river.</b></div>
+ <div class="seal" aria-hidden="true"><svg class="ring" viewBox="0 0 200 200"><defs><path id="gp" d="M100,100 m-82,0 a82,82 0 1,1 164,0 a82,82 0 1,1 -164,0"/></defs><circle cx="100" cy="100" r="99" fill="#c9d6d2"/><text font-family="Jost" font-weight="500" font-size="13.5" letter-spacing="4.2" fill="#15201f"><textPath href="#gp">POST OFFICE &middot; SHOP &amp; TEA ROOM &middot; GLEN LYON &middot;</textPath></text></svg>
+  <div class="dial"><span class="st">&#9733;&#9733;&#9733;&#9733;&#9733;</span><b>4.9</b><small>229 GOOGLE REVIEWS</small></div></div>
+ <div class="card glass">The tea room beside the Post Office in the hamlet of Bridge of Balgie, in the heart of highland Perthshire. Coffee, tea, soup, scones and cakes, with seats inside and out by the River Lyon.<br><span class="op">Checking today&rsquo;s hours</span></div>
+</header>
+<div class="marq"><div><span>Soup</span><em>&#9670;</em><span>Scones</span><em>&#9670;</em><span>Tiramisu cheesecake</span><em>&#9670;</em><span>Toasted snacks</span><em>&#9670;</em><span>Warm bread</span><em>&#9670;</em><span>Home baking</span><em>&#9670;</em><span>Coffee &amp; tea</span><em>&#9670;</em><span>Seats by the river</span><em>&#9670;</em><span>Soup</span><em>&#9670;</em><span>Scones</span><em>&#9670;</em><span>Tiramisu cheesecake</span><em>&#9670;</em><span>Toasted snacks</span><em>&#9670;</em><span>Warm bread</span><em>&#9670;</em><span>Home baking</span><em>&#9670;</em><span>Coffee &amp; tea</span><em>&#9670;</em><span>Seats by the river</span><em>&#9670;</em></div></div>
+<section class="big">
+ <h2 data-reveal>A hidden gem, <span class="it">up the glen.</span></h2>
+ <div data-reveal>
+  <blockquote>&ldquo;A wee gem of a highland cafe with brilliant local fare. Big portions of soups and toasted snacks.&rdquo;<cite>Leyton Campbell, Google review</cite></blockquote>
+  <p class="st">A stone-built row beside the old Post Office, with timber verandah seating, picnic benches and the river just beyond. Walkers, cyclists and drivers through Glen Lyon make it their pitstop.</p>
+ </div>
+</section>
+<section class="col"><div class="ph arch" data-speed=".05" style="left:6%;top:40px;width:30%;height:640px"><img src="img/gm03.jpg" alt="The timber-fronted tea room row in autumn light"></div><div class="w" data-speed="-.08" style="left:38%;top:110px">scones,</div><div class="ph round" data-speed="-.04" style="left:58%;top:320px;width:440px;height:440px"><img src="img/gm02.jpg" alt="Iced buns, a blueberry cheesecake and a traybake on cake stands"></div><div class="w i" data-speed=".06" style="left:10%;top:780px">soup</div><div class="ph" data-speed=".07" style="left:7%;top:1020px;width:30%;height:400px"><img src="img/gm07.jpg" alt="The counter and cake cabinet inside the tea room"></div><div class="w" data-speed="-.05" style="left:40%;top:880px">&amp; a view.</div><div class="ph" data-speed="-.03" style="left:44%;top:1130px;width:34%;height:330px"><img src="img/gm05.jpg" alt="Picnic tables looking over the river and hills"></div></section>
+<section class="carta" id="carta">
+ <div class="ttl"><h2>the <b>menu</b></h2><span class="lab">as guests describe it &middot; hover a dish</span></div>
+ <div class="hoverlist">
+ <div class="grp"><div class="h">Soup &amp; savoury<small>named again and again by guests</small></div><div>
+  <div class="dish" data-img="img/gm09.jpg"><span class="F">Soup</span><span class="lab">&ldquo;big portions of soups&rdquo;</span></div>
+  <div class="dish" data-img="img/gm09.jpg"><span class="F">Toasted Snacks</span><span class="lab">with a fresh sandwich too</span></div>
+  <div class="dish" data-img="img/gm07.jpg"><span class="F">Warm Bread</span><span class="lab">&ldquo;homemade bread&rdquo;</span></div></div></div>
+ <div class="grp"><div class="h">Bakes &amp; sweet<small>from the cake cabinet</small></div><div>
+  <div class="dish" data-img="img/gm02.jpg"><span class="F">Scones</span><span class="lab">tagged in 17 reviews</span></div>
+  <div class="dish" data-img="img/gm02.jpg"><span class="F">Tiramisu Cheesecake</span><span class="lab">&ldquo;amazing&rdquo;</span></div>
+  <div class="dish" data-img="img/gm08.jpg"><span class="F">Cakes &amp; Traybakes</span><span class="lab">tagged in 47 reviews</span></div></div></div>
+ <div class="grp"><div class="h">To drink<small>sit in, or sit out</small></div><div>
+  <div class="dish" data-img="img/gm08.jpg"><span class="F">Coffee</span><span class="lab">&ldquo;nice coffee&rdquo;</span></div>
+  <div class="dish" data-img="img/gm05.jpg"><span class="F">Tea</span><span class="lab">with a view of the glen</span></div></div></div>
+ </div>
+</section>
+<section class="river"><img src="img/gm05.jpg" alt="Picnic tables on the gravel looking over the River Lyon and the hills" data-speed=".14">
+ <div class="panel glass" data-reveal><h2>Seats <em>by the river.</em></h2><p>Tables inside, and benches out front looking across the water to the hills. &ldquo;The location near the river is lovely. There is seating inside and out.&rdquo; John Irvine, Google review.</p></div></section>
+<section class="hs" id="reviews"><div class="hs-sticky"><div class="hs-track">
+ <div class="score intro"><b>4.9</b><span>from 229 Google reviews</span></div>
+ <div class="rv">&ldquo;A hidden gem! The food was delicious and the portions were much bigger than we expected.&rdquo;<small>ZHIQIAN YU &middot; Google</small></div>
+ <div class="rvi"><img src="img/gm06.jpg" alt="The tea room front with its Post Office sign and picnic benches"></div>
+ <div class="rv">&ldquo;Firstly, gorgeous location and such beautiful drive on the way. Secondly, delicious soups and scones, amazing tiramisu cheesecake and nice coffee!&rdquo;<small>Jelizaveta Pavljuk &middot; Google</small></div>
+ <div class="rv">&ldquo;The atmosphere was warm and welcoming, and the sandwich we all shared was fresh and delicious.&rdquo;<small>Linda Varvel &middot; Google</small></div>
+ <div class="rvi"><img src="img/gm09.jpg" alt="Breakfast plates and juice on a picnic table by the river"></div>
+ <div class="rv">&ldquo;The tearoom makes a lovely pitstop.&rdquo;<small>John Irvine &middot; Google</small></div>
+ <div class="rv">&ldquo;Excellent soup, homemade bread and tasty treats!&rdquo;<small>From the Google review highlights</small></div>
+</div></div></section>
+<section class="vis" id="visit">
+ <div><h2>Find us at <em>Bridge of Balgie.</em></h2><p>Glenlyon Tearoom, Bridge of Balgie<br>Aberfeldy PH15 2PP<br>01887 866324</p><span class="op">Checking today&rsquo;s hours</span><br><a class="btn" href="tel:+441887866324">Call the tea room</a></div>
+ <table id="tb"></table>
+</section>
+<footer class="lab"><span>Shop &amp; Tea Room &middot; Glen Lyon</span><span>Bridge of Balgie, Perthshire</span></footer>
+<script src="../fx/fx.js"></script>
+<script>(()=>{const A=[[600,960]],H={"5":A,"6":A,"0":A},nm=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+const n=new Date(new Date().toLocaleString('en-US',{timeZone:'Europe/London'})),d=n.getDay(),m=n.getHours()*60+n.getMinutes();
+const f=x=>{const h=Math.floor(x/60),q=x%60;return ((h%12)||12)+(q?':'+String(q).padStart(2,'0'):'')+(x<720?' AM':' PM')};
+const D=i=>H[i]||[];let t='';const c=D(d).find(r=>m>=r[0]&&m<r[1]),l=D(d).find(r=>m<r[0]);
+if(c)t='Open now until '+f(c[1]);else if(l)t='Opens today at '+f(l[0]);else{let k=(d+1)%7;while(!D(k).length)k=(k+1)%7;t='Opens '+nm[k]+' at '+f(D(k)[0][0])}
+document.querySelectorAll('.op').forEach(e=>{e.textContent=t;e.classList.toggle('on',!!c)});
+const T=document.getElementById('tb');if(T)T.innerHTML=[1,2,3,4,5,6,0].map(i=>`<tr class="${i===d?'n':''}"><td>${nm[i]}</td><td>${D(i).length?D(i).map(r=>f(r[0])+' to '+f(r[1])).join('<br>'):'Closed'}</td></tr>`).join('');
+const B=document.querySelector('.blob'),Hd=document.querySelector('.hero');Hd.addEventListener('mousemove',e=>{const r=Hd.getBoundingClientRect();B.style.setProperty('--cx',(e.clientX-r.left)+'px');B.style.setProperty('--cy',(e.clientY-r.top)+'px')});
+})();</script>
+</body></html>
