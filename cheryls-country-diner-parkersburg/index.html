@@ -1,0 +1,160 @@
+<!doctype html><html lang="en"><head><meta name="robots" content="noindex,nofollow"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cheryl's Country Diner, Parkersburg WV</title>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rufina:wght@400;700&family=Albert+Sans:ital,wght@0,300;0,400;0,500;1,300&family=Antonio:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../fx/fx.css">
+<style>
+:root{--barn:#293d49;--barn2:#1d2c35;--lap:#f1ebdf;--lap2:#e4dccb;--comb:#963c28;--straw:#c48a3a;--table:#5a332b;--soot:#221d1a}
+*{box-sizing:border-box}body{margin:0;background:var(--barn2);color:var(--soot);font:300 18px/1.6 'Albert Sans',sans-serif}
+h1,h2,h3,p,figure,ul,dl,dd{margin:0;padding:0}h1,h2,.rf{font-family:'Rufina',serif;font-weight:700;letter-spacing:-.015em}
+.leaf{position:sticky;top:0;height:100vh;min-height:660px;overflow:hidden;background:var(--bg)}
+.leaf>.in{position:absolute;inset:0;transform:scale(calc(1 - var(--k,0)*.07));opacity:calc(1 - var(--k,0)*.65);transform-origin:50% 30%}
+.tag{font-size:12px;font-weight:500;letter-spacing:.26em;text-transform:uppercase}
+
+/* 1: the road sign */
+#sign{--bg:var(--lap)}
+#sign .laps{position:absolute;inset:0 43% 0 0;background:repeating-linear-gradient(180deg,transparent 0 87px,rgba(34,29,26,.13) 87px 88px),linear-gradient(100deg,#f6f1e7,var(--lap2))}
+#sign .pole{position:absolute;right:0;top:0;bottom:0;width:43%;overflow:hidden;border-left:1px solid var(--straw)}
+#sign .pole img{width:100%;height:112%;object-fit:cover;object-position:50% 55%;display:block;transform:translateY(calc(var(--my,.5)*-6%));transition:transform .6s ease-out}
+#sign .top{position:absolute;left:5vw;right:48%;top:38px;display:flex;justify-content:space-between;align-items:baseline;color:var(--barn)}
+#sign h1{position:absolute;left:4.6vw;top:13vh;color:var(--comb);font-size:min(11.6vw,24vh);line-height:.9}
+#sign h1+p{position:absolute;left:5vw;top:calc(13vh + min(11.8vw,24.5vh));font:400 min(4.3vw,8.6vh)/1 'Rufina',serif;color:var(--barn);display:flex;gap:1.4vw;align-items:center}
+#sign h1+p:after{content:"";width:9vw;height:1px;background:var(--straw)}
+.letters{position:absolute;left:5vw;bottom:15vh;width:46vw;background:#fbf9f3;border:1px solid rgba(34,29,26,.35);box-shadow:0 26px 50px rgba(34,29,26,.16)}
+.letters div{height:min(5.1vw,9.4vh);display:flex;align-items:center;justify-content:center;gap:.06em;font:500 min(3.1vw,6vh)/1 'Antonio',sans-serif;color:#181513;border-bottom:1px solid rgba(34,29,26,.16)}
+.letters div:last-child{border:0}.letters i{font-style:normal;display:inline-block;min-width:.22em;transition:transform .28s,opacity .28s}.letters i.off{transform:translateY(-70%) rotate(-8deg);opacity:0}
+#sign .under{position:absolute;left:5vw;bottom:6.4vh;width:46vw;font-size:16px;color:#4c433c}
+
+/* 2: the breakfast clock */
+#clock{--bg:var(--barn);color:var(--lap)}
+#clock .g{position:absolute;inset:0;display:grid;grid-template-columns:26vw 1fr 33vw;align-items:center}
+#clock .pic{height:100%;background:url(img/spread.jpg) 50% 40%/cover}
+#clock .mid{padding:0 4vw}#clock h2{font-size:min(4.7vw,9vh);line-height:1.04}#clock .mid p{margin:26px 0 30px;max-width:30em;color:#d5dcd9}
+#clock .dial{padding-right:4vw;text-align:center}#clock svg{width:min(27vw,56vh);overflow:visible}
+#clock svg text{font:300 13px 'Albert Sans';fill:#cfd6d2;text-anchor:middle}
+#arcO,#arcB{fill:none;transition:stroke-dashoffset .9s cubic-bezier(.3,.8,.2,1),stroke-dasharray .9s cubic-bezier(.3,.8,.2,1),transform .9s cubic-bezier(.3,.8,.2,1);transform-origin:150px 150px}
+#arcO{stroke:rgba(241,235,223,.35);stroke-width:1.5}#arcB{stroke:var(--straw);stroke-width:13}
+.days{display:flex;gap:8px}.days button{all:unset;flex:1;text-align:center;padding:12px 0;border:1px solid rgba(241,235,223,.3);font-size:12px;letter-spacing:.12em;text-transform:uppercase;transition:.3s}
+.days button.sel{background:var(--straw);border-color:var(--straw);color:var(--barn2);font-weight:500}
+.key{margin-top:22px;font-size:15px;color:#d5dcd9}.key b{font-weight:500;color:#e9bd7c}
+
+/* 3: drag the table */
+#reel{--bg:#f7f3ea}
+#reel .marq{position:absolute;top:0;left:0;right:0;padding:13px 0;border-bottom:1px solid rgba(150,60,40,.4);font-size:13px;letter-spacing:.3em;text-transform:uppercase;font-weight:300;color:var(--comb)}
+#reel .marq span{padding-right:54px}
+#reel .hd{position:absolute;left:5vw;top:11vh;right:5vw;display:flex;justify-content:space-between;align-items:end}
+#reel h2{font-size:min(4.1vw,8vh);line-height:1;color:var(--barn)}#reel .hd .tag{white-space:nowrap}
+.pull{position:absolute;left:0;right:0;top:23vh;bottom:14vh;overflow:hidden;cursor:grab}.row{display:flex;height:100%;gap:26px;padding:0 5vw;width:max-content}
+.row figure{position:relative;height:100%;display:flex;flex-direction:column}.row figure img{display:block;height:calc(100% - 92px);width:100%;object-fit:cover;pointer-events:none}
+.row .w1{width:37vw}.row .w2{width:25vw}.row .w3{width:31vw}.row .sunk{padding-top:5vh}
+.row figcaption{padding-top:14px;line-height:1.35;font-size:15px;color:#5b5048}.row figcaption b{display:block;font:700 25px/1.2 'Rufina';color:var(--comb)}
+.say{width:20vw;border-top:1px solid var(--straw);align-self:center;padding-top:22px}.say q,.say span{font:400 27px/1.32 'Rufina';color:var(--barn);display:block;quotes:none}.say small{display:block;margin-top:16px;font-size:13px;color:#6d6158}
+
+/* 4: the shelf */
+#shelf{--bg:#1c1512;color:#fff}
+#shelf .wide{position:absolute;inset:-3%;background:url(img/gm07.jpg) 50% 60%/cover;transform:translateX(calc((var(--mx,.5) - .5)*-3%));transition:transform .8s ease-out}
+#shelf .veil{position:absolute;inset:0;background:linear-gradient(0deg,rgba(22,15,12,.96) 0,rgba(22,15,12,.86) 34%,rgba(22,15,12,0) 66%)}
+#shelf .tx{position:absolute;left:5vw;right:5vw;bottom:13vh;display:grid;grid-template-columns:1.1fr 1fr;gap:6vw;align-items:end}
+#shelf h2{font-size:min(5.6vw,10.5vh);line-height:1}#shelf blockquote{margin:0;font-size:21px;line-height:1.5}#shelf cite{display:block;font-style:normal;margin-top:12px;font-size:14px;color:#ecc892}
+
+/* 5: recipe box */
+#box{--bg:var(--table);color:var(--lap)}
+#box .lead{position:absolute;left:5vw;top:9vh;width:24vw}#box h2{font-size:min(4.6vw,9vh);line-height:1.02}
+#box .num{font:400 min(10vw,19vh)/1 'Rufina';color:#e3b06a;margin-top:5vh}
+.rc{position:absolute;width:26vw;min-height:27vh;background:#fbf7ec linear-gradient(var(--comb),var(--comb)) 0 47px/100% 1px no-repeat;color:var(--soot);padding:14px 24px 22px;border-radius:3px;box-shadow:0 22px 44px rgba(20,8,5,.4);rotate:var(--r);transition:rotate .5s,box-shadow .5s}
+.rc:hover{rotate:0deg;box-shadow:0 34px 60px rgba(20,8,5,.55)}.rc h3{font:500 12px/24px 'Albert Sans';letter-spacing:.16em;text-transform:uppercase;color:var(--comb);margin-bottom:22px}.rc p{font-size:17px;line-height:1.5}.rc small{display:block;margin-top:10px;color:#75695e;font-size:13px}
+
+/* 6: the way here */
+#way{--bg:var(--lap2)}
+#way .room{position:absolute;left:0;right:0;top:0;height:46vh;background:url(img/gm03.jpg) 50% 62%/cover}
+#way .door{position:absolute;right:5vw;top:24vh;width:21vw;height:56vh;background:url(img/gm00.jpg) 50% 25%/cover;border:8px solid var(--lap2)}
+#way .inf{position:absolute;left:5vw;right:30vw;top:51vh;display:grid;grid-template-columns:1.35fr 1fr;gap:4vw}
+#way h2{font-size:min(4.2vw,8vh);line-height:1.03;color:var(--comb)}#way address{font-style:normal;margin:18px 0 20px;font-size:19px;line-height:1.5}
+.ring{display:inline-block;border:1px solid var(--barn);color:var(--barn);padding:13px 24px;font-size:13px;font-weight:500;letter-spacing:.16em;text-decoration:none;transition:.3s}.ring:hover{background:var(--barn);color:var(--lap)}
+#way dl{display:grid;grid-template-columns:1fr auto;font-size:16px}#way dt,#way dd{padding:9px 0;border-bottom:1px solid rgba(41,61,73,.25)}#way .now{font-size:15px;margin-bottom:8px;color:var(--comb);font-weight:500}
+
+@media(max-width:820px){
+.leaf{position:relative;height:auto;min-height:0}.leaf>.in{position:relative;inset:auto;transform:none;opacity:1}
+#sign .laps{inset:0}#sign .in{display:flex;flex-direction:column;padding:26px 22px 96px;gap:0}
+#sign .top,#sign h1,#sign h1+p,.letters,#sign .under,#sign .pole{position:relative;left:auto;right:auto;top:auto;bottom:auto;width:100%}
+#sign h1{font-size:24vw;margin-top:34px}#sign h1+p{font-size:10vw;margin-top:2px;gap:14px}#sign h1+p:after{flex:1}
+.letters{margin-top:28px}.letters div{height:52px;font-size:30px}#sign .under{margin:18px 0 26px}
+#sign .pole{order:9;height:104vw;border:0}
+#clock .g{position:relative;display:block;padding:0 0 56px}#clock .pic{height:78vw}#clock .mid{padding:44px 22px 30px}#clock h2{font-size:40px}#clock .dial{padding:0 22px}#clock svg{width:270px}.days{gap:5px;margin-top:8px}.days button{font-size:11px;letter-spacing:.04em}
+#reel .in{padding-bottom:40px}#reel .marq{position:relative}#reel .hd{position:relative;top:0;left:0;padding:44px 22px 26px;display:block}#reel h2{font-size:40px}
+.pull{position:relative;top:0;overflow-x:auto;height:430px}.row{padding:0 22px;gap:18px}.row .w1,.row .w2,.row .w3{width:74vw}.row .sunk{padding-top:0}.say{width:64vw}.say span{font-size:24px}
+#shelf .in{height:auto}#shelf .wide{position:relative;inset:0;height:70vw;transform:none}#shelf .veil{display:none}#shelf .tx{position:relative;left:0;right:0;bottom:0;display:block;padding:34px 22px 60px}#shelf h2{font-size:40px;margin-bottom:22px}
+#box .in{padding:56px 22px 70px}#box .lead{position:relative;left:0;top:0;width:auto;margin-bottom:34px}#box h2{font-size:40px}#box .num{font-size:84px;margin-top:20px}.rc{position:relative;left:auto!important;top:auto!important;width:auto;min-height:0;margin-bottom:18px;rotate:0deg}
+#way .room{position:relative;height:62vw}#way .door{display:none}#way .inf{position:relative;left:0;right:0;top:0;display:block;padding:38px 22px 110px}#way h2{font-size:40px}#way dl{margin-top:34px}
+}
+</style></head>
+<body data-book="book.html" data-pvlabel="A preview made for Cheryl's Country Diner">
+<main>
+<section class="leaf" id="sign"><div class="in"><div class="laps"></div>
+ <div class="top tag"><span>Parkersburg, West Virginia</span></div>
+ <h1>Cheryl's</h1><p>Country Diner</p>
+ <div class="letters" aria-label="Great food. Try us, you will love us. Banquet room."><div></div><div></div><div></div></div>
+ <p class="under">3970 Staunton Turnpike &nbsp;/&nbsp; (304) 428-0098</p>
+ <div class="pole"><img src="img/gm09.jpg" alt="The Cheryl's Country Diner road sign with its rooster and letter board"></div>
+</div></section>
+
+<section class="leaf" id="clock"><div class="in"><div class="g">
+ <div class="pic" role="img" aria-label="Pancakes, eggs, toast and French toast on the table"></div>
+ <div class="mid" data-reveal><h2>Pancakes for supper are allowed.</h2><p>Monday through Saturday, breakfast runs from the minute the door opens until it closes. Sundays it stops at 11, so set an alarm.</p>
+  <div class="days" id="days"></div></div>
+ <div class="dial"><svg viewBox="0 0 300 300" aria-hidden="true"><circle cx="150" cy="150" r="147" fill="none" stroke="rgba(241,235,223,.22)"/><g id="ticks"></g><circle id="arcO" cx="150" cy="150" r="134" /><circle id="arcB" cx="150" cy="150" r="104"/><g id="hand"><line x1="150" y1="150" x2="150" y2="62" stroke="#f1ebdf" stroke-width="1.5"/><circle cx="150" cy="150" r="4" fill="#f1ebdf"/></g></svg>
+  <p class="key" id="dKey"></p></div>
+</div></div></section>
+
+<section class="leaf" id="reel"><div class="in">
+ <div class="marq"><div><span>Baked steak and gravy</span><span>Chicken livers</span><span>Biscuits and sausage gravy</span><span>Italian sub</span><span>Chili fries</span><span>Pie</span><span>Hot dogs with sauce</span><span>Baked steak and gravy</span><span>Chicken livers</span><span>Biscuits and sausage gravy</span><span>Italian sub</span><span>Chili fries</span><span>Pie</span><span>Hot dogs with sauce</span></div></div>
+ <div class="hd"><h2>Gravy finds its way onto most things.</h2><span class="tag">Drag the table along</span></div>
+ <div class="pull"><div class="row">
+  <figure class="w1"><img src="img/gm05.jpg" alt="Chicken and noodles with mashed potatoes, a biscuit and baked beans"><figcaption><b>Chicken and noodles</b>Mashed potatoes on top, a biscuit on top of that, baked beans beside.</figcaption></figure>
+  <div class="say"><span>“The biscuit was fluffy and tasted great, the gravy had a nice sausage flavor.”</span><small>Miracle Zephr, Google review</small></div>
+  <figure class="w2 sunk"><img src="img/toast.jpg" alt="French toast dusted with powdered sugar"><figcaption><b>French toast</b>Browned dark, powdered sugar, extra plate for the eggs.</figcaption></figure>
+  <figure class="w3"><img src="img/gm04.jpg" alt="A sub sandwich with crinkle cut fries"><figcaption><b>A sub and crinkle fries</b>The fries are the first thing you have to move.</figcaption></figure>
+  <div class="say"><span>“Chicken livers were cooked on the griddle and lightly breaded”</span><small>Jeff Ferguson, Google review</small></div>
+  <figure class="w2 sunk"><img src="img/gm08.jpg" alt="Two slices of pie with a Cheryl's mug"><figcaption><b>Pie, two kinds</b>Coffee comes in the diner's own mug.</figcaption></figure>
+ </div></div>
+</div></section>
+
+<section class="leaf" id="shelf"><div class="in"><div class="wide" role="img" aria-label="Ceramic roosters on a shelf inside the diner"></div><div class="veil"></div>
+ <div class="tx"><h2 data-reveal>The roosters keep an eye on the parking lot.</h2><blockquote>So does the staff. “As soon as she sees us park outside, she puts on a pot of decaf coffee.”<cite>Miracle Zephr, who comes in about once a month, on Google</cite></blockquote></div>
+</div></section>
+
+<section class="leaf" id="box"><div class="in">
+ <div class="lead"><h2>Filed under good company.</h2><p class="num">4.4</p><p>from 561 Google reviews</p></div>
+ <article class="rc drag" style="left:32vw;top:9vh;--r:-3deg"><h3>For the homesick</h3><p>“If you want to feel at home, away from home, with a comfort that you can only get on a Sunday supper after church at Grandma's, this is your restaurant!”</p><small>Patrick Ford</small></article>
+ <article class="rc drag" style="left:64vw;top:14vh;--r:2.4deg"><h3>For road trips</h3><p>“Service was great and friendly. We've found most people in West Virginia are very kind!”</p><small>Julie Smith, visiting from Ohio</small></article>
+ <article class="rc drag" style="left:37vw;top:50vh;--r:1.8deg"><h3>For the hungry</h3><p>“Great portions at a fair price.”</p><small>Jeff Ferguson</small></article>
+ <article class="rc drag" style="left:67vw;top:49vh;--r:-2deg"><h3>For early birds</h3><p>“I was there 5 minutes after they opened, I was allowed to order anything on the menu.”</p><small>James “Big Jimmy” Skelton</small></article>
+</div></section>
+
+<section class="leaf" id="way"><div class="in"><div class="room" role="img" aria-label="The dining room at Cheryl's"></div><div class="door" role="img" aria-label="The blue building with its Home Cooked Meals sign"></div>
+ <div class="inf"><div><h2>Blue building, red sign, Home Cooked Meals over the door.</h2><address>3970 Staunton Turnpike<br>Parkersburg, WV 26104</address><a class="ring" href="tel:+13044280098">(304) 428-0098</a></div>
+ <div><p class="now" id="now"></p><dl><dt>Monday to Friday</dt><dd>7 am to 7 pm</dd><dt>Saturday</dt><dd>7 am to 6 pm</dd><dt>Sunday</dt><dd>9 am to 2 pm</dd></dl></div></div>
+</div></section>
+</main>
+<script src="../fx/fx.js"></script>
+<script>
+(()=>{const Q=s=>document.querySelector(s),still=location.hash==='#static';
+// letter board: the first message is the one on their real road sign
+const B=[['GREAT FOOD','TRY US U WILL LOVE US','BANQUET ROOM'],['BREAKFAST ALL DAY','MONDAY TO SATURDAY','SUNDAY TIL 11'],['HOME COOKED MEALS','DINE IN','OR CURBSIDE']],L=[...document.querySelectorAll('.letters div')];let b=0;
+const set=m=>L.forEach((d,r)=>{d.innerHTML='';[...m[r]].forEach((c,i)=>{const s=document.createElement('i');s.className='off';s.textContent=c===' '?'\u00a0':c;d.append(s);setTimeout(()=>s.className='',still?0:60+i*38+r*160)})});
+set(B[0]);if(!still)setInterval(()=>{document.querySelectorAll('.letters i').forEach((s,i)=>setTimeout(()=>s.className='off',i*9));setTimeout(()=>set(B[b=(b+1)%3]),700)},5600);
+// breakfast clock
+const N=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'],O=d=>d==0?[9,14,11]:d==6?[7,18,18]:[7,19,19],w=new Date(new Date().toLocaleString('en-US',{timeZone:'America/New_York'})),D=w.getDay(),T=w.getHours()+w.getMinutes()/60;
+let t='';for(let h=1;h<=12;h++){const a=h*Math.PI/6;t+=`<text x="${150+119*Math.sin(a)}" y="${154.5-119*Math.cos(a)}">${h}</text>`}Q('#ticks').innerHTML=t;Q('#hand').setAttribute('transform',`rotate(${T%12*30} 150 150)`);
+const arc=(e,r,a,z)=>{const c=2*Math.PI*r;e.style.strokeDasharray=Math.min(z-a,12)/12*c+' '+c;e.style.transform=`rotate(${a%12*30-90}deg)`},f=h=>(h%12||12)+(h<12?' am':' pm');
+const pick=d=>{const[o,c,z]=O(d);arc(Q('#arcO'),134,o,c);arc(Q('#arcB'),104,o,z);Q('#dKey').innerHTML=`${['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'][d]}, open ${f(o)} to ${f(c)}<br><b>Breakfast ${d?'the whole time':'until 11 am'}</b>`;[...Q('#days').children].forEach(x=>x.classList.toggle('sel',x.dataset.d==d))};
+[1,2,3,4,5,6,0].forEach(d=>{const x=document.createElement('button');x.dataset.d=d;x.textContent=N[d];x.onmouseenter=()=>pick(d);Q('#days').append(x)});pick(D);
+const[o,c]=O(D);Q('#now').textContent=T>=o&&T<c?`Open right now, until ${f(c)}`:T<o?`Opens today at ${f(o)}`:`Opens tomorrow at ${f(O((D+1)%7)[0])}`;
+// leaves settle back as the next one covers them
+const S=[...document.querySelectorAll('.leaf')],go=()=>{if(innerWidth>820)S.forEach((s,i)=>{const n=S[i+1];s.firstElementChild.style.setProperty('--k',n?Math.max(0,Math.min(1,1-n.getBoundingClientRect().top/innerHeight)).toFixed(3):0)})};addEventListener('scroll',go,{passive:true});go();
+// drag the table
+const P=Q('.pull'),R=Q('.row');let x=0,v=0,g=null;const mv=n=>{x=Math.max(Math.min(0,innerWidth-R.offsetWidth),Math.min(0,n));R.style.transform=`translateX(${x}px)`};
+if(matchMedia('(pointer:fine)').matches){P.onpointerdown=e=>{g=e.clientX-x;window.__dragged=false;P.setPointerCapture(e.pointerId)};P.onpointermove=e=>{if(g===null)return;const n=e.clientX-g;if(Math.abs(n-x)>2)window.__dragged=true;v=n-x;mv(n)};P.onpointerup=()=>{g=null;(function k(){if(g===null&&Math.abs(v)>.4){v*=.94;mv(x+v);requestAnimationFrame(k)}})()};
+P.addEventListener('wheel',e=>{if(Math.abs(e.deltaX)>Math.abs(e.deltaY)){e.preventDefault();mv(x-e.deltaX)}},{passive:false})}
+})();
+</script></body></html>
