@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en-AU">
+<head><meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>S.e.d.e Cafe, Ararat | All day breakfast, brunch, lunch, cakes and coffee</title>
+<link href="https://fonts.googleapis.com/css2?family=Cutive&family=Figtree:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../fx/fx.css">
+<style>
+  :root {
+    --linen: #f2efe8;
+    --sign: #232e35;
+    --cup: #96382a;
+    --saucer: #8fb0aa;
+    --leaf: #4d5c3a;
+  }
+  *, *::before, *::after { box-sizing: border-box }
+  body { margin: 0; background: var(--linen); color: var(--sign); font: 300 18px/1.65 Figtree, sans-serif }
+  h1, h2, h3, p, figure, table { margin: 0; font-weight: 400 }
+  h1, h2, h3, .type { font-family: Cutive, serif; letter-spacing: -.035em }
+  img { display: block }
+  a { color: inherit; text-decoration: none }
+  small { font-size: 13.5px; font-weight: 400; letter-spacing: .09em }
+
+  /* ---- opening shot ---- */
+  .open { position: relative; height: 100vh; min-height: 660px; color: #fff; overflow: clip; background: #191512 }
+  .open .kb img { object-position: 60% 50% }
+  .open::after { content: ""; position: absolute; inset: 0; background: linear-gradient(12deg, rgba(18,14,12,.88) 8%, rgba(18,14,12,.3) 48%, transparent 70%) }
+  .open > div:not(.kb) { z-index: 2 }
+  .open .ttl { position: absolute; left: 4vw; bottom: 108px }
+  .open h1 { font-size: min(16.5vw, 250px); line-height: .9; white-space: nowrap }
+  .open h1 span { opacity: 0; animation: strike .01s linear forwards; animation-delay: calc(.5s + var(--n) * .17s) }
+  .open h1 u { text-decoration: none; display: inline-block; width: .045em; height: .78em; margin-left: .06em; background: var(--saucer); animation: caret 1.05s steps(1) infinite }
+  .open .ttl p { font-size: 23px; margin: 18px 0 0 8px }
+  .open .now { position: absolute; right: 4vw; top: 40px; text-align: right; font-weight: 400; font-size: 17px; line-height: 1.75; background: rgba(35,46,53,.86); padding: 16px 24px; border-radius: 3px }
+  @keyframes strike { to { opacity: 1 } }
+  @keyframes caret { 50% { opacity: 0 } }
+
+  .wire { background: var(--linen); border-bottom: 1px solid var(--sign); font-size: 13px; font-weight: 400; letter-spacing: .18em; text-transform: uppercase; padding: 12px 0 }
+  .wire > div { animation-duration: 50s }
+  .wire i { font-style: normal; padding: 0 22px }
+  .wire i:nth-child(even) { color: var(--cup) }
+
+  /* ---- S . e . d . e ---- */
+  .keys { padding: 140px 4vw 0 }
+  .keys > p { max-width: 560px; font-size: 21px; margin-bottom: 46px }
+  .fan { display: flex; height: 76vh; min-height: 540px; gap: 10px }
+  .fan article { position: relative; flex: 1 1 0; overflow: hidden; border-radius: 3px; transition: flex-grow .9s cubic-bezier(.3,.8,.2,1) }
+  .fan article.wide { flex-grow: 3.4 }
+  .fan img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: filter .8s; filter: saturate(.45) brightness(.62) }
+  .fan .wide img { filter: none }
+  .fan h3 { position: absolute; left: 22px; top: 34px; color: #fff; font-size: 150px; line-height: 1; text-shadow: 0 4px 30px rgba(0,0,0,.5) }
+  .fan div { position: absolute; left: 0; bottom: 0; width: 430px; max-width: 100%; background: var(--linen); padding: 20px 26px 22px; opacity: 0; translate: 0 101%; transition: translate .7s .1s, opacity .2s }
+  .fan .wide div { opacity: 1; translate: 0 0 }
+  .fan div b { display: block; font: 400 28px/1.2 Cutive, serif; letter-spacing: -.03em }
+
+  /* ---- little gem ---- */
+  .gem { position: relative; height: 1830px; overflow: clip }
+  .gem h2 { display: contents }
+  .gem h2 span { position: absolute; font-size: min(25vw, 370px); line-height: .8 }
+  .gem h2 span:nth-child(1) { left: 3vw; top: 130px; color: var(--leaf) }
+  .gem h2 span:nth-child(2) { right: 3vw; top: 850px; color: var(--cup); z-index: 3 }
+  .gem h2 span:nth-child(3) { left: 8vw; top: 1430px; color: var(--sign); z-index: 1 }
+  .gem figure { position: absolute; z-index: 2 }
+  .gem figure img { width: 100%; height: 100%; object-fit: cover; border-radius: 3px }
+  .gem .a { right: 7vw; top: 440px; width: 39vw; height: 500px }
+  .gem .b { left: 7vw; top: 620px; width: 27vw; height: 590px }
+  .gem .c { right: 4vw; top: 1200px; width: 23vw; height: 480px }
+  .gem blockquote { position: absolute; left: 38vw; top: 1230px; width: 390px; margin: 0; z-index: 4; font-size: 19px }
+
+  /* ---- menu as one long sentence ---- */
+  .sentence { background: var(--sign); color: var(--linen); padding: 150px 4vw 160px }
+  .sentence .run { font: 400 min(5.1vw, 75px)/1.3 Cutive, serif; letter-spacing: -.04em; max-width: 1340px }
+  .sentence .run b { font-weight: 400; color: var(--saucer); background: linear-gradient(currentColor, currentColor) 0 94% / 0 1px no-repeat; transition: background-size .5s }
+  .sentence .run b:hover { background-size: 100% 1px }
+  .sentence .run img:not(.float) { display: inline-block; width: 1.9em; height: .84em; object-fit: cover; border-radius: 1em; vertical-align: -.1em; margin: 0 .08em }
+  .sentence .float { width: 400px; height: 400px; border-radius: 50% }
+  .sentence .notes { display: grid; grid-template-columns: repeat(3, 1fr); gap: 50px; margin-top: 84px; border-top: 1px solid rgba(242,239,232,.35); padding-top: 26px }
+
+  /* ---- word of mouth: no cards, just talk ---- */
+  .talk { background: var(--saucer) }
+  .talk .hs-track { gap: 120px; padding: 0 4vw; align-items: center }
+  .talk .intro { flex: 0 0 640px }
+  .talk .intro strong { display: block; font: 400 330px/.8 Cutive, serif; letter-spacing: -.08em; color: var(--cup) }
+  .talk .intro p { font-size: 25px; line-height: 1.4; margin-top: 34px; max-width: 430px }
+  .talk blockquote { margin: 0; flex: 0 0 820px }
+  .talk blockquote p { font: 400 43px/1.3 Cutive, serif; letter-spacing: -.035em }
+  .talk blockquote small { display: block; margin-top: 24px }
+
+  /* ---- window seat ---- */
+  .window { display: grid; grid-template-columns: 7fr 6fr; min-height: 100vh }
+  .window .seat { position: relative; overflow: hidden }
+  .window .seat img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover }
+  .window .card { align-self: center; position: relative; z-index: 2; margin: 90px 4vw 130px -9vw; padding: 52px 54px; background: rgba(242,239,232,.86); backdrop-filter: blur(22px); -webkit-backdrop-filter: blur(22px); border: 1px solid rgba(35,46,53,.35); border-radius: 3px }
+  .window h2 { font-size: 62px; line-height: 1.02 }
+  .window .card > p { margin: 18px 0 26px; font-size: 20px }
+  .window table { width: 100%; border-collapse: collapse; font-family: Cutive, serif; font-size: 19px }
+  .window td { padding: 7px 0; border-bottom: 1px dashed rgba(35,46,53,.35) }
+  .window td + td { text-align: right }
+  .window tr.d td { color: var(--cup) }
+  .window tr.d td:first-child::before { content: "> " }
+  .window .tel { display: inline-block; margin-top: 30px; padding: 14px 26px; border: 1px solid var(--cup); color: var(--cup); border-radius: 2px; font-size: 13px; font-weight: 500; letter-spacing: .18em; text-transform: uppercase; transition: .3s }
+  .window .tel:hover { background: var(--cup); color: var(--linen) }
+
+  @media (max-width: 820px) {
+    .open { height: 92svh; min-height: 560px }
+    .open .ttl { left: 20px; bottom: 96px }
+    .open h1 { font-size: 25vw; white-space: normal }
+    .open .ttl p { font-size: 18px; margin-left: 2px; max-width: 300px }
+    .open .now { right: 14px; top: 14px; font-size: 15.5px; padding: 12px 18px }
+    .keys { padding: 70px 20px 0 }
+    .fan { flex-direction: column; height: auto; min-height: 0 }
+    .fan article, .fan article.wide { flex: none; height: 104vw }
+    .fan img { filter: none }
+    .fan h3 { font-size: 110px }
+    .fan div { opacity: 1; translate: none; width: 88%; padding: 16px 20px }
+    .fan div b { font-size: 24px }
+    .gem { height: auto; padding: 76px 20px; display: flex; flex-direction: column; gap: 14px }
+    .gem figure, .gem blockquote, .gem h2 span { position: static; width: 100% }
+    .gem h2 span { font-size: 23vw; line-height: 1; white-space: nowrap }
+    .gem figure, .gem .a, .gem .b, .gem .c { height: 92vw; width: 100% }
+    .gem h2 span:nth-child(1) { order: 1 } .gem .a { order: 2 } .gem h2 span:nth-child(2) { order: 3 } .gem .b { order: 4 } .gem h2 span:nth-child(3) { order: 5 } .gem blockquote { order: 6 } .gem .c { order: 7 }
+    .sentence { padding: 84px 20px }
+    .sentence .run { font-size: 9.4vw; line-height: 1.32 }
+    .sentence .notes { grid-template-columns: 1fr; gap: 20px; margin-top: 50px }
+    .talk .hs-track { gap: 34px !important; scroll-padding-left: 20px; align-items: flex-start }
+    .talk .intro strong { font-size: 44vw }
+    .talk .intro p { font-size: 21px }
+    .talk blockquote p { font-size: 26px }
+    .window { grid-template-columns: minmax(0, 1fr) }
+    .window .seat { height: 110vw }
+    .window .card { margin: -60px 14px 110px; padding: 34px 24px }
+    .window h2 { font-size: 42px }
+    .window table { font-size: 17px }
+  }
+</style>
+</head>
+<body data-book="book.html" data-pvlabel="A preview made for Sede Cafe">
+
+<section class="open">
+  <div class="kb"><img src="img/gm02.jpg" alt="Latte art in a red cup, held up in front of the espresso machine"><img src="img/gm06.jpg" alt="Two loaded tacos with guacamole, lime and coriander on an enamel plate"><img src="img/gm03.jpg" alt="A timber table covered in brunch: bao, salads, toast and iced drinks"></div>
+  <div class="now"><span data-live>All day breakfast</span><br>96 Barkly Street, Ararat<br><a href="tel:+61353521205">03 5352 1205</a></div>
+  <div class="ttl"><h1 id="ttl" aria-label="S.e.d.e Cafe">S.e.d.e</h1><p>All day breaky, brunch, lunch, cakes and coffee.</p></div>
+</section>
+
+<div class="marq wire"><div id="wire"><i>Eggs benedict</i><i>Bacon benedict</i><i>Smashed avo</i><i>Breakfast wrap</i><i>Banger and beans</i><i>Lamb-wich</i><i>Cakes</i><i>Coffee</i></div></div>
+
+<section class="keys">
+  <p>The sign out front spells it with full stops, one key at a time. So here is one good reason per letter.</p>
+  <div class="fan" id="fan">
+    <article class="wide"><img src="img/gm05.jpg" style="object-position:50% 74%" alt="Smashed avocado on toast with a heap of mushrooms and micro herbs, in the sun"><h3>S.</h3><div><b>Smashed avo</b>“elevated with middle eastern spices”, says Mike M</div></article>
+    <article><img src="img/gm04.jpg" style="object-position:40% 80%" alt="Black coffee in a red cup on a teal saucer by the window"><h3>e.</h3><div><b>Espresso, or a long one</b>In the red cups, by the window</div></article>
+    <article><img src="img/gm06.jpg" alt="Two tacos with slaw, tomato, guacamole and lime"><h3>d.</h3><div><b>Dressed-up tacos</b>Slaw, lime, guacamole, coriander</div></article>
+    <article><img src="img/gm09.jpg" alt="A soft bun filled with bacon, cheese and rocket on a timber board"><h3>e.</h3><div><b>Everything in a bun</b>Bacon, cheese and rocket, for two hands</div></article>
+  </div>
+</section>
+
+<section class="gem">
+  <h2><span data-speed=".05">What a</span><span data-speed="-.05">little</span><span data-speed=".04">gem.</span></h2>
+  <figure class="a" data-speed=".1"><img src="img/gm03.jpg" style="object-position:50% 62%" alt="Bao, bowls, loaded toast and iced drinks on a timber table"></figure>
+  <figure class="b" data-speed=".15"><img src="img/gm07.jpg" style="object-position:50% 78%" alt="A bowl of yoghurt and muesli topped with strawberries, blueberries and passionfruit"></figure>
+  <figure class="c" data-speed=".08"><img src="img/gm08.jpg" style="object-position:50% 50%" alt="A takeaway box of roast pumpkin, asparagus and greens"></figure>
+  <blockquote data-reveal>“What a little gem. Food delicious, coffee fantastic, very friendly hosts.”<br><small>Mike M, Google review</small></blockquote>
+</section>
+
+<section class="sentence">
+  <p class="run hoverlist">You could start with <b>eggs benedict</b>, which guests keep bringing up, or <b data-img="img/gm05.jpg">smashed avo</b> <img src="img/gm05.jpg" alt=""> or a <b>breakfast wrap</b>, then come back for the <b>Lamb-wich</b>, a plate of <b data-img="img/gm06.jpg">tacos</b> <img src="img/gm06.jpg" alt=""> or <b data-img="img/gm03.jpg">bao</b>, the <b data-img="img/gm07.jpg">fruit and yoghurt bowl</b> <img src="img/gm07.jpg" alt=""> and <b>cake</b> with one more <b data-img="img/gm02.jpg">coffee</b>.</p>
+  <div class="notes"><p>On the special board this December: Chilli Crab Scramble.</p><p>“We loved when restaurants/cafes offer grilled chicken for kids.”<br><small>nyarth wang, Google review</small></p><p>Dine in, sit outside, or take it with you to the Grampians.</p></div>
+</section>
+
+<section class="talk hs"><div class="hs-sticky"><div class="hs-track">
+  <div class="intro"><strong>140</strong><p>Google reviews mention the friendly staff. The whole lot, 512 of them, comes to 4.4 stars.</p></div>
+  <blockquote><p>“Excellent service and food! ... The menu is exactly what every cafe should be (and often lacks) nowadays - the simple, delicious classics.”</p><small>L E, Google review</small></blockquote>
+  <blockquote><p>“Lovely lunch at Sede cafe on the way to halls gap. Lots of local people dining here. Everything came out was fresh and delicious.”</p><small>nyarth wang, Google review</small></blockquote>
+  <blockquote><p>“Portions are super generous, staff is lovely and prices are fair.”</p><small>Google review highlight</small></blockquote>
+  <blockquote><p>“The food was presented beautifully and the flavours were excellent - I will definitely be back! A nice cosy, homely atmosphere.”</p><small>L E, Google review</small></blockquote>
+</div></div></section>
+
+<section class="window">
+  <div class="seat"><img src="img/gm00.jpg" style="object-position:35% 50%" alt="The S.e.d.e Cafe sign above the front door on Barkly Street"></div>
+  <div class="card"><h2>Under the typewriter sign.</h2><p>96 Barkly Street, Ararat VIC 3377<br><span data-live style="font-weight:500;color:var(--cup)">All day breakfast</span></p><table id="week"></table><a class="tel" href="tel:+61353521205">Phone 03 5352 1205</a></div>
+</section>
+
+<script>
+{
+  const h = document.getElementById('ttl');
+  h.innerHTML = [...'S.e.d.e'].map((c, i) => `<span style="--n:${i}">${c}</span>`).join('') + '<u></u>';
+  const w = document.getElementById('wire'); w.innerHTML = Array(4).fill(w.innerHTML).join('');
+
+  const fan = [...document.querySelectorAll('#fan article')]; let at = 0, touched = false;
+  const widen = i => { at = i; fan.forEach((a, k) => a.classList.toggle('wide', k === i)) };
+  fan.forEach((a, i) => a.addEventListener('mouseenter', () => { touched = true; widen(i) }));
+  setInterval(() => touched || widen((at + 1) % 4), 3600);
+
+  // hours, in Ararat time. Wednesday is their day off.
+  const H = { Monday: 7, Tuesday: 7, Wednesday: 0, Thursday: 7, Friday: 7, Saturday: 7, Sunday: 8 }, names = Object.keys(H);
+  const z = new Date(new Date().toLocaleString('en-US', { timeZone: 'Australia/Melbourne' }));
+  const i = (z.getDay() + 6) % 7, c = z.getHours() + z.getMinutes() / 60, from = H[names[i]];
+  let s;
+  if (from && c >= from && c < 15) s = 'Open now, until 3 pm';
+  else if (from && c < from) s = `Open today from ${from} am`;
+  else { let k = (i + 1) % 7; if (!H[names[k]]) k = (k + 1) % 7; s = `Open ${names[k]} from ${H[names[k]]} am` }
+  document.querySelectorAll('[data-live]').forEach(e => e.textContent = s);
+  document.getElementById('week').innerHTML = names.map((n, k) => `<tr class="${k === i ? 'd' : ''}"><td>${n}</td><td>${H[n] ? H[n] + ' am - 3 pm' : 'closed'}</td></tr>`).join('');
+}
+</script>
+<script src="../fx/fx.js"></script>
+</body>
+</html>
