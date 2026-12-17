@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="en"><head><meta name="robots" content="noindex,nofollow"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rosie's Place & Cantina, Mexican and American cooking on Highway 208 in Smith Valley, Nevada</title>
+<meta name="description" content="Rosie's Place & Cantina, 2881 NV-208, Wellington, Nevada. Breakfast, lunch and dinner seven days a week.">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rozha+One&family=Karla:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../fx/fx.css">
+<style>
+:root{--wall:#0f4a52;--wall-deep:#0a343b;--coral:#c77a66;--coral-pale:#eccabc;--tile:#8d4329;--rose:#9c2436;--maiz:#d9a94e;--masa:#fbf3e6;--ink:#2a1712}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--wall-deep);color:var(--ink);font:300 18px/1.7 Karla,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul,ol,figure,blockquote,dl,dd{margin:0;padding:0}
+ul,ol{list-style:none}
+a{color:inherit;text-decoration:none}
+.rz{font-family:'Rozha One',serif;font-weight:400}
+.room{position:sticky;min-height:100vh;transform-origin:50% 20%;will-change:transform;box-shadow:0 -24px 60px rgba(20,8,4,.28)}
+.room>.dim{position:absolute;inset:0;background:#0b0504;opacity:var(--shade,0);pointer-events:none;z-index:40}
+
+/* 1. the teal wall with the paper flags */
+#wall{background:var(--wall);color:var(--masa);overflow:hidden;display:flex;flex-direction:column}
+#wall .paint{position:absolute;right:0;top:0;width:58%;height:100%;object-fit:cover;object-position:70% 55%;-webkit-mask-image:linear-gradient(90deg,transparent,#000 46%);mask-image:linear-gradient(90deg,transparent,#000 46%)}
+#wall .paint-low{position:absolute;inset:auto 0 0;height:46%;background:linear-gradient(0deg,rgba(8,42,48,.94),transparent)}
+.topline{position:relative;z-index:5;display:flex;justify-content:space-between;align-items:center;padding:26px 56px;font-size:13px;letter-spacing:.2em;text-transform:uppercase;font-weight:400}
+.topline a{border-bottom:1px solid rgba(251,243,230,.55);padding-bottom:4px}
+.picado{position:relative;z-index:4;margin:0 56px;display:flex;justify-content:space-between;gap:14px}
+.picado .cord{position:absolute;left:-60px;right:-60px;top:-34px;width:calc(100% + 120px);height:110px;overflow:visible}
+.picado .cord path{fill:none;stroke:rgba(251,243,230,.75);stroke-width:1.2;vector-effect:non-scaling-stroke}
+.flag{flex:1;position:relative;aspect-ratio:100/138;margin-top:var(--sag);transform-origin:50% 0;animation:breeze 6s ease-in-out infinite alternate;animation-delay:var(--lag)}
+.flag svg{position:absolute;inset:0;width:100%;height:100%;color:var(--paper);filter:drop-shadow(0 18px 22px rgba(0,20,24,.38))}
+.flag b{position:absolute;inset:0 0 6%;display:grid;place-items:center;font:400 min(13.4vw,23vh)/1 'Rozha One',serif;color:var(--cut)}
+@keyframes breeze{from{transform:rotate(calc(-2.2deg + (var(--mx,.5) - .5)*9deg)) skewX(-1.5deg)}to{transform:rotate(calc(2.2deg + (var(--mx,.5) - .5)*9deg)) skewX(1.8deg)}}
+.under{position:relative;z-index:5;margin:auto 56px 0;padding:34px 0 104px;display:grid;grid-template-columns:auto 1fr auto;gap:54px;align-items:end}
+.under .rz{font-size:min(5.4vw,78px);line-height:1}
+.under p{max-width:430px;color:#e6efe9}
+.mark47{text-align:right;font-size:13px;letter-spacing:.12em;text-transform:uppercase;line-height:1.5;font-weight:400}
+.mark47 strong{display:block;font:400 84px/.9 'Rozha One',serif;letter-spacing:0;color:var(--maiz)}
+
+/* 2. the coral wall with the painting */
+#retrato{background:linear-gradient(180deg,#d48f7c,var(--coral));display:grid;grid-template-columns:5fr 7fr;align-items:center;overflow:hidden}
+#retrato .hang{justify-self:center;width:min(31vw,44vh + 60px);margin:60px 0 60px 56px;position:relative}
+#retrato .hang img{width:100%;height:min(80vh,760px);object-fit:cover;object-position:50% 0;border-radius:2px;box-shadow:0 40px 70px rgba(80,25,12,.42)}
+#retrato .say{padding:70px 72px 90px 60px;color:#321108}
+#retrato h2{font-size:min(6.2vw,92px);line-height:1.02;color:#4a140c}
+#retrato blockquote{margin:34px 0 0;padding-left:28px;border-left:1px solid #7d2c1c;font-size:23px;line-height:1.55;max-width:640px;font-weight:400}
+#retrato cite{display:block;margin-top:12px;font-size:14px;font-style:normal;letter-spacing:.08em}
+#retrato .facts{display:flex;gap:44px;margin-top:40px;flex-wrap:wrap;font-weight:400;font-size:16px;line-height:1.5}
+#retrato .facts div{max-width:200px;border-top:1px solid rgba(74,20,12,.5);padding-top:12px}
+
+/* 3. the folded menu, ordered by number */
+#numeros{background:var(--masa);padding:66px 56px 108px;display:grid;grid-template-columns:300px 1fr;gap:56px;align-items:start}
+#numeros aside{position:relative;align-self:stretch;display:flex;flex-direction:column}
+#numeros h2{font-size:54px;line-height:1.04;color:var(--rose)}
+#numeros aside p{margin-top:16px;font-size:17px}
+.bignum{margin-top:auto;padding-top:26px}
+.bignum i{display:block;font:400 230px/.8 'Rozha One',serif;font-style:normal;color:var(--wall);letter-spacing:-.04em;transition:opacity .2s}
+.bignum span{display:block;margin-top:22px;font-weight:400;font-size:19px;line-height:1.35;min-height:52px}
+.carta{display:grid;grid-template-columns:1fr 1.95fr;perspective:2200px}
+.leaf{padding:38px 36px 40px;border:1px solid rgba(141,67,41,.35)}
+.leaf.dias{background:#f3d9a0;transform-origin:100% 50%;border-right:0;transform:rotateY(74deg);transition:transform 1.6s cubic-bezier(.2,.75,.2,1)}
+.leaf.lonche{background:#f2c9b4;box-shadow:0 26px 50px rgba(90,40,20,.16)}
+.unfolded .leaf.dias{transform:rotateY(0)}
+.leaf h3{font:400 30px/1.1 'Rozha One',serif;color:#5b1d12}
+.leaf h3+small{display:block;font-size:14px;font-weight:400;margin:6px 0 18px}
+.leaf.dias li{padding:8px 0;border-bottom:1px solid rgba(91,29,18,.2);font-size:17px;line-height:1.35;font-weight:400}
+.leaf.lonche ol{columns:2;column-gap:40px}
+.leaf.lonche li{break-inside:avoid;display:flex;gap:14px;padding:6.5px 0;border-bottom:1px solid rgba(91,29,18,.2);font-size:16.5px;line-height:1.35;font-weight:400;transition:padding .3s,color .3s}
+.leaf.lonche li b{font:400 18px/1.2 'Rozha One',serif;min-width:26px;color:var(--rose)}
+.leaf.lonche li.sel{padding-left:12px;color:var(--rose)}
+
+/* 4. plates, pulled along the tiled floor */
+#platos{background:var(--tile) repeating-linear-gradient(45deg,rgba(0,0,0,.09) 0 1px,transparent 1px 92px);color:var(--masa);padding:62px 0 100px;display:flex;flex-direction:column;justify-content:center;overflow:hidden}
+#platos header{display:flex;justify-content:space-between;align-items:end;gap:40px;padding:0 56px 34px}
+#platos h2{font-size:min(5.6vw,82px);line-height:1}
+#platos header p{max-width:380px}
+.pull{display:flex;align-items:center;gap:30px;overflow-x:auto;padding:10px 56px 20px;scrollbar-width:none;cursor:grab}
+.pull::-webkit-scrollbar{display:none}
+.pull figure{flex:none;user-select:none}
+.pull img{pointer-events:none;object-fit:cover;height:52vh;width:auto;max-width:none;display:block;box-shadow:0 26px 44px rgba(30,8,2,.4)}
+.pull .oval img{width:62vh;height:46vh;border-radius:50%;border:7px solid #f6e7cf;outline:1px solid #7a2d17;outline-offset:-13px}
+.pull figcaption{margin-top:16px;font-size:16px;max-width:430px;line-height:1.45}
+.pull .oval figcaption{text-align:center;margin-inline:auto}
+
+/* 5. words pinned on the line */
+#cordel{background:var(--coral-pale);padding:60px 56px 110px;overflow:hidden;display:flex;flex-direction:column;justify-content:center}
+#cordel h2{font-size:min(5vw,74px);line-height:1.04;color:var(--rose);max-width:900px}
+.line{position:relative;display:grid;grid-template-columns:1.15fr .9fr 1.2fr 1fr;gap:26px;margin-top:64px;align-items:start}
+.line::before{content:"";position:absolute;left:-60px;right:-60px;top:-10px;border-top:1px solid #7d4a3a}
+.slip{position:relative;background:#fffaf2;padding:36px 26px 26px;transform-origin:50% -10px;transform:rotate(var(--t));transition:transform .7s cubic-bezier(.3,1.6,.5,1);box-shadow:0 18px 30px rgba(110,50,30,.16)}
+.slip::before{content:"";position:absolute;left:50%;top:-22px;width:9px;height:38px;margin-left:-5px;background:linear-gradient(90deg,#c79a63,#e7c797);border-radius:2px}
+.slip:hover{transform:rotate(calc(var(--t)*-1.8))}
+.slip p{font-size:18px;line-height:1.55}
+.slip span{display:block;margin-top:16px;font-size:14px;font-weight:500;color:var(--tile)}
+.slip.lead p{font:400 27px/1.25 'Rozha One',serif;color:var(--wall)}
+
+/* 6. the road */
+#camino{background:#3b6fa5;color:var(--masa);overflow:hidden;display:grid;grid-template-columns:1.15fr 1fr;align-items:end}
+#camino>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 16%}
+#camino .way{position:relative;z-index:3;padding:64px 56px 120px;align-self:start;color:#fff}
+#camino h2{font-size:min(6.4vw,96px);line-height:1;text-shadow:0 2px 24px rgba(20,50,90,.45)}
+#camino .shield{width:128px;margin-bottom:26px;display:block}
+.slab{position:relative;z-index:3;background:var(--wall-deep);padding:50px 52px 112px;align-self:stretch;display:flex;flex-direction:column;justify-content:center}
+.slab h3{font:400 34px/1.15 'Rozha One',serif;color:var(--maiz)}
+.slab address{font-style:normal;font-size:21px;line-height:1.5;margin-top:10px;font-weight:400}
+.slab dl{margin:28px 0;border-top:1px solid rgba(251,243,230,.25)}
+.slab dl div{display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px solid rgba(251,243,230,.25);font-size:18px;font-weight:400}
+.slab .ring{display:inline-block;align-self:start;border:1px solid var(--maiz);padding:14px 26px;font-size:13px;font-weight:500;letter-spacing:.18em;text-transform:uppercase;transition:background .3s,color .3s}
+.slab .ring:hover{background:var(--maiz);color:var(--wall-deep)}
+#nowopen{font-weight:400;margin-top:16px;color:#f0d59d}
+
+@media(max-width:820px){
+.room{position:relative!important;top:auto!important;min-height:0;transform:none!important}
+.room>.dim{display:none}
+#wall{min-height:100svh}
+#wall .paint{width:100%;height:60%;top:auto;bottom:0;object-position:62% 60%;-webkit-mask-image:linear-gradient(180deg,transparent,#000 40%);mask-image:linear-gradient(180deg,transparent,#000 40%)}
+#wall .paint-low{height:64%;background:linear-gradient(0deg,rgba(8,42,48,.97) 45%,transparent)}
+.topline{padding:20px;font-size:11px;letter-spacing:.12em}
+.picado{margin:14px 20px 0;display:grid;grid-template-columns:repeat(3,1fr);gap:26px 10px}
+.picado .flag{margin-top:0;aspect-ratio:100/112}
+#retrato .facts div{max-width:none;width:100%}#retrato .facts{gap:18px}
+.picado .cord{display:none}
+.picado::before,.picado::after{content:"";position:absolute;left:-20px;right:-20px;top:3px;border-top:1px solid rgba(251,243,230,.6)}
+.picado::after{top:calc(50% + 16px)}
+.flag b{font-size:25vw}
+.under{margin:auto 20px 0;padding:24px 0 88px;grid-template-columns:1fr auto;gap:14px}
+.under .rz{font-size:38px}
+.under p{grid-column:1/-1;grid-row:2;font-size:16px;line-height:1.5}
+.mark47{font-size:11px}.mark47 strong{font-size:52px}
+#retrato{grid-template-columns:1fr}
+#retrato .hang{width:auto;margin:34px 44px 0}
+#retrato .hang img{height:auto;aspect-ratio:53/95}
+#retrato .say{padding:40px 22px 64px}
+#retrato h2{font-size:44px}
+#retrato blockquote{font-size:20px;padding-left:18px}
+#numeros{grid-template-columns:1fr;padding:56px 20px 64px;gap:28px}
+#numeros h2{font-size:42px}
+.bignum{display:flex;gap:18px;align-items:center;padding-top:22px}.bignum i{font-size:104px;min-width:118px}.bignum span{margin:0}
+.carta{grid-template-columns:1fr}
+.leaf{padding:28px 22px}.leaf.dias{transform:none;border-right:1px solid rgba(141,67,41,.35);border-bottom:0}
+.leaf.lonche ol{columns:1}
+#platos{padding:56px 0 60px}
+#platos header{display:block;padding:0 20px 26px}#platos h2{font-size:44px;margin-bottom:12px}
+.pull{padding:6px 20px 14px;gap:18px;scroll-snap-type:x proximity}
+.pull figure{scroll-snap-align:center}
+.pull img{height:330px}.pull .oval img{width:310px;height:236px}
+.pull figcaption{max-width:290px}
+#cordel{padding:56px 20px 66px}#cordel h2{font-size:40px}
+.line{grid-template-columns:1fr;gap:44px;margin-top:52px}
+.line::before{display:none}
+#camino{grid-template-columns:1fr}
+#camino>img{height:480px;bottom:auto}
+#camino .way{padding:46px 20px 0;height:480px}
+#camino h2{font-size:50px}#camino .shield{width:92px}
+.slab{padding:42px 22px 120px}
+}
+@media(prefers-reduced-motion:reduce){.flag{animation:none}.leaf.dias{transition:none}}
+</style></head>
+<body data-book="book.html" data-pvlabel="A preview made for Rosie's Place">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="papel" viewBox="0 0 100 138" preserveAspectRatio="none"><path fill="currentColor" fill-rule="evenodd" d="M0 0H100V124a8.33 10 0 0 1-16.66 0a8.33 10 0 0 1-16.67 0a8.33 10 0 0 1-16.67 0a8.33 10 0 0 1-16.67 0a8.33 10 0 0 1-16.67 0a8.33 10 0 0 1-16.66 0ZM8 8l3.500-4 3.500 4-3.500 4ZM22 8l3.500-4 3.500 4-3.500 4ZM36 8l3.500-4 3.500 4-3.500 4ZM50 8l3.500-4 3.500 4-3.500 4ZM64 8l3.500-4 3.500 4-3.500 4ZM78 8l3.500-4 3.500 4-3.500 4ZM5 24q5 6 0 12q-3-6 0-12ZM5 48q5 6 0 12q-3-6 0-12ZM5 72q5 6 0 12q-3-6 0-12ZM95 24q-5 6 0 12q3-6 0-12ZM95 48q-5 6 0 12q3-6 0-12ZM95 72q-5 6 0 12q3-6 0-12ZM50 108q7-8 14 0q-7 8-14 0ZM50 108q-7-8-14 0q7 8 14 0ZM18 110q5-6 10 0q-5 6-10 0ZM72 110q5-6 10 0q-5 6-10 0ZM8.300 122a2 2.500 0 1 0 .1 0ZM25 122a2 2.500 0 1 0 .1 0ZM41.600 122a2 2.500 0 1 0 .1 0ZM58.300 122a2 2.500 0 1 0 .1 0ZM75 122a2 2.500 0 1 0 .1 0ZM91.600 122a2 2.500 0 1 0 .1 0Z"/></symbol></svg>
+
+<section class="room" id="wall">
+  <img class="paint" src="img/gm08.jpg" alt="Red roses against the teal wall at Rosie's Place"><div class="paint-low"></div>
+  <div class="topline"><span>Highway 208, Smith Valley, Nevada</span><a href="book.html">(775) 465-0041</a></div>
+  <h1 class="picado" aria-label="Rosie's Place and Cantina">
+    <svg class="cord" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M0 8Q50 78 100 8"/></svg>
+    <span class="flag" style="--sag:0px;--lag:-1s;--paper:#c77a66;--cut:#fbf3e6"><svg><use href="#papel"/></svg><b>R</b></span>
+    <span class="flag" style="--sag:14px;--lag:-3.2s;--paper:#d9a94e;--cut:#6b1a26"><svg><use href="#papel"/></svg><b>O</b></span>
+    <span class="flag" style="--sag:22px;--lag:-2s;--paper:#9c2436;--cut:#fbf3e6"><svg><use href="#papel"/></svg><b>S</b></span>
+    <span class="flag" style="--sag:22px;--lag:-4.6s;--paper:#f3e3c8;--cut:#0f4a52"><svg><use href="#papel"/></svg><b>I</b></span>
+    <span class="flag" style="--sag:14px;--lag:-.4s;--paper:#c77a66;--cut:#fbf3e6"><svg><use href="#papel"/></svg><b>E</b></span>
+    <span class="flag" style="--sag:0px;--lag:-2.7s;--paper:#d9a94e;--cut:#6b1a26"><svg><use href="#papel"/></svg><b>’S</b></span>
+  </h1>
+  <div class="under"><div class="rz">Place<br>&amp; Cantina</div>
+    <p>Mexican plates and American standards, from morning huevos rancheros to dinnertime, seven days a week.</p>
+    <div class="mark47"><strong>4.7</strong>331 Google reviews</div></div>
+  <div class="dim"></div>
+</section>
+
+<section class="room" id="retrato">
+  <figure class="hang tilt" data-reveal><img src="img/gm07.jpg" alt="The embroidered sombrero and the painting of a woman on horseback in the dining room"></figure>
+  <div class="say">
+    <h2 class="rz" data-reveal>It is called Rosie’s because there is a Rosie.</h2>
+    <blockquote data-reveal>“Owned by Rosie Sanders, who brings her Mexican heritage and warm hospitality to every dish”<cite>Mr J, Google review</cite></blockquote>
+    <div class="facts" data-reveal><div>Teal tablecloths, coral walls and a hat you will remember</div><div>Cantina bar, with margaritas</div><div>Seating inside and out, or curbside pickup</div></div>
+  </div><div class="dim"></div>
+</section>
+
+<section class="room" id="numeros">
+  <aside><h2 class="rz">Just say the number.</h2><p>Combination plates come with your choice of rice, beans or fresh green salad.</p>
+    <div class="bignum" aria-hidden="true"><i id="bn">12</i><span id="bt">Chile Verde, pork in green sauce</span></div></aside>
+  <div class="carta" id="carta">
+    <div class="leaf dias"><h3>Buenos Dias</h3><small>The breakfast side</small>
+      <ul><li>Chile Relleno with rice and beans</li><li>Breakfast Burritos</li><li>Huevos Rancheros</li><li>Quesadilla Grande Veggie</li><li>Machaca con Huevos</li><li>Chorizo con Huevos</li><li>Cheese &amp; Vegetables Omelette</li><li>Rosie’s French Toast, two eggs, bacon or sausage</li><li>Waffle, two eggs, bacon or sausage</li><li>Avocado Toast with two eggs</li></ul></div>
+    <div class="leaf lonche"><h3>Platillos Combinados</h3><small>The lunch side</small>
+      <ol id="plates"><li><b>1</b>Two Tamales</li><li><b>2</b>Two Tostadas, chicken or beef</li><li><b>3</b>Two Enchiladas: chicken, cheese or beef</li><li><b>4</b>One Chile Relleno</li><li><b>6</b>Tamale &amp; Enchilada</li><li><b>8</b>Chicken or Beef Burrito</li><li><b>9</b>Three Taquitos</li><li><b>10</b>Two Flautas</li><li><b>11</b>Chimichanga, chicken or beef</li><li class="sel"><b>12</b>Chile Verde, pork in green sauce</li><li><b>13</b>Chile Colorado, beef &amp; red sauce</li><li><b>14</b>Carne Asada</li><li><b>15</b>Bisteck Ranchero</li><li><b>16</b>Taco Salad</li><li><b>19</b>Pork Carnitas</li><li><b>21</b>Machaca or Chorizo con Huevos</li><li><b>22</b>Supreme Nachos</li><li><b>24</b>Rosie’s Cheeseburger, fries or salad</li><li><b>25</b>Fish &amp; Chips</li><li><b>27</b>Two Tacos: chicken, al pastor, carnitas or asada</li></ol></div>
+  </div><div class="dim"></div>
+</section>
+
+<section class="room" id="platos">
+  <header><h2 class="rz">Bring a real appetite.</h2><p>“portions that neither one of us could finish” is how Eddie put it on Google, about the enchiladas and the chimichanga.</p></header>
+  <div class="pull" id="pull" data-cursor="Drag">
+    <figure class="oval"><img src="img/gm01.jpg" alt="Crisp golden tortillas with guacamole, rice and beans"><figcaption>Crisp and golden, with guacamole, rice and beans</figcaption></figure>
+    <figure><img src="img/gm02.jpg" alt="The coral dining room with teal tablecloths and tiled floor"><figcaption>The coral dining room</figcaption></figure>
+    <figure class="oval"><img src="img/gm04.jpg" alt="Green chile plate with rice, beans and a roasted pepper"><figcaption>Rice, beans, a roasted pepper and tortillas kept warm in foil</figcaption></figure>
+    <figure class="oval"><img src="img/gm09.jpg" alt="Crisp fried tortilla plate with salad"><figcaption>Extra crisp, with the fresh green salad</figcaption></figure>
+    <figure><img src="img/gm00.jpg" alt="The front of Rosie's Place with its yellow sign and paper flags"><figcaption>Look for the yellow sign and the paper flags</figcaption></figure>
+  </div><div class="dim"></div>
+</section>
+
+<section class="room" id="cordel">
+  <h2 class="rz">Kind words on the clothesline.</h2>
+  <div class="line">
+    <div class="slip lead" style="--t:-1.6deg"><p>“if you love Mexican food you should definitely go out of your way to eat here”</p><span>Jake Vanderford, Google review</span></div>
+    <div class="slip" style="--t:1.3deg"><p>“Rosie took good care of us and was very friendly. She makes a good Margarita!”</p><span>Suzanne Miladin, Google review</span></div>
+    <div class="slip" style="--t:-.8deg"><p>“the atmosphere in the dining room is very cozy and welcoming.”</p><span>Eddie, Google review</span></div>
+    <div class="slip" style="--t:1.8deg"><p>“A great place that serves its patrons and community with grace and a smile.”</p><span>Carson Valley Florist, Google review</span></div>
+  </div><div class="dim"></div>
+</section>
+
+<section class="room" id="camino">
+  <img src="img/gm05.jpg" alt="The hills of Smith Valley seen from the parking lot">
+  <div class="way">
+    <svg class="shield" viewBox="0 0 120 120" role="img" aria-label="Nevada route 208"><path d="M14 10H106V66L60 112L14 66Z" fill="#fbf3e6" stroke="#2a1712" stroke-width="1.500"/><text x="60" y="36" text-anchor="middle" font-family="Karla" font-weight="500" font-size="13" letter-spacing="3" fill="#2a1712">NEVADA</text><text x="60" y="76" text-anchor="middle" font-family="Rozha One" font-size="40" fill="#2a1712">208</text></svg>
+    <h2 class="rz">Worth pulling<br>over for.</h2></div>
+  <div class="slab"><h3>Rosie’s Place &amp; Cantina</h3><address>2881 NV-208<br>Wellington, NV 89444</address>
+    <p id="nowopen"></p>
+    <dl><div><dt>Monday to Saturday</dt><dd>8 AM to 7:30 PM</dd></div><div><dt>Sunday</dt><dd>11 AM to 7 PM</dd></div></dl>
+    <a class="ring" href="book.html">Call (775) 465-0041</a></div>
+</section>
+
+<script src="../fx/fx.js"></script>
+<script>
+(()=>{
+const rooms=[...document.querySelectorAll('.room')],phone=matchMedia('(max-width:820px)');
+const seat=()=>rooms.forEach(r=>r.style.top=Math.min(0,innerHeight-r.offsetHeight)+'px');
+function stack(){ if(phone.matches)return;
+  rooms.forEach((r,i)=>{const n=rooms[i+1]; if(!n)return; const p=Math.max(0,Math.min(1,1-n.getBoundingClientRect().top/innerHeight));
+    r.style.transform=p?`scale(${1-p*.07})`:''; r.style.setProperty('--shade',(p*.55).toFixed(2));}); }
+addEventListener('resize',()=>{seat();stack()}); addEventListener('load',()=>{seat();stack()}); addEventListener('scroll',stack,{passive:true}); seat(); stack();
+new IntersectionObserver((e,o)=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('unfolded');o.disconnect()}}),{threshold:.3}).observe(document.getElementById('carta'));
+const li=[...document.querySelectorAll('#plates li')],bn=document.getElementById('bn'),bt=document.getElementById('bt');let k=9,hold=false;
+const pick=i=>{li[k].classList.remove('sel');k=i;li[k].classList.add('sel');const b=li[k].querySelector('b').textContent;bn.textContent=b;bt.textContent=li[k].textContent.slice(b.length)};
+li.forEach((l,i)=>{l.onmouseenter=()=>{hold=true;pick(i)};l.onmouseleave=()=>hold=false}); setInterval(()=>hold||pick((k+1)%li.length),2600);
+const t=document.getElementById('pull');let d=0,x0,s0; t.onpointerdown=e=>{if(e.pointerType!=='mouse')return;d=1;x0=e.clientX;s0=t.scrollLeft;window.__dragged=false}; addEventListener('pointermove',e=>{if(!d)return;if(Math.abs(e.clientX-x0)>5)window.__dragged=true;t.scrollLeft=s0-(e.clientX-x0)}); addEventListener('pointerup',()=>d=0);
+const f=new Intl.DateTimeFormat('en-US',{timeZone:'America/Los_Angeles',weekday:'short',hour:'numeric',minute:'numeric',hour12:false}).formatToParts(new Date()),g=n=>f.find(p=>p.type===n).value,m=(+g('hour')%24)*60+ +g('minute'),sun=g('weekday')==='Sun',a=sun?660:480,z=sun?1140:1170;
+document.getElementById('nowopen').textContent=m>=a&&m<z?`Open right now, until ${sun?'7':'7:30'} tonight`:m<a?`Opening at ${sun?'11':'8'} this morning`:`Closed for tonight. Back ${g('weekday')==='Sat'?'Sunday at 11':'tomorrow at 8'}`;
+})();
+</script></body></html>
