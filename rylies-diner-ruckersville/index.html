@@ -1,0 +1,111 @@
+<!doctype html><html lang="en"><head><meta name="robots" content="noindex,nofollow"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rylie's Diner, Ruckersville VA</title>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Petrona:ital,wght@0,300;0,500;1,400;1,600&family=Hanken+Grotesk:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../fx/fx.css">
+<style>
+:root{--cran:#7d2138;--deep:#241014;--awn:#1d4a3c;--awn2:#12312a;--tea:#b9702f;--bone:#f4efe6;--pink:#e9ccc6}
+*{box-sizing:border-box;margin:0}body{background:var(--deep);color:var(--bone);font:300 18px/1.65 'Hanken Grotesk',sans-serif}
+h1,h2,h3{font-family:'Petrona',serif;font-weight:600;font-style:italic;letter-spacing:-.03em;line-height:.95}
+a{color:inherit}
+
+.mug{position:relative;height:100vh;min-height:660px;overflow:hidden}
+.mug .shot{position:absolute;left:17vw;top:0;width:104vw;height:100%;background:url(img/gm08.jpg) 50% 46%/cover}
+.mug .dim{position:absolute;inset:0;background:linear-gradient(90deg,var(--deep) 17%,rgba(36,16,20,.82) 33%,rgba(36,16,20,0) 52%),linear-gradient(0deg,rgba(36,16,20,.9),rgba(36,16,20,0) 30%)}
+.mug canvas{position:absolute;left:38vw;top:0;width:44vw;height:52vh;pointer-events:none}
+.mug h1{position:absolute;left:4vw;top:19vh;font-size:min(13vw,28vh);line-height:.8;color:#fff}.mug h1 .wd{display:block;padding-right:.12em}.mug h1 .wd+.wd{margin-left:.34em;color:var(--pink)}
+.mug .intro{position:absolute;left:4.3vw;top:calc(22vh + min(25vw,50vh));width:25vw;min-width:300px;font-size:19px;line-height:1.55;color:#eadfd8}
+.mug .foot{position:absolute;left:4.3vw;right:4.3vw;bottom:4.6vh;display:flex;justify-content:space-between;font-size:16px;font-weight:400}
+
+.jar{display:grid;grid-template-columns:34vw 1fr;gap:4vw;background:var(--awn2);padding:0 6vw 0 4vw}
+.jar .hold{position:sticky;top:0;height:100vh;display:grid;place-items:center}.jar svg{height:74vh}
+.jar .words{padding:34vh 0 40vh}.jar .words p{font:500 min(4.6vw,76px)/1.14 'Petrona',serif;letter-spacing:-.02em}.jar .words i{font-style:normal;opacity:.17;transition:opacity .5s}.jar .words i.lit{opacity:1}.jar .words span{display:block;margin-top:34px;color:#b7cbc1;font-size:17px}
+
+.col{position:relative;height:215vh;background:var(--bone);color:var(--cran);overflow:hidden}
+.col figure{position:absolute;margin:0;overflow:hidden}.col figure img{width:100%;height:100%;object-fit:cover;display:block;transition:transform 1.4s}.col figure:hover img{transform:scale(1.05)}
+.col .w{position:absolute;z-index:2;font:italic 600 24vw/.8 'Petrona',serif;letter-spacing:-.05em}
+.col .cap{position:absolute;width:19vw;font-size:17px;color:#5b4446;line-height:1.55}
+
+.lst{background:var(--cran);padding:15vh 4.3vw 16vh}.lst>h2{font-size:min(5.4vw,92px);font-weight:400;max-width:15em;margin-bottom:8vh}
+.lst .r{display:flex;align-items:baseline;justify-content:space-between;gap:4vw;padding:2.5vh 0;border-top:1px solid rgba(244,239,230,.28);transition:padding .5s cubic-bezier(.2,.8,.2,1)}.lst .r:last-of-type{border-bottom:1px solid rgba(244,239,230,.28)}
+.lst .r b{font:500 min(3.7vw,62px)/1.05 'Petrona',serif;letter-spacing:-.02em}.lst .r span{max-width:21em;text-align:right;color:var(--pink);font-size:16px}.lst .r:hover{padding-left:3vw}.lst .float{border-radius:50%;width:350px;height:350px}
+
+.ticker{background:var(--bone);color:var(--awn);padding:13px 0;border-top:1px solid rgba(29,74,60,.35);border-bottom:1px solid rgba(29,74,60,.35);font-size:13px;letter-spacing:.3em;text-transform:uppercase}.ticker span{padding-right:64px}
+
+.hs{background:var(--awn)}.hs .hs-track{gap:0;padding:0;height:100vh}.hs .pic{flex:0 0 46vw;background:url(img/gm03.jpg) 50% 72%/cover}
+.hs blockquote{margin:0;flex:0 0 44vw;padding:0 4vw 8vh;justify-content:center;border-right:1px solid rgba(244,239,230,.2);display:flex;flex-direction:column}.hs blockquote p{font:300 min(2.9vw,46px)/1.22 'Petrona',serif}.hs cite{font-style:normal;margin-top:26px;color:#bcd3c8;font-size:16px}
+.hs .sc{flex:0 0 40vw;padding:0 4vw 8vh;display:flex;flex-direction:column;justify-content:center;background:var(--bone);color:var(--awn)}.hs .sc b{display:block;font:italic 600 min(21vw,42vh)/.8 'Petrona',serif;letter-spacing:-.06em}.hs .sc p{margin-top:5vh;font-size:20px;max-width:17em}
+
+.door{position:relative;min-height:106vh;overflow:hidden;display:flex;align-items:center;padding:10vh 4.3vw 16vh}.door .blur{position:absolute;inset:-60px;background:url(img/gm04.jpg) 50% 58%/cover;filter:blur(14px) brightness(.42)}
+.door .glass{position:relative;width:49vw;padding:6vh 3.6vw;background:rgba(36,16,20,.66);border-color:rgba(233,204,198,.35);border-radius:3px}.door h2{font-size:min(5.2vw,88px)}.door address{font-style:normal;font-size:22px;line-height:1.45;margin:26px 0 24px}
+.door ul{padding:0;list-style:none;margin-bottom:28px}.door li{display:flex;justify-content:space-between;padding:10px 0;border-top:1px solid rgba(233,204,198,.28)}.door li.on{color:#f0bd86;font-weight:500}
+.door .tel{display:inline-block;border:1px solid var(--pink);padding:13px 26px;font-size:14px;font-weight:500;letter-spacing:.14em;text-decoration:none;transition:.3s}.door .tel:hover{background:var(--pink);color:var(--deep)}
+.door .front{position:absolute;right:6vw;top:9vh;width:32vw;height:80vh;background:url(img/gm00.jpg) 50% 22%/cover;box-shadow:0 40px 90px rgba(0,0,0,.45)}
+
+@media(max-width:820px){
+.mug{height:auto;min-height:0;padding:0 22px 96px}.mug .shot{position:relative;left:-22px;width:100vw;height:98vw;background-position:38% 60%}.mug .dim{inset:auto 0 auto 0;top:0;height:98.5vw;background:linear-gradient(0deg,var(--deep),rgba(36,16,20,0) 30%)}.mug canvas{left:10vw;width:80vw;height:44vw}
+.mug h1{position:relative;left:-3px;top:0;margin-top:8px;font-size:27vw;line-height:.82}.mug .intro{position:relative;left:0;top:0;width:auto;margin-top:22px}.mug .foot{position:relative;left:0;right:0;bottom:0;margin-top:26px;display:block;line-height:1.8}.mug .foot span{display:block}
+.jar{grid-template-columns:1fr;padding:60px 22px 70px}.jar .hold{position:relative;height:auto;margin-bottom:34px}.jar svg{height:270px}.jar .words{padding:0}.jar .words p{font-size:33px;line-height:1.17}
+.col .w{font-size:25vw!important}.col figure{height:80vw!important}.col .cap{margin-bottom:14px}
+.lst{padding:70px 22px}.lst>h2{font-size:41px;margin-bottom:36px}.lst .r{display:block;padding:18px 0}.lst .r b{font-size:29px;display:block}.lst .r span{text-align:left;display:block;margin-top:6px}
+.hs-sticky{padding:0!important}.hs .hs-track{padding:0!important;height:auto;gap:0!important}.hs .pic{height:auto!important}.hs blockquote,.hs .sc{padding:56px 24px 64px}.hs blockquote p{font-size:27px}.hs .sc b{font-size:38vw}
+.door{display:block;padding:40px 14px 100px}.door .front{position:relative;right:0;top:0;width:100%;height:112vw;margin-bottom:14px}.door .glass{width:100%;padding:34px 22px}.door h2{font-size:42px}
+}
+</style></head>
+<body data-book="book.html" data-pvlabel="A preview made for Rylie's Diner">
+<section class="mug" id="mug"><div class="shot" role="img" aria-label="A diner mug that reads This coffee is V strong"></div><div class="dim"></div><canvas id="steam" width="620" height="460"></canvas>
+ <h1 class="split">Rylie's Diner</h1>
+ <p class="intro">Home style cooking on Seminole Trail, and a mug that tells you what you're in for.</p>
+ <div class="foot"><span>8726 Seminole Trail, Ruckersville, Virginia</span><span id="now"></span></div></section>
+
+<section class="jar" id="jar"><div class="hold"><svg viewBox="0 0 252 400" aria-label="A mason jar filling with sweet tea"><defs><clipPath id="in"><path d="M44 84c-14 10-20 22-20 40v226c0 20 12 32 32 32h128c20 0 32-12 32-32V124c0-18-6-30-20-40z"/></clipPath></defs>
+ <g clip-path="url(#in)"><g id="tea"><path d="M-240 12q30-14 60 0t60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0V420H-240z" fill="#b9702f"><animateTransform attributeName="transform" type="translate" from="0 0" to="120 0" dur="5s" repeatCount="indefinite"/></path></g><g fill="rgba(255,255,255,.2)" stroke="rgba(255,255,255,.45)"><rect x="62" y="250" width="46" height="46" rx="8" transform="rotate(14 85 273)"/><rect x="128" y="206" width="48" height="48" rx="8" transform="rotate(-18 152 230)"/><rect x="92" y="156" width="42" height="42" rx="8" transform="rotate(32 113 177)"/></g></g>
+ <g fill="none" stroke="#e8efe9" stroke-width="1.6"><path d="M44 84c-14 10-20 22-20 40v226c0 20 12 32 32 32h128c20 0 32-12 32-32V124c0-18-6-30-20-40z"/><path d="M44 84V40h152v44M40 52h160M40 64h160M44 76h152"/><path d="M216 150c34-4 34 130 0 126"/></g></svg></div>
+ <div class="words"><p id="lit">“The food genuinely tastes like it was cooked in your grandma's kitchen—down-home, comforting, and served with sweet tea in a mason jar.”</p><span>Rachel Atwell, Google review</span></div></section>
+
+<section class="col">
+ <div class="w" style="left:3vw;top:9vh">Gravy</div>
+ <figure style="left:37vw;top:38vh;width:34vw;height:68vh" data-speed=".05"><img src="img/gm04.jpg" alt="Steak in brown gravy with mashed potatoes, mac and cheese and toast"></figure>
+ <figure style="left:4vw;top:66vh;width:27vw;height:58vh" data-speed=".16"><img src="img/gm07.jpg" alt="Biscuits under white gravy with hash browns"></figure>
+ <div class="cap" style="right:4vw;top:60vh">Brown on the steak and the mashed potatoes. White, with plenty of pepper, on the biscuits.</div>
+ <div class="w" style="right:3vw;top:105vh;color:var(--awn)" data-speed="-.06">then</div>
+ <figure style="left:8vw;top:139vh;width:50vw;height:62vh" data-speed=".04"><img src="img/gm01.jpg" alt="Eggs, home fries, pancakes and orange juice in a jar"></figure>
+ <div class="w" style="right:4vw;top:157vh" data-speed=".09">eggs</div>
+</section>
+
+<div class="marq ticker"><div><span>Country fried steak</span><span>Stewed tomatoes</span><span>Cream chip beef</span><span>Flounder</span><span>Onion rings</span><span>Biscuits and gravy</span><span>Pork barbecue</span><span>Country fried steak</span><span>Stewed tomatoes</span><span>Cream chip beef</span><span>Flounder</span><span>Onion rings</span><span>Biscuits and gravy</span><span>Pork barbecue</span></div></div>
+
+<section class="lst hoverlist"><h2>Seven good reasons to pull over</h2>
+ <div class="r" data-img="img/gm04.jpg"><b>Country fried steak</b><span>“The country fried steak &amp; potatoes are absolutely amazing.” Scorpio</span></div>
+ <div class="r" data-img="img/gm05.jpg"><b>Club sandwich</b><span>Stacked, pinned with a pick, fries alongside</span></div>
+ <div class="r"><b>Bacon cheeseburger</b><span>“fresh, not frozen, with lots of bacon and cheddar cheese” Mary Hogge</span></div>
+ <div class="r"><b>Flounder and stewed tomatoes</b><span>“Great flounder (2 large pieces)” Jamie Brown Hartman</span></div>
+ <div class="r" data-img="img/gm07.jpg"><b>Biscuits and gravy</b><span>With crisp hash browns, if you like</span></div>
+ <div class="r"><b>Onion rings</b><span>“freshly made and wonderful” Mary Hogge</span></div>
+ <div class="r" data-img="img/gm06.jpg"><b>A sub and chips</b><span>Lettuce, tomato, toasted roll</span></div>
+</section>
+
+<section class="hs"><div class="hs-sticky"><div class="hs-track">
+ <div class="pic" role="img" aria-label="The dining room at Rylie's Diner"></div>
+ <blockquote><p>“Amazing atmosphere for the small town diner feel, really made me feel like I was back in Texas.”</p><cite>Scorpio</cite></blockquote>
+ <blockquote><p>“Came here for breakfast after talking to locals about where to eat.”</p><cite>Michael Taitt, who also reports “that good ice” in the drinks</cite></blockquote>
+ <blockquote><p>“Finding a true mom-and-pop diner feels almost impossible these days, but this place is the real deal.”</p><cite>Rachel Atwell</cite></blockquote>
+ <div class="sc"><b>4.4</b><p>That's the score after 641 Google reviews. “And we loved our waitress!” wrote Mary.</p></div>
+</div></div></section>
+
+<section class="door"><div class="blur"></div><div class="front" role="img" aria-label="The front door of Rylie's Diner under its green awning"></div>
+ <div class="glass"><h2>Green awning, good coffee.</h2><address>8726 Seminole Trail<br>Ruckersville, VA 22968</address><ul id="hrs"><li><span>Tuesday to Sunday</span><span>8 am to 3 pm</span></li><li><span>Monday</span><span>Closed</span></li></ul><a class="tel" href="tel:+14349900288">(434) 990-0288</a></div></section>
+
+<script src="../fx/fx.js"></script>
+<script>
+(()=>{const still=location.hash==='#static',q=s=>document.querySelector(s);
+const w=new Date(new Date().toLocaleString('en-US',{timeZone:'America/New_York'})),d=w.getDay(),t=w.getHours()+w.getMinutes()/60;
+q('#now').textContent=d!=1&&t>=8&&t<15?'Pouring now, until 3 pm':d!=1&&t<8?'Opens at 8 this morning':d==0||(d==1&&t>=24)?'Back Tuesday at 8 am':'Opens tomorrow at 8 am';q('#hrs').children[d==1?1:0].className='on';
+// each word lights as the jar fills
+const L=q('#lit');L.innerHTML=L.textContent.split(' ').map(x=>`<i>${x}</i>`).join(' ');const I=[...L.children],tea=q('#tea');
+const go=()=>{const r=q('.words').getBoundingClientRect(),m=innerWidth<=820;let p=still?1:m?(innerHeight*.82-r.top)/(innerHeight*.6):(innerHeight*.35-r.top)/(r.height-innerHeight*.85);p=Math.max(0,Math.min(1,p));I.forEach((e,i)=>e.classList.toggle('lit',i/I.length<p*1.04));tea.setAttribute('transform',`translate(0 ${385-p*275})`)};addEventListener('scroll',go,{passive:true});go();
+// steam off the mug, leans with the cursor
+const c=q('#steam'),x=c.getContext('2d');let P=[],lean=0;addEventListener('mousemove',e=>lean=(e.clientX/innerWidth-.6)*1.4);
+const f=()=>{if(scrollY<innerHeight){if(P.length<46&&Math.random()<.3)P.push({x:c.width*(.3+Math.random()*.4),y:c.height*.8,r:14+Math.random()*16,a:0,l:0,s:Math.random()*6});x.clearRect(0,0,c.width,c.height);P=P.filter(p=>p.l<1);P.forEach(p=>{p.l+=.0042;p.y-=1.25;p.x+=Math.sin(p.l*9+p.s)*.7+lean*p.l*1.6;p.r+=.2;const a=Math.sin(p.l*Math.PI)*.1,g=x.createRadialGradient(p.x,p.y,0,p.x,p.y,p.r*1.7);g.addColorStop(0,`rgba(255,250,244,${a})`);g.addColorStop(1,'rgba(255,250,244,0)');x.fillStyle=g;x.beginPath();x.arc(p.x,p.y,p.r*1.7,0,7);x.fill()})}requestAnimationFrame(f)};if(!still)f();
+})();
+</script></body></html>
