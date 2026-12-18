@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="en">
+<head><meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Atlantic View Cafe · 4 East Street, Newquay</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;0,900;1,400;1,600&family=Outfit:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../fx/fx.css">
+<style>
+:root{--tide:#1d4a50;--abyss:#122e33;--slate:#2a2e31;--foam:#f3efe6;--sand:#e4d6bd;--gold:#c9a85a;--coral:#b9644e;--mist:#9fb7b4}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Outfit',system-ui,sans-serif;font-weight:300;background:var(--foam);color:var(--slate);line-height:1.6;overflow-x:clip}
+img{display:block}
+.pf{font-family:'Playfair Display',Georgia,serif}
+.kick{font-size:12px;font-weight:400;letter-spacing:.34em;text-transform:uppercase}
+.ln{display:inline-block;padding:11px 20px;border:1px solid currentColor;border-radius:2px;font-size:12px;font-weight:500;letter-spacing:.24em;text-transform:uppercase;text-decoration:none;color:inherit;transition:background .3s,color .3s}
+.ln:hover{background:var(--gold);border-color:var(--gold);color:var(--abyss)}
+
+.bar{position:fixed;z-index:800;left:0;right:0;top:0;display:flex;justify-content:space-between;align-items:center;padding:16px 4vw;color:var(--foam);background:linear-gradient(180deg,rgba(18,46,51,.85),rgba(18,46,51,0))}
+.bar .nm{font-family:'Playfair Display',serif;font-style:italic;font-size:20px}
+.bar .nm b{font-style:normal;font-weight:700;letter-spacing:.14em;font-size:13px;text-transform:uppercase;margin-right:8px}
+.bar .r{display:flex;gap:26px;align-items:center;font-size:11px;letter-spacing:.3em;text-transform:uppercase}
+.bar .r a.t{color:inherit;text-decoration:none;opacity:.85}
+
+/* hero */
+.open{position:relative;min-height:100vh;background:var(--tide);color:var(--foam);overflow:hidden;padding:150px 5vw 120px}
+.open .glow{position:absolute;width:560px;height:560px;border-radius:50%;left:calc(var(--mx,.4) * 100% - 280px);top:calc(var(--my,.4) * 100% - 280px);background:radial-gradient(circle,rgba(201,168,90,.28),transparent 65%);pointer-events:none;transition:left .6s ease-out,top .6s ease-out}
+.open .kick{color:var(--sand);position:relative;z-index:3}
+.open h1{position:relative;z-index:3;font-family:'Playfair Display',serif;font-weight:900;font-size:min(12.5vw,190px);line-height:.88;letter-spacing:-.025em;margin:22px 0 0;max-width:9ch;--foodsize:900px}
+.open .it{position:relative;z-index:3;font-family:'Playfair Display',serif;font-style:italic;font-size:26px;color:var(--sand);margin-top:26px;max-width:540px;line-height:1.35}
+.open .info{position:relative;z-index:3;margin-top:36px;display:flex;gap:0;max-width:620px;border-radius:3px;overflow:hidden}
+.open .info div{flex:1;padding:18px 22px;border-right:1px solid rgba(243,239,230,.16)}
+.open .info div:last-child{border:0}
+.open .info small{display:block;font-size:10.5px;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);margin-bottom:4px}
+.open .info span{font-size:15px}
+.disc{position:absolute;z-index:2;right:-12vw;bottom:-22vh;width:min(58vw,760px);aspect-ratio:1;border-radius:50%;overflow:hidden;animation:spin 110s linear infinite;box-shadow:0 0 0 1px rgba(201,168,90,.7),0 0 0 26px rgba(243,239,230,.05),0 60px 120px rgba(0,0,0,.4)}
+.disc img{width:100%;height:100%;object-fit:cover;transform:scale(1.18)}
+.badge{position:absolute;z-index:4;right:7vw;top:120px;width:140px;height:140px}
+.badge svg{width:100%;height:100%;animation:spin 30s linear infinite reverse}
+.badge text{font:400 10px 'Outfit';letter-spacing:.34em;fill:var(--sand)}
+.badge i{position:absolute;inset:24px;border-radius:50%;border:1px solid rgba(201,168,90,.7);display:flex;flex-direction:column;align-items:center;justify-content:center;font-style:normal;font-family:'Playfair Display',serif;font-weight:900;font-size:36px;line-height:1;background:var(--abyss)}
+.badge i em{font:400 9px 'Outfit';letter-spacing:.3em;color:var(--gold);margin-top:4px;font-style:normal}
+.swell{position:absolute;left:0;right:0;bottom:0;height:70px;z-index:2;pointer-events:none}
+.swell svg{width:200%;height:100%;animation:drift 18s linear infinite}
+@keyframes drift{to{transform:translateX(-50%)}}
+
+.marq{background:var(--abyss);color:var(--sand);padding:14px 0;border-top:1px solid rgba(201,168,90,.45);border-bottom:1px solid rgba(201,168,90,.45)}
+.marq>div{animation-duration:50s}
+.marq span{font-size:13px;letter-spacing:.32em;text-transform:uppercase;padding:0 20px;font-weight:300}
+.marq b{color:var(--gold);font-weight:400}
+
+/* signature: the window seat (an animated sea through a window frame) */
+.window{display:grid;grid-template-columns:1fr 1fr;gap:6vw;align-items:center;padding:140px 6vw;background:var(--foam)}
+.frame{position:relative;aspect-ratio:4/5;border:1px solid var(--slate);padding:14px;background:#fff;box-shadow:0 30px 70px rgba(18,46,51,.18);border-radius:2px}
+.pane{position:relative;width:100%;height:100%;overflow:hidden;background:linear-gradient(180deg,#cfdcd9 0%,#e9e2d0 44%,#5f8a8c 46%,#2f5f64 70%,#1d4a50 100%)}
+.pane:before,.pane:after{content:"";position:absolute;left:50%;top:0;bottom:0;width:1px;background:var(--slate);z-index:3}
+.pane:after{left:0;right:0;top:50%;bottom:auto;width:auto;height:1px}
+.sun{position:absolute;left:62%;top:30%;width:70px;height:70px;border-radius:50%;background:radial-gradient(circle,#f6e3b0,#e6c37a 60%,transparent 62%);transform:translateY(calc(var(--sy,0) * -.03px))}
+.wv{position:absolute;left:-50%;width:200%;height:14px;border-top:1px solid rgba(243,239,230,.55);border-radius:50%;animation:roll 7s ease-in-out infinite alternate}
+.wv:nth-of-type(2){top:52%;animation-duration:6s}.wv:nth-of-type(3){top:60%;animation-duration:8s;opacity:.7}.wv:nth-of-type(4){top:70%;animation-duration:5.5s;opacity:.55}.wv:nth-of-type(5){top:82%;animation-duration:9s;opacity:.4}
+@keyframes roll{from{transform:translateX(-6%)}to{transform:translateX(6%)}}
+.cup{position:absolute;left:16px;bottom:16px;width:44%;border:6px solid #fff;box-shadow:0 20px 40px rgba(0,0,0,.25);z-index:4;rotate:-4deg}
+.window h2{font-family:'Playfair Display',serif;font-weight:700;font-size:min(5.6vw,80px);line-height:1;letter-spacing:-.02em;color:var(--tide)}
+.window h2 em{font-weight:400;color:var(--coral)}
+.window .q{margin-top:34px;padding-top:24px;border-top:1px solid rgba(42,46,49,.2)}
+.window .q p{font-family:'Playfair Display',serif;font-style:italic;font-size:24px;line-height:1.35;color:var(--slate)}
+.window .q small{display:block;margin:8px 0 22px;font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:#7c8a87}
+.window .body{margin-top:18px;font-size:17px;color:#4a5052}
+
+/* menu: their awning sign, as a board */
+.sign{background:var(--slate);color:var(--foam);padding:120px 5vw}
+.sign .awn{height:26px;background:repeating-linear-gradient(90deg,#3a3f43 0 38px,#33373a 38px 40px);border-bottom:1px solid rgba(243,239,230,.35);-webkit-mask:radial-gradient(14px 10px at 20px 100%,transparent 98%,#000) -20px 0/40px 100%;mask:radial-gradient(14px 10px at 20px 100%,transparent 98%,#000) -20px 0/40px 100%;margin-bottom:46px}
+.sign h2{font-family:'Playfair Display',serif;font-weight:900;font-size:min(9vw,130px);line-height:.9;letter-spacing:-.02em;text-align:center}
+.sign .strap{text-align:center;margin:20px auto 60px;max-width:640px;color:#c8ccc9}
+.grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:28px}
+.grp{border:1px solid rgba(201,168,90,.35);border-radius:3px;padding:28px 26px 18px}
+.grp h3{font-size:11px;letter-spacing:.38em;text-transform:uppercase;color:var(--gold);font-weight:500;padding-bottom:14px;border-bottom:1px solid rgba(243,239,230,.14)}
+.grp li{list-style:none;display:flex;justify-content:space-between;gap:14px;padding:13px 0;border-bottom:1px dotted rgba(243,239,230,.18);font-size:15.5px}
+.grp li:last-child{border:0}
+.grp li b{font-family:'Playfair Display',serif;font-weight:500;font-size:20px;color:#fff}
+.grp li span{color:#a9b2ae;text-align:right;font-size:13px}
+.grp figure{margin:10px 0 8px;height:190px;overflow:hidden;border-radius:2px}
+.grp figure img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s}
+.grp:hover figure img{transform:scale(1.07)}
+
+/* two-tone statement */
+.gem{padding:150px 6vw 120px;text-align:center;background:var(--sand)}
+.gem h2{font-family:'Playfair Display',serif;font-weight:900;font-size:min(11vw,170px);line-height:.88;letter-spacing:-.03em;color:var(--tide)}
+.gem h2 span{display:block;font-style:italic;font-weight:400;color:var(--coral)}
+.gem blockquote{max-width:820px;margin:50px auto 0}
+.gem blockquote p{font-family:'Playfair Display',serif;font-size:30px;line-height:1.3;color:var(--abyss)}
+.gem cite{display:block;margin-top:16px;font-style:normal;font-size:11px;letter-spacing:.32em;text-transform:uppercase;color:#6f5e45}
+
+/* collage */
+.shore{position:relative;padding:120px 5vw;display:grid;grid-template-columns:1.1fr .9fr 1fr;gap:24px;align-items:start;background:var(--foam)}
+.shore figure{position:relative;border-radius:3px;overflow:hidden;border:1px solid rgba(42,46,49,.15);box-shadow:0 24px 54px rgba(18,46,51,.14)}
+.shore figure img{width:100%;height:100%;object-fit:cover}
+.shore figcaption{position:absolute;left:12px;bottom:12px;padding:6px 12px;background:rgba(18,46,51,.82);color:var(--foam);font-size:11px;letter-spacing:.26em;text-transform:uppercase;border-radius:2px}
+.s1{height:560px}.s2{height:400px;margin-top:120px}.s3{height:460px;margin-top:40px}
+.shore .word{position:absolute;left:0;right:0;top:46%;text-align:center;font-family:'Playfair Display',serif;font-style:italic;font-size:min(13vw,200px);color:rgba(29,74,80,.12);pointer-events:none;z-index:0}
+.shore figure{z-index:1}
+.row2{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr 1.2fr;gap:24px;margin-top:10px}
+.row2 figure{height:360px}
+
+/* reviews */
+.voices{background:var(--abyss);color:var(--foam)}
+.voices .hs-track{align-items:center}
+.voices .intro{flex:0 0 400px}
+.voices .intro b{display:block;font-family:'Playfair Display',serif;font-weight:900;font-size:150px;line-height:.9;color:var(--sand)}
+.voices .intro span{font-size:12px;letter-spacing:.32em;text-transform:uppercase;color:var(--mist)}
+.voices .intro p{font-family:'Playfair Display',serif;font-style:italic;font-size:22px;margin-top:16px;color:var(--sand)}
+.card{flex:0 0 400px;height:380px;padding:36px 32px;border:1px solid rgba(201,168,90,.4);border-radius:3px;background:rgba(243,239,230,.04);display:flex;flex-direction:column;justify-content:space-between;box-shadow:0 30px 60px rgba(0,0,0,.25)}
+.card:nth-child(3n){background:var(--foam);color:var(--slate)}
+.card p{font-family:'Playfair Display',serif;font-size:26px;line-height:1.3}
+.card small{font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:var(--gold)}
+.card .st{color:var(--gold);letter-spacing:.3em;font-size:13px}
+
+/* visit */
+.find{display:grid;grid-template-columns:1fr 1fr;min-height:90vh}
+.find .ph{position:relative;overflow:hidden}
+.find .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.find .pan{background:var(--tide);color:var(--foam);padding:110px 6vw;display:flex;flex-direction:column;justify-content:center}
+.find h2{font-family:'Playfair Display',serif;font-weight:900;font-size:min(6vw,84px);line-height:.95;margin:12px 0 18px}
+.find h2 em{font-weight:400;color:var(--sand)}
+.find .kick{color:var(--gold)}
+.find dl{display:grid;grid-template-columns:auto 1fr;gap:10px 30px;margin:24px 0 30px;font-size:15.5px}
+.find dt{color:var(--mist)}
+.find dd{text-align:right;border-bottom:1px solid rgba(243,239,230,.14);padding-bottom:8px}
+.find .acts{display:flex;gap:12px;flex-wrap:wrap}
+.foot{background:var(--abyss);color:var(--mist);text-align:center;padding:30px 20px 90px;font-size:11.5px;letter-spacing:.26em;text-transform:uppercase}
+
+@media (max-width:820px){
+  .bar{padding:14px 18px}.bar .r a.t{display:none}.bar .nm{font-size:17px}.bar .nm b{font-size:11px}
+  .open{padding:110px 22px 300px;min-height:auto}
+  .open h1{font-size:19vw;--foodsize:560px}
+  .open .it{font-size:20px}
+  .open .info{flex-direction:column}
+  .open .info div{border-right:0;border-bottom:1px solid rgba(243,239,230,.16)}
+  .disc{width:96vw;right:-30vw;bottom:-34vw}
+  .badge{top:auto;bottom:40px;left:22px;right:auto;width:112px;height:112px}
+  .badge i{font-size:28px;inset:20px}
+  .window{grid-template-columns:1fr;padding:80px 22px;gap:44px}
+  .window h2{font-size:12vw}
+  .window .q p{font-size:21px}
+  .sign{padding:80px 20px}
+  .sign h2{font-size:15vw}
+  .grid{grid-template-columns:1fr}
+  .gem{padding:90px 22px}
+  .gem h2{font-size:17vw}
+  .gem blockquote p{font-size:23px}
+  .shore{display:flex;flex-direction:column;padding:70px 20px}
+  .shore figure,.s1,.s2,.s3{height:70vw;margin:0;width:100%}
+  .row2{display:flex;flex-direction:column;gap:20px}.row2 figure{height:70vw}
+  .shore .word{display:none}
+  .voices .intro b{font-size:88px}.voices .intro{padding-left:6px}
+  .card{height:auto;min-height:300px;padding:28px 24px}
+  .card p{font-size:22px}
+  .find{grid-template-columns:1fr}
+  .find .ph{height:110vw}
+  .find .pan{padding:70px 22px}
+  .find h2{font-size:12vw}
+}
+</style>
+</head>
+<body data-book="book.html" data-pvlabel="A preview made for Atlantic View Cafe">
+
+<header class="bar">
+  <span class="nm"><b>Atlantic View</b>cafe</span>
+  <div class="r"><a class="t" href="#board">Menu</a><a class="t" href="#voices">Reviews</a><a class="ln" href="tel:+441637852626">01637 852626</a></div>
+</header>
+
+<section class="open">
+  <div class="glow"></div>
+  <p class="kick">4 East Street · Newquay · Cornwall</p>
+  <h1 class="split foodtext" data-food="img/gm05.jpg">Atlantic View</h1>
+  <p class="it">A warm welcome, family run since 2019, with a sea view whether you sit in or take away.</p>
+  <div class="info glass">
+    <div><small>Mon to Fri, Sun</small><span>9:30 am to 3 pm</span></div>
+    <div><small>Saturday</small><span>9 am to 3 pm</span></div>
+    <div><small>Call</small><span>01637 852626</span></div>
+  </div>
+  <div class="disc"><img src="img/gm05.jpg" alt="A full breakfast at Atlantic View Cafe"></div>
+  <div class="badge">
+    <svg viewBox="0 0 140 140" aria-hidden="true"><defs><path id="c" d="M70,70 m-56,0 a56,56 0 1,1 112,0 a56,56 0 1,1 -112,0"/></defs><text><textPath href="#c">198 GOOGLE REVIEWS · NEWQUAY ·</textPath></text></svg>
+    <i>4.6<em>STARS</em></i>
+  </div>
+  <div class="swell"><svg viewBox="0 0 2400 70" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40 Q150 10 300 40 T600 40 T900 40 T1200 40 T1500 40 T1800 40 T2100 40 T2400 40 V70 H0Z" fill="#122e33"/></svg></div>
+</section>
+
+<div class="marq"><div>
+  <span>All day breakfasts</span><b>~</b><span>Barista coffee</span><b>~</b><span>Panini</span><b>~</b><span>Baguettes</span><b>~</b><span>Pasta bakes</span><b>~</b><span>Toasties</span><b>~</b><span>Jacket potatoes</span><b>~</b><span>Burgers</span><b>~</b><span>Cream teas</span><b>~</b><span>Pasties</span><b>~</b>
+  <span>All day breakfasts</span><b>~</b><span>Barista coffee</span><b>~</b><span>Panini</span><b>~</b><span>Baguettes</span><b>~</b><span>Pasta bakes</span><b>~</b><span>Toasties</span><b>~</b><span>Jacket potatoes</span><b>~</b><span>Burgers</span><b>~</b><span>Cream teas</span><b>~</b><span>Pasties</span><b>~</b>
+</div></div>
+
+<section class="window">
+  <div class="frame" data-reveal>
+    <div class="pane"><div class="sun"></div><i class="wv" style="top:47%"></i><i class="wv"></i><i class="wv"></i><i class="wv"></i><i class="wv"></i></div>
+    <img class="cup" src="img/gm03.jpg" alt="A cappuccino with leaf latte art">
+  </div>
+  <div>
+    <p class="kick" style="color:var(--coral)">The window seat</p>
+    <h2 class="pf" data-reveal>Breakfast,<br><em>with the sea in it.</em></h2>
+    <div class="q" data-reveal>
+      <p>“I sat looking out towards the sea and had a lovely breakfast.”</p><small>Jen Gough · Google</small>
+      <p>“Great views to the sea.”</p><small>Amanda Winwood · Google</small>
+    </div>
+    <p class="body" data-reveal>Grab a table by the glass on East Street, or one of the chairs out front, and watch Newquay go by with a cappuccino.</p>
+  </div>
+</section>
+
+<section class="sign" id="board">
+  <div class="awn"></div>
+  <h2>The board out front</h2>
+  <p class="strap">Everything on their sign, sorted for the table. Sit in or take away.</p>
+  <div class="grid">
+    <div class="grp" data-reveal>
+      <h3>All day breakfasts</h3>
+      <figure><img src="img/gm05.jpg" alt="Full breakfast with hash browns, beans and eggs"></figure>
+      <ul>
+        <li><b>The full breakfast</b><span>Sausages, hash brown, beans, mushrooms, eggs</span></li>
+        <li><b>Pancakes</b><span>“The best Pancakes I’ve ever ate”</span></li>
+        <li><b>Hash browns</b><span>Named in reviews</span></li>
+      </ul>
+    </div>
+    <div class="grp" data-reveal>
+      <h3>Lunch</h3>
+      <figure><img src="img/gm02.jpg" alt="Gammon, egg, chips, onion rings and salad"></figure>
+      <ul>
+        <li><b>Panini &amp; toasties</b></li>
+        <li><b>Baguettes</b></li>
+        <li><b>Jacket potatoes</b></li>
+        <li><b>Pasta bakes</b></li>
+        <li><b>Burgers</b></li>
+        <li><b>Pasties</b></li>
+      </ul>
+    </div>
+    <div class="grp" data-reveal>
+      <h3>Sweet &amp; sipping</h3>
+      <figure><img src="img/gm06.jpg" alt="A tray of chocolate traybake topped with gingerbread men"></figure>
+      <ul>
+        <li><b>Cream teas</b><span>“The cream tea was incredible.”</span></li>
+        <li><b>Milkshakes</b><span>A reviewer counted 50 flavours</span></li>
+        <li><b>Barista coffee</b><span>Cappuccino, hot chocolate</span></li>
+        <li><b>Traybakes &amp; cakes</b></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="gem">
+  <h2 class="pf" data-reveal>A real<span>Cornish gem.</span></h2>
+  <blockquote data-reveal>
+    <p>“What a great spot. My other half who LOVES his coffee says that this was the best cappuccino that he's had since we moved to Newquay.”</p>
+    <cite>Amanda Winwood · Google review</cite>
+  </blockquote>
+</section>
+
+<section class="shore">
+  <div class="word">East Street</div>
+  <figure class="s1 tilt" data-reveal><img src="img/gm09.jpg" alt="Atlantic View Cafe shopfront on East Street"><figcaption>4 East Street</figcaption></figure>
+  <figure class="s2 tilt" data-reveal data-speed=".06"><img src="img/gm08.jpg" alt="A dog beside a cafe table with a coffee"><figcaption>Dogs welcome too</figcaption></figure>
+  <figure class="s3 tilt" data-reveal><img src="img/gm04.jpg" alt="Hot chocolate with cream by the window"><figcaption>Topped with cream</figcaption></figure>
+  <div class="row2">
+    <figure class="tilt" data-reveal><img src="img/gm03.jpg" alt="Cappuccino with latte art"><figcaption>Barista coffee</figcaption></figure>
+    <figure class="tilt" data-reveal><img src="img/gm02.jpg" alt="Gammon and egg with chips"><figcaption>Lunch plates</figcaption></figure>
+    <figure class="tilt" data-reveal><img src="img/gm00.jpg" alt="Tables outside the cafe"><figcaption>Tables out front</figcaption></figure>
+  </div>
+</section>
+
+<section class="voices hs" id="voices">
+  <div class="hs-sticky">
+    <div class="hs-track">
+      <div class="intro"><b>4.6</b><span>198 Google reviews</span><p>Sea view, dog friendly, hash browns: the things guests bring up most.</p></div>
+      <article class="card"><div class="st">★★★★★</div><p>“What a lovely little Gem of a cafe.”</p><small>Gillian Stevenson</small></article>
+      <article class="card"><div class="st">★★★★★</div><p>“The cream tea was incredible. Everything was reasonably priced.”</p><small>Hayden Towerton</small></article>
+      <article class="card"><div class="st">★★★★★</div><p>“Such a friendly place! The staff are wonderful.”</p><small>Jen Gough</small></article>
+      <article class="card"><div class="st">★★★★★</div><p>“The breakfasts looked fantastic and above all warm and friendly service in this family owned business.”</p><small>Amanda Winwood</small></article>
+      <article class="card"><div class="st">★★★★★</div><p>“They also have a VERY good cup of coffee”</p><small>Jen Gough</small></article>
+      <article class="card"><div class="st">★★★★★</div><p>“One of my favourite experiences and meals I’ve ever had in Cornwall.”</p><small>Hayden Towerton</small></article>
+    </div>
+  </div>
+</section>
+
+<section class="find" id="visit">
+  <div class="ph"><img src="img/gm09.jpg" alt="Atlantic View Cafe on East Street, Newquay"></div>
+  <div class="pan">
+    <p class="kick">Sit in or take away</p>
+    <h2>4 East Street,<br><em>Newquay</em></h2>
+    <p>Newquay, Cornwall TR7 1BH</p>
+    <dl>
+      <dt>Monday to Friday</dt><dd>9:30 am to 3 pm</dd>
+      <dt>Saturday</dt><dd>9 am to 3 pm</dd>
+      <dt>Sunday</dt><dd>9:30 am to 3 pm</dd>
+    </dl>
+    <div class="acts"><a class="ln" href="tel:+441637852626">Call 01637 852626</a><a class="ln" href="https://www.google.com/maps/search/?api=1&query=Atlantic+View+Cafe+4+East+St+Newquay">Directions</a></div>
+  </div>
+</section>
+<div class="foot">Atlantic View Cafe · Newquay, Cornwall</div>
+
+<script src="../fx/fx.js"></script>
+</body>
+</html>
