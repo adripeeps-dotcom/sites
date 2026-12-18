@@ -1,0 +1,319 @@
+<!doctype html>
+<html lang="en">
+<head><meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cohn's Cafe on Main · Fort Scott, Kansas</title>
+<meta name="description" content="Cohn's Cafe on Main, 110 S Main St, Fort Scott KS. Breakfast and lunch in the old Scottish Rite Temple, dinner and cocktails Friday and Saturday.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,900;1,400;1,500&family=Josefin+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../fx/fx.css">
+<style>
+:root{--bottle:#1b3127;--moss:#284437;--stone:#eee8dc;--stone2:#e2d9c7;--brass:#b0915c;--ink:#151613;--lamp:#8fbe98;--hair:rgba(176,145,92,.45)}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--stone);color:var(--ink);font:300 17px/1.7 'Josefin Sans',sans-serif;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+.serif{font-family:'Playfair Display',serif}
+.lbl{font:400 12.5px/1 'Josefin Sans',sans-serif;letter-spacing:.34em;text-transform:uppercase;color:var(--brass)}
+.btn{display:inline-block;padding:13px 24px;border:1px solid currentColor;border-radius:2px;font:500 12.5px/1 'Josefin Sans',sans-serif;letter-spacing:.3em;text-transform:uppercase;color:inherit;text-decoration:none;transition:background .3s,color .3s}
+.btn:hover{background:var(--brass);border-color:var(--brass);color:var(--ink)}
+
+/* nav */
+.top{position:fixed;z-index:80;left:28px;right:28px;top:20px;display:flex;align-items:center;justify-content:space-between;padding:12px 14px 12px 22px;border:1px solid rgba(238,232,220,.22);border-radius:3px;background:rgba(27,49,39,.55);backdrop-filter:blur(12px);color:var(--stone)}
+.top .wm{font:italic 500 22px/1 'Playfair Display',serif;letter-spacing:.01em}
+.top .wm small{font:400 10.5px 'Josefin Sans',sans-serif;letter-spacing:.32em;text-transform:uppercase;color:var(--brass);margin-left:12px;font-style:normal}
+.top .links{display:flex;gap:28px;font-size:12.5px;letter-spacing:.3em;text-transform:uppercase}
+.top .links a{color:inherit;text-decoration:none;opacity:.85}
+.top .btn{padding:10px 16px;font-size:11.5px}
+
+/* HERO: solid bottle green, lantern glow, food-filled name, spinning French dip */
+.hero{position:relative;min-height:100vh;background:var(--bottle);color:var(--stone);overflow:hidden;display:grid;align-content:center;padding:150px 7vw 70px}
+.hero .glow{position:absolute;left:var(--cx,62%);top:var(--cy,40%);width:620px;height:620px;margin:-310px 0 0 -310px;border-radius:50%;background:radial-gradient(circle,rgba(143,190,152,.30),rgba(143,190,152,.08) 45%,transparent 70%);pointer-events:none;transition:left .25s ease-out,top .25s ease-out}
+.hero .arch{position:absolute;left:7vw;top:0;width:min(40vw,540px);height:78%;border:1px solid var(--hair);border-top:0;border-radius:0 0 50% 50%/0 0 22% 22%;pointer-events:none;opacity:.55}
+.hero .since{position:relative;z-index:3;margin-bottom:6px}
+.hero h1{position:relative;z-index:3;font:900 min(19vw,270px)/.86 'Playfair Display',serif;letter-spacing:-.025em;margin-left:-.04em;--foodsize:760px}
+.hero .sub{position:relative;z-index:3;font:italic 400 clamp(22px,2.4vw,32px)/1.3 'Playfair Display',serif;max-width:620px;margin:18px 0 34px;color:#e6dfd0}
+.hero .sub b{font-weight:400;color:var(--lamp)}
+.plate{position:absolute;z-index:2;right:-20vw;top:50%;width:min(52vw,720px);aspect-ratio:1;margin-top:calc(min(52vw,720px)/-2);border-radius:50%;overflow:hidden;box-shadow:0 50px 120px rgba(0,0,0,.45);outline:1px solid var(--hair);outline-offset:14px;animation:spin 110s linear infinite}
+.plate img{width:100%;height:100%;object-fit:cover;transform:scale(1.12)}
+.seal{position:absolute;z-index:4;right:calc(min(52vw,720px) - 20vw - 60px);bottom:9vh;width:150px;height:150px}
+.seal svg{width:100%;height:100%;animation:spin 26s linear infinite}
+.seal svg text{font:400 10.6px 'Josefin Sans',sans-serif;letter-spacing:.32em;fill:var(--stone)}
+.seal .in{position:absolute;inset:32px;border-radius:50%;background:var(--stone);color:var(--bottle);display:grid;place-content:center;text-align:center}
+.seal .in b{font:900 34px/1 'Playfair Display',serif}.seal .in i{font-style:normal;font-size:10px;letter-spacing:.28em;color:var(--brass)}
+.info{position:relative;z-index:3;display:grid;grid-template-columns:repeat(3,auto);gap:0;width:max-content;max-width:100%;background:rgba(21,22,19,.42);border:1px solid rgba(238,232,220,.2);border-radius:3px;backdrop-filter:blur(14px)}
+.info div{padding:16px 26px;border-right:1px solid rgba(238,232,220,.16)}.info div:last-child{border:0}
+.info span{display:block;margin-bottom:6px}.info p{font-size:15.5px;line-height:1.45;color:#f3eee4;font-weight:400}
+
+/* thin band */
+.band{background:var(--ink);color:var(--stone);padding:14px 0;border-top:1px solid var(--hair);border-bottom:1px solid var(--hair)}
+.band span{font:400 13px/1 'Josefin Sans',sans-serif;letter-spacing:.34em;text-transform:uppercase;padding-right:24px}
+.band i{font-style:normal;color:var(--brass);font-size:9px;padding-right:24px}
+
+/* the name */
+.named{padding:140px 7vw 120px;display:grid;grid-template-columns:1.25fr 1fr;gap:7vw;align-items:end}
+.named h2{font:900 clamp(56px,7.4vw,120px)/.98 'Playfair Display',serif;letter-spacing:-.02em;color:var(--bottle)}
+.named h2 em{display:block;font-weight:400;font-style:italic;color:var(--brass)}
+.named blockquote{border-left:1px solid var(--brass);padding:4px 0 4px 30px}
+.named blockquote p{font:italic 400 clamp(24px,2.2vw,31px)/1.38 'Playfair Display',serif;color:var(--ink)}
+.named blockquote cite{display:block;margin-top:20px;font-style:normal}
+.named .kansas{margin-top:34px;display:flex;gap:12px;flex-wrap:wrap}
+.named .kansas span{border:1px solid var(--hair);border-radius:2px;padding:9px 14px;font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--moss)}
+
+/* SIGNATURE: the ledger under the temple arch */
+.ledger{background:var(--moss);color:var(--stone);padding:130px 7vw;display:grid;grid-template-columns:minmax(280px,.8fr) 1.2fr;gap:7vw;align-items:center;position:relative}
+.ledger:before{content:"";position:absolute;inset:26px;border:1px solid rgba(176,145,92,.3);pointer-events:none}
+.window{position:relative;aspect-ratio:3/4;border-radius:50% 50% 3px 3px/34% 34% 3px 3px;overflow:hidden;border:1px solid var(--brass);box-shadow:0 40px 90px rgba(0,0,0,.35)}
+.window img{width:100%;height:118%;object-fit:cover;object-position:50% 30%;translate:0 calc(var(--py,0px) - 8%)}
+.window:after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 50% 26%,rgba(143,190,152,calc(var(--lit,0)*.45)),transparent 60%);transition:background .6s;mix-blend-mode:screen}
+.ledger:has(.gl:hover) .window{--lit:1}
+.ledger h2{font:600 clamp(40px,4.4vw,64px)/1.05 'Playfair Display',serif;margin:16px 0 40px}
+.ledger h2 i{font-weight:400;color:var(--lamp)}
+.entry{display:grid;grid-template-columns:150px 1fr;gap:26px;padding:22px 0;border-top:1px solid rgba(238,232,220,.18)}
+.entry:last-child{border-bottom:1px solid rgba(238,232,220,.18)}
+.entry b{font:900 50px/1 'Playfair Display',serif;color:var(--brass)}
+.entry p{font-size:17px;color:#e3ddd0}
+.entry.gl{cursor:default}.entry.gl b{color:var(--lamp)}
+.ledger .src{margin-top:18px;font-size:12px;letter-spacing:.12em;color:rgba(238,232,220,.55)}
+
+/* collage */
+.plates{position:relative;height:118vh;background:var(--stone)}
+.plates>*{position:absolute}
+.plates figure{border-radius:3px;overflow:hidden;box-shadow:0 30px 70px rgba(27,49,39,.22);translate:0 var(--py,0px)}
+.plates figure img{width:100%;height:100%;object-fit:cover}
+.plates .a{left:6vw;top:12vh;width:26vw;height:58vh}
+.plates .b{left:36vw;top:30vh;width:24vw;height:40vh}
+.plates .c{right:6vw;top:8vh;width:28vw;height:46vh}
+.plates .d{right:12vw;top:62vh;width:22vw;height:44vh}
+.plates .e{left:14vw;top:76vh;width:20vw;height:34vh}
+.plates .w{font:900 clamp(80px,13vw,220px)/.9 'Playfair Display',serif;color:var(--bottle);letter-spacing:-.03em;z-index:2;pointer-events:none;translate:0 var(--py,0px)}
+.plates .w.one{left:20vw;top:4vh}
+.plates .w.two{right:9vw;top:52vh;font-style:italic;font-weight:400;color:var(--brass)}
+
+/* carta */
+.carta{background:var(--bottle);color:var(--stone);padding:130px 7vw 120px}
+.carta header{display:flex;justify-content:space-between;align-items:end;gap:40px;margin-bottom:60px;border-bottom:1px solid var(--hair);padding-bottom:30px}
+.carta h2{font:900 clamp(56px,7vw,110px)/.9 'Playfair Display',serif;letter-spacing:-.02em}
+.carta h2 i{font-weight:400;color:var(--brass)}
+.carta header p{max-width:360px;font-size:15.5px;color:#cfd8cf}
+.cols{display:grid;grid-template-columns:repeat(3,1fr);gap:4vw}
+.cols h3{font:400 12.5px 'Josefin Sans',sans-serif;letter-spacing:.34em;text-transform:uppercase;color:var(--lamp);margin-bottom:18px}
+.dish{padding:18px 0;border-bottom:1px solid rgba(238,232,220,.14);cursor:default}
+.dish strong{display:block;font:500 26px/1.2 'Playfair Display',serif;transition:color .3s,translate .3s}
+.dish small{display:block;font-size:14.5px;color:#bfcabf;margin-top:4px}
+.dish:hover strong{color:var(--brass);translate:8px 0}
+.carta .float{width:300px;height:370px;border-radius:3px;box-shadow:0 30px 70px rgba(0,0,0,.45)}
+
+/* the room */
+.room{position:relative;min-height:96vh;display:grid;align-items:end;color:var(--stone);overflow:hidden}
+.room>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.room:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(21,22,19,.86),rgba(21,22,19,.55) 48%,rgba(21,22,19,.1))}
+.room .txt{position:relative;z-index:2;padding:0 7vw 12vh;max-width:760px}
+.room h2{font:600 clamp(44px,5.4vw,84px)/1.02 'Playfair Display',serif;margin:16px 0 22px}
+.room h2 i{font-weight:400;color:var(--lamp)}
+.room p{font-size:18px;color:#ece6da;max-width:560px}
+.room .mini{position:absolute;z-index:2;right:7vw;bottom:12vh;width:230px;border:1px solid var(--hair);border-radius:3px;overflow:hidden;box-shadow:0 30px 60px rgba(0,0,0,.4)}
+
+/* reviews: sideways */
+.hs{background:var(--stone2)}
+.hs-track{align-items:stretch}
+.hs-track .intro{flex:0 0 400px;display:flex;flex-direction:column;justify-content:center;padding-right:30px}
+.intro .score{font:900 150px/.9 'Playfair Display',serif;color:var(--bottle)}
+.intro .stars{color:var(--brass);letter-spacing:.3em;font-size:18px;margin:8px 0 12px}
+.intro p{font-size:16px}
+.rv{flex:0 0 430px;background:#f7f3ea;border:1px solid rgba(27,49,39,.12);border-radius:3px;box-shadow:0 18px 40px rgba(27,49,39,.08);padding:44px 40px;display:flex;flex-direction:column;justify-content:space-between;min-height:340px}
+.rv q{font:italic 400 25px/1.42 'Playfair Display',serif;quotes:none;color:var(--ink)}
+.rv q:before,.rv q:after{content:none}.rv{border-top:1px solid var(--brass)}
+.rv small{display:block;margin-top:26px;font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--moss)}
+
+/* visit */
+.visit{position:relative;background:var(--ink);color:var(--stone);padding:130px 7vw;display:grid;grid-template-columns:1fr 1fr;gap:6vw;align-items:center;overflow:hidden}
+.visit>img{position:absolute;right:0;top:0;width:50%;height:100%;object-fit:cover;opacity:.5}
+.visit .panel{position:relative;z-index:2;background:rgba(27,49,39,.78);border:1px solid var(--hair);border-radius:3px;padding:48px 46px;backdrop-filter:blur(10px);grid-column:2}
+.visit h2{grid-column:1;font:900 clamp(50px,6vw,96px)/.95 'Playfair Display',serif;letter-spacing:-.02em;position:relative;z-index:2}
+.visit h2 i{display:block;font-weight:400;color:var(--brass)}
+.panel .row{display:grid;grid-template-columns:130px 1fr;gap:20px;padding:16px 0;border-bottom:1px solid rgba(238,232,220,.14);font-size:16.5px}
+.panel .row:first-child{padding-top:0}
+.panel .acts{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.panel .note{margin-top:20px;font-size:14px;color:#bfcabf}
+footer{background:var(--ink);color:#8e938c;text-align:center;padding:26px 20px 90px;font-size:12.5px;letter-spacing:.16em;border-top:1px solid rgba(176,145,92,.25)}
+
+@keyframes spin{to{transform:rotate(360deg)}}
+
+@media (max-width:820px){
+  body{font-size:16px}
+  .top{left:12px;right:12px;top:12px;padding:9px 9px 9px 16px}
+  .top .links,.top .wm small{display:none}
+  .hero{padding:300px 22px 60px;min-height:auto}
+  .hero .arch{display:none}
+  .hero .glow{left:70%;top:30%;width:420px;height:420px;margin:-210px 0 0 -210px}
+  .hero h1{font-size:30vw;--foodsize:520px}
+  .plate{width:52vw;right:-12vw;top:72px;margin-top:0}
+  .seal{right:auto;left:22px;top:110px;bottom:auto;width:96px;height:96px}
+  .seal .in{inset:21px}.seal .in b{font-size:22px}.seal .in i{font-size:8px;letter-spacing:.18em}
+  .hero .since{margin-top:0}
+  .info{grid-template-columns:1fr;width:100%}
+  .info div{border-right:0;border-bottom:1px solid rgba(238,232,220,.16);padding:14px 18px}
+  .named{grid-template-columns:1fr;padding:90px 22px;gap:50px}
+  .ledger{grid-template-columns:1fr;padding:90px 22px;gap:50px}
+  .ledger:before{inset:10px}
+  .window{max-width:340px;margin:0 auto;width:100%}
+  .entry{grid-template-columns:90px 1fr;gap:16px}.entry b{font-size:34px}
+  .plates{height:auto}
+  .plates .w.two{text-align:right}
+  .carta{padding:90px 22px}
+  .carta header{flex-direction:column;align-items:flex-start}
+  .cols{grid-template-columns:1fr;gap:40px}
+  .room{min-height:auto;padding-top:56vh}
+  .room:after{background:linear-gradient(180deg,rgba(21,22,19,.1),rgba(21,22,19,.85) 50%,rgba(21,22,19,.95))}
+  .room .txt{padding:0 22px 60px}
+  .room .mini{display:none}
+  .hs-track .intro{flex-basis:78vw!important}
+  .intro .score{font-size:110px}
+  .rv{padding:32px 26px;min-height:0}.rv q{font-size:21px}
+  .visit{grid-template-columns:1fr;padding:90px 22px}
+  .visit>img{width:100%;height:42%;opacity:.35}
+  .visit .panel{grid-column:1;padding:30px 22px}
+  .panel .row{grid-template-columns:1fr;gap:4px}
+}
+</style>
+</head>
+<body data-book="book.html" data-pvlabel="A preview made for Cohn's Cafe on Main">
+
+<nav class="top">
+  <div class="wm">Cohn's<small>Cafe on Main</small></div>
+  <div class="links"><a href="#ledger">The room</a><a href="#carta">Menu</a><a href="#reviews">Reviews</a><a href="#visit">Visit</a></div>
+  <a class="btn" href="tel:+16204186209">Call</a>
+</nav>
+
+<header class="hero">
+  <div class="glow"></div>
+  <div class="arch"></div>
+  <div class="plate"><img src="img/gm02.jpg" alt="Brisket French dip with a cup of jus at Cohn's Cafe"></div>
+  <div class="seal" aria-label="4.8 stars from 59 Google reviews">
+    <svg viewBox="0 0 150 150"><defs><path id="ring" d="M75,75 m-60,0 a60,60 0 1,1 120,0 a60,60 0 1,1 -120,0"/></defs><text><textPath href="#ring">4.8 STARS · 59 GOOGLE REVIEWS · FORT SCOTT ·</textPath></text></svg>
+    <div class="in"><b>4.8</b><i>GOOGLE</i></div>
+  </div>
+  <p class="lbl since">110 South Main · Fort Scott, Kansas</p>
+  <h1 class="split foodtext" data-food="img/gm07.jpg">Cohn's</h1>
+  <p class="sub">Crepes, scones and brisket French dips inside the old <b>Scottish Rite Temple</b>, on the same ground floor where the Cohn family served coffee from 1926.</p>
+  <div class="info">
+    <div><span class="lbl">Address</span><p>110 S Main St<br>Fort Scott, KS 66701</p></div>
+    <div><span class="lbl">Open</span><p>Wed to Sat, 9 to 2<br>Fri and Sat dinner, 5 to 8</p></div>
+    <div><span class="lbl">Call</span><p>(620) 418-6209</p></div>
+  </div>
+</header>
+
+<div class="band marq"><div>
+  <span>Crepes</span><i>◆</i><span>Scones</span><i>◆</i><span>Brisket French dip</span><i>◆</i><span>Quiche</span><i>◆</i><span>Soups</span><i>◆</i><span>Biscuits &amp; gravy</span><i>◆</i><span>Red pepper turkey croissant</span><i>◆</i><span>Kansas-made spirits</span><i>◆</i>
+  <span>Crepes</span><i>◆</i><span>Scones</span><i>◆</i><span>Brisket French dip</span><i>◆</i><span>Quiche</span><i>◆</i><span>Soups</span><i>◆</i><span>Biscuits &amp; gravy</span><i>◆</i><span>Red pepper turkey croissant</span><i>◆</i><span>Kansas-made spirits</span><i>◆</i>
+</div></div>
+
+<section class="named">
+  <h2 class="split">A cafe named <em>for the one before it.</em></h2>
+  <div data-reveal>
+    <blockquote>
+      <p>“We develop recipes based on what our local producers can supply.”</p>
+      <cite class="lbl">Kathy Dancer, owner, to Show Me the Ozarks</cite>
+    </blockquote>
+    <div class="kansas"><span>Hudson Cream flour</span><span>Alma Creamery cheese</span><span>Kansas-made spirits</span></div>
+  </div>
+</section>
+
+<section class="ledger" id="ledger">
+  <div class="window"><img src="img/gm00.jpg" alt="The arched limestone front of Cohn's Cafe on Main" data-speed=".08"></div>
+  <div>
+    <p class="lbl">The ledger of 110 South Main</p>
+    <h2>Four dates, <i>one room.</i></h2>
+    <div class="entry" data-reveal><b>1926</b><p>The Scottish Rite Temple opens, and the Cohns start serving coffee and cafe plates on its ground floor.</p></div>
+    <div class="entry" data-reveal><b>2022</b><p>Tracy and Kathy Dancer buy the empty Scottish Rite Temple at the Bourbon County tax sale and start bringing it back.</p></div>
+    <div class="entry" data-reveal><b>2023</b><p>Cohn's Cafe opens beside the new 110 South Main Mercantile &amp; Market, and gives the old name back to the room.</p></div>
+    <div class="entry gl" data-reveal><b>Today</b><p>Upstairs, The Green Lantern pours cocktails with Kansas-made spirits, named for a Fort Scott speakeasy of the 1920s.</p></div>
+    <p class="src">As told to Fort Scott Biz and Show Me the Ozarks.</p>
+  </div>
+</section>
+
+<section class="plates col">
+  <div class="w one" data-speed=".12">Made</div>
+  <figure class="a" data-speed=".05"><img src="img/gm04.jpg" alt="Toasted club sandwich with chips"></figure>
+  <figure class="b" data-speed="-.06"><img src="img/gm05.jpg" alt="Crepes with powdered sugar and whipped cream"></figure>
+  <figure class="c" data-speed=".09"><img src="img/gm03.jpg" alt="Burger with arugula on a toasted bun"></figure>
+  <figure class="d" data-speed="-.04"><img src="img/gm08.jpg" alt="Wrap with greens, feta and vegetables"></figure>
+  <figure class="e" data-speed=".07"><img src="img/gm09.jpg" alt="Glazed pork with penne and red onion"></figure>
+  <div class="w two" data-speed="-.1">in Kansas</div>
+</section>
+
+<section class="carta hoverlist" id="carta">
+  <header>
+    <h2>Chalkboard <i>&amp; carta</i></h2>
+    <p>Handcrafted sandwiches, soups, crepes, quiches and desserts. The week's menu goes up on Facebook every week, and dinner is a different menu altogether.</p>
+  </header>
+  <div class="cols">
+    <div>
+      <h3>Mornings</h3>
+      <div class="dish" data-img="img/gm05.jpg"><strong>Crepes</strong><small>Powdered sugar, whipped cream</small></div>
+      <div class="dish" data-img="img/gm05.jpg"><strong>Biscuits &amp; gravy</strong><small>A morning plate</small></div>
+      <div class="dish" data-img="img/gm01.jpg"><strong>Scones</strong><small>For the coffee by the window</small></div>
+      <div class="dish" data-img="img/gm06.jpg"><strong>Quiche</strong><small>On the weekly board</small></div>
+    </div>
+    <div>
+      <h3>Midday</h3>
+      <div class="dish" data-img="img/gm02.jpg"><strong>Brisket French dip</strong><small>Toasted, with a cup of jus</small></div>
+      <div class="dish" data-img="img/gm07.jpg"><strong>Red pepper turkey croissant</strong><small>Thin-cut turkey, red peppers, onions, Swiss, spicy ranch</small></div>
+      <div class="dish" data-img="img/gm04.jpg"><strong>Handcrafted sandwiches</strong><small>Served with kettle chips</small></div>
+      <div class="dish" data-img="img/gm08.jpg"><strong>Soups &amp; wraps</strong><small>Built around what Kansas growers have</small></div>
+      <div class="dish" data-img="img/gm01.jpg"><strong>Spiked lemonade</strong><small>One guest called it incredibly easy to drink</small></div>
+    </div>
+    <div>
+      <h3>Friday &amp; Saturday, 5 to 8</h3>
+      <div class="dish" data-img="img/gm09.jpg"><strong>Dinner</strong><small>A rotating menu from locally available ingredients</small></div>
+      <div class="dish" data-img="img/gm06.jpg"><strong>The Green Lantern</strong><small>Cocktails with Kansas-made spirits, beers and wines</small></div>
+    </div>
+  </div>
+</section>
+
+<section class="room">
+  <img src="img/gm06.jpg" alt="The long dining room at Cohn's Cafe with pressed tin ceiling and green walls">
+  <div class="txt" data-reveal>
+    <p class="lbl">The room</p>
+    <h2>Pressed tin overhead, <i>terrazzo underfoot.</i></h2>
+    <p>Green walls, black tables and a chalkboard menu in a temple that sat empty for eight years. Browse the Kansas-made goods at the mercantile next door while your order comes up.</p>
+  </div>
+  <img class="mini" src="img/gm01.jpg" alt="A table by the front windows at Cohn's Cafe">
+</section>
+
+<section class="hs" id="reviews">
+  <div class="hs-sticky"><div class="hs-track">
+    <div class="intro">
+      <p class="lbl">What guests write</p>
+      <div class="score">4.8</div>
+      <div class="stars">★★★★★</div>
+      <p>From 59 reviews on Google.</p>
+    </div>
+    <div class="rv"><q>“The place is full of local history and tradition, with a charming chalkboard menu and great background music.”</q><small>Tauany Santos · Google</small></div>
+    <div class="rv"><q>“I highly recommend the brisket French dip sandwich if you’re ever up this way!”</q><small>Google review</small></div>
+    <div class="rv"><q>“The crepes are delicious... Very generous portion sizes and the prices were very reasonable.”</q><small>Rhonda Steines · Google</small></div>
+    <div class="rv"><q>“My red pepper sandwich surprised me. It was piping hot with thinly cut turkey that wasn't dry.”</q><small>Annie Wallace · Google</small></div>
+    <div class="rv"><q>“Everything we ate tasted of good quality food... It’s a sweet gem in a small town!”</q><small>Google review</small></div>
+    <div class="rv"><q>“The service was awesome, food delicious, and the prices were very reasonable.”</q><small>Google review</small></div>
+  </div></div>
+</section>
+
+<section class="visit" id="visit">
+  <img src="img/gm00.jpg" alt="">
+  <h2>Under the arch <i>on South Main.</i></h2>
+  <div class="panel">
+    <div class="row"><span class="lbl">Address</span><span>110 S Main St, Fort Scott, KS 66701</span></div>
+    <div class="row"><span class="lbl">Breakfast &amp; lunch</span><span>Wednesday to Saturday, 9 AM to 2 PM</span></div>
+    <div class="row"><span class="lbl">Dinner</span><span>Friday and Saturday, 5 to 8 PM</span></div>
+    <div class="row"><span class="lbl">Phone</span><span>(620) 418-6209</span></div>
+    <div class="acts"><a class="btn" href="tel:+16204186209">Call the cafe</a><a class="btn" href="https://maps.google.com/?q=Cohn's+Cafe+110+S+Main+St+Fort+Scott+KS">Directions</a></div>
+    <p class="note">Hours as posted on the cafe's Facebook page. The weekly menu is posted there too.</p>
+  </div>
+</section>
+
+<footer>COHN'S CAFE ON MAIN · 110 SOUTH MAIN · FORT SCOTT, KANSAS</footer>
+
+<script src="../fx/fx.js"></script>
+</body>
+</html>
