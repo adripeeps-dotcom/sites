@@ -1,0 +1,298 @@
+<!doctype html>
+<html lang="en">
+<head><meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Crescent Cafe · Downtown Skiatook, Oklahoma</title>
+<meta name="description" content="The Crescent Cafe, 100 E Rogers Blvd, Skiatook OK. Home cooking from 6 AM: breakfast, lunch, dinner and dessert.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,700;1,9..144,300;1,9..144,500&family=Outfit:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../fx/fx.css">
+<style>
+:root{--night:#17223a;--navy:#22325a;--awning:#2e4677;--butter:#d6b264;--cream:#f4efe4;--paper:#faf7f0;--brick:#8a4a3c;--ink:#16181d;--line:rgba(214,178,100,.42)}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--paper);color:var(--ink);font:300 17px/1.72 'Outfit',sans-serif;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+.tag{font:400 12.5px/1 'Outfit',sans-serif;letter-spacing:.36em;text-transform:uppercase;color:var(--butter)}
+.ghost{display:inline-block;padding:12px 22px;border:1px solid currentColor;border-radius:2px;font:500 12px/1 'Outfit',sans-serif;letter-spacing:.3em;text-transform:uppercase;color:inherit;text-decoration:none;transition:.3s}
+.ghost:hover{background:var(--butter);border-color:var(--butter);color:var(--night)}
+
+header.bar{position:fixed;z-index:70;top:0;left:0;right:0;display:flex;justify-content:space-between;align-items:center;padding:20px 4vw;color:var(--cream);background:rgba(23,34,58,.82);backdrop-filter:blur(12px);border-bottom:1px solid rgba(214,178,100,.25);padding-top:14px;padding-bottom:14px}
+.bar .logo{display:flex;align-items:center;gap:12px;font:500 21px/1 'Fraunces',serif;letter-spacing:.02em}
+.bar .logo svg{width:26px;height:26px}
+.bar nav{display:flex;gap:30px;font-size:12px;letter-spacing:.3em;text-transform:uppercase}
+.bar nav a{color:inherit;text-decoration:none;opacity:.85}
+
+/* hero: crossfade of their own room and plates */
+.hero{position:relative;height:100vh;min-height:620px;color:var(--cream);overflow:hidden}
+.hero .kb{position:absolute;inset:0}
+.hero .kb img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(23,34,58,.55),rgba(23,34,58,.3) 35%,rgba(23,34,58,.92) 80%),linear-gradient(90deg,rgba(23,34,58,.55),rgba(23,34,58,0) 60%)}
+.hero .moon{position:absolute;z-index:2;right:6vw;top:16vh;width:min(26vw,330px);aspect-ratio:1;border-radius:50%;box-shadow:inset -34px 18px 0 0 var(--butter);rotate:calc(var(--sy,0)*.08deg - 20deg);opacity:.92}
+.hero .copy{position:absolute;z-index:3;left:5vw;right:5vw;bottom:9vh;text-shadow:0 2px 18px rgba(10,16,30,.55)}
+.hero h1{font:500 clamp(64px,10.5vw,172px)/.9 'Fraunces',serif;letter-spacing:-.025em;max-width:11ch}
+.hero h1 em{font-style:italic;font-weight:300;color:var(--butter)}
+.hero .line{display:flex;flex-wrap:wrap;gap:0;margin-top:34px;border-top:1px solid rgba(244,239,228,.3)}
+.hero .line div{padding:16px 34px 0 0;margin-right:34px;border-right:1px solid rgba(244,239,228,.22);font-size:15.5px;font-weight:400;text-shadow:0 1px 12px rgba(0,0,0,.5)}
+.hero .line div:last-child{border:0}
+.hero .line b{display:block;font-weight:400;font-size:11.5px;letter-spacing:.32em;text-transform:uppercase;color:var(--butter);margin-bottom:4px}
+
+.ticker{background:var(--night);color:var(--cream);padding:14px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.ticker span{font:300 13px/1 'Outfit',sans-serif;letter-spacing:.34em;text-transform:uppercase;padding:0 22px}
+.ticker i{font-style:normal;color:var(--butter);font-size:11px}
+
+/* signature: the day under the crescent */
+.day{display:grid;grid-template-columns:1fr 1fr;background:var(--cream)}
+.day .stick{position:sticky;top:0;height:100vh;display:grid;place-items:center;background:var(--night);overflow:hidden}
+.day .sky{position:absolute;inset:0;background:radial-gradient(circle at 50% calc(80% - var(--sy,0)*.012%),rgba(214,178,100,.28),transparent 55%)}
+.day .cres{position:relative;width:min(30vw,380px);aspect-ratio:1;border-radius:50%;box-shadow:inset calc(-60px + var(--sy,0)*.012px) 24px 0 0 var(--butter);transition:box-shadow .2s linear;rotate:-24deg}
+.day .stick p{position:absolute;bottom:8vh;left:0;right:0;text-align:center;color:var(--cream);font:italic 300 22px 'Fraunces',serif}
+.day .hours{padding:14vh 6vw}
+.day h2{font:500 clamp(44px,4.6vw,72px)/1.02 'Fraunces',serif;letter-spacing:-.015em;margin:16px 0 10vh}
+.day h2 em{font-style:italic;font-weight:300;color:var(--awning)}
+.slot{min-height:52vh;padding-top:24px;border-top:1px solid rgba(34,50,90,.18)}
+.slot .t{font:300 clamp(70px,8vw,120px)/1 'Fraunces',serif;color:var(--awning);letter-spacing:-.03em}
+.slot .t small{font-size:.32em;letter-spacing:.08em;margin-left:6px;color:var(--brick)}
+.slot h3{font:500 28px/1.2 'Fraunces',serif;margin:14px 0 10px}
+.slot p{max-width:440px}
+.slot figure{margin-top:26px;width:min(380px,100%);aspect-ratio:4/3;border-radius:3px;overflow:hidden;box-shadow:0 26px 60px rgba(23,34,58,.18)}
+.slot figure img{width:100%;height:100%;object-fit:cover}
+
+/* collage + weaving words */
+.weave{position:relative;height:130vh;background:var(--paper);overflow:hidden}
+.weave>*{position:absolute}
+.weave .p{border-radius:3px;overflow:hidden;box-shadow:0 30px 70px rgba(23,34,58,.2);translate:0 var(--py,0px)}
+.weave .p img{width:100%;height:100%;object-fit:cover}
+.weave .p1{left:4vw;top:10vh;width:30vw;height:62vh}
+.weave .p2{left:39vw;top:46vh;width:22vw;height:46vh}
+.weave .p3{right:4vw;top:16vh;width:28vw;height:50vh}
+.weave .p4{right:16vw;top:76vh;width:24vw;height:44vh}
+.weave .w{font:700 clamp(80px,12vw,210px)/.86 'Fraunces',serif;letter-spacing:-.04em;color:var(--navy);z-index:3;pointer-events:none;translate:0 var(--py,0px)}
+.weave .w.a{left:22vw;top:2vh}
+.weave .w.b{left:8vw;top:82vh;font-style:italic;font-weight:300;color:var(--brick)}
+
+/* menu: hover a dish */
+.plates{background:var(--night);color:var(--cream);padding:130px 5vw 110px;display:grid;grid-template-columns:.8fr 1.4fr;gap:6vw}
+.plates h2{font:500 clamp(46px,5vw,78px)/1 'Fraunces',serif;margin:18px 0 24px}
+.plates h2 em{font-style:italic;font-weight:300;color:var(--butter)}
+.plates aside p{color:#c9cfdc;max-width:380px}
+.plates ol{list-style:none;counter-reset:d}
+.plates li{counter-increment:d;display:grid;grid-template-columns:70px 1fr auto;align-items:baseline;gap:18px;padding:24px 0;border-bottom:1px solid rgba(244,239,228,.14);cursor:default}
+.plates li:before{content:counter(d,decimal-leading-zero);font:300 13px 'Outfit';letter-spacing:.2em;color:var(--butter)}
+.plates li strong{font:500 clamp(28px,3vw,44px)/1.1 'Fraunces',serif;transition:.35s}
+.plates li span{font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:#aab3c6;text-align:right}
+.plates li:hover strong{font-style:italic;color:var(--butter);translate:10px 0}
+.plates .float{width:300px;height:360px;border-radius:3px}
+
+/* story */
+.story{padding:140px 5vw;display:grid;grid-template-columns:1.1fr 1fr;gap:6vw;align-items:center;background:var(--cream)}
+.story blockquote p{font:italic 300 clamp(28px,2.9vw,42px)/1.3 'Fraunces',serif;color:var(--night)}
+.story blockquote cite{display:block;margin-top:22px;font-style:normal;color:var(--brick)}
+.story .facts{border:1px solid rgba(34,50,90,.2);border-radius:3px;background:var(--paper);box-shadow:0 20px 50px rgba(23,34,58,.08)}
+.story .facts div{display:grid;grid-template-columns:120px 1fr;gap:20px;padding:22px 28px;border-bottom:1px solid rgba(34,50,90,.12)}
+.story .facts div:last-child{border:0}
+.story .facts b{font:500 30px/1 'Fraunces',serif;color:var(--awning)}
+
+/* reviews */
+.hs{background:var(--awning);color:var(--cream)}
+.hs-track{align-items:center}
+.hs-track .intro{flex:0 0 380px}
+.intro h2{font:500 64px/1 'Fraunces',serif;margin:16px 0}
+.intro .big{font:300 130px/1 'Fraunces',serif;color:var(--butter)}
+.intro p{color:#d6dbe7}
+.card{flex:0 0 400px;height:380px;padding:40px 36px;background:rgba(23,34,58,.55);border:1px solid rgba(244,239,228,.2);border-radius:3px;box-shadow:0 24px 50px rgba(10,16,30,.25);display:flex;flex-direction:column;justify-content:space-between}
+.card:nth-child(odd){translate:0 30px}
+.card .stars{color:var(--butter);letter-spacing:.32em;font-size:13px}
+.card p{font:italic 300 25px/1.4 'Fraunces',serif}
+.card small{font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--butter)}
+
+/* visit */
+.visit{position:relative;min-height:100vh;display:grid;place-items:center;padding:120px 5vw;overflow:hidden}
+.visit>img{position:absolute;inset:-30px;width:calc(100% + 60px);height:calc(100% + 60px);object-fit:cover;filter:blur(6px) saturate(.85)}
+.visit:before{content:"";position:absolute;inset:0;background:rgba(23,34,58,.6);z-index:1}
+.glass{position:relative;z-index:2;width:min(980px,100%);display:grid;grid-template-columns:1fr 1fr;color:var(--cream);background:rgba(23,34,58,.55);border:1px solid rgba(244,239,228,.25);border-radius:4px;backdrop-filter:blur(16px)}
+.glass>div{padding:52px 48px}
+.glass>div+div{border-left:1px solid rgba(244,239,228,.18)}
+.glass h2{font:500 clamp(40px,4vw,60px)/1 'Fraunces',serif;margin:16px 0 22px}
+.glass h2 em{font-style:italic;font-weight:300;color:var(--butter)}
+.glass p{font-size:17px;margin-bottom:8px}
+.glass .acts{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+table{width:100%;border-collapse:collapse;font-size:16px}
+td{padding:11px 0;border-bottom:1px solid rgba(244,239,228,.15)}
+td:last-child{text-align:right}
+tr.off td{color:#aab3c6}
+footer{background:var(--night);color:#8f98ab;text-align:center;padding:28px 20px 90px;font-size:12px;letter-spacing:.24em;text-transform:uppercase}
+
+@media (max-width:820px){
+  .bar nav{display:none}
+  .hero{height:auto;min-height:100svh}
+  .hero .moon{width:120px;right:22px;top:96px}
+  .hero .copy{position:relative;padding:44svh 22px 40px;left:0;right:0;bottom:0}
+  .hero:after{background:linear-gradient(180deg,rgba(23,34,58,.5),rgba(23,34,58,.25) 30%,rgba(23,34,58,.94) 62%)}
+  .hero h1{font-size:17vw}
+  .hero .line{flex-direction:column}
+  .hero .line div{border:0;margin:0;padding:12px 0 0}
+  .day{grid-template-columns:1fr}
+  .day .stick{position:relative;height:56vh}
+  .day .cres{width:52vw}
+  .day .hours{padding:70px 22px}
+  .day h2{margin-bottom:40px}
+  .slot{min-height:0;padding-bottom:40px}
+  .weave{height:auto}
+  .weave .w{font-size:20vw}
+  .plates{grid-template-columns:1fr;padding:90px 22px}
+  .plates li{grid-template-columns:44px 1fr;gap:12px}
+  .plates li span{grid-column:2;text-align:left}
+  .story{grid-template-columns:1fr;padding:90px 22px}
+  .story .facts div{grid-template-columns:1fr;gap:6px;padding:18px 20px}
+  .hs-track .intro{flex-basis:78vw!important}
+  .intro .big{font-size:96px}
+  .card{height:auto;min-height:300px;padding:30px 24px}.card:nth-child(odd){translate:0 0}.card p{font-size:21px}
+  .visit{padding:80px 16px}
+  .glass{grid-template-columns:1fr}
+  .glass>div{padding:34px 24px}
+  .glass>div+div{border-left:0;border-top:1px solid rgba(244,239,228,.18)}
+}
+</style>
+</head>
+<body data-book="book.html" data-pvlabel="A preview made for The Crescent Cafe">
+
+<header class="bar">
+  <div class="logo"><svg viewBox="0 0 26 26"><path d="M17 3a10 10 0 1 0 6 17A11 11 0 0 1 17 3z" fill="none" stroke="#d6b264" stroke-width="1.2"/></svg>The Crescent Cafe</div>
+  <nav><a href="#day">Hours</a><a href="#menu">Plates</a><a href="#reviews">Reviews</a><a href="#visit">Visit</a></nav>
+  <a class="ghost" href="tel:+19185785035">Call</a>
+</header>
+
+<section class="hero">
+  <div class="kb">
+    <img src="img/gm03.jpg" alt="The counter and dining room inside The Crescent Cafe">
+    <img src="img/gm01.jpg" alt="Eggs, bacon and sausage patties">
+    <img src="img/gm04.jpg" alt="Chicken and waffles">
+    <img src="img/gm02.jpg" alt="A loaded plate with lettuce, cheese and sour cream">
+  </div>
+  <div class="moon"></div>
+  <div class="copy">
+    <p class="tag">Home cooking in downtown Skiatook</p>
+    <h1 class="split">The Crescent <em>Cafe</em></h1>
+    <div class="line">
+      <div><b>Address</b>100 E Rogers Blvd, Skiatook, OK</div>
+      <div><b>Doors</b>6 AM, closed Wednesdays</div>
+      <div><b>Phone</b>(918) 578-5035</div>
+    </div>
+  </div>
+</section>
+
+<div class="ticker marq"><div>
+  <span>Eggs &amp; bacon</span><i>☾</i><span>Sausage patties</span><i>☾</i><span>Steak fingers</span><i>☾</i><span>Catfish special</span><i>☾</i><span>Chicken &amp; waffles</span><i>☾</i><span>Breakfast for lunch</span><i>☾</i><span>Dessert</span><i>☾</i>
+  <span>Eggs &amp; bacon</span><i>☾</i><span>Sausage patties</span><i>☾</i><span>Steak fingers</span><i>☾</i><span>Catfish special</span><i>☾</i><span>Chicken &amp; waffles</span><i>☾</i><span>Breakfast for lunch</span><i>☾</i><span>Dessert</span><i>☾</i>
+</div></div>
+
+<section class="day" id="day">
+  <div class="stick"><div class="sky"></div><div class="cres"></div><p>The crescent fills as the day goes on.</p></div>
+  <div class="hours">
+    <p class="tag" style="color:var(--brick)">A day at the Crescent</p>
+    <h2>Breakfast, lunch, <em>dinner and dessert.</em></h2>
+    <div class="slot" data-reveal>
+      <div class="t">6<small>AM</small></div>
+      <h3>Eggs, bacon, coffee</h3>
+      <p>The griddle starts at six (seven on Sundays). Eggs come the way you order them, with bacon and sausage patties alongside.</p>
+      <figure><img src="img/gm06.jpg" alt="Eggs, bacon and a sausage patty"></figure>
+    </div>
+    <div class="slot" data-reveal>
+      <div class="t">11<small>AM</small></div>
+      <h3>Lunch, or breakfast for lunch</h3>
+      <p>Daily specials, steak fingers and the catfish when it's the special of the day. Nobody minds if you'd rather keep going with breakfast.</p>
+      <figure><img src="img/gm02.jpg" alt="A loaded lunch plate"></figure>
+    </div>
+    <div class="slot" data-reveal>
+      <div class="t">8<small>PM</small></div>
+      <h3>Dinner and dessert, then lights out</h3>
+      <p>Open until eight Monday, Tuesday and Thursday through Saturday, so supper and a slice of something sweet are right there too.</p>
+      <figure><img src="img/gm04.jpg" alt="Chicken and waffles with syrup"></figure>
+    </div>
+  </div>
+</section>
+
+<section class="weave col">
+  <div class="w a" data-speed=".1">Downtown</div>
+  <figure class="p p1" data-speed=".05"><img src="img/gm03.jpg" alt="Counter stools at The Crescent Cafe"></figure>
+  <figure class="p p2" data-speed="-.07"><img src="img/gm01.jpg" alt="Breakfast plate"></figure>
+  <figure class="p p3" data-speed=".08"><img src="img/gm00.jpg" alt="The blue awning of The Crescent Cafe on Rogers Blvd"></figure>
+  <figure class="p p4" data-speed="-.04"><img src="img/gm04.jpg" alt="Chicken and waffles"></figure>
+  <div class="w b" data-speed="-.08">Skiatook</div>
+</section>
+
+<section class="plates hoverlist" id="menu">
+  <aside>
+    <p class="tag">Plates people write about</p>
+    <h2>The plates, <em>one by one.</em></h2>
+    <p>Real home cooking at family friendly prices. These are the dishes and photos straight from the cafe and from the people who eat there.</p>
+  </aside>
+  <ol>
+    <li data-img="img/gm06.jpg"><strong>Eggs, bacon &amp; sausage</strong><span>All morning</span></li>
+    <li data-img="img/gm01.jpg"><strong>Breakfast for lunch</strong><span>Any time</span></li>
+    <li><strong>Steak fingers</strong><span>With the sides</span></li>
+    <li><strong>Catfish special</strong><span>Special of the day</span></li>
+    <li data-img="img/gm04.jpg"><strong>Chicken &amp; waffles</strong><span>With syrup</span></li>
+    <li><strong>Dessert</strong><span>To finish</span></li>
+  </ol>
+</section>
+
+<section class="story">
+  <blockquote data-reveal>
+    <p>“They offer quality breakfast, lunch, dinner and dessert options at a terrific price point, in a family friendly atmosphere.”</p>
+    <cite class="tag">Skiatook Chamber of Commerce</cite>
+  </blockquote>
+  <div class="facts" data-reveal>
+    <div><b>Sand Springs</b><span>Where the Crescent became a longtime staple, known for downhome cooking and a relaxed room.</span></div>
+    <div><b>Skiatook</b><span>Kassy Goodman and her husband opened this second Crescent downtown on Rogers Blvd.</span></div>
+    <div><b>15+</b><span>New jobs the cafe brought to downtown Skiatook, per the Chamber.</span></div>
+  </div>
+</section>
+
+<section class="hs" id="reviews">
+  <div class="hs-sticky"><div class="hs-track">
+    <div class="intro">
+      <p class="tag">Google reviews</p>
+      <div class="big">4.7</div>
+      <h2>190 reviews</h2>
+      <p>Straight from the people who eat here.</p>
+    </div>
+    <div class="card"><div class="stars">★★★★★</div><p>“Great little family cafe. Friendly &amp; attentive staff, great food &amp; cozy inside.”</p><small>Shane Martin</small></div>
+    <div class="card"><div class="stars">★★★★★</div><p>“Had the special of the day, catfish and it was fantastic.”</p><small>Trent Davis</small></div>
+    <div class="card"><div class="stars">★★★★★</div><p>“Great service, even better food...real home cooking. I had steak fingers tender and so delicious”</p><small>Ethan Monroe</small></div>
+    <div class="card"><div class="stars">★★★★★</div><p>“Always consistent service and the food is affordable and solid.”</p><small>Alejandro C.</small></div>
+    <div class="card"><div class="stars">★★★★★</div><p>“Great place to eat good atmosphere and service”</p><small>Google review</small></div>
+    <div class="card"><div class="stars">★★★★★</div><p>“Eggs and bacon were cooked just to her liking and as ordered.”</p><small>Google review</small></div>
+  </div></div>
+</section>
+
+<section class="visit" id="visit">
+  <img src="img/gm00.jpg" alt="">
+  <div class="glass">
+    <div>
+      <p class="tag">Visit</p>
+      <h2>Under the <em>blue awning.</em></h2>
+      <p>100 E Rogers Blvd<br>Skiatook, OK 74070</p>
+      <p>(918) 578-5035</p>
+      <div class="acts"><a class="ghost" href="tel:+19185785035">Call</a><a class="ghost" href="https://maps.google.com/?q=Crescent+Cafe+Skiatook+OK">Directions</a></div>
+    </div>
+    <div>
+      <p class="tag">Hours</p>
+      <table>
+        <tr><td>Monday</td><td>6 AM to 8 PM</td></tr>
+        <tr><td>Tuesday</td><td>6 AM to 8 PM</td></tr>
+        <tr class="off"><td>Wednesday</td><td>Closed</td></tr>
+        <tr><td>Thursday</td><td>6 AM to 8 PM</td></tr>
+        <tr><td>Friday</td><td>6 AM to 8 PM</td></tr>
+        <tr><td>Saturday</td><td>6 AM to 8 PM</td></tr>
+        <tr><td>Sunday</td><td>7 AM to 2 PM</td></tr>
+      </table>
+    </div>
+  </div>
+</section>
+
+<footer>The Crescent Cafe · Downtown Skiatook, Oklahoma</footer>
+<script src="../fx/fx.js"></script>
+</body>
+</html>
