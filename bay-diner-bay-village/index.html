@@ -1,0 +1,364 @@
+<!doctype html>
+<html lang="en">
+<head><meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bay Diner · Bay Village, Ohio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,600;1,6..96,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../fx/fx.css">
+<style>
+:root{--mug:#8c2f2c;--mug2:#6e2422;--cream:#f4eee3;--paper:#faf7f1;--lake:#26343f;--lake2:#1b252d;--brick:#5b3a2e;--ink:#221c19;--led:#9b86c9;--line:rgba(34,28,25,.16)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{overflow-x:clip;scroll-behavior:smooth}
+body{overflow-x:clip;background:var(--lake2);color:var(--ink);font:300 17px/1.65 Jost,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+h1,h2,h3{font-family:'Bodoni Moda',Georgia,serif;font-weight:400;line-height:1.02;letter-spacing:-.01em}
+.eyebrow{font:400 12px/1 Jost,sans-serif;letter-spacing:.32em;text-transform:uppercase}
+.btn{display:inline-block;font:500 12px/1 Jost,sans-serif;letter-spacing:.24em;text-transform:uppercase;padding:15px 24px;border:1px solid currentColor;border-radius:2px;color:inherit;text-decoration:none;transition:background .3s,color .3s}
+.btn:hover{background:var(--cream);color:var(--mug2)}
+
+/* the stack: every panel is pinned and the next one slides over it */
+.sl{position:sticky;top:0;min-height:100vh;overflow:hidden;transform-origin:50% 0;will-change:transform,filter}
+.sl .dim{position:absolute;inset:0;background:#000;opacity:calc(var(--k,0)*.55);pointer-events:none;z-index:9}
+
+/* 1 . arrival */
+.arrive{background:var(--lake2);color:var(--cream);display:grid;grid-template-columns:1.05fr .95fr}
+.arrive .pic{position:relative;min-height:100vh}
+.arrive .pic::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(27,37,45,0) 55%,rgba(27,37,45,.9))}
+.arrive .txt{position:relative;display:flex;flex-direction:column;justify-content:center;padding:9vh 6vw 9vh 3vw}
+.arrive .eyebrow{color:#cdb9a3;margin-bottom:28px}
+.arrive h1{font-size:clamp(64px,9.4vw,150px);font-weight:400}
+.arrive .sub{font:400 clamp(40px,5.8vw,92px)/1.02 "Bodoni Moda",serif;margin-top:-.08em}.arrive .sub em{display:block;font-style:italic;color:#e3b7a6;font-size:.62em;margin-top:.08em}
+.arrive .lede{max-width:430px;margin:30px 0 34px;color:#e6ddd1;font-size:18px}
+.arrive .addr{display:flex;flex-wrap:wrap;gap:10px 22px;font:400 13px/1.4 Jost;letter-spacing:.14em;text-transform:uppercase;color:#f4eee3;border-top:1px solid rgba(244,238,227,.22);padding-top:20px;margin-top:38px}
+.seal{position:absolute;right:5vw;top:7vh;width:122px;height:122px;z-index:3}
+.seal svg{width:100%;height:100%;animation:turn 22s linear infinite}
+.seal b{position:absolute;inset:0;display:grid;place-items:center;font:400 30px/1 'Bodoni Moda',serif;color:var(--cream)}
+.seal b small{display:block;font:400 9px/1 Jost;letter-spacing:.2em;margin-top:4px;text-align:center}
+@keyframes turn{to{transform:rotate(360deg)}}
+
+/* 2 . not a chain */
+.fam{background:var(--paper);display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:6vw;padding:12vh 7vw}
+.fam .eyebrow{color:var(--mug);margin-bottom:26px}
+.fam h2{font-size:clamp(44px,5.6vw,92px)}
+.fam h2 i{color:var(--mug)}
+.fam p{max-width:470px;margin-top:28px;color:#4a403a}
+.fam .src{font:400 12px/1.5 Jost;letter-spacing:.16em;text-transform:uppercase;color:#8a7c70;margin-top:18px}
+.mugcard{position:relative;border:1px solid var(--line);border-radius:3px;background:#fff;padding:22px;box-shadow:0 30px 60px -30px rgba(34,28,25,.35)}
+.mugcard img{width:100%;height:58vh;object-fit:cover;border-radius:2px}
+.mugcard figcaption{font:400 12px/1.4 Jost;letter-spacing:.2em;text-transform:uppercase;color:#7a6c62;margin-top:16px;display:flex;justify-content:space-between}
+
+/* 3 . the window (signature) */
+.win{background:var(--brick) url(img/gm00.jpg) center/cover;color:var(--cream);display:grid;place-items:center;padding:12vh 6vw}
+.win::before{content:"";position:absolute;inset:0;background:rgba(30,22,19,.86)}
+.pane{position:relative;width:min(760px,100%);padding:64px 40px 56px;text-align:center;border:1px solid rgba(244,238,227,.25);border-radius:2px;background:rgba(15,13,14,.5)}
+.pane::before{content:"";position:absolute;left:18px;right:18px;top:16px;height:1px;background:var(--led);box-shadow:0 0 8px var(--led),0 0 18px rgba(155,134,201,.6);animation:ledpulse 3.2s ease-in-out infinite}
+.pane::after{content:"";position:absolute;left:18px;right:18px;top:24px;height:1px;background:var(--led);opacity:.55;box-shadow:0 0 8px var(--led)}
+@keyframes ledpulse{50%{opacity:.55}}
+.win .eyebrow{color:#cdb9a3;margin-bottom:34px}
+.letter{list-style:none}
+.letter li{font:400 clamp(24px,3.4vw,44px)/1.35 'Bodoni Moda',serif;letter-spacing:.06em;text-transform:uppercase;color:#f6f1e8;opacity:.18;transition:opacity .7s,letter-spacing .7s,color .7s;cursor:default}
+.letter li.lit{opacity:1;text-shadow:0 0 22px rgba(244,238,227,.18)}
+.letter li:hover{letter-spacing:.12em;color:#e3b7a6}
+.win .note{position:relative;margin-top:30px;font-size:15px;color:#d9cfc3}
+
+/* 4 . plate reel */
+.reel{background:var(--cream);padding:11vh 0 10vh;display:flex;flex-direction:column;justify-content:center}
+.reel header{display:flex;justify-content:space-between;align-items:end;gap:30px;padding:0 6vw 5vh}
+.reel h2{font-size:clamp(40px,5vw,80px)}
+.reel h2 i{color:var(--mug)}
+.reel header p{max-width:330px;font-size:15px;color:#5d524b}
+.track{display:flex;gap:26px;overflow-x:auto;padding:0 6vw 26px;cursor:grab;scrollbar-width:none;scroll-snap-type:x proximity}
+.track::-webkit-scrollbar{display:none}
+.track.down{cursor:grabbing;scroll-snap-type:none}
+.plate{flex:0 0 clamp(250px,24vw,340px);scroll-snap-align:start;user-select:none}
+.plate .ph{height:clamp(300px,40vh,440px);border-radius:3px;overflow:hidden;border:1px solid var(--line);box-shadow:0 22px 40px -26px rgba(34,28,25,.5)}
+.plate img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.2,.8,.2,1);pointer-events:none}
+.plate:hover img{transform:scale(1.06)}
+.plate h3{font-size:24px;margin-top:18px}
+.plate p{font-size:14px;color:#6a5e55;margin-top:4px}
+.marq{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:14px 0;margin-top:5vh}
+.marq span{font:300 13px/1 Jost;letter-spacing:.3em;text-transform:uppercase;color:#6e2422;padding:0 26px}
+.marq span::after{content:"·";padding-left:52px;color:#b49b8a}
+
+/* 5 . menu */
+.menu{background:var(--lake);color:var(--cream);padding:12vh 7vw;display:grid;grid-template-columns:.8fr 1.2fr;gap:6vw;align-items:start}
+.menu .lead .eyebrow{color:#cdb9a3;margin-bottom:24px}
+.menu h2{font-size:clamp(44px,5vw,84px)}
+.menu h2 i{color:#e3b7a6}
+.menu .lead p{margin-top:24px;color:#cbd2d6;max-width:380px}
+.menu .lead .photo{margin-top:36px;height:34vh;border-radius:3px;overflow:hidden;border:1px solid rgba(244,238,227,.18)}
+.menu .lead .photo img{width:100%;height:100%;object-fit:cover}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:4vw}
+.cols h3{font-size:28px;font-style:italic;color:#e3b7a6;padding-bottom:14px;border-bottom:1px solid rgba(244,238,227,.22);margin-bottom:8px}
+.cols ul{list-style:none}
+.cols li{padding:15px 0;border-bottom:1px solid rgba(244,238,227,.1)}
+.cols li b{display:block;font:400 21px/1.2 'Bodoni Moda',serif}
+.cols li span{font-size:14px;color:#aab4ba}
+.cols .foot{margin-top:24px;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:#93a0a8}
+
+/* 6 . coffee + reviews */
+.cup{background:var(--paper);padding:12vh 6vw;display:grid;grid-template-columns:330px 1fr;gap:5vw;align-items:center}
+.mugsvg{position:relative;text-align:center}
+.mugsvg svg{width:100%;max-width:300px}
+.mugsvg .lvl{transition:transform .2s linear}
+.mugsvg p{font:400 12px/1.5 Jost;letter-spacing:.24em;text-transform:uppercase;color:#7a6c62;margin-top:18px}
+.cup h2{font-size:clamp(40px,4.6vw,74px);margin-bottom:6px}
+.cup h2 i{color:var(--mug)}
+.score{display:flex;align-items:baseline;gap:16px;margin-bottom:34px;font-size:15px;color:#6a5e55}
+.score b{font:400 54px/1 'Bodoni Moda',serif;color:var(--mug)}
+.notes{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.notes figure{background:#fff;border:1px solid var(--line);border-radius:3px;padding:24px 22px 20px;box-shadow:0 18px 34px -24px rgba(34,28,25,.45);transform:rotate(var(--r,0deg));transition:transform .4s,box-shadow .4s}
+.notes figure:hover{transform:rotate(0) translateY(-4px);box-shadow:0 28px 44px -26px rgba(34,28,25,.55)}
+.notes figure::before{content:"";display:block;width:42px;height:1px;background:var(--mug);margin-bottom:16px}
+.notes blockquote{font:italic 400 19px/1.45 'Bodoni Moda',serif;color:#2c2420}
+.notes figcaption{margin-top:14px;font:400 11px/1.4 Jost;letter-spacing:.2em;text-transform:uppercase;color:#8a7c70}
+.notes .wide{grid-column:span 2}
+
+/* 7 . visit */
+.visit{color:var(--cream);display:grid;align-items:end;padding:10vh 6vw}
+.visit .bg{position:absolute;inset:0;background:url(img/gm06.jpg) center 40%/cover}
+.visit .bg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(27,37,45,.35),rgba(27,37,45,.88))}
+.card{position:relative;z-index:2;display:grid;grid-template-columns:1.1fr 1fr 1fr;gap:4vw;padding:44px 46px;border-radius:3px;background:rgba(27,37,45,.55)}
+.card h2{font-size:clamp(40px,4.4vw,70px)}
+.card h2 i{color:#e3b7a6}
+.card .eyebrow{color:#cdb9a3;margin-bottom:16px;display:block}
+.card p,.card li{font-size:16px;color:#ece5da}
+.card ul{list-style:none}
+.card li{display:flex;justify-content:space-between;gap:16px;padding:7px 0;border-bottom:1px solid rgba(244,238,227,.14)}
+.card li.today{color:#fff;font-weight:400}
+.open{display:inline-flex;align-items:center;gap:10px;margin:18px 0 22px;font:400 12px/1 Jost;letter-spacing:.2em;text-transform:uppercase}
+.open i{width:7px;height:7px;border-radius:50%;background:#8fbf9a}
+.open.shut i{background:#c98c7d}
+footer{background:var(--lake2);color:#93a0a8;text-align:center;padding:40px 20px 100px;font-size:13px;letter-spacing:.12em;text-transform:uppercase}
+
+@media (max-width:820px){
+  .sl{position:relative;min-height:auto;transform:none!important}
+  .sl .dim{display:none}
+  .arrive{grid-template-columns:1fr}
+  .arrive .pic{min-height:56vh}
+  .arrive .pic::after{background:linear-gradient(180deg,rgba(27,37,45,0) 50%,rgba(27,37,45,1))}
+  .arrive .txt{padding:6vh 7vw 9vh}
+  .arrive h1{font-size:19vw}
+  .seal{width:88px;height:88px;top:18px;bottom:auto;right:5vw}
+  .seal b{font-size:22px}
+  .fam{grid-template-columns:1fr;padding:10vh 7vw}
+  .mugcard img{height:46vh}
+  .win{padding:10vh 5vw}
+  .pane{padding:52px 18px 42px}
+  .reel header{flex-direction:column;align-items:start}
+  .plate{flex-basis:72vw}
+  .menu{grid-template-columns:1fr;padding:10vh 7vw}
+  .cols{grid-template-columns:1fr}
+  .cup{grid-template-columns:1fr;padding:10vh 7vw}
+  .mugsvg svg{max-width:200px}
+  .notes{grid-template-columns:1fr}
+  .notes .wide{grid-column:auto}
+  .notes figure{transform:none}
+  .visit{padding:40vh 5vw 8vh}
+  .card{grid-template-columns:1fr;padding:30px 24px;gap:28px}
+}
+</style>
+</head>
+<body data-book="book.html" data-pvlabel="A preview made for Bay Diner">
+
+<section class="sl arrive" id="top">
+  <div class="pic"><div class="kb"><img src="img/gm04.jpg" alt="Tater tots, eggs, bacon and pancakes at Bay Diner"><img src="img/gm01.jpg" alt="Waffle with whipped cream"><img src="img/gm03.jpg" alt="Eggs, bacon, sausage and tots"></div></div>
+  <div class="seal" aria-label="4.5 stars on Google">
+    <svg viewBox="0 0 120 120"><defs><path id="c" d="M60,60 m-47,0 a47,47 0 1,1 94,0 a47,47 0 1,1 -94,0"/></defs><circle cx="60" cy="60" r="58" fill="rgba(140,47,44,.92)" stroke="rgba(244,238,227,.5)" stroke-width="1"/><text font-family="Jost" font-size="9.4" letter-spacing="3.2" fill="#f4eee3"><textPath href="#c">GOOGLE · 656 REVIEWS · BAY VILLAGE OHIO ·</textPath></text></svg>
+    <b><span>4.5<small>STARS</small></span></b>
+  </div>
+  <div class="txt">
+    <p class="eyebrow">Dover Commons · Bay Village, Ohio</p>
+    <h1 class="split">Bay Diner</h1>
+    <p class="sub"><em>on Dover Center Road</em></p>
+    <p class="lede">Family owned, not a chain. Omelets, waffles, tater tots and corned beef, a short drive from the lake.</p>
+    <div><a class="btn" href="#menu">See the menu</a></div>
+    <div class="addr"><span>660 Dover Center Rd</span><span>(440) 835-9011</span><span>Open daily from 8</span></div>
+  </div>
+  <div class="dim"></div>
+</section>
+
+<section class="sl fam">
+  <div data-reveal>
+    <p class="eyebrow">In their own words</p>
+    <h2>Sliced daily, <i>never</i> pre-made.</h2>
+    <p>"Our food is not pre-made; we slice our meats and cheeses daily! Our staff prepares every order as soon as it is placed."</p>
+    <p class="src">Bay Diner, on the family</p>
+  </div>
+  <figure class="mugcard tilt" data-reveal>
+    <img src="img/gm02.jpg" alt="A Bay Diner mug of coffee">
+    <figcaption><span>The house mug</span><span>Breakfast · Lunch</span></figcaption>
+  </figure>
+  <div class="dim"></div>
+</section>
+
+<section class="sl win" id="window">
+  <div class="pane">
+    <p class="eyebrow">Painted on the front window</p>
+    <ul class="letter">
+      <li>Breakfast</li>
+      <li>Fresh cut fries</li>
+      <li>Gyros</li>
+      <li>Corned beef</li>
+      <li>Philly cheese steaks</li>
+    </ul>
+    <p class="note">Five lines on the glass at 660 Dover Center Road. The whole story, really.</p>
+  </div>
+  <div class="dim"></div>
+</section>
+
+<section class="sl reel">
+  <header data-reveal>
+    <h2>Plates off <i>the pass</i></h2>
+    <p>Drag along the counter. Real plates from Bay Diner, shared by guests on Google.</p>
+  </header>
+  <div class="track" id="track">
+    <div class="plate"><div class="ph"><img src="img/gm01.jpg" alt=""></div><h3>Waffle, dressed up</h3><p>Whipped cream, cinnamon and powdered sugar</p></div>
+    <div class="plate"><div class="ph"><img src="img/gm03.jpg" alt=""></div><h3>Two eggs, all the meats</h3><p>Bacon, sausage and a pile of tots</p></div>
+    <div class="plate"><div class="ph"><img src="img/gm05.jpg" alt=""></div><h3>Pancakes + Canadian bacon</h3><p>With eggs on the side</p></div>
+    <div class="plate"><div class="ph"><img src="img/gm08.jpg" alt=""></div><h3>Bagel breakfast sandwich</h3><p>Egg and cheese, tots alongside</p></div>
+    <div class="plate"><div class="ph"><img src="img/gm07.jpg" alt=""></div><h3>Waffle + sausage</h3><p>Butter and syrup on the side</p></div>
+    <div class="plate"><div class="ph"><img src="img/gm04.jpg" alt=""></div><h3>The full counter spread</h3><p>Pancakes, toast, bacon, eggs, tots</p></div>
+  </div>
+  <div class="marq"><div><span>Omelets</span><span>Tater tots</span><span>Bay Cake special</span><span>Country fried steak</span><span>Corned beef</span><span>Waffles</span><span>Gyros</span><span>Fresh cut fries</span><span>Omelets</span><span>Tater tots</span><span>Bay Cake special</span><span>Country fried steak</span><span>Corned beef</span><span>Waffles</span><span>Gyros</span><span>Fresh cut fries</span></div></div>
+  <div class="dim"></div>
+</section>
+
+<section class="sl menu" id="menu">
+  <div class="lead" data-reveal>
+    <p class="eyebrow">The menu</p>
+    <h2>Mornings, <i>then</i> lunch.</h2>
+    <p>Breakfast and lunch from one grill, plus a kids' menu and a limited Sunday lunch.</p>
+    <div class="photo"><img src="img/gm03.jpg" alt="Breakfast plate"></div>
+  </div>
+  <div class="cols" data-reveal>
+    <div>
+      <h3>Breakfast</h3>
+      <ul>
+        <li><b>The Bay Cake special</b><span>Pancakes, eggs and your choice of meat</span></li>
+        <li><b>Omelets</b><span>The meat omelette, among others</span></li>
+        <li><b>Waffles</b><span>Plain or dressed with whipped cream</span></li>
+        <li><b>Country fried steak</b><span>Named in the reviews</span></li>
+        <li><b>Corned beef</b><span>Sliced in house</span></li>
+        <li><b>Tater tots</b><span>Turning up in plate after plate</span></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Lunch</h3>
+      <ul>
+        <li><b>Philly cheese steaks</b><span>Meats and cheeses sliced daily</span></li>
+        <li><b>Gyros</b><span>From the front window</span></li>
+        <li><b>Corned beef</b><span>Also painted on the window</span></li>
+        <li><b>Fresh cut fries</b><span>Fresh cut, every order</span></li>
+        <li><b>Breakfast sandwiches</b><span>On a bagel, with tots</span></li>
+      </ul>
+      <p class="foot">Dine in or carry out</p>
+    </div>
+  </div>
+  <div class="dim"></div>
+</section>
+
+<section class="sl cup" id="reviews">
+  <div class="mugsvg">
+    <svg viewBox="0 0 200 200" aria-hidden="true">
+      <defs><clipPath id="inside"><path d="M44 50 h96 l-8 118 a10 10 0 0 1 -10 9 h-60 a10 10 0 0 1 -10 -9 z"/></clipPath></defs>
+      <g clip-path="url(#inside)"><rect class="lvl" id="lvl" x="30" y="40" width="130" height="150" fill="#6b4a33"/><rect class="lvl" id="lvl2" x="30" y="40" width="130" height="6" fill="#c9a27e"/></g>
+      <path d="M44 50 h96 l-8 118 a10 10 0 0 1 -10 9 h-60 a10 10 0 0 1 -10 -9 z" fill="none" stroke="#8c2f2c" stroke-width="1.4"/>
+      <path d="M139 72 c30 0 30 52 -4 56" fill="none" stroke="#8c2f2c" stroke-width="1.4"/>
+      <text x="92" y="128" text-anchor="middle" font-family="Bodoni Moda" font-style="italic" font-size="24" fill="#f4eee3" opacity=".85">diner</text>
+    </svg>
+    <p>Scroll for a refill</p>
+  </div>
+  <div>
+    <h2>Said at <i>the counter</i></h2>
+    <div class="score"><b>4.5</b><span>from 656 Google reviews</span></div>
+    <div class="notes">
+      <figure class="wide drag" style="--r:-1deg"><blockquote>“Good prices, perfect portions, quality and presentation of food was picturesque for real.”</blockquote><figcaption>Google review</figcaption></figure>
+      <figure class="drag" style="--r:1.4deg"><blockquote>“Food was delicious &amp; waitress even though she was busy was very attentive.”</blockquote><figcaption>Brianne R. · Google</figcaption></figure>
+      <figure class="drag" style="--r:1deg"><blockquote>“WOW talk about some delicious breakfast! The food was super-yummy, portions were huge...”</blockquote><figcaption>Dan B. · Google</figcaption></figure>
+      <figure class="drag" style="--r:-1.6deg"><blockquote>“Cheap, good food, served up quickly by a friendly staff.”</blockquote><figcaption>Google review</figcaption></figure>
+      <figure class="drag" style="--r:.8deg"><blockquote>“We both had the Bay Cake special that was well priced and enjoyable...”</blockquote><figcaption>Marcus B. · Google</figcaption></figure>
+    </div>
+  </div>
+  <div class="dim"></div>
+</section>
+
+<section class="sl visit" id="visit">
+  <div class="bg"></div>
+  <div class="card glass">
+    <div>
+      <span class="eyebrow">Pull up a chair</span>
+      <h2>Dover Commons, <i>Bay Village</i></h2>
+      <div class="open" id="open"><i></i><span>Hours</span></div>
+      <p>660 Dover Center Rd<br>Bay Village, OH 44140</p>
+    </div>
+    <div>
+      <span class="eyebrow">Hours</span>
+      <ul id="hours">
+        <li data-d="1"><span>Monday</span><span>8 to 2:30</span></li>
+        <li data-d="2"><span>Tuesday</span><span>8 to 2:30</span></li>
+        <li data-d="3"><span>Wednesday</span><span>8 to 2:30</span></li>
+        <li data-d="4"><span>Thursday</span><span>8 to 2:30</span></li>
+        <li data-d="5"><span>Friday</span><span>8 to 2:30</span></li>
+        <li data-d="6"><span>Saturday</span><span>8 to 2</span></li>
+        <li data-d="0"><span>Sunday</span><span>8 to 2</span></li>
+      </ul>
+    </div>
+    <div>
+      <span class="eyebrow">Call ahead</span>
+      <p style="font:400 30px/1.2 'Bodoni Moda',serif">(440) 835-9011</p>
+      <p style="margin:14px 0 26px">Dine in, carryout and curbside pickup.</p>
+      <a class="btn" href="#">Get directions</a>
+    </div>
+  </div>
+  <div class="dim"></div>
+</section>
+<footer>Bay Diner · Family owned and operated · Bay Village, Ohio</footer>
+
+<script src="../fx/fx.js"></script>
+<script>
+(() => {
+  const mob = () => matchMedia('(max-width:820px)').matches;
+  const S = [...document.querySelectorAll('.sl')];
+  const pin = () => S.forEach(s => s.style.top = mob() ? '' : Math.min(0, innerHeight - s.offsetHeight) + 'px');
+  const lit = [...document.querySelectorAll('.letter li')];
+  const lvl = [document.getElementById('lvl'), document.getElementById('lvl2')], cup = document.querySelector('.cup');
+  function tick() {
+    if (!mob()) S.forEach((s, i) => {
+      const n = S[i + 1]; if (!n) return;
+      const k = Math.min(1, Math.max(0, 1 - n.getBoundingClientRect().top / innerHeight));
+      s.style.setProperty('--k', k.toFixed(3));
+      s.style.transform = `scale(${(1 - k * .07).toFixed(4)})`;
+    });
+    const w = document.getElementById('window').getBoundingClientRect();
+    const p = Math.min(1, Math.max(0, (innerHeight - w.top) / (innerHeight * .9)));
+    lit.forEach((li, i) => li.classList.toggle('lit', p > (i + 1) / (lit.length + 1.2) || document.documentElement.classList.contains('static')));
+    const c = cup.getBoundingClientRect();
+    let f = Math.min(1, Math.max(0, (innerHeight - c.top) / (innerHeight * 1.1)));
+    if (document.documentElement.classList.contains('static')) f = .85;
+    lvl.forEach(r => r.style.transform = `translateY(${(1 - f) * 130}px)`);
+  }
+  pin(); tick();
+  addEventListener('resize', () => { pin(); tick(); });
+  addEventListener('load', () => { pin(); tick(); });
+  addEventListener('scroll', tick, { passive: true });
+
+  // drag the plate reel
+  const t = document.getElementById('track'); let down = false, sx = 0, sl = 0;
+  t.addEventListener('pointerdown', e => { if (e.pointerType !== 'mouse') return; down = true; sx = e.clientX; sl = t.scrollLeft; t.classList.add('down'); });
+  addEventListener('pointerup', () => { down = false; t.classList.remove('down'); });
+  t.addEventListener('pointermove', e => { if (!down) return; const dx = e.clientX - sx; if (Math.abs(dx) > 4) window.__dragged = true; t.scrollLeft = sl - dx; });
+
+  // live hours, Bay Village time
+  const now = new Date(new Date().toLocaleString('en-US', { timeZone: 'America/New_York' }));
+  const d = now.getDay(), m = now.getHours() * 60 + now.getMinutes(), close = (d === 0 || d === 6) ? 840 : 870;
+  const row = document.querySelector(`#hours li[data-d="${d}"]`); if (row) row.classList.add('today');
+  const o = document.getElementById('open'), isOpen = m >= 480 && m < close;
+  o.classList.toggle('shut', !isOpen);
+  o.querySelector('span').textContent = isOpen ? 'Open now' : (m < 480 ? 'Opens today at 8' : 'Closed, back tomorrow at 8');
+})();
+</script>
+</body>
+</html>
