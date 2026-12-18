@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="en">
+<head><meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pancake House · Shelby, North Carolina</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,700;1,9..144,300;1,9..144,500&family=Manrope:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../fx/fx.css">
+<style>
+:root{--ink:#1d1511;--maple:#2b1b13;--brick:#7a3a2c;--amber:#b98a4a;--cream:#f4ede1;--paper:#fbf7f0;--sage:#5a6650;--line:rgba(185,138,74,.45)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:'Manrope',sans-serif;font-weight:300;line-height:1.65}
+.serif{font-family:'Fraunces',serif}
+a{color:inherit;text-decoration:none}
+/* nav: a slim bar with a syrup-gold underline */
+nav.top{position:fixed;z-index:60;top:18px;left:24px;right:24px;display:flex;align-items:center;justify-content:space-between;padding:12px 14px 12px 24px;background:rgba(29,21,17,.55);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid rgba(244,237,225,.16);border-radius:3px;color:var(--cream)}
+nav.top .brand{font-family:'Fraunces',serif;font-weight:500;font-size:19px;letter-spacing:.02em}
+nav.top .brand i{font-weight:300;color:var(--amber)}
+nav.top .links{display:flex;gap:30px;font-size:12px;letter-spacing:.26em;text-transform:uppercase;font-weight:400}
+nav.top .call{border:1px solid var(--amber);color:var(--cream);padding:9px 18px;font-size:12px;letter-spacing:.22em;text-transform:uppercase;font-weight:500;border-radius:2px}
+/* hero: crossfading griddle photos, title anchored low-left, rating on a ribbon at right */
+.hero{position:relative;height:100vh;min-height:640px;color:var(--cream);overflow:hidden}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,rgba(29,21,17,.86) 0%,rgba(29,21,17,.5) 48%,rgba(29,21,17,.15) 100%),linear-gradient(0deg,rgba(29,21,17,.7),transparent 45%)}
+.hero .copy{position:absolute;z-index:3;left:7vw;bottom:13vh;max-width:760px}
+.hero .where{font-size:13px;letter-spacing:.34em;text-transform:uppercase;font-weight:400;color:#f0dcbc;display:flex;gap:14px;align-items:center;text-shadow:0 1px 12px rgba(0,0,0,.6)}
+.hero .where:before{content:"";width:46px;height:1px;background:var(--amber)}
+.hero h1{font-family:'Fraunces',serif;font-weight:300;font-size:min(13.5vw,184px);line-height:.92;margin:22px 0 18px;letter-spacing:-.025em;text-shadow:0 8px 50px rgba(0,0,0,.45)}
+.hero p.sub{font-family:'Fraunces',serif;font-style:italic;font-weight:300;font-size:25px;margin:0 0 34px;color:#efe3cf}
+.btns{display:flex;gap:14px;flex-wrap:wrap}
+.btn{display:inline-block;padding:13px 24px;border:1px solid var(--amber);font-size:12px;letter-spacing:.26em;text-transform:uppercase;font-weight:500;border-radius:2px;transition:background .3s,color .3s}
+.btn.fill{background:var(--amber);color:var(--maple)}
+.btn:hover{background:var(--cream);color:var(--maple);border-color:var(--cream)}
+.ribbon{position:absolute;z-index:3;right:5vw;top:50%;transform:translateY(-50%);width:170px;text-align:center;padding:30px 16px 26px;border:1px solid rgba(240,220,188,.5);background:rgba(29,21,17,.42);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);border-radius:2px}
+.ribbon b{display:block;font-family:'Fraunces',serif;font-weight:300;font-size:68px;line-height:1}
+.ribbon .st{color:var(--amber);letter-spacing:.3em;font-size:13px;margin:8px 0}
+.ribbon small{font-size:11px;letter-spacing:.22em;text-transform:uppercase;font-weight:400;color:#e9dcc6}
+.scrollcue{position:absolute;z-index:3;left:50%;bottom:26px;width:1px;height:54px;background:linear-gradient(var(--amber),transparent);animation:cue 2.4s ease-in-out infinite}
+@keyframes cue{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+/* hairline ticker */
+.marq{background:var(--maple);color:#eadfcd;padding:14px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.marq span{font-size:13px;letter-spacing:.34em;text-transform:uppercase;font-weight:300;padding-right:26px}
+.marq em{font-style:normal;color:var(--amber);font-size:9px;padding-right:26px;vertical-align:2px}
+.marq>div{animation-duration:46s}
+/* opening statement: wide serif line with a small aside */
+.opening{display:grid;grid-template-columns:1fr 2.3fr;gap:7vw;padding:150px 8vw 120px;align-items:start}
+.opening .tag{font-size:12px;letter-spacing:.32em;text-transform:uppercase;color:var(--brick);font-weight:500;border-top:1px solid var(--brick);padding-top:16px}
+.opening .tag span{display:block;margin-top:14px;font-weight:300;letter-spacing:.02em;text-transform:none;font-size:15px;color:#5b4a3e;line-height:1.7}
+.opening h2{font-family:'Fraunces',serif;font-weight:300;font-size:clamp(38px,4.6vw,70px);line-height:1.08;margin:0;letter-spacing:-.015em}
+.opening h2 em{color:var(--brick);font-weight:300}
+/* stacked-plates collage with weaving words */
+.col{position:relative;height:1180px;margin:0 3vw;overflow:visible}
+.col .ph{position:absolute;margin:0;overflow:hidden;border-radius:3px;box-shadow:0 34px 70px rgba(43,27,19,.22)}
+.col .ph img{width:100%;height:100%;object-fit:cover;display:block}
+.col .ph figcaption{position:absolute;left:12px;bottom:12px;background:rgba(251,247,240,.92);font-size:11px;letter-spacing:.24em;text-transform:uppercase;padding:6px 10px;font-weight:400;border-radius:2px}
+.col .w{position:absolute;font-family:'Fraunces',serif;font-weight:300;font-style:italic;font-size:210px;line-height:.9;color:var(--maple);z-index:2;pointer-events:none;letter-spacing:-.03em}
+.col .w.lt{color:var(--brick);font-style:normal}
+/* the pitcher: signature moment */
+.pitcher{background:var(--maple);color:var(--cream);display:grid;grid-template-columns:1.05fr 1fr;min-height:100vh}
+.pitcher .arch{position:relative;margin:9vh 0 9vh 7vw;border-radius:260px 260px 3px 3px;overflow:hidden;border:1px solid var(--line)}
+.pitcher .arch img{width:100%;height:100%;object-fit:cover;filter:saturate(.9)}
+.pitcher .side{padding:16vh 7vw 12vh 6vw;display:flex;flex-direction:column;justify-content:center;position:relative}
+.pitcher .lbl{font-size:12px;letter-spacing:.34em;text-transform:uppercase;color:var(--amber);font-weight:400}
+.pitcher h2{font-family:'Fraunces',serif;font-weight:300;font-size:clamp(40px,4.4vw,66px);line-height:1.05;margin:18px 0 26px}
+.pitcher blockquote{margin:0 0 40px;font-family:'Fraunces',serif;font-style:italic;font-weight:300;font-size:24px;color:#e7d6bd;border-left:1px solid var(--amber);padding-left:22px}
+.pitcher blockquote cite{display:block;font-family:'Manrope',sans-serif;font-style:normal;font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:#bfae95;margin-top:12px}
+.pour{display:flex;gap:26px;align-items:flex-end}
+.gauge{position:relative;width:64px;height:190px;border:1px solid var(--line);border-radius:3px 3px 26px 26px;overflow:hidden}
+.gauge i{position:absolute;left:0;right:0;bottom:0;height:0;background:linear-gradient(#7a4a2a,#3d2414);transition:height 3.2s cubic-bezier(.2,.8,.2,1) .3s}
+.gauge i:before{content:"";position:absolute;left:0;right:0;top:0;height:6px;background:#c9a06a;opacity:.6}
+.gauge.in i{height:88%}
+.marks{display:flex;flex-direction:column;gap:20px}
+.marks div{border-top:1px solid rgba(244,237,225,.18);padding-top:8px;min-width:180px}
+.marks b{font-family:'Fraunces',serif;font-weight:300;font-size:36px;display:block;line-height:1.1}
+.marks span{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:#cdbca2}
+/* griddle board menu */
+.board{padding:130px 8vw 120px;background:var(--cream);position:relative}
+.board .head{display:flex;justify-content:space-between;align-items:end;gap:40px;border-bottom:1px solid var(--brick);padding-bottom:22px;margin-bottom:10px}
+.board .head h2{font-family:'Fraunces',serif;font-weight:300;font-size:clamp(42px,5vw,78px);margin:0;line-height:1}
+.board .head p{max-width:360px;margin:0;font-size:15px;color:#5b4a3e}
+.row{display:grid;grid-template-columns:70px 1fr auto;gap:24px;align-items:baseline;padding:26px 0;border-bottom:1px solid rgba(122,58,44,.22);transition:padding .4s,color .3s}
+.row:hover{padding-left:18px;color:var(--brick)}
+.row .n{font-size:12px;letter-spacing:.2em;color:var(--amber);font-weight:500}
+.row h3{font-family:'Fraunces',serif;font-weight:300;font-size:clamp(30px,3.6vw,54px);margin:0;line-height:1.05}
+.row small{font-size:12px;letter-spacing:.22em;text-transform:uppercase;font-weight:400;color:#6c5a4c;text-align:right}
+.board .note{margin-top:26px;font-size:14px;color:#6c5a4c}
+/* reviews slide sideways */
+.voices{background:var(--paper)}
+.voices .hs-track{align-items:stretch}
+.voices .intro{flex:0 0 430px;display:flex;flex-direction:column;justify-content:center}
+.voices .intro h2{font-family:'Fraunces',serif;font-weight:300;font-size:64px;line-height:1;margin:0 0 20px}
+.voices .intro p{margin:0;color:#5b4a3e}
+.voices .intro .score{margin-top:28px;display:flex;align-items:baseline;gap:14px;border-top:1px solid var(--line);padding-top:16px}
+.voices .intro .score b{font-family:'Fraunces',serif;font-weight:300;font-size:58px;color:var(--brick)}
+.voices .intro .score span{font-size:12px;letter-spacing:.22em;text-transform:uppercase}
+.card{flex:0 0 400px;background:#fff;border:1px solid rgba(43,27,19,.14);border-radius:3px;box-shadow:0 18px 40px rgba(43,27,19,.08);padding:40px 36px;display:flex;flex-direction:column;justify-content:space-between;min-height:400px}
+.card.dk{background:var(--brick);color:var(--cream);border-color:transparent}
+.card.ph{padding:0;overflow:hidden}.card.ph img{width:100%;height:100%;object-fit:cover}
+.card .q{font-family:'Fraunces',serif;font-weight:300;font-size:27px;line-height:1.3}
+.card .st{color:var(--amber);letter-spacing:.3em;font-size:13px}
+.card cite{font-style:normal;font-size:11px;letter-spacing:.26em;text-transform:uppercase;font-weight:500;border-top:1px solid currentColor;padding-top:14px;opacity:.8}
+/* visit panel */
+.visit{position:relative;padding:150px 7vw;color:var(--cream);overflow:hidden}
+.visit .bg{position:absolute;inset:-10% 0;background:url(img/gm07.jpg) center/cover}
+.visit:before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(29,21,17,.9),rgba(29,21,17,.55))}
+.visit .glass{position:relative;z-index:2;max-width:980px;display:grid;grid-template-columns:1.1fr 1fr;gap:0;border-radius:3px;background:rgba(29,21,17,.5);border:1px solid rgba(240,220,188,.3)}
+.visit .glass>div{padding:52px 48px}
+.visit .glass>div+div{border-left:1px solid rgba(240,220,188,.25)}
+.visit h2{font-family:'Fraunces',serif;font-weight:300;font-size:56px;margin:10px 0 22px;line-height:1}
+.visit .lbl{font-size:12px;letter-spacing:.32em;text-transform:uppercase;color:var(--amber)}
+.visit p{margin:0 0 8px;font-size:17px}
+table{width:100%;border-collapse:collapse;font-size:15px}
+td{padding:11px 0;border-bottom:1px solid rgba(244,237,225,.16)}
+td+td{text-align:right;font-weight:400}
+.visit .btns{margin-top:28px}
+footer{background:var(--ink);color:#bfae95;text-align:center;padding:40px 20px 90px;font-size:12px;letter-spacing:.22em;text-transform:uppercase}
+@media (max-width:820px){
+  nav.top .brand{font-size:16px}
+  .hero{min-height:600px;height:100svh}
+  .hero:after{background:linear-gradient(0deg,rgba(29,21,17,.92) 0%,rgba(29,21,17,.6) 50%,rgba(29,21,17,.35) 100%)}
+  .hero .copy{left:22px;right:22px;bottom:9vh}
+  .hero .where{font-size:11px;letter-spacing:.24em}
+  .hero .where:before{width:24px}
+  .hero h1{font-size:20vw}
+  .hero p.sub{font-size:20px}
+  .ribbon{top:96px;right:16px;transform:none;width:auto;padding:10px 14px;display:flex;align-items:center;gap:10px}
+  .ribbon b{font-size:30px}.ribbon .st{margin:0;font-size:11px}.ribbon small{display:none}
+  .scrollcue{display:none}
+  .opening{grid-template-columns:1fr;padding:90px 22px 60px;gap:28px}
+  .col{margin:0}
+  .pitcher{grid-template-columns:1fr}
+  .pitcher .arch{margin:60px 22px 0;height:110vw}
+  .pitcher .side{padding:50px 22px 80px}
+  .pitcher blockquote{font-size:20px}
+  .gauge{height:150px;width:54px}
+  .board{padding:80px 22px}
+  .board .head{flex-direction:column;align-items:start}
+  .row{grid-template-columns:40px 1fr;gap:12px}
+  .row small{grid-column:2;text-align:left}
+  .voices .intro h2{font-size:44px}
+  .card{min-height:300px;padding:30px 24px}
+  .card .q{font-size:22px}
+  .card.ph{min-height:300px}
+  .visit{padding:80px 16px}
+  .visit .glass{grid-template-columns:1fr}
+  .visit .glass>div{padding:36px 26px}
+  .visit .glass>div+div{border-left:0;border-top:1px solid rgba(240,220,188,.25)}
+  .visit h2{font-size:42px}
+}
+</style>
+</head>
+<body data-book="book.html" data-pvlabel="A preview made for Pancake House">
+
+<nav class="top">
+  <div class="brand">Pancake House <i>Shelby</i></div>
+  <div class="links"><a href="#griddle">Menu</a><a href="#voices">Reviews</a><a href="#visit">Visit</a></div>
+  <a class="call" href="tel:+17044829096" data-cursor="Call">Call us</a>
+</nav>
+
+<header class="hero">
+  <div class="kb">
+    <img src="img/gm08.jpg" alt="Pancakes topped with blueberries at Pancake House">
+    <img src="img/gm03.jpg" alt="Pancakes, biscuit and gravy and hash browns on a Pancake House table">
+    <img src="img/gm02.jpg" alt="Pancakes with strawberries, banana and whipped cream">
+    <img src="img/gm09.jpg" alt="An omelet, biscuit and coffee at Pancake House">
+  </div>
+  <div class="copy">
+    <div class="where">149 W Dixon Blvd · Shelby, NC</div>
+    <h1 class="split">Pancake House</h1>
+    <p class="sub">Breakfast in Shelby from six every morning, seven days a week.</p>
+    <div class="btns"><a class="btn fill" href="#griddle">See the griddle</a><a class="btn" href="tel:+17044829096">(704) 482-9096</a></div>
+  </div>
+  <div class="ribbon"><b>4.5</b><div class="st">★★★★★</div><small>1,196 Google reviews</small></div>
+  <div class="scrollcue"></div>
+</header>
+
+<div class="marq"><div>
+  <span>Pancakes</span><em>◆</em><span>Livermush</span><em>◆</em><span>Grits</span><em>◆</em><span>Home fries</span><em>◆</em><span>Ham and eggs</span><em>◆</em><span>Biscuits and gravy</span><em>◆</em><span>Coffee by the pitcher</span><em>◆</em>
+  <span>Pancakes</span><em>◆</em><span>Livermush</span><em>◆</em><span>Grits</span><em>◆</em><span>Home fries</span><em>◆</em><span>Ham and eggs</span><em>◆</em><span>Biscuits and gravy</span><em>◆</em><span>Coffee by the pitcher</span><em>◆</em>
+</div></div>
+
+<section class="opening">
+  <div class="tag" data-reveal>Dine in or carry out<span>Open 6 AM to 2 PM daily on West Dixon Boulevard, with breakfast on the griddle all morning.</span></div>
+  <h2 data-reveal>Pancakes, livermush and grits off a Shelby griddle, the kind of breakfast one guest calls <em>old fashioned country cooking.</em></h2>
+</section>
+
+<section class="col">
+  <figure class="ph" style="left:2%;top:40px;width:30%;height:520px" data-speed=".08"><img src="img/gm05.jpg" alt="Pancake with sliced banana, nuts and whipped cream"><figcaption>Off the griddle</figcaption></figure>
+  <div class="w" style="left:24%;top:120px" data-speed="-.12">Syrup,</div>
+  <figure class="ph" style="right:4%;top:0;width:38%;height:420px" data-speed="-.05"><img src="img/gm04.jpg" alt="The Pancake House dining room on a busy morning"><figcaption>The dining room</figcaption></figure>
+  <div class="w lt" style="left:36%;top:480px" data-speed=".1">butter</div>
+  <figure class="ph" style="left:14%;top:640px;width:34%;height:440px" data-speed="-.08"><img src="img/gm06.jpg" alt="Rolled pancakes dusted with powdered sugar"><figcaption>Rolled and dusted</figcaption></figure>
+  <figure class="ph" style="right:10%;top:560px;width:28%;height:500px" data-speed=".06"><img src="img/gm02.jpg" alt="Pancakes with strawberries and whipped cream"><figcaption>Berries on top</figcaption></figure>
+  <div class="w" style="left:3%;top:1000px" data-speed="-.06">and Shelby.</div>
+</section>
+
+<section class="pitcher">
+  <div class="arch"><img src="img/gm01.jpg" alt="A pitcher of coffee on table eleven"></div>
+  <div class="side">
+    <div class="lbl">The table-side pitcher</div>
+    <h2>Coffee comes to the table by the pitcher.</h2>
+    <blockquote>“Great place to eat, they gave us a pitcher of coffee, and the food was superb!”<cite>Google review</cite></blockquote>
+    <div class="pour">
+      <div class="gauge" data-reveal><i></i></div>
+      <div class="marks">
+        <div><b>6 AM</b><span>Doors open daily</span></div>
+        <div><b>7 days</b><span>Breakfast every one</span></div>
+        <div><b>4.5 ★</b><span>1,196 Google reviews</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="board hoverlist" id="griddle">
+  <div class="head"><h2>The griddle board</h2><p>What Shelby keeps ordering, by the numbers on their Google reviews. Hover a line to see the plate.</p></div>
+  <div class="row" data-img="img/gm08.jpg"><span class="n">01</span><h3>Pancakes</h3><small>Named in 29 reviews</small></div>
+  <div class="row" data-img="img/gm03.jpg"><span class="n">02</span><h3>Livermush</h3><small>Named in 16 reviews</small></div>
+  <div class="row" data-img="img/gm03.jpg"><span class="n">03</span><h3>Grits</h3><small>Named in 14 reviews</small></div>
+  <div class="row" data-img="img/gm09.jpg"><span class="n">04</span><h3>Home fries</h3><small>Named in 10 reviews</small></div>
+  <div class="row" data-img="img/gm09.jpg"><span class="n">05</span><h3>Ham and eggs</h3><small>“very good”</small></div>
+  <div class="row" data-img="img/gm02.jpg"><span class="n">06</span><h3>Fruit-topped stacks</h3><small>Strawberry, banana, blueberry</small></div>
+  <p class="note">The full menu is posted on our Facebook page. Dine in or carry out.</p>
+</section>
+
+<section class="voices hs" id="voices">
+  <div class="hs-sticky"><div class="hs-track">
+    <div class="intro">
+      <h2>Overheard at the counter</h2>
+      <p>Real words from Pancake House guests on Google.</p>
+      <div class="score"><b>4.5</b><span>★ from 1,196 reviews</span></div>
+    </div>
+    <div class="card"><div class="st">★★★★★</div><div class="q">“It’s that old fashioned country cooking and we love so much. We will ABSOLUTELY be back!”</div><cite>Corinthia L. · Google</cite></div>
+    <div class="card dk"><div class="st">★★★★</div><div class="q">“What an indulgent place, truly a pancake heaven!”</div><cite>Ilves · Google</cite></div>
+    <div class="card ph"><img src="img/gm08.jpg" alt="Blueberry pancakes"></div>
+    <div class="card"><div class="st">★★★★★</div><div class="q">“The servers were very friendly and professional and the food was excellent.”</div><cite>Nelson W. · Google</cite></div>
+    <div class="card"><div class="st">★★★★</div><div class="q">“Friendly waiststaff who stays busy but as calm and friendly as can be!”</div><cite>Sherry E. · Google</cite></div>
+    <div class="card dk"><div class="st">Google highlight</div><div class="q">“Great prices, friendly staff and minimum wait time.”</div><cite>Google review</cite></div>
+  </div></div>
+</section>
+
+<section class="visit" id="visit">
+  <div class="bg" data-speed=".1"></div>
+  <div class="glass">
+    <div>
+      <div class="lbl">Pull up a chair</div>
+      <h2>West Dixon Boulevard</h2>
+      <p>149 W Dixon Blvd<br>Shelby, NC 28152</p>
+      <p>(704) 482-9096</p>
+      <div class="btns"><a class="btn fill" href="tel:+17044829096">Call</a><a class="btn" href="https://maps.google.com/?q=Pancake+House+149+W+Dixon+Blvd+Shelby+NC">Directions</a></div>
+    </div>
+    <div>
+      <div class="lbl">Hours</div>
+      <table>
+        <tr><td>Monday</td><td>6 AM – 2 PM</td></tr>
+        <tr><td>Tuesday</td><td>6 AM – 2 PM</td></tr>
+        <tr><td>Wednesday</td><td>6 AM – 2 PM</td></tr>
+        <tr><td>Thursday</td><td>6 AM – 2 PM</td></tr>
+        <tr><td>Friday</td><td>6 AM – 2 PM</td></tr>
+        <tr><td>Saturday</td><td>6 AM – 2 PM</td></tr>
+        <tr><td>Sunday</td><td>6 AM – 2 PM</td></tr>
+      </table>
+    </div>
+  </div>
+</section>
+
+<footer>Pancake House · 149 W Dixon Blvd, Shelby, North Carolina</footer>
+<script src="../fx/fx.js"></script>
+</body>
+</html>
