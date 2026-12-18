@@ -1,0 +1,377 @@
+<!doctype html>
+<html lang="en">
+<head><meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Theodore Home &amp; Garden Cafe | 55 The Boulevard, Theodore QLD</title>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,500;0,6..72,800;1,6..72,400;1,6..72,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../fx/fx.css">
+<style>
+:root{--teal:#1d3c40;--teal2:#2b5257;--sage:#8a9a83;--cream:#f3ede2;--paper:#faf6ee;--clay:#a7623f;--caramel:#c39a5f;--ink:#1b1e1d}
+*{box-sizing:border-box;margin:0;padding:0}
+html{overflow-x:clip}
+body{background:var(--ink);color:var(--ink);font-family:'Jost',sans-serif;font-weight:300;overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{display:block}
+.nw{font-family:'Newsreader',serif}
+.kick{font:400 12px/1 'Jost',sans-serif;letter-spacing:.34em;text-transform:uppercase}
+.btn{display:inline-block;font:500 12px/1 'Jost',sans-serif;letter-spacing:.26em;text-transform:uppercase;padding:15px 24px;border:1px solid currentColor;border-radius:2px;color:inherit;text-decoration:none;transition:background .3s,color .3s}
+.btn:hover{background:var(--cream);color:var(--teal)}
+
+/* top bar */
+.bar{position:fixed;z-index:60;left:28px;right:28px;top:20px;display:flex;justify-content:space-between;align-items:center;color:var(--cream);mix-blend-mode:normal}
+.bar .mk{font:500 17px/1 'Newsreader',serif;letter-spacing:.02em;background:rgba(29,60,64,.78);backdrop-filter:blur(8px);padding:12px 18px;border:1px solid rgba(243,237,226,.25);border-radius:2px}
+.bar .mk i{font-style:italic;color:var(--caramel)}
+.bar a.btn{background:rgba(29,60,64,.78);backdrop-filter:blur(8px);border-color:rgba(243,237,226,.45)}
+
+/* STACK: every slide pins, the next one slides over it */
+.slide{position:sticky;top:0;min-height:100vh;overflow:hidden;transform-origin:50% 0;transform:scale(calc(1 - var(--d,0)*.06));filter:brightness(calc(1 - var(--d,0)*.55));border-radius:calc(var(--d,0)*14px)}
+.slide+.slide{box-shadow:0 -30px 60px rgba(0,0,0,.28)}
+
+/* 1 hero */
+.hero{background:var(--teal);color:var(--cream);display:grid;grid-template-columns:1.05fr .95fr}
+.hero .l{padding:140px 6vw 60px;display:flex;flex-direction:column;justify-content:space-between;gap:40px;position:relative}
+.hero .l:before{content:"";position:absolute;inset:26px 0 26px 26px;border:1px solid rgba(195,154,95,.35);border-right:0;pointer-events:none}
+.hero h1{font:800 clamp(56px,7.4vw,124px)/.9 'Newsreader',serif;letter-spacing:-.025em}
+.hero h1 em{display:block;font-weight:400;font-style:italic;color:var(--caramel);font-size:.52em;letter-spacing:0;margin-top:.25em}
+.hero p.sub{font-size:20px;line-height:1.55;max-width:470px;color:#dfe3dc}
+.hero .addr{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center;font-size:14px;letter-spacing:.14em;text-transform:uppercase;color:var(--cream);border-top:1px solid rgba(243,237,226,.22);padding-top:22px}
+.hero .addr b{font-weight:500;color:var(--caramel)}
+.hero .r{position:relative;overflow:hidden}
+.hero .r img{width:100%;height:100%;object-fit:cover;filter:saturate(.9)}
+.hero .r:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(29,60,64,.55),rgba(29,60,64,0) 30%)}
+/* newsagent poster: their real listing lines, one at a time */
+.bill{position:absolute;z-index:3;left:-70px;bottom:9vh;width:300px;background:var(--paper);color:var(--ink);padding:16px 18px 20px;border:1px solid rgba(27,30,29,.25);box-shadow:0 30px 60px rgba(0,0,0,.35);rotate:-3deg}
+.bill .mast{display:flex;justify-content:space-between;font:500 10px/1 'Jost';letter-spacing:.3em;text-transform:uppercase;border-bottom:1px solid var(--ink);padding-bottom:9px;margin-bottom:12px}
+.bill .mast b{color:var(--clay);font-weight:500}
+.bill .hd{position:relative;height:116px}
+.bill .hd span{position:absolute;inset:0;font:800 30px/1.02 'Newsreader',serif;text-transform:uppercase;letter-spacing:-.01em;opacity:0;transform:translateY(12px);transition:opacity .7s,transform .7s}
+.bill .hd span.on{opacity:1;transform:none}
+.bill small{display:block;margin-top:10px;font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:#6b6f6a}
+
+/* 2 one roof directory */
+.roof{background:var(--cream);padding:110px 6vw 80px;display:grid;grid-template-columns:.9fr 1.1fr;gap:6vw;align-items:center}
+.roof h2{font:500 clamp(44px,5.2vw,86px)/1 'Newsreader',serif;letter-spacing:-.02em;color:var(--teal)}
+.roof h2 i{color:var(--clay);font-weight:400}
+.roof .lede{margin-top:26px;font-size:19px;line-height:1.65;max-width:440px;color:#3a403e}
+.roof .lede q{font-family:'Newsreader',serif;font-style:italic;font-size:22px;color:var(--teal)}
+.sign{position:relative;border:1px solid rgba(29,60,64,.35);border-radius:3px;background:var(--paper);box-shadow:0 30px 60px rgba(29,60,64,.12)}
+.sign:before,.sign:after{content:"";position:absolute;top:-70px;width:1px;height:70px;background:rgba(29,60,64,.45)}
+.sign:before{left:22%}.sign:after{right:22%}
+.sign .row{display:grid;grid-template-columns:56px 1fr auto;align-items:center;padding:17px 26px;border-bottom:1px solid rgba(29,60,64,.14);transition:background .35s,color .35s,padding .35s}
+.sign .row:last-child{border-bottom:0}
+.sign .row:hover{background:var(--teal);color:var(--cream);padding-left:34px}
+.sign .no{font:400 12px/1 'Jost';letter-spacing:.2em;color:var(--clay)}
+.sign .nm{font:500 26px/1.1 'Newsreader',serif}
+.sign .tg{font-size:12px;letter-spacing:.2em;text-transform:uppercase;opacity:.7}
+
+/* 3 cake fridge: drag reel */
+.fridge{background:var(--teal2);color:var(--cream);padding:100px 0 70px;display:flex;flex-direction:column;justify-content:center}
+.fridge .top{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;padding:0 6vw 46px}
+.fridge h2{font:800 clamp(52px,7vw,120px)/.9 'Newsreader',serif;letter-spacing:-.03em}
+.fridge h2 span{display:block;font-weight:400;font-style:italic;color:var(--caramel);font-size:.45em;letter-spacing:0}
+.fridge .top p{max-width:330px;font-size:17px;line-height:1.6;color:#d6ddd6}
+.glass-case{position:relative;margin:0 6vw;border:1px solid rgba(243,237,226,.28);border-radius:4px;padding:34px 0 0;background:linear-gradient(180deg,rgba(255,255,255,.07),rgba(255,255,255,.02))}
+.glass-case:before{content:"";position:absolute;left:0;right:0;bottom:64px;height:1px;background:rgba(243,237,226,.35)}
+.glass-case:after{content:"";position:absolute;inset:0;background:linear-gradient(105deg,transparent 40%,rgba(255,255,255,.08) 48%,transparent 56%);pointer-events:none;animation:sheen 7s ease-in-out infinite}
+@keyframes sheen{0%,100%{transform:translateX(-30%)}50%{transform:translateX(30%)}}
+.reel{display:flex;gap:28px;overflow-x:auto;padding:0 34px 90px;cursor:grab;scrollbar-width:none;user-select:none}
+.reel::-webkit-scrollbar{display:none}
+.reel.down{cursor:grabbing}
+.reel figure{flex:0 0 270px;text-align:center}
+.reel .pl{width:270px;height:270px;border-radius:50%;overflow:hidden;border:1px solid rgba(243,237,226,.4);box-shadow:0 0 0 10px rgba(243,237,226,.06),0 26px 40px rgba(0,0,0,.35);transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+.reel figure:hover .pl{transform:translateY(-10px) rotate(-4deg)}
+.reel img{width:100%;height:100%;object-fit:cover;pointer-events:none}
+.reel figcaption{margin-top:22px;font:400 italic 22px/1.2 'Newsreader',serif}
+.reel figcaption small{display:block;font:400 11px/1 'Jost';font-style:normal;letter-spacing:.3em;text-transform:uppercase;color:var(--caramel);margin-top:8px}
+.hint{padding:22px 6vw 0;font-size:12px;letter-spacing:.3em;text-transform:uppercase;color:#a9b6ad}
+
+/* thin marquee */
+.marq{background:var(--paper);color:var(--teal);padding:14px 0;border-top:1px solid rgba(195,154,95,.6);border-bottom:1px solid rgba(195,154,95,.6)}
+.marq>div{animation-duration:46s}
+.marq span{font:400 13px/1 'Jost',sans-serif;letter-spacing:.34em;text-transform:uppercase;padding-right:24px}
+.marq b{color:var(--clay);font-weight:400;font-size:9px;padding-right:24px}
+
+/* 4 menu as a broadsheet */
+.sheet{background:var(--paper);padding:110px 6vw 80px}
+.sheet .masthead{text-align:center;border-bottom:3px double var(--ink);padding-bottom:18px}
+.sheet .masthead .kick{color:var(--clay)}
+.sheet h2{font:800 clamp(48px,7vw,112px)/1 'Newsreader',serif;letter-spacing:-.03em;margin-top:14px;color:var(--ink)}
+.sheet .dateline{display:flex;justify-content:space-between;font-size:12px;letter-spacing:.24em;text-transform:uppercase;border-bottom:1px solid var(--ink);padding:10px 0;color:#4a4f4c}
+.cols{display:grid;grid-template-columns:1.25fr 1fr 1fr;margin-top:30px}
+.cols>div{padding:0 28px;border-right:1px solid rgba(27,30,29,.22)}
+.cols>div:first-child{padding-left:0}.cols>div:last-child{border-right:0;padding-right:0}
+.cols h3{font:400 12px/1 'Jost';letter-spacing:.3em;text-transform:uppercase;color:var(--clay);margin:0 0 16px}
+.cols h4{font:500 30px/1.08 'Newsreader',serif;margin-bottom:10px}
+.lead-photo{height:230px;overflow:hidden;border:1px solid rgba(27,30,29,.2);border-radius:2px;margin-bottom:16px}
+.lead-photo img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s}
+.lead-photo:hover img{transform:scale(1.06)}
+.cols p{font-size:16px;line-height:1.65;color:#3b403d}
+.cols ul{list-style:none}
+.cols li{display:flex;justify-content:space-between;gap:10px;padding:12px 0;border-bottom:1px dotted rgba(27,30,29,.3);font:400 20px/1.2 'Newsreader',serif}
+.cols li small{font:300 13px/1.2 'Jost';color:#6a6f6b;text-align:right}
+.cols .boxed{margin-top:22px;border:1px solid var(--ink);padding:18px;text-align:center}
+.cols .boxed b{display:block;font:800 40px/1 'Newsreader',serif;color:var(--teal)}
+.cols .boxed span{font-size:12px;letter-spacing:.24em;text-transform:uppercase}
+
+/* 5 clippings */
+.clips{background:#e7e0d2;padding:110px 6vw 90px;position:relative}
+.clips .hdr{display:flex;align-items:baseline;justify-content:space-between;gap:30px;flex-wrap:wrap;margin-bottom:54px}
+.clips h2{font:500 clamp(44px,5.5vw,92px)/1 'Newsreader',serif;color:var(--teal);letter-spacing:-.02em}
+.clips h2 i{color:var(--clay)}
+.score{display:flex;align-items:center;gap:18px}
+.score b{font:800 72px/1 'Newsreader',serif;color:var(--teal)}
+.score span{font-size:13px;letter-spacing:.22em;text-transform:uppercase;line-height:1.7}
+.score .st{color:var(--caramel);letter-spacing:.1em;font-size:16px}
+.board{display:grid;grid-template-columns:repeat(4,1fr);gap:30px;align-items:start}
+.clip{position:relative;background:var(--paper);padding:30px 24px 22px;border:1px solid rgba(27,30,29,.18);border-radius:2px;box-shadow:0 18px 36px rgba(27,30,29,.12);rotate:var(--r);transition:rotate .4s,box-shadow .4s}
+.clip:hover{rotate:0deg;box-shadow:0 26px 50px rgba(27,30,29,.2)}
+.clip:before{content:"";position:absolute;top:-11px;left:50%;width:84px;height:22px;margin-left:-42px;background:rgba(195,154,95,.42);rotate:calc(var(--r) * -2)}
+.clip .src{font:500 10px/1 'Jost';letter-spacing:.3em;text-transform:uppercase;color:var(--clay);border-bottom:1px solid rgba(27,30,29,.25);padding-bottom:10px;margin-bottom:14px;display:flex;justify-content:space-between}
+.clip p{font:400 italic 24px/1.28 'Newsreader',serif;color:var(--ink)}
+.clip small{display:block;margin-top:14px;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:#5d625f}
+.clip:nth-child(2){margin-top:50px}.clip:nth-child(4){margin-top:30px}
+
+/* 6 visit */
+.visit{color:var(--cream);display:flex;align-items:center;padding:110px 6vw 90px}
+.visit .bg{position:absolute;inset:0}
+.visit .bg img{width:100%;height:100%;object-fit:cover}
+.visit .bg:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(20,40,43,.9),rgba(20,40,43,.55))}
+.panel{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:5vw;width:100%;max-width:1180px;background:rgba(29,60,64,.62);border:1px solid rgba(243,237,226,.22);border-radius:3px;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);padding:54px}
+.panel h2{font:800 clamp(46px,5vw,84px)/.95 'Newsreader',serif;letter-spacing:-.02em}
+.panel h2 i{font-weight:400;color:var(--caramel)}
+.panel address{font-style:normal;margin-top:26px;font-size:19px;line-height:1.7}
+.panel .ph{display:block;margin:6px 0 28px;font:400 26px/1.2 'Newsreader',serif;color:var(--caramel);text-decoration:none}
+.panel .now{display:inline-flex;align-items:center;gap:10px;font-size:12px;letter-spacing:.26em;text-transform:uppercase;margin-bottom:22px}
+.panel .now i{width:8px;height:8px;border-radius:50%;background:var(--sage)}
+.panel .now.open i{background:#9fc59a;box-shadow:0 0 0 5px rgba(159,197,154,.2)}
+.panel table{width:100%;border-collapse:collapse;font-size:16px}
+.panel td{padding:11px 0;border-bottom:1px solid rgba(243,237,226,.16)}
+.panel td:last-child{text-align:right}
+.panel tr.t td{color:var(--caramel);font-weight:500}
+.panel .note{margin-top:18px;font-size:14px;color:#cfd8d2;line-height:1.6}
+footer{position:relative;background:var(--ink);color:#9ca59f;text-align:center;padding:34px 20px 90px;font-size:12px;letter-spacing:.22em;text-transform:uppercase}
+
+@media (max-width:820px){
+  .slide{position:relative;min-height:0;transform:none!important;filter:none!important;border-radius:0!important}
+  .bar{left:12px;right:12px;top:12px}
+  .bar .mk{font-size:14px;padding:10px 12px}
+  .bar a.btn{padding:11px 13px;font-size:10px;letter-spacing:.16em}
+  .hero{grid-template-columns:1fr}
+  .hero .l{padding:100px 22px 34px;gap:26px}
+  .hero .l:before{inset:76px 10px 12px 10px;border-right:1px solid rgba(195,154,95,.35)}
+  .hero h1{font-size:15vw}
+  .hero p.sub{font-size:17px}
+  .hero .addr{font-size:12px;letter-spacing:.1em;gap:8px 16px}
+  .hero .r{height:auto;padding-bottom:30px;background:var(--teal)}
+  .hero .r img{height:62vw}
+  .hero .r:after{display:none}
+  .bill{position:relative;left:auto;bottom:auto;width:auto;margin:-46px 22px 0;rotate:-1.5deg}
+  .bill .hd{height:96px}.bill .hd span{font-size:25px}
+  .roof{grid-template-columns:1fr;padding:70px 20px 60px;gap:80px}
+  .sign .row{grid-template-columns:40px 1fr auto;padding:14px 16px}
+  .sign .nm{font-size:21px}.sign .tg{font-size:10px;letter-spacing:.12em}
+  .fridge{padding:70px 0 50px}
+  .fridge .top{flex-direction:column;align-items:flex-start;gap:16px;padding:0 20px 30px}
+  .glass-case{margin:0 12px}
+  .reel{padding:0 18px 80px;gap:18px}
+  .reel figure{flex-basis:200px}.reel .pl{width:200px;height:200px}
+  .sheet{padding:70px 20px 60px}
+  .sheet .dateline{flex-direction:column;gap:6px;align-items:center}
+  .cols{grid-template-columns:1fr}
+  .cols>div{padding:24px 0!important;border-right:0;border-bottom:1px solid rgba(27,30,29,.22)}
+  .clips{padding:70px 20px 60px}
+  .board{grid-template-columns:1fr;gap:34px}
+  .clip{margin-top:0!important}
+  .score b{font-size:54px}
+  .visit{padding:70px 14px 60px}
+  .panel{grid-template-columns:1fr;padding:30px 22px;gap:30px}
+}
+</style>
+</head>
+<body data-book="book.html" data-pvlabel="A preview made for Theodore Home &amp; Garden Cafe">
+
+<header class="bar">
+  <div class="mk">Theodore <i>Home &amp; Garden</i> Cafe</div>
+  <a class="btn" href="tel:+61749931077" data-cursor="Call">Call the cafe</a>
+</header>
+
+<main>
+<!-- 1 -->
+<section class="slide hero" id="top">
+  <div class="l">
+    <div>
+      <div class="kick" style="color:var(--caramel);margin-bottom:26px">Theodore, Queensland &middot; open from 7am</div>
+      <h1>Theodore Home &amp; Garden<em>a cafe with a whole town shop around it</em></h1>
+    </div>
+    <p class="sub">Breakfast, lunch and afternoon tea six days a week, homemade cakes in the cake fridge, and a newsagency, gift shop, garden corner and second-hand books all under one roof.</p>
+    <div class="addr"><span><b>55</b> The Boulevard, Theodore QLD 4719</span><span>+61 7 4993 1077</span><span>&#9733; 4.4 on Google</span></div>
+  </div>
+  <div class="r">
+    <img src="img/gm03.jpg" alt="Inside Theodore Home & Garden Cafe, books, plants and a cafe table">
+    <div class="bill">
+      <div class="mast"><span>The Boulevard</span><b>Today</b></div>
+      <div class="hd" id="bill">
+        <span class="on">Homemade cakes in the cake fridge</span>
+        <span>Breakfast served from 7am</span>
+        <span>Plants, pots &amp; potting mix</span>
+        <span>Bait, tackle &amp; a cuppa</span>
+        <span>Second-hand books inside</span>
+      </div>
+      <small>Theodore Home &amp; Garden Cafe</small>
+    </div>
+  </div>
+</section>
+
+<!-- 2 -->
+<section class="slide roof">
+  <div data-reveal>
+    <div class="kick" style="color:var(--clay);margin-bottom:22px">One stop on the Boulevard</div>
+    <h2>Come for a cuppa, <i>leave with a pot plant.</i></h2>
+    <p class="lede">Guests call it <q>One stop gift shop, newsagency &amp; Cafe.</q> The tables sit between the shelves, so lunch comes with a browse.</p>
+  </div>
+  <div class="sign hoverlist" data-reveal>
+    <div class="row" data-img="img/gm05.jpg"><span class="no">01</span><span class="nm">Cafe</span><span class="tg">breakfast &middot; lunch</span></div>
+    <div class="row" data-img="img/gm06.jpg"><span class="no">02</span><span class="nm">The cake fridge</span><span class="tg">homemade</span></div>
+    <div class="row" data-img="img/gm00.jpg"><span class="no">03</span><span class="nm">Newsagency</span><span class="tg">mags &middot; stationery</span></div>
+    <div class="row" data-img="img/gm03.jpg"><span class="no">04</span><span class="nm">Gifts &amp; books</span><span class="tg">keepsakes</span></div>
+    <div class="row"><span class="no">05</span><span class="nm">Garden</span><span class="tg">plants &middot; pots</span></div>
+    <div class="row"><span class="no">06</span><span class="nm">Bait &amp; tackle</span><span class="tg">fishing</span></div>
+    <div class="row"><span class="no">07</span><span class="nm">Information centre</span><span class="tg">in the building</span></div>
+  </div>
+</section>
+
+<!-- 3 -->
+<section class="slide fridge">
+  <div class="top">
+    <h2>The cake fridge<span>homemade, by the slice</span></h2>
+    <p>Cupcakes, cheesecake, slices and scones, straight from their own photos. Drag the shelf to look along it.</p>
+  </div>
+  <div class="glass-case">
+    <div class="reel" id="reel">
+      <figure><div class="pl"><img src="img/gm02.jpg" alt="Cupcakes with cream and chocolate drizzle"></div><figcaption>Cream cupcakes<small>chocolate drizzle</small></figcaption></figure>
+      <figure><div class="pl"><img src="img/gm01.jpg" alt="Cheesecake"></div><figcaption>Cheesecake<small>by the slice</small></figcaption></figure>
+      <figure><div class="pl"><img src="img/gm09.jpg" alt="Scones dusted with icing sugar"></div><figcaption>Scones<small>afternoon tea</small></figcaption></figure>
+      <figure><div class="pl"><img src="img/gm06.jpg" alt="Chocolate cupcakes"></div><figcaption>Chocolate cupcakes<small>swirled high</small></figcaption></figure>
+      <figure><div class="pl"><img src="img/gm07.jpg" alt="A tray of slices and cupcakes"></div><figcaption>A tray of slices<small>for the table</small></figcaption></figure>
+      <figure><div class="pl"><img src="img/gm08.jpg" alt="Chocolate topped cake"></div><figcaption>Chocolate cake<small>thick topped</small></figcaption></figure>
+      <figure><div class="pl"><img src="img/gm04.jpg" alt="Iced shakes with whipped cream"></div><figcaption>Iced shakes<small>whipped cream</small></figcaption></figure>
+    </div>
+  </div>
+  <div class="hint">&larr; drag the shelf &rarr;</div>
+</section>
+</main>
+
+<div class="marq" style="position:relative;z-index:5"><div>
+  <span>Homemade cakes</span><b>&#9670;</b><span>Turkish fish burger</span><b>&#9670;</b><span>Toasted sandwiches</span><b>&#9670;</b><span>Omelettes</span><b>&#9670;</b><span>Scones</span><b>&#9670;</b><span>Iced shakes</span><b>&#9670;</b><span>Takeaway</span><b>&#9670;</b><span>Plants &amp; pots</span><b>&#9670;</b>
+  <span>Homemade cakes</span><b>&#9670;</b><span>Turkish fish burger</span><b>&#9670;</b><span>Toasted sandwiches</span><b>&#9670;</b><span>Omelettes</span><b>&#9670;</b><span>Scones</span><b>&#9670;</b><span>Iced shakes</span><b>&#9670;</b><span>Takeaway</span><b>&#9670;</b><span>Plants &amp; pots</span><b>&#9670;</b>
+</div></div>
+
+<main>
+<!-- 4 -->
+<section class="slide sheet">
+  <div class="masthead">
+    <div class="kick">Printed fresh at 55 The Boulevard</div>
+    <h2>The Theodore Daily Menu</h2>
+  </div>
+  <div class="dateline"><span>Theodore, Banana Shire, QLD</span><span id="today">Breakfast &middot; Lunch &middot; Afternoon tea</span><span>Eat in or take away</span></div>
+  <div class="cols">
+    <div>
+      <h3>Lunch headline</h3>
+      <div class="lead-photo"><img src="img/gm05.jpg" alt="Crepes with chocolate sauce and cream"></div>
+      <h4>Turkish fish burger takes the front page</h4>
+      <p>One guest wrote simply <q>Excellent Turkish Fish Burger.</q> It sits alongside toasted sandwiches and takeaway for the road out of town.</p>
+    </div>
+    <div>
+      <h3>Breakfast &amp; lunch</h3>
+      <ul>
+        <li>Omelette <small>breakfast</small></li>
+        <li>Crepes <small>chocolate &amp; cream</small></li>
+        <li>Turkish fish burger <small>lunch</small></li>
+        <li>Toasted sandwiches <small>a toaster sanga</small></li>
+        <li>Takeaway <small>eat in or take away</small></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Afternoon tea</h3>
+      <ul>
+        <li>Cupcakes <small>cake fridge</small></li>
+        <li>Cheesecake <small>by the slice</small></li>
+        <li>Scones <small>homemade</small></li>
+        <li>Slices <small>by the tray</small></li>
+        <li>Iced shakes <small>whipped cream</small></li>
+      </ul>
+      <div class="boxed"><b>7am</b><span>doors open, Monday to Saturday</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- 5 -->
+<section class="slide clips">
+  <div class="hdr">
+    <h2>Cut out and <i>kept.</i></h2>
+    <div class="score"><b>4.4</b><span><span class="st">&#9733;&#9733;&#9733;&#9733;&#9733;</span><br>133 Google reviews</span></div>
+  </div>
+  <div class="board">
+    <div class="clip drag" style="--r:-2.5deg"><div class="src"><span>Google review</span><span>&#9733; 5</span></div><p>&ldquo;Delicious food. Home made cakes.&rdquo;</p><small>Cate K.</small></div>
+    <div class="clip drag" style="--r:2deg"><div class="src"><span>Google review</span><span>Theodore</span></div><p>&ldquo;Great service with friendly staff, the takeaway food was excellent&rdquo;</p><small>Google reviewer</small></div>
+    <div class="clip drag" style="--r:-1deg"><div class="src"><span>Google review</span><span>&#9733; 5</span></div><p>&ldquo;Excellent Turkish Fish Burger.&rdquo;</p><small>Gary R.</small></div>
+    <div class="clip drag" style="--r:3deg"><div class="src"><span>Google review</span><span>Theodore</span></div><p>&ldquo;Great little spot, good food choices and nice relaxing environment.&rdquo;</p><small>Google reviewer</small></div>
+  </div>
+  <p style="margin-top:44px;font:400 italic 22px/1.4 'Newsreader',serif;color:var(--teal);max-width:640px">&ldquo;One stop gift shop, newsagency &amp; Cafe. Staff were lovely.&rdquo; <span class="kick" style="font-style:normal;font-size:11px;color:var(--clay)">Cate K., Google</span></p>
+</section>
+
+<!-- 6 -->
+<section class="slide visit" id="visit">
+  <div class="bg"><img src="img/gm00.jpg" alt="Teal walls and shelves inside the shop"></div>
+  <div class="panel" data-reveal>
+    <div>
+      <div class="kick" style="color:var(--caramel)">On the Boulevard</div>
+      <h2 style="margin-top:18px">Pull up <i>by the river town.</i></h2>
+      <address>55 The Boulevard<br>Theodore QLD 4719<br>Australia</address>
+      <a class="ph" href="tel:+61749931077">+61 7 4993 1077</a>
+      <a class="btn" href="#top" data-cursor="Go">Get directions</a>
+    </div>
+    <div>
+      <div class="now" id="now"><i></i><span>Hours, Theodore time</span></div>
+      <table id="hrs">
+        <tr data-d="1"><td>Monday</td><td>7am to 4:30pm</td></tr>
+        <tr data-d="2"><td>Tuesday</td><td>7am to 4:30pm</td></tr>
+        <tr data-d="3"><td>Wednesday</td><td>7am to 4:30pm</td></tr>
+        <tr data-d="4"><td>Thursday</td><td>7am to 4:30pm</td></tr>
+        <tr data-d="5"><td>Friday</td><td>7am to 4:30pm</td></tr>
+        <tr data-d="6"><td>Saturday</td><td>7am to 1pm</td></tr>
+        <tr data-d="0"><td>Sunday</td><td>Closed</td></tr>
+      </table>
+      <p class="note">Indoor and outdoor tables, weather permitting. Holiday hours may differ.</p>
+    </div>
+  </div>
+</section>
+</main>
+<footer>Theodore Home &amp; Garden Cafe &middot; 55 The Boulevard, Theodore QLD</footer>
+
+<script src="../fx/fx.js"></script>
+<script>
+(()=>{
+  // newsagent bill: one real listing line at a time
+  const b=[...document.querySelectorAll('#bill span')];let k=0;
+  if(location.hash!=='#static')setInterval(()=>{b[k].classList.remove('on');k=(k+1)%b.length;b[k].classList.add('on')},2600);
+  // stack: the slide underneath scales and dims as the next covers it
+  const S=[...document.querySelectorAll('.slide')];
+  const mob=()=>matchMedia('(max-width:820px)').matches;
+  function st(){if(mob())return;S.forEach((s,i)=>{const n=S[i+1];if(!n)return;const r=n.getBoundingClientRect().top;const d=Math.min(1,Math.max(0,1-r/innerHeight));s.style.setProperty('--d',d.toFixed(3))})}
+  addEventListener('scroll',st,{passive:true});st();
+  // drag the cake shelf
+  const rl=document.getElementById('reel');let down=false,sx=0,sl=0;
+  rl.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse')return;down=true;sx=e.clientX;sl=rl.scrollLeft;rl.classList.add('down')});
+  addEventListener('pointermove',e=>{if(!down)return;rl.scrollLeft=sl-(e.clientX-sx);window.__dragged=true});
+  addEventListener('pointerup',()=>{down=false;rl.classList.remove('down')});
+  // live hours in Theodore (Brisbane time, no daylight saving)
+  const now=new Date(new Date().toLocaleString('en-US',{timeZone:'Australia/Brisbane'}));
+  const d=now.getDay(),m=now.getHours()*60+now.getMinutes();
+  const tr=document.querySelector(`#hrs tr[data-d="${d}"]`);if(tr)tr.classList.add('t');
+  const close=d===0?0:d===6?13*60:16*60+30;const open=d!==0&&m>=420&&m<close;
+  const nw=document.getElementById('now');nw.classList.toggle('open',open);nw.querySelector('span').textContent=open?'Open now in Theodore':'Closed right now, Theodore time';
+})();
+</script>
+</body>
+</html>
