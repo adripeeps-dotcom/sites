@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Café 64 | 7 Windsor Arcade, Penarth</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Manrope:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../fx/fx.css">
+<style>
+:root{--sea:#243a40;--sea2:#172629;--claret:#6e2a2e;--oat:#efe8dc;--brass:#b48f58;--ink:#1b1d1e;--hair:rgba(180,143,88,.45)}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--sea2);color:var(--ink);font:300 17px/1.75 'Manrope',sans-serif;overflow-x:clip}
+a{color:inherit;text-decoration:none}
+.disp{font-family:'Libre Caslon Display',serif;font-weight:400}
+
+.top{position:fixed;z-index:70;top:0;left:0;right:0;display:flex;align-items:center;justify-content:space-between;padding:18px 4vw;color:var(--oat);mix-blend-mode:normal;background:rgba(23,38,41,.9);border-bottom:1px solid var(--hair);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.top .nm{font:400 26px/1 'Libre Caslon Display';letter-spacing:.02em}
+.top .nm small{font:400 10.5px 'Manrope';letter-spacing:.34em;text-transform:uppercase;margin-left:12px;color:var(--brass)}
+.top .tel{border:1px solid var(--hair);padding:10px 18px;font:400 11.5px 'Manrope';letter-spacing:.26em;text-transform:uppercase;color:var(--oat);border-radius:2px}
+
+/* stacking slides */
+.slide{position:sticky;top:0;min-height:100vh;transform-origin:50% 0;will-change:transform,filter;overflow:hidden}
+.slide .in{min-height:100vh}
+
+/* 1 hero: arcade arches */
+.s1{background:var(--sea);color:var(--oat)}
+.s1 .in{display:grid;grid-template-columns:.85fr 1.15fr;align-items:center;gap:5vw;padding:120px 6vw 80px}
+.s1 .pre{font:400 12px 'Manrope';letter-spacing:.4em;text-transform:uppercase;color:var(--brass)}
+.s1 h1{font:400 clamp(90px,13vw,210px)/.9 'Libre Caslon Display';letter-spacing:-.02em;margin:18px 0 6px}
+.s1 h1 i{font-style:normal;color:var(--brass)}
+.s1 .lede{font:italic 400 clamp(20px,1.9vw,27px)/1.5 'Libre Caslon Text';max-width:520px;color:#e0d8ca}
+.s1 .facts{display:flex;flex-wrap:wrap;gap:0;margin-top:36px;border-top:1px solid var(--hair);border-bottom:1px solid var(--hair);max-width:560px}
+.s1 .facts span{flex:1 1 160px;padding:14px 0;font-size:14px;color:var(--oat)}
+.s1 .facts b{display:block;font:400 10px 'Manrope';letter-spacing:.3em;text-transform:uppercase;color:var(--brass)}
+.arches{display:grid;grid-template-columns:1.15fr .85fr;gap:18px;align-items:end;height:74vh}
+.arch{position:relative;border-radius:999px 999px 3px 3px;overflow:hidden;border:1px solid var(--hair);height:100%;box-shadow:0 30px 80px rgba(0,0,0,.35)}
+.arch.sm{height:72%}
+.arch .kb img{filter:saturate(.95)}
+.arch>img{width:100%;height:100%;object-fit:cover}
+.arch:after{content:"";position:absolute;inset:10px;border:1px solid rgba(239,232,220,.35);border-radius:999px 999px 2px 2px;pointer-events:none}
+
+/* ticker */
+.tk{position:relative;z-index:5;background:var(--sea2);color:var(--oat);padding:14px 0;border-top:1px solid var(--hair);border-bottom:1px solid var(--hair)}
+.tk span{font:400 13px 'Manrope';letter-spacing:.32em;text-transform:uppercase;padding:0 28px}
+.tk em{font-style:normal;color:var(--brass);font-size:10px}
+.tk>div{animation-duration:46s}
+
+/* 2 chef */
+.s2{background:var(--oat)}
+.s2 .in{display:grid;grid-template-columns:.9fr 1.1fr;min-height:100vh}
+.s2 .pic{position:relative}
+.s2 .pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.s2 .tx{padding:130px 6vw 90px;display:flex;flex-direction:column;justify-content:center}
+.lbl{font:400 11.5px 'Manrope';letter-spacing:.36em;text-transform:uppercase;color:var(--claret)}
+.s2 h2{font:400 clamp(46px,5vw,84px)/1.02 'Libre Caslon Display';margin:20px 0 28px;color:var(--sea2)}
+.s2 h2 em{font-family:'Libre Caslon Text';font-style:italic;color:var(--claret);font-size:.82em}
+.s2 blockquote{font:italic 400 24px/1.5 'Libre Caslon Text';color:#3a3a38;border-top:1px solid rgba(110,42,46,.35);padding-top:24px;max-width:560px}
+.s2 cite{display:block;font:400 11.5px 'Manrope';letter-spacing:.3em;text-transform:uppercase;font-style:normal;color:var(--claret);margin-top:16px}
+
+/* 3 gluten aware */
+.s3{background:var(--claret);color:var(--oat)}
+.s3 .in{padding:130px 6vw 90px;display:grid;grid-template-columns:1.2fr .8fr;gap:6vw;align-items:center}
+.s3 h2{font:400 clamp(70px,9vw,150px)/.92 'Libre Caslon Display';letter-spacing:-.015em}
+.s3 h2 span{display:block;color:#e7c9a0;font-family:'Libre Caslon Text';font-style:italic;font-size:.5em;letter-spacing:0;margin-top:14px}
+.s3 p{color:#ead9cf;max-width:460px;margin-top:26px}
+.swap{border:1px solid rgba(239,232,220,.35);border-radius:3px;padding:34px;background:rgba(23,38,41,.18)}
+.swap q{display:block;font:italic 400 25px/1.5 'Libre Caslon Text';quotes:none}
+.swap small{display:block;margin-top:18px;font:400 11.5px 'Manrope';letter-spacing:.3em;text-transform:uppercase;color:#e7c9a0}
+.swap ul{list-style:none;margin-top:26px;border-top:1px solid rgba(239,232,220,.25)}
+.swap li{padding:11px 0;border-bottom:1px solid rgba(239,232,220,.25);font-size:14px;letter-spacing:.14em;text-transform:uppercase;display:flex;justify-content:space-between}
+.swap li b{font-weight:400;color:#e7c9a0}
+
+/* 4 reel */
+.s4{background:var(--sea2);color:var(--oat)}
+.s4 .in{padding:130px 0 90px;display:flex;flex-direction:column;justify-content:center}
+.s4 .hd{display:flex;justify-content:space-between;align-items:end;padding:0 6vw 40px}
+.s4 h2{font:400 clamp(48px,5.4vw,90px)/1 'Libre Caslon Display'}
+.s4 .hd p{font:400 11.5px 'Manrope';letter-spacing:.32em;text-transform:uppercase;color:var(--brass)}
+.reel{display:flex;gap:26px;overflow-x:auto;padding:0 6vw 26px;scrollbar-width:none;cursor:grab}
+.reel::-webkit-scrollbar{display:none}
+.reel figure{flex:0 0 340px;user-select:none}
+.reel figure div{height:440px;border-radius:170px 170px 3px 3px;overflow:hidden;border:1px solid var(--hair)}
+.reel img{width:100%;height:100%;object-fit:cover;pointer-events:none;transition:transform .9s cubic-bezier(.2,.8,.2,1)}
+.reel figure:hover img{transform:scale(1.07)}
+.reel figcaption{margin-top:16px;font:400 23px/1.3 'Libre Caslon Text'}
+.reel figcaption small{display:block;font:400 11px 'Manrope';letter-spacing:.28em;text-transform:uppercase;color:var(--brass);margin-top:4px}
+
+/* 5 menu */
+.s5{background:#f6f1e8}
+.s5 .in{padding:130px 6vw 90px}
+.s5 .hd{text-align:center;margin-bottom:56px}
+.s5 h2{font:400 clamp(52px,6vw,96px)/1 'Libre Caslon Display';color:var(--sea2)}
+.s5 .hd p{font:italic 400 20px 'Libre Caslon Text';color:var(--claret);margin-top:10px}
+.cols{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid rgba(36,58,64,.3)}
+.cols>div{padding:30px 26px 10px;border-right:1px solid rgba(36,58,64,.18)}
+.cols>div:last-child{border-right:0}
+.cols h3{font:400 11.5px 'Manrope';letter-spacing:.34em;text-transform:uppercase;color:var(--claret);margin-bottom:18px}
+.cols p{font:400 22px/1.3 'Libre Caslon Text';color:var(--ink);padding:10px 0;border-bottom:1px solid rgba(36,58,64,.12)}
+.cols p small{display:block;font:300 13.5px 'Manrope';color:#6a6a64;margin-top:3px}
+
+/* 6 notes wall */
+.s6{background:#e6ddcd}
+.s6 .in{padding:130px 6vw 100px;display:grid;grid-template-columns:.7fr 1.3fr;gap:5vw;align-items:center}
+.score b{display:block;font:400 150px/1 'Libre Caslon Display';color:var(--sea2)}
+.score span{font:400 12px 'Manrope';letter-spacing:.32em;text-transform:uppercase;color:var(--claret)}
+.score p{margin-top:16px;color:#4b4a45;max-width:300px}
+.wall{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.note{background:#fbf8f2;padding:28px 24px 22px;border-radius:2px;border:1px solid rgba(36,58,64,.14);box-shadow:0 14px 34px rgba(36,58,64,.14);rotate:var(--r);transition:rotate .5s,transform .5s;position:relative}
+.note:before{content:"";position:absolute;top:-9px;left:50%;width:64px;height:18px;margin-left:-32px;background:rgba(180,143,88,.45);border:1px solid rgba(180,143,88,.5)}
+.note:hover{rotate:0deg;transform:translateY(-6px)}
+.note p{font:italic 400 19px/1.5 'Libre Caslon Text';color:var(--ink)}
+.note small{display:block;margin-top:14px;font:400 10.5px 'Manrope';letter-spacing:.28em;text-transform:uppercase;color:var(--claret)}
+.note:nth-child(2){margin-top:40px}.note:nth-child(5){margin-top:-30px}
+
+/* 7 visit */
+.s7{background:var(--sea);color:var(--oat);position:relative}
+.s7 .in{position:relative;display:flex;align-items:flex-end;padding:120px 6vw 110px}
+.s7 .in>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.s7 .in:before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(0deg,rgba(23,38,41,.92),rgba(23,38,41,.35) 60%,rgba(23,38,41,.15))}
+.vbox{position:relative;z-index:2;display:grid;grid-template-columns:1.1fr .9fr;gap:5vw;width:100%;align-items:end}
+.vbox h2{font:400 clamp(58px,7vw,120px)/.95 'Libre Caslon Display'}
+.vbox h2 em{font-family:'Libre Caslon Text';font-size:.55em;display:block;color:#e7c9a0;margin-top:10px}
+.vcard{background:rgba(23,38,41,.6);border:1px solid var(--hair);border-radius:3px;padding:34px;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.vcard address{font-style:normal;font-size:18px;color:var(--oat)}
+.vcard dl{display:grid;grid-template-columns:1fr auto;margin:20px 0 26px;font-size:15px}
+.vcard dt,.vcard dd{padding:8px 0;border-bottom:1px solid rgba(239,232,220,.16)}
+.vcard .b{display:flex;gap:12px;flex-wrap:wrap}
+.vcard .b a{border:1px solid var(--brass);padding:12px 20px;font:400 11.5px 'Manrope';letter-spacing:.26em;text-transform:uppercase;color:var(--brass);border-radius:2px}
+.vcard .b a:first-child{background:var(--brass);color:var(--sea2)}
+.end{position:relative;z-index:9;background:var(--sea2);color:#9fa6a3;text-align:center;padding:30px 20px 100px;font-size:13px;letter-spacing:.14em}
+
+@media (max-width:820px){
+  .slide{position:relative;top:auto!important;transform:none!important;filter:none!important;min-height:0}
+  .slide .in{min-height:0}
+  .top{padding:14px 16px}.top .nm small{display:none}.top .tel{padding:9px 12px;font-size:10.5px}
+  .s1 .in{grid-template-columns:1fr;padding:96px 20px 50px;gap:36px}
+  .s1 h1{font-size:17vw;white-space:nowrap}
+  .arches{height:96vw}
+  .s2 .in{grid-template-columns:1fr}
+  .s2 .pic{height:80vw}
+  .s2 .tx{padding:60px 20px}
+  .s2 blockquote{font-size:20px}
+  .s3 .in{grid-template-columns:1fr;padding:80px 20px;gap:36px}
+  .s3 h2{font-size:18vw}
+  .swap{padding:24px 20px}.swap q{font-size:21px}
+  .s4 .in{padding:80px 0 60px}
+  .s4 .hd{flex-direction:column;align-items:start;gap:10px;padding:0 20px 28px}
+  .reel{padding:0 20px 20px;gap:16px;scroll-snap-type:x mandatory}
+  .reel figure{flex-basis:72vw;scroll-snap-align:start}
+  .reel figure div{height:92vw;border-radius:36vw 36vw 3px 3px}
+  .s5 .in{padding:80px 20px}
+  .cols{grid-template-columns:1fr}
+  .cols>div{border-right:0;padding:24px 0 6px}
+  .s6 .in{grid-template-columns:1fr;padding:80px 20px}
+  .score b{font-size:100px}
+  .wall{grid-template-columns:1fr;gap:22px}
+  .note:nth-child(n){margin-top:0}
+  .s7 .in{padding:90px 16px 80px}
+  .s7 .in:before{background:rgba(23,38,41,.78)}
+  .vbox{grid-template-columns:1fr;gap:28px}
+  .vbox h2{font-size:15vw}
+  .vcard{padding:26px 20px}
+}
+</style>
+</head>
+<body data-book="book.html" data-pvlabel="A preview made for Café 64 Penarth">
+
+<header class="top">
+  <a class="nm" href="#home">Café 64<small>Windsor Arcade · Penarth</small></a>
+  <a class="tel" href="tel:+447742984716">07742 984716</a>
+</header>
+
+<section class="slide s1" id="home"><div class="in">
+  <div>
+    <p class="pre">Family run · 7 Windsor Arcade</p>
+    <h1 class="split">Café <i>64</i></h1>
+    <p class="lede">Breakfast, brunch, lunch and cakes made in the house, served in Windsor Arcade, in the heart of Penarth.</p>
+    <div class="facts">
+      <span><b>Open</b>Mon to Sat, 9 to 4:30</span>
+      <span><b>Google</b>4.9 from 87 reviews</span>
+      <span><b>Find us</b>Penarth CF64 1JA</span>
+    </div>
+  </div>
+  <div class="arches">
+    <div class="arch"><div class="kb"><img src="img/gm01.jpg" alt="Eggs Benedict with hollandaise and pea shoots"><img src="img/gm02.jpg" alt="Full breakfast with beans, bacon and hash brown"><img src="img/gm08.jpg" alt="Smashed avocado with a poached egg on sourdough"></div></div>
+    <div class="arch sm"><img src="img/gm07.jpg" alt="The counter with homemade cakes and salads"></div>
+  </div>
+</div></section>
+
+<div class="tk marq"><div>
+  <span>Eggs Benedict</span><em>◆</em><span>Full breakfast</span><em>◆</em><span>Avocado &amp; poached egg</span><em>◆</em><span>Paninis</span><em>◆</em><span>Baguettes &amp; chips</span><em>◆</em><span>Homemade cakes</span><em>◆</em><span>Gluten free on request</span><em>◆</em>
+  <span>Eggs Benedict</span><em>◆</em><span>Full breakfast</span><em>◆</em><span>Avocado &amp; poached egg</span><em>◆</em><span>Paninis</span><em>◆</em><span>Baguettes &amp; chips</span><em>◆</em><span>Homemade cakes</span><em>◆</em><span>Gluten free on request</span><em>◆</em>
+</div></div>
+
+<section class="slide s2"><div class="in">
+  <div class="pic"><img src="img/gm06.jpg" alt="Fried egg and bacon on a toasted roll"></div>
+  <div class="tx">
+    <p class="lbl">The kitchen</p>
+    <h2>Fresh, and plated <em>with real care.</em></h2>
+    <blockquote>“The food is fresh, prepared by the chef who we recently discovered was the top chef in a leading hotel. It shows as it is always presented perfectly.”<cite>Samuel Wright, Google review</cite></blockquote>
+  </div>
+</div></section>
+
+<section class="slide s3"><div class="in">
+  <div>
+    <p class="lbl" style="color:#e7c9a0">For coeliacs</p>
+    <h2>Gluten aware.<span>and glad to swap things round</span></h2>
+    <p>One couple found Café 64 while looking for gluten free, and more than three years later they still come in every other week.</p>
+  </div>
+  <div class="swap">
+    <q>“Very gluten aware and very friendly. Happy to change items of the breakfast.”</q>
+    <small>James Waugh, Google review</small>
+  </div>
+</div></section>
+
+<section class="slide s4"><div class="in">
+  <div class="hd"><h2>Drag through the plates</h2><p>← their own photos →</p></div>
+  <div class="reel" id="reel">
+    <figure><div><img src="img/gm01.jpg" alt=""></div><figcaption>Eggs Benedict<small>Brunch</small></figcaption></figure>
+    <figure><div><img src="img/gm02.jpg" alt=""></div><figcaption>The full breakfast<small>Breakfast</small></figcaption></figure>
+    <figure><div><img src="img/gm08.jpg" alt=""></div><figcaption>Avocado, poached egg<small>Brunch</small></figcaption></figure>
+    <figure><div><img src="img/gm05.jpg" alt=""></div><figcaption>Paninis with salad<small>Lunch</small></figcaption></figure>
+    <figure><div><img src="img/gm04.jpg" alt=""></div><figcaption>Baguettes and chips<small>Lunch</small></figcaption></figure>
+    <figure><div><img src="img/gm06.jpg" alt=""></div><figcaption>Egg and bacon roll<small>Breakfast</small></figcaption></figure>
+    <figure><div><img src="img/gm07.jpg" alt=""></div><figcaption>The cake counter<small>Made in-house</small></figcaption></figure>
+  </div>
+</div></section>
+
+<section class="slide s5" id="menu"><div class="in">
+  <div class="hd"><h2>What’s on the counter</h2><p>breakfast, brunch, lunch, cakes and more</p></div>
+  <div class="cols">
+    <div><h3>Breakfast</h3><p>Full breakfast<small>eggs, bacon, sausage, hash brown, beans, toast</small></p><p>Egg and bacon roll<small>toasted</small></p><p>Gluten free breakfast<small>items changed on request</small></p></div>
+    <div><h3>Brunch</h3><p>Eggs Benedict<small>ham, poached egg, hollandaise</small></p><p>Avocado on sourdough<small>with a poached egg</small></p></div>
+    <div><h3>Lunch</h3><p>Paninis<small>with dressed salad</small></p><p>Filled baguettes<small>with chips</small></p></div>
+    <div><h3>Coffee &amp; cakes</h3><p>Coffee<small>served with a smile</small></p><p>Cakes<small>made in-house</small></p></div>
+  </div>
+</div></section>
+
+<section class="slide s6"><div class="in">
+  <div class="score"><span>Google rating</span><b>4.9</b><span>87 reviews</span><p>And 100% recommend on Facebook. Pinned up here, word for word.</p></div>
+  <div class="wall">
+    <div class="note" style="--r:-2.5deg"><p>“Coeliacs be aware of this fantastic little cafe.”</p><small>James Waugh</small></div>
+    <div class="note" style="--r:2deg"><p>“Really good food and coffee, served with a smile.”</p><small>Konrad Balcerak</small></div>
+    <div class="note" style="--r:-1deg"><p>“A lovely little place in Penarth. We had panini’s for Brunch which were wonderful.”</p><small>Lloyd Green</small></div>
+    <div class="note" style="--r:1.5deg"><p>“The quality of the in-house made cakes are also exceptionally good.”</p><small>Konrad Balcerak</small></div>
+    <div class="note" style="--r:-2deg"><p>“Friendly staff and spotlessly clean tables. Highly recommended!”</p><small>Samuel Wright</small></div>
+    <div class="note" style="--r:2.5deg"><p>“had a really lovely coffee, food looked great and the staff were amazing”</p><small>Gary Winter</small></div>
+  </div>
+</div></section>
+
+<section class="slide s7" id="visit"><div class="in">
+  <img src="img/gm00.jpg" alt="Café 64 shopfront with its red parasol">
+  <div class="vbox">
+    <h2>Under the red parasol.<em>7 Windsor Arcade, Penarth</em></h2>
+    <div class="vcard">
+      <address>7 Windsor Arcade, Penarth CF64 1JA</address>
+      <dl><dt>Monday to Saturday</dt><dd>9 am to 4:30 pm</dd><dt>Sunday</dt><dd>Closed</dd><dt>Phone</dt><dd>07742 984716</dd></dl>
+      <div class="b"><a href="tel:+447742984716">Call</a><a href="https://maps.google.com/?q=Cafe+64+Windsor+Arcade+Penarth">Directions</a></div>
+    </div>
+  </div>
+</div></section>
+<footer class="end">Café 64 Penarth · 7 Windsor Arcade, Penarth CF64 1JA · 07742 984716</footer>
+
+<script src="../fx/fx.js"></script>
+<script>
+(()=>{const S=[...document.querySelectorAll('.slide')].filter(s=>!s.classList.contains('s7')),mob=()=>matchMedia('(max-width:820px)').matches;
+function fit(){S.forEach(s=>s.style.top=mob()?'':Math.min(0,innerHeight-s.offsetHeight)+'px')}
+function run(){if(mob())return;S.forEach((s,i)=>{const n=S[i+1];if(!n)return;const r=n.getBoundingClientRect().top,p=Math.min(1,Math.max(0,1-r/innerHeight));s.style.transform=`scale(${(1-p*.07).toFixed(4)})`;s.style.filter=`brightness(${(1-p*.45).toFixed(3)})`})}
+fit();run();addEventListener('resize',()=>{fit();run()});addEventListener('load',()=>{fit();run()});addEventListener('scroll',run,{passive:true});
+const R=document.getElementById('reel');let d=false,x0=0,s0=0,moved=0;
+R.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse')return;d=true;moved=0;x0=e.clientX;s0=R.scrollLeft;R.style.cursor='grabbing'});
+addEventListener('pointermove',e=>{if(!d)return;moved=Math.abs(e.clientX-x0);R.scrollLeft=s0-(e.clientX-x0);if(moved>4)window.__dragged=true});
+addEventListener('pointerup',()=>{d=false;R.style.cursor=''});})();
+</script>
+</body>
+</html>
