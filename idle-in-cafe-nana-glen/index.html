@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="en"><head><meta name="robots" content="noindex,nofollow"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Idle In Cafe · Nana Glen, NSW</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Display:ital,wght@0,500;0,900;1,400;1,500&family=Figtree:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../fx/fx.css">
+<style>
+:root{--gum:#21382b;--gum2:#172a20;--straw:#cdb67c;--timber:#7a5236;--rust:#8b3d2e;--paper:#f3ecdc;--ink:#1c1a16;--line:rgba(205,182,124,.42)}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{overflow-x:clip}
+body{background:var(--paper);color:var(--ink);font:300 17px/1.65 'Figtree',sans-serif}
+.serif{font-family:'Noto Serif Display',serif}
+.tag{font:400 12px/1.4 'Figtree',sans-serif;letter-spacing:.34em;text-transform:uppercase}
+a{color:inherit;text-decoration:none}
+.btn{display:inline-block;font:500 12px/1 'Figtree',sans-serif;letter-spacing:.26em;text-transform:uppercase;padding:15px 24px;border:1px solid currentColor;border-radius:2px;transition:background .3s,color .3s}
+.btn:hover{background:var(--straw);color:var(--gum2);border-color:var(--straw)}
+
+/* HERO: trim green, food lettering, spinning cup */
+.hero{position:relative;min-height:100vh;background:var(--gum);color:var(--paper);overflow:hidden;display:grid;grid-template-columns:1.15fr .85fr;align-items:center;padding:110px 6vw 90px}
+.hero:before{content:"";position:absolute;inset:0;background:radial-gradient(520px circle at var(--cx,70%) var(--cy,40%),rgba(205,182,124,.2),transparent 65%);pointer-events:none}
+.hero nav{z-index:5;position:absolute;top:0;left:0;right:0;display:flex;justify-content:space-between;align-items:center;padding:26px 6vw;border-bottom:1px solid var(--line)}
+.hero nav b{font:500 22px 'Noto Serif Display',serif;letter-spacing:.02em}
+.hero nav span{color:var(--straw)}
+.hero .copy{position:relative;z-index:3}
+.hero .copy .tag{color:var(--straw)}
+.hero h1{font:900 min(15vw,215px)/.88 'Noto Serif Display',serif;letter-spacing:-.02em;margin:22px 0 10px}
+.hero h1 .wd:last-child{font-style:italic}
+.hero .sub{font:italic 400 27px/1.35 'Noto Serif Display',serif;max-width:560px;color:#e8dfcb}
+.hero .card{margin-top:34px;max-width:470px;padding:22px 26px;border-radius:3px}
+.hero .card p{font-size:15px;color:#efe7d4}
+.hero .card .tag{display:block;margin-bottom:8px}
+.hero .card .acts{display:flex;gap:12px;margin-top:16px;flex-wrap:wrap}
+.cup{position:absolute;right:-9vw;top:52%;width:min(50vw,700px);aspect-ratio:1;margin-top:calc(min(50vw,700px)/-2);border-radius:50%;overflow:hidden;box-shadow:0 0 0 1px var(--line),0 0 0 22px rgba(23,42,32,.6),0 0 0 23px var(--line),0 50px 120px rgba(0,0,0,.45);animation:spin 70s linear infinite;z-index:1}
+.cup img{width:100%;height:100%;object-fit:cover;object-position:50% 52%;transform:scale(1.12)}
+.seal{position:absolute;right:calc(33vw);bottom:70px;width:150px;height:150px;z-index:4}
+.seal svg{width:100%;height:100%;animation:spin 26s linear infinite}
+.seal text{font:500 11.5px 'Figtree',sans-serif;letter-spacing:.28em;fill:var(--paper)}
+.seal b{position:absolute;inset:0;display:grid;place-items:center;font:900 40px 'Noto Serif Display',serif;color:var(--straw)}
+
+.marq{background:var(--gum2);color:var(--paper);padding:14px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.marq>div{animation-duration:50s}
+.marq span{font:400 13px 'Figtree',sans-serif;letter-spacing:.34em;text-transform:uppercase;padding-right:26px}
+.marq i{color:var(--straw);font-style:normal;font-size:9px;padding-right:26px}
+
+/* two-tone headline */
+.half{padding:150px 6vw 120px;display:grid;grid-template-columns:1.3fr 1fr;gap:6vw;align-items:end}
+.half h2{font:900 min(8vw,116px)/.95 'Noto Serif Display',serif;color:var(--gum);letter-spacing:-.02em}
+.half h2 em{display:block;font-weight:400;font-style:italic;color:var(--rust)}
+.half blockquote{font:italic 400 30px/1.35 'Noto Serif Display',serif;color:var(--timber);border-left:1px solid var(--rust);padding-left:28px}
+.half cite{display:block;margin-top:18px;font:400 12px 'Figtree';letter-spacing:.3em;text-transform:uppercase;color:var(--ink);font-style:normal}
+
+/* the halfway line (signature) */
+.road{position:relative;height:230vh;background:var(--gum2);color:var(--paper)}
+.road .pin{position:sticky;top:0;height:100vh;overflow:hidden;display:flex;flex-direction:column;justify-content:center;padding:0 6vw}
+.road .bg{position:absolute;inset:0;background:url(img/gm03.jpg) center 60%/cover;opacity:.22;filter:grayscale(.3)}
+.road h2{position:relative;font:500 min(6vw,84px)/1.05 'Noto Serif Display',serif;max-width:900px}
+.road h2 i{color:var(--straw)}
+.road p.lede{position:relative;max-width:560px;margin:20px 0 70px;color:#ddd4bf}
+.route{position:relative;height:120px}
+.route .ln{position:absolute;left:0;right:0;top:50%;height:1px;background:repeating-linear-gradient(90deg,var(--line) 0 14px,transparent 14px 24px)}
+.route .done{position:absolute;left:0;top:50%;height:1px;background:var(--straw);width:calc(var(--rp,0)*100%)}
+.route .town{position:absolute;top:0;font:400 12px 'Figtree';letter-spacing:.3em;text-transform:uppercase;color:#cfc6b0}
+.route .town.l{left:0}.route .town.r{right:0;text-align:right}
+.route .mid{position:absolute;left:50%;top:50%;width:13px;height:13px;margin:-6.5px 0 0 -6.5px;border:1px solid var(--straw);border-radius:50%}
+.route .midlab{position:absolute;left:50%;bottom:0;transform:translateX(-50%);font:italic 400 20px 'Noto Serif Display',serif;color:var(--straw);white-space:nowrap}
+.route .rider{position:absolute;top:50%;left:calc(var(--rp,0)*100%);width:22px;height:22px;margin:-11px 0 0 -11px;border-radius:50%;background:var(--straw);box-shadow:0 0 0 7px rgba(205,182,124,.18)}
+.road.idle .rider{animation:idle 1.4s ease-in-out infinite}
+@keyframes idle{50%{box-shadow:0 0 0 16px rgba(205,182,124,0)}}
+.road .stamp{position:relative;margin-top:44px;font:400 13px 'Figtree';letter-spacing:.3em;text-transform:uppercase;color:var(--straw);opacity:0;transition:opacity .6s}
+.road.idle .stamp{opacity:1}
+
+/* collage */
+.yard{position:relative;height:1250px;background:var(--paper)}
+.yard figure{position:absolute;border-radius:3px;overflow:hidden;box-shadow:0 30px 70px rgba(28,26,22,.18)}
+.yard figure img{width:100%;height:100%;object-fit:cover}
+.yard .w{position:absolute;font:900 min(17vw,250px)/1 'Noto Serif Display',serif;color:var(--gum);letter-spacing:-.03em;z-index:2;pointer-events:none;mix-blend-mode:multiply}
+.yard .w.o{color:transparent;-webkit-text-stroke:1px var(--rust);mix-blend-mode:normal}
+.yard figcaption{position:absolute;left:0;right:0;bottom:0;padding:12px 16px;font:400 11px 'Figtree';letter-spacing:.26em;text-transform:uppercase;color:var(--paper);background:linear-gradient(transparent,rgba(0,0,0,.6))}
+
+/* carta */
+.carta{background:#ebe2cd;padding:130px 6vw;display:grid;grid-template-columns:.9fr 1.1fr;gap:6vw;border-top:1px solid rgba(122,82,54,.25)}
+.carta .lead h2{font:900 min(6vw,86px)/1 'Noto Serif Display',serif;color:var(--gum)}
+.carta .lead h2 i{font-weight:400;color:var(--rust)}
+.carta .lead p{margin:22px 0 30px;max-width:440px}
+.window{position:sticky;top:90px;aspect-ratio:4/5;max-width:440px;border-radius:3px;overflow:hidden;box-shadow:0 0 0 1px rgba(122,82,54,.35),0 0 0 12px #ebe2cd,0 0 0 13px rgba(122,82,54,.3),0 40px 80px rgba(28,26,22,.2)}
+.window img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .7s,transform 1.2s;transform:scale(1.06)}
+.window img.on{opacity:1;transform:none}
+.grp{border-top:1px solid rgba(122,82,54,.35);padding:26px 0 18px}
+.grp h3{font:400 12px 'Figtree';letter-spacing:.34em;text-transform:uppercase;color:var(--rust);margin-bottom:10px}
+.dish{display:flex;justify-content:space-between;gap:20px;align-items:baseline;padding:12px 0;border-bottom:1px solid rgba(122,82,54,.14);transition:padding .35s,color .35s;cursor:default}
+.dish b{font:500 30px/1.15 'Noto Serif Display',serif;color:var(--ink)}
+.dish small{font-size:14px;color:#6c5a48;text-align:right;max-width:46%}
+.dish:hover{padding-left:14px}.dish:hover b{color:var(--rust)}
+
+/* the room */
+.room{display:grid;grid-template-columns:1fr 1fr;min-height:100vh;background:var(--paper)}
+.room .ph{position:relative;overflow:hidden}
+.room .ph img{position:absolute;inset:-8% 0;width:100%;height:116%;object-fit:cover}
+.room .tx{padding:120px 6vw;display:flex;flex-direction:column;justify-content:center}
+.room h2{font:500 min(5vw,68px)/1.06 'Noto Serif Display',serif;color:var(--gum);margin:18px 0 24px}
+.room h2 i{color:var(--rust)}
+.room ul{list-style:none;margin-top:28px;border-top:1px solid rgba(122,82,54,.3)}
+.room li{padding:14px 0;border-bottom:1px solid rgba(122,82,54,.3);display:flex;justify-content:space-between;font-size:15px}
+.room li span{font:400 11px 'Figtree';letter-spacing:.3em;text-transform:uppercase;color:var(--timber)}
+.room .inset{width:62%;margin-top:34px;border-radius:3px;overflow:hidden;box-shadow:0 30px 60px rgba(28,26,22,.18)}
+.room .inset img{display:block;width:100%}
+
+/* reviews */
+.hs{background:var(--gum);color:var(--paper)}
+.hs-track{align-items:stretch}
+.score{flex:0 0 380px;display:flex;flex-direction:column;justify-content:center;padding-right:30px}
+.score b{font:900 150px/1 'Noto Serif Display',serif;color:var(--straw)}
+.score span{font:400 12px 'Figtree';letter-spacing:.3em;text-transform:uppercase}
+.score p{margin-top:16px;font:italic 400 22px 'Noto Serif Display',serif;color:#ddd4bf}
+.rv{flex:0 0 auto;width:440px;display:flex;flex-direction:column;justify-content:space-between;padding:38px 34px;border:1px solid var(--line);border-radius:3px;background:rgba(243,236,220,.04);box-shadow:0 30px 60px rgba(0,0,0,.18);min-height:340px;align-self:center}
+.rv p{font:italic 400 25px/1.4 'Noto Serif Display',serif}
+.rv cite{display:block;margin-top:24px;font:400 11px 'Figtree';letter-spacing:.3em;text-transform:uppercase;color:var(--straw);font-style:normal}
+
+/* visit */
+.visit{position:relative;min-height:100vh;display:flex;align-items:center;padding:110px 6vw;color:var(--paper);overflow:hidden}
+.visit>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 55%}
+.visit:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(18,30,23,.9),rgba(18,30,23,.55) 55%,rgba(18,30,23,.2));z-index:1}
+.panel{position:relative;z-index:2;max-width:560px;padding:44px;border-radius:3px;background:rgba(23,42,32,.62)}
+.panel h2{font:900 min(6vw,78px)/1 'Noto Serif Display',serif;margin:14px 0 22px}
+.panel h2 i{font-weight:400;color:var(--straw)}
+.panel .tag{color:var(--straw)}
+.panel table{width:100%;border-collapse:collapse;margin:20px 0 26px;font-size:15px}
+.panel td{padding:10px 0;border-bottom:1px solid rgba(243,236,220,.18)}
+.panel td:last-child{text-align:right}
+.panel .acts{display:flex;gap:12px;flex-wrap:wrap}
+footer{background:var(--gum2);color:#cfc6b0;text-align:center;padding:34px 6vw 110px;font-size:13px;letter-spacing:.08em;border-top:1px solid var(--line)}
+
+@media (max-width:820px){
+ body{font-size:16px}
+ .hero{grid-template-columns:1fr;padding:96px 22px 60px;min-height:auto}
+ .hero nav{padding:18px 22px}.hero nav b{font-size:18px}.hero nav span.tag{display:none}
+ .hero h1{font-size:25vw;margin-top:16px}
+ .hero .sub{font-size:21px}
+ .cup{position:relative;right:auto;top:auto;margin:34px auto 0;width:78vw;box-shadow:0 0 0 1px var(--line),0 0 0 12px rgba(23,42,32,.6),0 0 0 13px var(--line),0 30px 70px rgba(0,0,0,.4)}
+ .seal{position:relative;right:auto;bottom:auto;width:116px;height:116px;margin:-60px 0 0 auto}
+ .seal b{font-size:30px}
+ .hero .card{padding:18px 18px}
+ .half{grid-template-columns:1fr;padding:90px 22px 70px;gap:40px}
+ .half h2{font-size:13vw}.half blockquote{font-size:23px}
+ .road{height:200vh}.road .pin{padding:0 22px}
+ .road h2{font-size:9vw}.road p.lede{margin-bottom:50px;font-size:15px}
+ .route .town{font-size:10px;letter-spacing:.18em}.route .midlab{font-size:16px}
+ .yard{height:auto;padding:70px 22px;display:flex;flex-direction:column;gap:18px}
+ .yard figure{position:relative!important;left:auto!important;top:auto!important;right:auto!important;width:100%!important;height:62vw!important;translate:none!important}
+ .yard .w{position:relative!important;left:auto!important;top:auto!important;right:auto!important;font-size:22vw;translate:none!important}
+ .carta{grid-template-columns:1fr;padding:80px 22px;gap:30px}
+ .carta .lead h2{font-size:12vw}
+ .window{position:relative;top:auto;max-width:none;aspect-ratio:1}
+ .dish b{font-size:23px}.dish small{font-size:13px}
+ .room{grid-template-columns:1fr}.room .ph{height:75vw}.room .tx{padding:60px 22px}.room h2{font-size:9.5vw}.room .inset{width:100%}
+ .score{flex-basis:70vw!important}.score b{font-size:100px}
+ .rv{width:auto;min-height:0;padding:28px 24px}.rv p{font-size:21px}
+ .visit{padding:80px 16px;align-items:flex-end}
+ .visit:before{background:linear-gradient(180deg,rgba(18,30,23,.35),rgba(18,30,23,.9) 45%)}
+ .panel{padding:28px 22px;background:rgba(23,42,32,.8)}.panel h2{font-size:13vw}
+}
+</style></head>
+<body data-book="book.html" data-pvlabel="A preview made for Idle In Cafe">
+
+<header class="hero">
+ <nav><b>Idle In Cafe</b><span class="tag">Nana Glen &middot; Orara Valley &middot; NSW</span></nav>
+ <div class="copy">
+  <p class="tag">A rustic cafe &middot; Home baking a feature</p>
+  <h1 class="split foodtext" data-food="img/gm02.jpg" style="--foodsize:820px">Idle In</h1>
+  <p class="sub">The country cafe halfway between Coffs Harbour and Grafton, with the baking and cooking done fresh on the premises.</p>
+  <div class="card glass"><span class="tag">Wednesday to Sunday from 8 AM</span><p>30 Nana Street, Nana Glen NSW 2450<br>Closed Monday and Tuesday &middot; <a href="tel:+61266543582">(02) 6654 3582</a></p>
+   <div class="acts"><a class="btn" href="#carta">What&rsquo;s cooking</a><a class="btn" href="#visit">Plan the ride</a></div></div>
+ </div>
+ <div class="cup"><img src="img/gm09.jpg" alt="A stacked brunch plate with a poached egg and crispy shoestrings at Idle In Cafe"></div>
+ <div class="seal"><svg viewBox="0 0 160 160" aria-hidden="true"><defs><path id="ring" d="M80 80m-60 0a60 60 0 1 1 120 0a60 60 0 1 1-120 0"/></defs><circle cx="80" cy="80" r="77" fill="rgba(23,42,32,.75)" stroke="rgba(205,182,124,.6)" stroke-width="1"/><text><textPath href="#ring">407 GOOGLE REVIEWS &middot; NANA GLEN NSW &middot;</textPath></text></svg><b>4.8</b></div>
+</header>
+
+<div class="marq"><div><span>Moroccan Shakshuka</span><i>&#10022;</i><span>Corn fritter stack</span><i>&#10022;</i><span>Home-baked scones</span><i>&#10022;</i><span>Eggs benny</span><i>&#10022;</i><span>Roast pumpkin salad</span><i>&#10022;</i><span>Roast vegetable tart</span><i>&#10022;</i><span>Devonshire tea</span><i>&#10022;</i><span>Coffee and cakes</span><i>&#10022;</i><span>Moroccan Shakshuka</span><i>&#10022;</i><span>Corn fritter stack</span><i>&#10022;</i><span>Home-baked scones</span><i>&#10022;</i><span>Eggs benny</span><i>&#10022;</i><span>Roast pumpkin salad</span><i>&#10022;</i><span>Roast vegetable tart</span><i>&#10022;</i><span>Devonshire tea</span><i>&#10022;</i><span>Coffee and cakes</span><i>&#10022;</i></div></div>
+
+<section class="half">
+ <h2 data-reveal>Halfway to Grafton. <em>Made from scratch.</em></h2>
+ <blockquote data-reveal>&ldquo;Wonderful cafe, well worth the drive from Coffs Harbour&hellip;twice!&rdquo;<cite>Robyn Wigmore &middot; Google review</cite></blockquote>
+</section>
+
+<section class="road" id="road">
+ <div class="pin"><div class="bg"></div>
+  <p class="tag" style="position:relative;color:var(--straw);margin-bottom:18px">The halfway stop</p>
+  <h2>Every good ride needs <i>somewhere to idle in.</i></h2>
+  <p class="lede">Twenty-five minutes out of Coffs, in the Orara Valley. Bikes line up out front, dogs are welcome on a short leash, and the coffee is ready when you pull the helmet off.</p>
+  <div class="route"><span class="town l">Coffs Harbour</span><span class="town r">Grafton</span><span class="ln"></span><span class="done"></span><span class="mid"></span><span class="midlab">Nana Glen</span><span class="rider"></span></div>
+  <p class="stamp">Kickstand down &middot; 30 Nana Street</p>
+ </div>
+</section>
+
+<section class="yard">
+ <div class="w" data-speed=".12" style="left:3vw;top:40px">timber</div>
+ <figure data-speed="-.06" style="left:6vw;top:230px;width:38vw;height:520px"><img src="img/gm05.jpg" alt="Timber posts, wooden chairs and framed memorabilia inside Idle In Cafe"><figcaption>Timber beams and memorabilia</figcaption></figure>
+ <figure data-speed=".05" style="right:5vw;top:120px;width:40vw;height:440px"><img src="img/gm08.jpg" alt="The shaded courtyard at Idle In Cafe with blue chairs and umbrellas"><figcaption>The shaded courtyard</figcaption></figure>
+ <div class="w o" data-speed="-.08" style="right:4vw;top:600px">&amp; shade</div>
+ <figure data-speed="-.03" style="left:40vw;top:820px;width:26vw;height:360px;z-index:3"><img src="img/gm09.jpg" style="object-position:50% 45%" alt="A stacked brunch plate topped with a poached egg and crispy shoestrings"><figcaption>Off the pass</figcaption></figure>
+ <figure data-speed=".04" style="left:7vw;top:840px;width:28vw;height:300px"><img src="img/gm04.jpg" alt="The yellow weatherboard front of Idle In Cafe with a green verandah"><figcaption>30 Nana Street</figcaption></figure>
+</section>
+
+<section class="carta" id="carta">
+ <div class="lead"><p class="tag" style="color:var(--rust)">What people drive out for</p><h2>Brunch, lunch <i>&amp; the scone tray</i></h2><p>Every dish below is one your Google reviewers and visitor guides name. Breakfast, lunch or Devonshire tea, with the cooking and baking done fresh on the premises.</p>
+  <div class="window"><img class="on" src="img/gm09.jpg" alt="A brunch stack with a poached egg"><img src="img/gm01.jpg" alt="Crispy-skinned fish with asparagus on a white plate"><img src="img/gm02.jpg" style="object-position:40% 50%" alt="A cappuccino with chocolate hearts"></div></div>
+ <div>
+  <div class="grp" data-w="0"><h3>Brunch</h3>
+   <div class="dish"><b>Corn fritter stack</b><small>&ldquo;all 4 meals were sensational&rdquo;</small></div>
+   <div class="dish"><b>Moroccan Shakshuka</b><small>&ldquo;Talk about a taste sensation!!&rdquo;</small></div>
+   <div class="dish"><b>Eggs benny</b><small>a regular in the reviews</small></div></div>
+  <div class="grp" data-w="1"><h3>Lunch</h3>
+   <div class="dish"><b>Roast pumpkin salad</b><small>cooked from scratch</small></div>
+   <div class="dish"><b>Roast vegetable tart</b><small>for the lunch crowd</small></div></div>
+  <div class="grp" data-w="2"><h3>From the oven &amp; the machine</h3>
+   <div class="dish"><b>Home-baked scones</b><small>baked on the premises</small></div>
+   <div class="dish"><b>Devonshire tea</b><small>scones, jam and cream</small></div>
+   <div class="dish"><b>Coffee and cakes</b><small>&ldquo;good coffee and cakes&rdquo;</small></div></div>
+ </div>
+</section>
+
+<section class="room">
+ <div class="ph"><img data-speed="-.05" src="img/gm05.jpg" style="object-position:40% 50%" alt="The dining room at Idle In Cafe with timber posts and rustic furniture"></div>
+ <div class="tx"><p class="tag" style="color:var(--timber)">Inside and out</p>
+  <h2 data-reveal>Air con inside, <i>a shaded courtyard out.</i></h2>
+  <p>Rustic furniture, timber beams and biker memorabilia on the walls. Or take the courtyard and watch Nana Glen go by.</p>
+  <ul><li>Dogs <span>Welcome, on a short leash</span></li><li>Bikers <span>Friendly, always</span></li><li>Seating <span>Indoors &amp; courtyard</span></li><li>Run by <span>Alison &amp; the team</span></li></ul>
+  <div class="inset"><img src="img/gm06.jpg" alt="A red motorbike parked outside Idle In Cafe on Nana Street"></div></div>
+</section>
+
+<section class="hs"><div class="hs-sticky"><div class="hs-track">
+ <div class="score"><b>4.8</b><span>407 Google reviews</span><p>What the valley, and the visitors, say.</p></div>
+ <div class="rv"><p>&ldquo;All cooked from scratch - even the poached egg tasted home grown/country fresh.&rdquo;</p><cite>Robyn Wigmore</cite></div>
+ <div class="rv"><p>&ldquo;Lovely owner Alison, great friendly efficient staff, wonderful food &amp; drink!&rdquo;</p><cite>Gae Channells</cite></div>
+ <div class="rv"><p>&ldquo;Just popped in for a bite for lunch and was treated to their fabulous Moroccan Shakshuka.&rdquo;</p><cite>Robert Munro</cite></div>
+ <div class="rv"><p>&ldquo;Alison, the owner, is so warm and welcoming&rdquo;</p><cite>lachlan conquer</cite></div>
+ <div class="rv"><p>&ldquo;I have lived in the area for over 60 years but this is the first time I&rsquo;ve stopped by! What was I thinking?&rdquo;</p><cite>Gae Channells</cite></div>
+ <div class="rv"><p>&ldquo;Nice atmosphere, great service and good coffee and cakes.&rdquo;</p><cite>Google review highlight</cite></div>
+</div></div></section>
+
+<section class="visit" id="visit"><img src="img/gm04.jpg" alt="Idle In Cafe from the street">
+ <div class="panel glass"><p class="tag">Pull in at</p><h2>30 Nana Street, <i>Nana Glen</i></h2>
+  <p>NSW 2450, in the Orara Valley. About twenty-five minutes from Coffs Harbour.</p>
+  <table><tr><td>Wednesday to Saturday</td><td>from 8 AM</td></tr><tr><td>Sunday</td><td>8 AM to 12 PM</td></tr><tr><td>Monday &amp; Tuesday</td><td>Closed</td></tr></table>
+  <div class="acts"><a class="btn" href="tel:+61266543582">(02) 6654 3582</a><a class="btn" href="#">Directions</a></div></div>
+</section>
+<footer>Idle In Cafe &middot; 30 Nana Street, Nana Glen NSW 2450 &middot; (02) 6654 3582</footer>
+
+<script src="../fx/fx.js"></script>
+<script>
+(()=>{const r=document.getElementById('road'),rt=r.querySelector('.route');
+const f=()=>{const b=r.getBoundingClientRect(),p=Math.min(1,Math.max(0,-b.top/(r.offsetHeight-innerHeight)));const v=Math.min(.5,p*.75);rt.style.setProperty('--rp',v.toFixed(3));r.classList.toggle('idle',v>=.5)};
+if(location.hash==='#static'){rt.style.setProperty('--rp',.5);r.classList.add('idle')}else{addEventListener('scroll',f,{passive:true});f()}
+const w=[...document.querySelectorAll('.window img')];document.querySelectorAll('.grp').forEach(g=>g.addEventListener('mouseenter',()=>{w.forEach((im,i)=>im.classList.toggle('on',i==g.dataset.w))}));
+if(matchMedia('(hover:none)').matches){let i=0;setInterval(()=>{w[i].classList.remove('on');i=(i+1)%w.length;w[i].classList.add('on')},3500)}
+})();
+</script>
+</body></html>
