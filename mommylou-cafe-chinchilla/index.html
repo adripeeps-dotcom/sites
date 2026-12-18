@@ -1,0 +1,345 @@
+<!doctype html>
+<html lang="en">
+<head><meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mommylou Cafe &amp; Restaurant | Filipino comfort food on Middle Street, Chinchilla</title>
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Figtree:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../fx/fx.css">
+<style>
+:root{--ube:#3f2c47;--ube2:#5b4366;--yolk:#d0a548;--leaf:#4d6447;--rice:#f6f1e7;--clay:#9c5a3c;--night:#17121a}
+*{box-sizing:border-box;margin:0;padding:0}
+html{overflow-x:clip}
+body{background:var(--rice);color:var(--night);font-family:'Figtree',sans-serif;font-weight:300;overflow-x:clip}
+img{display:block}
+.ys{font-family:'Young Serif',serif;font-weight:400}
+.lbl{font:400 12px/1 'Figtree',sans-serif;letter-spacing:.32em;text-transform:uppercase}
+.pill{display:inline-block;padding:14px 22px;border:1px solid currentColor;border-radius:2px;font:500 12px/1 'Figtree';letter-spacing:.24em;text-transform:uppercase;color:inherit;text-decoration:none;transition:background .3s,color .3s}
+.pill:hover{background:var(--yolk);border-color:var(--yolk);color:var(--night)}
+
+nav{position:fixed;z-index:70;top:18px;left:26px;right:26px;display:flex;align-items:center;justify-content:space-between;padding:12px 14px 12px 22px;border:1px solid rgba(246,241,231,.25);border-radius:3px;background:rgba(23,18,26,.45);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);color:var(--rice)}
+nav .nm{font:400 19px/1 'Young Serif',serif}
+nav .nm small{font:300 12px/1 'Figtree';letter-spacing:.24em;text-transform:uppercase;margin-left:12px;opacity:.75}
+nav .links{display:flex;gap:28px;font-size:12px;letter-spacing:.24em;text-transform:uppercase}
+nav .links a{color:inherit;text-decoration:none;opacity:.85}
+nav .call{padding:11px 16px;font-size:11px}
+
+/* hero: full bleed crossfade */
+.hero{position:relative;height:100vh;min-height:640px;color:var(--rice);overflow:hidden}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(23,18,26,.55) 0%,rgba(23,18,26,.08) 35%,rgba(23,18,26,.25) 60%,rgba(35,24,40,.95) 100%)}
+.hero .kb img{filter:saturate(.95) contrast(1.03)}
+.hero .in{position:absolute;z-index:2;left:6vw;right:6vw;bottom:8vh}
+.hero .lbl{color:var(--yolk)}
+.hero h1{font:400 clamp(64px,10.5vw,176px)/.88 'Young Serif',serif;letter-spacing:-.02em;margin:22px 0 0;text-shadow:0 12px 50px rgba(0,0,0,.45)}
+.hero h1 .amp{font-style:italic;color:var(--yolk)}
+.hero .row{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;margin-top:30px;border-top:1px solid rgba(246,241,231,.3);padding-top:22px}
+.hero .row p{font-size:19px;line-height:1.55;max-width:540px;color:#efe8f0}
+.hero .meta{display:flex;flex-direction:column;align-items:flex-end;gap:8px;font-size:14px;letter-spacing:.14em;text-transform:uppercase;text-align:right;background:rgba(23,18,26,.55);padding:14px 18px;border:1px solid rgba(246,241,231,.2);border-radius:2px}
+.hero .meta b{color:var(--yolk);font-weight:500}
+.seal{position:absolute;z-index:3;right:6vw;top:16vh;width:150px;height:150px;border-radius:50%;display:grid;place-items:center;background:rgba(63,44,71,.7);border:1px solid rgba(208,165,72,.6);backdrop-filter:blur(6px)}
+.seal svg{position:absolute;inset:0;animation:spin 24s linear infinite}
+.seal svg text{font:400 9.5px 'Figtree';letter-spacing:.32em;fill:var(--rice);text-transform:uppercase}
+.seal b{font:400 40px/1 'Young Serif',serif;color:var(--yolk)}
+.seal b small{display:block;font:400 10px 'Figtree';letter-spacing:.24em;color:var(--rice);text-align:center;margin-top:4px}
+
+.marq{background:var(--ube);color:var(--rice);padding:14px 0;border-top:1px solid rgba(208,165,72,.55);border-bottom:1px solid rgba(208,165,72,.55)}
+.marq>div{animation-duration:50s}
+.marq span{font:400 13px/1 'Figtree';letter-spacing:.34em;text-transform:uppercase;padding-right:26px}
+.marq i{font-style:normal;color:var(--yolk);font-size:9px;padding-right:26px}
+
+/* intro */
+.lede{display:grid;grid-template-columns:1fr 1fr;gap:6vw;padding:130px 6vw 110px;align-items:center}
+.lede h2{font:400 clamp(42px,4.8vw,80px)/1.02 'Young Serif',serif;color:var(--ube);letter-spacing:-.01em}
+.lede h2 em{color:var(--clay)}
+.lede p{font-size:19px;line-height:1.7;color:#433b45;margin-top:26px;max-width:520px}
+.lede figure{position:relative}
+.lede figure img{width:100%;height:560px;object-fit:cover;border-radius:3px;box-shadow:0 40px 80px rgba(63,44,71,.25)}
+.lede figcaption{position:absolute;left:-40px;bottom:40px;background:var(--rice);border:1px solid rgba(63,44,71,.25);border-radius:2px;padding:18px 22px;max-width:300px;font:400 18px/1.35 'Young Serif',serif;color:var(--ube);box-shadow:0 20px 40px rgba(23,18,26,.12)}
+.lede figcaption small{display:block;margin-top:10px;font:400 11px 'Figtree';letter-spacing:.26em;text-transform:uppercase;color:var(--clay)}
+
+/* SIGNATURE: build a silog */
+.silog{background:var(--night);color:var(--rice);padding:120px 6vw;display:grid;grid-template-columns:1.1fr .9fr;gap:5vw;align-items:center;position:relative;overflow:hidden}
+.silog:before{content:"";position:absolute;width:640px;height:640px;border-radius:50%;left:calc(var(--mx,.5)*100% - 320px);top:calc(var(--my,.5)*100% - 320px);background:radial-gradient(circle,rgba(208,165,72,.14),transparent 65%);pointer-events:none;transition:left .6s,top .6s}
+.silog .lbl{color:var(--yolk)}
+.word{font:400 clamp(64px,10vw,170px)/.9 'Young Serif',serif;letter-spacing:-.02em;margin:24px 0 10px;white-space:nowrap}
+.word .pre{color:var(--yolk);display:inline-block;transition:opacity .35s,transform .35s}
+.word .pre.sw{opacity:0;transform:translateY(-20px)}
+.word .dot{color:var(--ube2)}
+.eqn{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center;font-size:15px;letter-spacing:.08em;color:#d9d0dc;margin-bottom:34px}
+.eqn b{font-weight:500;color:var(--rice)}
+.picks{display:flex;gap:12px;flex-wrap:wrap}
+.picks button{background:none;border:1px solid rgba(246,241,231,.35);color:var(--rice);border-radius:2px;padding:14px 18px;text-align:left;font:400 12px/1.4 'Figtree';letter-spacing:.2em;text-transform:uppercase;transition:all .3s}
+.picks button small{display:block;letter-spacing:.04em;text-transform:none;font-size:14px;font-weight:300;color:#bfb3c4}
+.picks button.on,.picks button:hover{border-color:var(--yolk);background:rgba(208,165,72,.12)}
+.plate{position:relative;aspect-ratio:1;max-width:500px;margin-left:auto;width:100%}
+.plate .ring{position:absolute;inset:0;border-radius:50%;border:1px solid rgba(208,165,72,.45);box-shadow:0 0 0 18px rgba(246,241,231,.04),0 0 0 19px rgba(208,165,72,.25)}
+.plate img{position:absolute;inset:7%;width:86%;height:86%;border-radius:50%;object-fit:cover;animation:spin 70s linear infinite}
+.plate .tag{position:absolute;padding:10px 14px;background:rgba(23,18,26,.85);border:1px solid rgba(208,165,72,.5);border-radius:2px;font:400 12px/1 'Figtree';letter-spacing:.22em;text-transform:uppercase}
+.plate .t1{left:-6%;top:16%}.plate .t2{right:-4%;bottom:18%}.plate .t3{left:8%;bottom:2%}
+
+/* parallax collage with weaving words */
+.col{position:relative;height:150vh;background:var(--rice);overflow:hidden}
+.col figure{position:absolute;margin:0;overflow:hidden;border-radius:3px;box-shadow:0 40px 80px rgba(23,18,26,.22)}
+.col figure img{width:100%;height:100%;object-fit:cover}
+.col .w{position:absolute;font:400 210px/.9 'Young Serif',serif;color:var(--ube);letter-spacing:-.03em;z-index:2;mix-blend-mode:multiply}
+.col .w.y{color:var(--clay);font-style:italic}
+.col .c1{left:5vw;top:8vh;width:30vw;height:44vh}
+.col .c2{right:7vw;top:20vh;width:26vw;height:58vh}
+.col .c3{left:30vw;top:70vh;width:28vw;height:40vh}
+.col .c4{right:24vw;top:96vh;width:18vw;height:34vh}
+.col .w1{left:22vw;top:44vh}.col .w2{right:8vw;top:84vh}.col .w3{left:6vw;top:114vh}
+
+/* hover menu */
+.menu{background:var(--ube);color:var(--rice);padding:120px 6vw 100px}
+.menu .top{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;margin-bottom:50px;flex-wrap:wrap}
+.menu h2{font:400 clamp(48px,6vw,100px)/1 'Young Serif',serif}
+.menu h2 em{color:var(--yolk)}
+.menu .top p{max-width:360px;color:#d9cfdc;line-height:1.6}
+.groups{display:grid;grid-template-columns:1fr 1fr;gap:20px 6vw}
+.grp h3{font:400 12px/1 'Figtree';letter-spacing:.32em;text-transform:uppercase;color:var(--yolk);padding:22px 0 14px;border-bottom:1px solid rgba(208,165,72,.45)}
+.grp h3 span{color:#c6b9cb;letter-spacing:.1em;text-transform:none;font-size:13px;margin-left:10px}
+.it{display:flex;justify-content:space-between;align-items:baseline;gap:20px;padding:15px 0;border-bottom:1px solid rgba(246,241,231,.14);font:400 26px/1.15 'Young Serif',serif;transition:padding .35s,color .35s}
+.it small{font:300 14px/1.3 'Figtree';color:#cbbfd0;text-align:right}
+.it:hover{padding-left:14px;color:var(--yolk)}
+.menu .float{border-radius:3px;border:1px solid rgba(208,165,72,.5)}
+
+/* reviews sideways */
+.revs{background:var(--rice)}
+.revs .hs-track{align-items:stretch}
+.revs .intro-card{flex:0 0 430px;display:flex;flex-direction:column;justify-content:center;padding-right:30px}
+.revs .intro-card h2{font:400 64px/1 'Young Serif',serif;color:var(--ube)}
+.revs .intro-card .sc{display:flex;align-items:baseline;gap:14px;margin-top:26px}
+.revs .intro-card .sc b{font:400 96px/1 'Young Serif',serif;color:var(--clay)}
+.revs .intro-card .sc span{font-size:13px;letter-spacing:.22em;text-transform:uppercase;line-height:1.7}
+.rv{flex:0 0 440px;min-height:430px;background:#fff;border:1px solid rgba(63,44,71,.18);border-radius:3px;box-shadow:0 24px 50px rgba(63,44,71,.1);padding:42px 38px;display:flex;flex-direction:column;justify-content:space-between}
+.rv:nth-child(odd){background:#f0e9f1}
+.rv p{font:400 27px/1.3 'Young Serif',serif;color:var(--night)}
+.rv cite{font-style:normal;font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--clay);border-top:1px solid rgba(63,44,71,.2);padding-top:16px}
+.rv cite b{color:var(--yolk);letter-spacing:.1em;margin-right:8px}
+
+/* visit */
+.visit{position:relative;min-height:100vh;display:flex;align-items:center;padding:110px 6vw;color:var(--rice)}
+.visit .bg{position:absolute;inset:0}
+.visit .bg img{width:100%;height:100%;object-fit:cover}
+.visit .bg:after{content:"";position:absolute;inset:0;background:rgba(23,18,26,.62)}
+.gl{position:relative;width:100%;max-width:1100px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:5vw;padding:56px;background:rgba(63,44,71,.55);border:1px solid rgba(246,241,231,.22);border-radius:3px;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.gl h2{font:400 clamp(44px,5vw,78px)/1 'Young Serif',serif}
+.gl h2 em{color:var(--yolk)}
+.gl address{font-style:normal;font-size:19px;line-height:1.7;margin:24px 0 6px}
+.gl .tel{display:block;font:400 26px 'Young Serif',serif;color:var(--yolk);text-decoration:none;margin-bottom:26px}
+.gl table{width:100%;border-collapse:collapse;font-size:16px}
+.gl td{padding:11px 0;border-bottom:1px solid rgba(246,241,231,.16)}
+.gl td:last-child{text-align:right}
+.gl tr.t td{color:var(--yolk);font-weight:500}
+.gl .st{font-size:12px;letter-spacing:.26em;text-transform:uppercase;margin-bottom:16px;display:flex;gap:10px;align-items:center}
+.gl .st i{width:8px;height:8px;border-radius:50%;background:#8f8196}
+.gl .st.open i{background:#a6c99c;box-shadow:0 0 0 5px rgba(166,201,156,.2)}
+.gl .note{font-size:14px;color:#d8ccdc;margin-top:16px;line-height:1.6}
+footer{background:var(--night);color:#9d93a1;text-align:center;padding:30px 20px 96px;font-size:12px;letter-spacing:.22em;text-transform:uppercase}
+
+@media (max-width:820px){
+  nav .nm small{display:none}
+  .hero{min-height:0;height:92vh}
+  .hero .in{left:20px;right:20px;bottom:6vh}
+  .hero h1{font-size:17vw}
+  .hero .row{flex-direction:column;align-items:flex-start;gap:18px}
+  .hero .row p{font-size:16px}
+  .hero .meta{align-items:flex-start;text-align:left;font-size:12px;letter-spacing:.1em}
+  .seal{display:none}
+  .hero:after{background:linear-gradient(180deg,rgba(23,18,26,.6) 0%,rgba(23,18,26,.45) 40%,rgba(35,24,40,.96) 100%)}
+  .seal b{font-size:28px}
+  .seal svg text{font-size:12px}
+  .lede{grid-template-columns:1fr;padding:80px 20px 70px;gap:40px}
+  .lede p{font-size:17px}
+  .lede figure img{height:92vw}
+  .lede figcaption{position:relative;left:auto;bottom:auto;margin:-50px 16px 0;max-width:none}
+  .silog{grid-template-columns:1fr;padding:80px 20px}
+  .word{font-size:17vw;white-space:normal}
+  .plate{max-width:86vw;margin:20px auto 0}
+  .plate .tag{font-size:10px;padding:8px 10px}
+  .col .w.y,.col .w{mix-blend-mode:normal}
+  .menu{padding:80px 20px 70px}
+  .groups{grid-template-columns:1fr}
+  .it{font-size:21px}
+  .revs .intro-card{padding:0 0 10px}
+  .revs .intro-card h2{font-size:44px}
+  .revs .intro-card .sc b{font-size:64px}
+  .rv{min-height:0;padding:30px 24px}
+  .rv p{font-size:22px}
+  .visit{padding:80px 14px}
+  .gl{grid-template-columns:1fr;padding:30px 22px;gap:30px}
+}
+</style>
+</head>
+<body data-book="book.html" data-pvlabel="A preview made for Mommylou Cafe &amp; Restaurant">
+
+<nav>
+  <div class="nm">Mommylou <small>Chinchilla</small></div>
+  <div class="links"><a href="#silog">Silog</a><a href="#menu">Menu</a><a href="#reviews">Reviews</a><a href="#visit">Visit</a></div>
+  <a class="pill call" href="tel:+61775031577" data-cursor="Call">Call</a>
+</nav>
+
+<header class="hero">
+  <div class="kb">
+    <img src="img/gm01.jpg" alt="Pork sisig on a sizzling plate">
+    <img src="img/gm03.jpg" alt="A plate from Mommylou with eggs">
+    <img src="img/gm05.jpg" alt="The cake cabinet at Mommylou">
+    <img src="img/gm07.jpg" alt="A crumbed cutlet with rice and gravy">
+  </div>
+  <div class="seal" aria-hidden="true">
+    <svg viewBox="0 0 150 150"><defs><path id="cp" d="M75,75 m-58,0 a58,58 0 1,1 116,0 a58,58 0 1,1 -116,0"/></defs><text><textPath href="#cp">Middle Street &middot; Chinchilla &middot; Google rated &middot;</textPath></text></svg>
+    <b>4.6<small>STARS</small></b>
+  </div>
+  <div class="in">
+    <div class="lbl">Family owned &middot; Filipino &amp; cafe classics</div>
+    <h1>Mommylou<br><span class="amp">Cafe</span> &amp; Restaurant</h1>
+    <div class="row">
+      <p>Garlic fried rice, crispy pork adobo and cakes in the cabinet, cooked by a family in the middle of Chinchilla.</p>
+      <div class="meta"><span>Shop 4, 44 Middle St, Chinchilla QLD</span><span><b>+61 7 7503 1577</b></span><span>&#9733; 4.6 on Google</span></div>
+    </div>
+  </div>
+</header>
+
+<div class="marq"><div>
+  <span>Tapsilog</span><i>&#9679;</i><span>Crispy pork adobo</span><i>&#9679;</i><span>Beef caldereta</span><i>&#9679;</i><span>Pork sisig</span><i>&#9679;</i><span>Garlic fried rice</span><i>&#9679;</i><span>Chicken parmigiana</span><i>&#9679;</i><span>Ube latte</span><i>&#9679;</i><span>Cake cabinet</span><i>&#9679;</i>
+  <span>Tapsilog</span><i>&#9679;</i><span>Crispy pork adobo</span><i>&#9679;</i><span>Beef caldereta</span><i>&#9679;</i><span>Pork sisig</span><i>&#9679;</i><span>Garlic fried rice</span><i>&#9679;</i><span>Chicken parmigiana</span><i>&#9679;</i><span>Ube latte</span><i>&#9679;</i><span>Cake cabinet</span><i>&#9679;</i>
+</div></div>
+
+<section class="lede">
+  <div data-reveal>
+    <div class="lbl" style="color:var(--clay)">Asian &amp; Western, one kitchen</div>
+    <h2>Two menus, <em>one family table.</em></h2>
+    <p>Breakfast and lunch in the cafe or out under the covered area, dinner in the evenings, and a cabinet of handcrafted cakes beside the coffee. One side of the board is big breakfasts and burgers; the other is Filipino home cooking.</p>
+  </div>
+  <figure data-reveal>
+    <img src="img/gm00.jpg" alt="The dining room at Mommylou, framed prints and hanging plants">
+    <figcaption>&ldquo;Lovely chill environment to sit and enjoy a fantastic meal!&rdquo;<small>Dean B., Google</small></figcaption>
+  </figure>
+</section>
+
+<section class="silog" id="silog">
+  <div>
+    <div class="lbl">All day meals &middot; build a silog</div>
+    <div class="word"><span class="pre" id="pre">Tap<span class="dot">&middot;</span>si<span class="dot">&middot;</span>log</span></div>
+    <div class="eqn"><b id="what">Cured beef</b> + <b>sinangag</b> garlic fried rice + <b>itlog</b> fried egg</div>
+    <div class="picks">
+      <button class="on" data-p="Tap|si|log" data-w="Cured beef">Tapsilog<small>cured beef</small></button>
+      <button data-p="To|ci|log" data-w="Cured sweet pork">Tocilog<small>cured sweet pork</small></button>
+      <button data-p="Long|si|log" data-w="Filipino sausage">Longsilog<small>Filipino sausage</small></button>
+    </div>
+  </div>
+  <div class="plate">
+    <div class="ring"></div>
+    <img src="img/gm09.jpg" alt="A rice bowl from Mommylou">
+    <span class="tag t1">Fried rice</span>
+    <span class="tag t2">Rice bowls</span>
+    <span class="tag t3">All day</span>
+  </div>
+</section>
+
+<section class="col">
+  <figure class="c1" data-speed=".12"><img src="img/gm04.jpg" alt="Noodles with chicken and prawns"></figure>
+  <figure class="c2" data-speed="-.1"><img src="img/gm05.jpg" alt="Cakes in the cabinet"></figure>
+  <figure class="c3" data-speed=".18"><img src="img/gm01.jpg" alt="Pork sisig"></figure>
+  <figure class="c4" data-speed="-.16"><img src="img/gm08.jpg" alt="A cream cake"></figure>
+  <div class="w w1" data-speed=".3">Garlic</div>
+  <div class="w w2 y" data-speed="-.2">rice,</div>
+  <div class="w w3" data-speed=".22">then cake.</div>
+</section>
+
+<section class="menu hoverlist" id="menu">
+  <div class="top">
+    <h2>The board, <em>read aloud.</em></h2>
+    <p>Straight from the menu screens above the counter. Hover a line to see the plate.</p>
+  </div>
+  <div class="groups">
+    <div class="grp">
+      <h3>All day meals <span>with garlic fried rice and fried egg</span></h3>
+      <div class="it">Tapsilog <small>cured beef</small></div>
+      <div class="it">Tocilog <small>cured sweet pork</small></div>
+      <div class="it">Longsilog <small>Filipino sausage</small></div>
+      <h3>Mains <span>good for 2 to 3</span></h3>
+      <div class="it">Crispy pork adobo <small>to share</small></div>
+      <div class="it">Chicken roll adobo <small>to share</small></div>
+      <div class="it">Beef caldereta <small>to share</small></div>
+      <div class="it" data-img="img/gm01.jpg">Pork sisig <small>on the sizzle plate</small></div>
+      <div class="it">Sweet &amp; sour pork or fish <small>to share</small></div>
+    </div>
+    <div class="grp">
+      <h3>Breakfast</h3>
+      <div class="it">Big breakfast <small>the works</small></div>
+      <div class="it">Egg florentine <small>breakfast</small></div>
+      <div class="it">Pancakes &amp; French toast <small>breakfast</small></div>
+      <h3>Solo meals &amp; sandwiches <span>with chips and salad</span></h3>
+      <div class="it">Chicken parmigiana <small>solo meal</small></div>
+      <div class="it">Fish &amp; chips <small>solo meal</small></div>
+      <div class="it">Steak sandwich <small>or a cheese burger</small></div>
+      <h3>Coffee &amp; cake</h3>
+      <div class="it">Ube latte <small>or Spanish latte</small></div>
+      <div class="it" data-img="img/gm05.jpg">Handcrafted cakes <small>from the cabinet</small></div>
+    </div>
+  </div>
+</section>
+
+<section class="hs revs" id="reviews">
+  <div class="hs-sticky">
+    <div class="hs-track">
+      <div class="intro-card">
+        <div class="lbl" style="color:var(--clay)">Google reviews</div>
+        <h2>Said at the table.</h2>
+        <div class="sc"><b>4.6</b><span>stars<br>33 reviews</span></div>
+      </div>
+      <div class="rv"><p>&ldquo;Authentic Filipino Food that feels like your Mom made for you!&rdquo;</p><cite><b>&#9733;&#9733;&#9733;&#9733;&#9733;</b>Lidia, Google</cite></div>
+      <div class="rv"><p>&ldquo;10/10 food and service! ... everything was delicious... tasted just like being back home.&rdquo;</p><cite><b>&#9733;&#9733;&#9733;&#9733;&#9733;</b>Jason S., Google</cite></div>
+      <div class="rv"><p>&ldquo;Pork Crispy Pata Pork is crunchy and moist inside&rdquo;</p><cite><b>&#9733;&#9733;&#9733;&#9733;&#9733;</b>Lidia, Google</cite></div>
+      <div class="rv"><p>&ldquo;A rare treasure to find and we will be back.&rdquo;</p><cite><b>&#9733;&#9733;&#9733;&#9733;&#9733;</b>Dean B., Google</cite></div>
+      <div class="rv"><p>&ldquo;one of the best English Breakfast Teas I've had out in a while. Cake was lovely too.&rdquo;</p><cite><b>&#9733;&#9733;&#9733;&#9733;&#9733;</b>Alex W., Google</cite></div>
+      <div class="rv"><p>&ldquo;We had chicken parmesan wings, pork adobo and beef burger bowl. It was delicious.&rdquo;</p><cite><b>&#9733;&#9733;&#9733;&#9733;&#9733;</b>Becky G., Google</cite></div>
+    </div>
+  </div>
+</section>
+
+<section class="visit" id="visit">
+  <div class="bg"><img src="img/gm00.jpg" alt="Inside Mommylou"></div>
+  <div class="gl" data-reveal>
+    <div>
+      <div class="lbl" style="color:var(--yolk)">Middle Street, Chinchilla</div>
+      <h2 style="margin-top:18px">Pull up a chair, <em>Chinchilla.</em></h2>
+      <address>Shop 4, 44 Middle St<br>Chinchilla QLD 4413</address>
+      <a class="tel" href="tel:+61775031577">+61 7 7503 1577</a>
+      <a class="pill" href="#top" data-cursor="Go">Get directions</a>
+    </div>
+    <div>
+      <div class="st" id="st"><i></i><span>Hours, Chinchilla time</span></div>
+      <table id="hrs">
+        <tr data-d="1"><td>Monday</td><td>Closed</td></tr>
+        <tr data-d="2"><td>Tuesday</td><td>8:30am to 2pm, 5pm to 8pm</td></tr>
+        <tr data-d="3"><td>Wednesday</td><td>8:30am to 2pm, 5pm to 8pm</td></tr>
+        <tr data-d="4"><td>Thursday</td><td>8:30am to 2pm, 5pm to 8pm</td></tr>
+        <tr data-d="5"><td>Friday</td><td>8:30am to 2pm, 5pm to 8pm</td></tr>
+        <tr data-d="6"><td>Saturday</td><td>8:30am to 2pm, 5pm to 8pm</td></tr>
+        <tr data-d="0"><td>Sunday</td><td>Call ahead</td></tr>
+      </table>
+      <p class="note">Covered outdoor area, takeaway and car parking. Holiday hours may differ.</p>
+    </div>
+  </div>
+</section>
+<footer>Mommylou Cafe &amp; Restaurant &middot; Shop 4, 44 Middle St, Chinchilla QLD</footer>
+
+<script src="../fx/fx.js"></script>
+<script>
+(()=>{
+  const pre=document.getElementById('pre'),what=document.getElementById('what'),bs=[...document.querySelectorAll('.picks button')];
+  let k=0;
+  function pick(b){bs.forEach(x=>x.classList.toggle('on',x===b));pre.classList.add('sw');setTimeout(()=>{pre.innerHTML=b.dataset.p.split('|').join('<span class="dot">&middot;</span>');what.textContent=b.dataset.w;pre.classList.remove('sw')},300)}
+  bs.forEach(b=>b.addEventListener('mouseenter',()=>pick(b)));
+  if(location.hash!=='#static')setInterval(()=>{k=(k+1)%bs.length;pick(bs[k])},3600);
+  const now=new Date(new Date().toLocaleString('en-US',{timeZone:'Australia/Brisbane'}));
+  const d=now.getDay(),m=now.getHours()*60+now.getMinutes();
+  const tr=document.querySelector(`#hrs tr[data-d="${d}"]`);if(tr)tr.classList.add('t');
+  const open=d>=2&&d<=6&&((m>=510&&m<840)||(m>=1020&&m<1200));
+  const st=document.getElementById('st');st.classList.toggle('open',open);st.querySelector('span').textContent=open?'Open now in Chinchilla':'Closed right now, Chinchilla time';
+})();
+</script>
+</body>
+</html>
