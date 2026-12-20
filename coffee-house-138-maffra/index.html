@@ -1,0 +1,381 @@
+<!doctype html>
+<html lang="en">
+<head><meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Coffee House 138 · Johnson Street, Maffra</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Hanken+Grotesk:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../fx/fx.css">
+<style>
+:root{--deep:#173a3d;--teal:#245357;--teal-lt:#5f8f8f;--brick:#8b4b3b;--brick-lt:#d0a08f;--oat:#f2ebdd;--page:#faf6ee;--coal:#1d2828;--hair:rgba(29,40,40,.15)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{overflow-x:clip;scroll-behavior:smooth}
+body{overflow-x:clip;background:var(--deep);color:var(--coal);font:300 17px/1.7 'Hanken Grotesk',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+h1,h2,h3{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;line-height:.98}
+.tag{font:400 11.5px/1 'Hanken Grotesk',sans-serif;letter-spacing:.34em;text-transform:uppercase}
+.go{display:inline-block;font:400 11.5px/1 'Hanken Grotesk',sans-serif;letter-spacing:.26em;text-transform:uppercase;padding:15px 24px;border:1px solid currentColor;border-radius:2px;color:inherit;text-decoration:none;transition:background .3s,color .3s}
+.go:hover{background:var(--oat);color:var(--deep)}
+
+/* stacking panels */
+.pn{position:sticky;top:0;min-height:100vh;overflow:hidden;transform-origin:50% 0;will-change:transform}
+.pn .veil{position:absolute;inset:0;background:#06100f;opacity:calc(var(--k,0)*.6);pointer-events:none;z-index:9}
+
+/* one: doorway */
+.door{background:radial-gradient(120% 90% at 78% 40%,#2b6064 0%,var(--deep) 62%);color:var(--oat);display:flex;align-items:center;padding:0 7vw}
+.numerals{position:absolute;left:-2vw;bottom:-9vw;font:500 38vw/1 'Cormorant Garamond',serif;color:transparent;-webkit-text-stroke:1px rgba(242,235,221,.14);letter-spacing:-.04em;pointer-events:none;user-select:none}
+.door .words{position:relative;z-index:2;max-width:640px}
+.door .tag{color:var(--brick-lt);margin-bottom:30px;display:block}
+.door h1{font-size:clamp(66px,9vw,140px);letter-spacing:-.015em}
+.door .ital{display:block;font:italic 400 clamp(26px,3.4vw,50px)/1.1 'Cormorant Garamond',serif;color:var(--brick-lt);margin-top:18px}
+.door .intro{max-width:430px;margin:30px 0 34px;color:#d5dedb}
+.door .strip{display:flex;flex-wrap:wrap;gap:8px 26px;margin-top:40px;padding-top:20px;border-top:1px solid rgba(242,235,221,.2);font:400 12.5px/1.4 'Hanken Grotesk';letter-spacing:.15em;text-transform:uppercase}
+.arch{position:absolute;right:7vw;top:50%;width:min(31vw,440px);aspect-ratio:3/4.4;margin-top:calc(min(31vw,440px)*-1.1);border-radius:999px 999px 4px 4px;overflow:hidden;border:1px solid rgba(242,235,221,.35);padding:10px}
+.arch .in-arch{position:absolute;inset:10px;border-radius:999px 999px 2px 2px;overflow:hidden}
+.arch img{width:100%;height:100%;object-fit:cover;animation:sip 14s ease-in-out infinite alternate}
+@keyframes sip{from{transform:scale(1.05)}to{transform:scale(1.16) translateY(-2%)}}
+.stamp{position:absolute;right:calc(7vw + min(31vw,440px) - 70px);top:calc(50% + min(31vw,440px)*1.25 - 40px);width:128px;height:128px;z-index:3}
+.stamp svg{width:100%;height:100%;animation:rev 26s linear infinite}
+.stamp b{position:absolute;inset:0;display:grid;place-items:center;font:500 36px/1 'Cormorant Garamond',serif;color:var(--oat)}
+.stamp b i{display:block;font:400 8.5px/1 'Hanken Grotesk';font-style:normal;letter-spacing:.22em;margin-top:5px;text-align:center}
+@keyframes rev{to{transform:rotate(-360deg)}}
+
+/* two: shopfront */
+.front{background:var(--oat);display:grid;grid-template-columns:1.25fr 1fr;align-items:center;gap:5vw;padding:11vh 7vw}
+.frame{position:relative;border:1px solid var(--hair);background:#fff;padding:16px;border-radius:3px;box-shadow:0 34px 60px -36px rgba(23,58,61,.5)}
+.frame .shot{position:relative;overflow:hidden;border-radius:2px;height:62vh}
+.frame img{width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.05);transition:filter .9s}
+.frame .shot::after{content:"";position:absolute;inset:0;background:var(--teal);mix-blend-mode:color;opacity:0;transition:opacity .9s}
+.frame:hover .shot::after,.frame.lit .shot::after{opacity:.85}
+.frame figcaption{display:flex;justify-content:space-between;gap:12px;margin-top:14px;font:400 11px/1.4 'Hanken Grotesk';letter-spacing:.2em;text-transform:uppercase;color:#6c7a78}
+.front .tag{color:var(--brick);margin-bottom:24px;display:block}
+.front h2{font-size:clamp(46px,5.4vw,88px)}
+.front h2 em{color:var(--teal)}
+.front p{max-width:440px;margin-top:26px;color:#44504f}
+.signline{margin-top:30px;padding-top:18px;border-top:1px solid var(--hair);font:400 12px/1.9 'Hanken Grotesk';letter-spacing:.2em;text-transform:uppercase;color:var(--teal)}
+
+/* three: the count */
+.count{background:var(--brick);color:var(--oat);display:grid;grid-template-columns:1fr 1fr;gap:6vw;align-items:center;padding:11vh 7vw}
+.count .tag{color:#f0d3c6;display:block;margin-bottom:22px}
+.big13{font:500 clamp(150px,24vw,380px)/.8 'Cormorant Garamond',serif;letter-spacing:-.04em;color:var(--oat)}
+.count h2{font-size:clamp(34px,3.8vw,58px);margin-top:18px}
+.count h2 em{color:#f0d3c6}
+.count p{max-width:410px;margin-top:20px;color:#f0dfd6;font-size:16px}
+.bars{list-style:none}
+.bars li{padding:18px 0;border-bottom:1px solid rgba(242,235,221,.22)}
+.bars li:first-child{border-top:1px solid rgba(242,235,221,.22)}
+.bars .row{display:flex;justify-content:space-between;align-items:baseline;gap:14px}
+.bars b{font:500 clamp(24px,2.5vw,36px)/1.1 'Cormorant Garamond',serif}
+.bars span{font:400 12px/1 'Hanken Grotesk';letter-spacing:.22em;text-transform:uppercase;color:#f0d3c6}
+.bars i{display:block;height:1px;margin-top:12px;background:var(--oat);width:0;transition:width 1.6s cubic-bezier(.2,.7,.2,1);transition-delay:calc(var(--n)*.18s)}
+.count.seen .bars i{width:calc(var(--w)*1%)}
+.static .bars i{width:calc(var(--w)*1%)}
+.bars small{display:block;margin-top:22px;font:400 11px/1.6 'Hanken Grotesk';letter-spacing:.18em;text-transform:uppercase;color:#f0d3c6}
+
+/* four: plates */
+.plates{background:var(--page);display:flex;flex-direction:column;justify-content:center;padding:10vh 0 9vh}
+.plates header{display:flex;justify-content:space-between;align-items:end;gap:30px;padding:0 6vw 4.5vh}
+.plates h2{font-size:clamp(42px,5vw,82px)}
+.plates h2 em{color:var(--brick)}
+.plates header p{max-width:320px;font-size:15px;color:#59666a}
+.rail{display:flex;gap:24px;overflow-x:auto;padding:0 6vw 24px;cursor:grab;scrollbar-width:none;scroll-snap-type:x proximity}
+.rail::-webkit-scrollbar{display:none}
+.rail.grab{cursor:grabbing;scroll-snap-type:none}
+.dish{flex:0 0 clamp(240px,22vw,320px);scroll-snap-align:start;user-select:none}
+.dish .pic{height:clamp(300px,42vh,450px);overflow:hidden;border-radius:140px 140px 3px 3px;border:1px solid var(--hair);box-shadow:0 24px 44px -28px rgba(23,58,61,.55)}
+.dish img{width:100%;height:100%;object-fit:cover;pointer-events:none;transition:transform 1.3s cubic-bezier(.2,.8,.2,1)}
+.dish:hover img{transform:scale(1.08)}
+.dish h3{font-size:26px;margin-top:16px}
+.dish p{font-size:14px;color:#66726f;margin-top:4px}
+.ticker{border-top:1px solid var(--hair);border-bottom:1px solid var(--hair);padding:14px 0;margin-top:4vh}
+.ticker span{font:300 13px/1 'Hanken Grotesk';letter-spacing:.3em;text-transform:uppercase;color:var(--teal);padding:0 24px}
+.ticker span::after{content:"/";padding-left:48px;color:#b6a79b}
+
+/* five: carta */
+.carta{background:var(--teal);color:var(--oat);padding:11vh 7vw;display:grid;grid-template-columns:.75fr 1.25fr;gap:6vw;align-items:start}
+.carta .tag{color:var(--brick-lt);display:block;margin-bottom:22px}
+.carta h2{font-size:clamp(46px,5.2vw,86px)}
+.carta h2 em{color:var(--brick-lt)}
+.carta .side p{margin-top:22px;color:#c8d8d5;max-width:370px}
+.carta .side .pic{margin-top:34px;height:34vh;border-radius:3px;overflow:hidden;border:1px solid rgba(242,235,221,.22)}
+.carta .side img{width:100%;height:100%;object-fit:cover}
+.groups{display:grid;grid-template-columns:1fr 1fr;gap:3.5vw}
+.groups h3{font:italic 500 30px/1 'Cormorant Garamond',serif;color:var(--brick-lt);padding-bottom:14px;border-bottom:1px solid rgba(242,235,221,.25);margin-bottom:6px}
+.groups ul{list-style:none;margin-bottom:34px}
+.groups li{padding:14px 0;border-bottom:1px solid rgba(242,235,221,.1)}
+.groups li b{display:block;font:500 22px/1.2 'Cormorant Garamond',serif}
+.groups li span{font-size:14px;color:#a9c0bd}
+.groups .fine{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:#8fb0ad}
+
+/* six: kind words */
+.kind{background:var(--oat);padding:11vh 6vw;display:grid;grid-template-columns:300px 1fr;gap:5vw;align-items:center}
+.cupart{position:relative;text-align:center}
+.cupart svg{width:100%;max-width:270px}
+.cupart .fill{transition:transform .2s linear}
+.cupart p{font:400 11.5px/1.5 'Hanken Grotesk';letter-spacing:.24em;text-transform:uppercase;color:#667775;margin-top:16px}
+.kind h2{font-size:clamp(42px,4.8vw,78px)}
+.kind h2 em{color:var(--brick)}
+.rate{display:flex;align-items:baseline;gap:16px;margin:8px 0 32px;font-size:15px;color:#5a6866}
+.rate b{font:500 62px/1 'Cormorant Garamond',serif;color:var(--teal)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.cards figure{background:#fffdf8;border:1px solid var(--hair);border-radius:3px;padding:26px 22px 20px;box-shadow:0 18px 34px -26px rgba(23,58,61,.5);transform:rotate(var(--r,0deg));transition:transform .4s,box-shadow .4s}
+.cards figure:hover{transform:rotate(0) translateY(-5px);box-shadow:0 30px 46px -28px rgba(23,58,61,.55)}
+.cards figure::before{content:"";display:block;width:36px;height:1px;background:var(--brick);margin-bottom:16px}
+.cards blockquote{font:italic 400 20px/1.4 'Cormorant Garamond',serif;color:#233030}
+.cards figcaption{margin-top:14px;font:400 11px/1.4 'Hanken Grotesk';letter-spacing:.2em;text-transform:uppercase;color:#7d8b88}
+.cards .two{grid-column:span 2}
+
+/* seven: visit */
+.stop{color:var(--oat);display:grid;align-items:end;padding:10vh 6vw}
+.stop .bg{position:absolute;inset:0;background:url(img/gm03.jpg) center 55%/cover}
+.stop .bg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(23,58,61,.4),rgba(10,28,30,.92))}
+.slate{position:relative;z-index:2;display:grid;grid-template-columns:1.1fr 1fr 1fr;gap:4vw;padding:44px 46px;border-radius:3px}
+.slate h2{font-size:clamp(42px,4.6vw,74px)}
+.slate h2 em{color:var(--brick-lt)}
+.slate .tag{color:var(--brick-lt);display:block;margin-bottom:16px}
+.slate p,.slate li{font-size:16px;color:#e9e4d8}
+.slate ul{list-style:none}
+.slate li{display:flex;justify-content:space-between;gap:16px;padding:7px 0;border-bottom:1px solid rgba(242,235,221,.15)}
+.slate li.now{color:#fff;font-weight:400}
+.slate .note{display:block;margin-top:12px;font-size:13px;color:#b9cbc8}
+.state{display:inline-flex;align-items:center;gap:10px;margin:18px 0 22px;font:400 11.5px/1 'Hanken Grotesk';letter-spacing:.2em;text-transform:uppercase}
+.state i{width:7px;height:7px;border-radius:50%;background:#8fc4a4}
+.state.shut i{background:#cf9686}
+footer{background:var(--deep);color:#8fa9a6;text-align:center;padding:40px 20px 100px;font-size:12.5px;letter-spacing:.14em;text-transform:uppercase}
+
+@media (max-width:820px){
+  .pn{position:relative;min-height:auto;transform:none!important}
+  .pn .veil{display:none}
+  .door{display:block;padding:0 0 8vh}
+  .arch{position:relative;right:auto;top:auto;margin:0 auto;width:68vw;max-width:340px;margin-top:9vh}
+  .stamp{position:absolute;right:6vw;top:calc(9vh + 74vw);width:92px;height:92px}
+  .stamp b{font-size:26px}
+  .numerals{font-size:70vw;bottom:auto;top:30vh;left:-8vw}
+  .door .words{padding:7vh 7vw 0;max-width:none}
+  .door h1{font-size:17vw}
+  .front{grid-template-columns:1fr;padding:9vh 6vw}
+  .frame .shot{height:44vh}
+  .count{grid-template-columns:1fr;padding:9vh 7vw}
+  .big13{font-size:48vw}
+  .plates header{flex-direction:column;align-items:start}
+  .dish{flex-basis:70vw}
+  .carta{grid-template-columns:1fr;padding:9vh 7vw}
+  .groups{grid-template-columns:1fr}
+  .kind{grid-template-columns:1fr;padding:9vh 7vw}
+  .cupart svg{max-width:190px}
+  .cards{grid-template-columns:1fr}
+  .cards .two{grid-column:auto}
+  .cards figure{transform:none}
+  .stop{padding:42vh 5vw 8vh}
+  .slate{grid-template-columns:1fr;padding:30px 24px;gap:28px}
+}
+</style>
+</head>
+<body data-book="book.html" data-pvlabel="A preview made for Coffee House 138">
+
+<section class="pn door" id="top">
+  <div class="numerals" aria-hidden="true">138</div>
+  <div class="words">
+    <span class="tag">Johnson Street · Maffra, Victoria</span>
+    <h1 class="split">Coffee House 138</h1>
+    <span class="ital">Food, coffee, wine.</span>
+    <p class="intro">Organic and Fairtrade coffee, homemade sweets and local produce, served from the old brick shopfront on Johnson Street.</p>
+    <a class="go" href="#carta">See the menu</a>
+    <div class="strip"><span>138 Johnson St</span><span>(03) 5141 1161</span><span>Open from 7</span></div>
+  </div>
+  <div class="arch tilt"><div class="in-arch"><img src="img/gm01.jpg" alt="A latte with a fern on a teal cup and saucer at Coffee House 138"></div></div>
+  <div class="stamp" aria-label="4.7 stars from 281 Google reviews">
+    <svg viewBox="0 0 120 120"><defs><path id="ring" d="M60,60 m-47,0 a47,47 0 1,1 94,0 a47,47 0 1,1 -94,0"/></defs><circle cx="60" cy="60" r="58" fill="rgba(139,75,59,.94)" stroke="rgba(242,235,221,.5)" stroke-width="1"/><text font-family="Hanken Grotesk" font-size="9" letter-spacing="3.1" fill="#f2ebdd"><textPath href="#ring">281 GOOGLE REVIEWS · MAFFRA VICTORIA ·</textPath></text></svg>
+    <b><span>4.7<i>STARS</i></span></b>
+  </div>
+  <div class="veil"></div>
+</section>
+
+<section class="pn front">
+  <figure class="frame" id="frame" data-reveal>
+    <div class="shot"><img src="img/gm00.jpg" alt="The Coffee House 138 shopfront on Johnson Street"></div>
+    <figcaption><span>138 Johnson Street</span><span>Hover for a little colour</span></figcaption>
+  </figure>
+  <div data-reveal>
+    <span class="tag">The front door</span>
+    <h2>Look for the <em>brick</em> and the big sign.</h2>
+    <p>The name is across the top and the promise is right underneath it. Settle in at a table inside, or take it with you.</p>
+    <div class="signline">Organic and Fairtrade coffee<br>Homemade sweets<br>Local produce</div>
+  </div>
+  <div class="veil"></div>
+</section>
+
+<section class="pn count" id="count">
+  <div data-reveal>
+    <span class="tag">Straight from the reviews</span>
+    <div class="big13" id="n13">13</div>
+    <h2>reviews name the <em>bacon and egg roll.</em></h2>
+    <p>Google groups what guests write by topic. This is the one they bring up most at Coffee House 138.</p>
+  </div>
+  <div data-reveal>
+    <ul class="bars">
+      <li style="--w:100;--n:0"><div class="row"><b>Bacon and egg roll</b><span>13</span></div><i></i></li>
+      <li style="--w:31;--n:1"><div class="row"><b>Hash brown</b><span>4</span></div><i></i></li>
+      <li style="--w:23;--n:2"><div class="row"><b>Breaky royale</b><span>3</span></div><i></i></li>
+      <li style="--w:23;--n:3"><div class="row"><b>Brekkie buns</b><span>3</span></div><i></i></li>
+    </ul>
+    <small>Mentions in Google reviews of Coffee House 138</small>
+  </div>
+  <div class="veil"></div>
+</section>
+
+<section class="pn plates">
+  <header data-reveal>
+    <h2>From the <em>kitchen pass</em></h2>
+    <p>Drag along the bench. Real plates from Coffee House 138, shared by guests on Google.</p>
+  </header>
+  <div class="rail" id="rail">
+    <div class="dish"><div class="pic"><img src="img/gm04.jpg" alt=""></div><h3>Scrambled eggs and bacon</h3><p>Rocket on top, a flat white alongside</p></div>
+    <div class="dish"><div class="pic"><img src="img/gm06.jpg" alt=""></div><h3>Poached eggs, hollandaise</h3><p>Two to a tray, with a coffee beside</p></div>
+    <div class="dish"><div class="pic"><img src="img/gm07.jpg" alt=""></div><h3>The loaded roll</h3><p>Avocado, tomato and rocket</p></div>
+    <div class="dish"><div class="pic"><img src="img/gm02.jpg" alt=""></div><h3>Burger on grey stoneware</h3><p>For lunch, or a brekkie burger</p></div>
+    <div class="dish"><div class="pic"><img src="img/gm05.jpg" alt=""></div><h3>Latte, fern on top</h3><p>Teal cup, blue saucer</p></div>
+  </div>
+  <div class="ticker marq"><div><span>Bacon and egg roll</span><span>Hash brown</span><span>Breaky royale</span><span>Brekkie buns</span><span>Pesto scramble</span><span>Pear and almond tart</span><span>Beefy spud burger</span><span>Fruit toast</span><span>Bacon and egg roll</span><span>Hash brown</span><span>Breaky royale</span><span>Brekkie buns</span><span>Pesto scramble</span><span>Pear and almond tart</span><span>Beefy spud burger</span><span>Fruit toast</span></div></div>
+  <div class="veil"></div>
+</section>
+
+<section class="pn carta" id="carta">
+  <div class="side" data-reveal>
+    <span class="tag">The menu</span>
+    <h2>Breakfast, <em>then</em> lunch.</h2>
+    <p>Dishes your guests keep naming on Google, from morning rolls to a lunchtime burger and something sweet with the coffee.</p>
+    <div class="pic"><img src="img/gm08.jpg" alt="Inside Coffee House 138"></div>
+  </div>
+  <div data-reveal>
+    <div class="groups">
+      <div>
+        <h3>Breakfast</h3>
+        <ul>
+          <li><b>Bacon and egg roll</b><span>The one reviewers bring up first</span></li>
+          <li><b>Breaky royale</b><span>Named in the reviews</span></li>
+          <li><b>Pesto scramble</b><span>On sourdough with bacon and shaved Parmesan</span></li>
+          <li><b>Poached egg, crushed avocado, hash brown</b><span>Plus fruit toast on the side</span></li>
+          <li><b>Brekkie buns</b><span>Quick, hot and made to order</span></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Lunch and sweet</h3>
+        <ul>
+          <li><b>Beefy spud burger</b><span>Called exceptional by a guest</span></li>
+          <li><b>Lunchtime burgers</b><span>And the brekkie burger</span></li>
+          <li><b>Thai beef salad</b><span>For a lighter lunch</span></li>
+          <li><b>Pear and almond tart</b><span>From the homemade sweets</span></li>
+          <li><b>Lemon zing</b><span>Another sweet from the cabinet</span></li>
+        </ul>
+        <p class="fine">Organic and Fairtrade coffee</p>
+      </div>
+    </div>
+  </div>
+  <div class="veil"></div>
+</section>
+
+<section class="pn kind" id="reviews">
+  <div class="cupart">
+    <svg viewBox="0 0 200 200" aria-hidden="true">
+      <defs><clipPath id="bowl"><path d="M34 62 h112 q0 62 -36 86 h-40 q-36 -24 -36 -86z"/></clipPath></defs>
+      <g clip-path="url(#bowl)"><rect class="fill" id="lv1" x="20" y="50" width="150" height="130" fill="#7a4a35"/><rect class="fill" id="lv2" x="20" y="50" width="150" height="7" fill="#e6d2b8"/></g>
+      <path d="M34 62 h112 q0 62 -36 86 h-40 q-36 -24 -36 -86z" fill="none" stroke="#245357" stroke-width="1.4"/>
+      <path d="M146 76 c28 0 28 40 -10 46" fill="none" stroke="#245357" stroke-width="1.4"/>
+      <ellipse cx="90" cy="158" rx="72" ry="9" fill="none" stroke="#245357" stroke-width="1.2"/>
+    </svg>
+    <p>Scroll to fill the cup</p>
+  </div>
+  <div>
+    <h2>What the <em>locals</em> say</h2>
+    <div class="rate"><b>4.7</b><span>from 281 Google reviews</span></div>
+    <div class="cards">
+      <figure class="two drag" style="--r:-1deg"><blockquote>“Coffee House 138, situated in Maffra, is undeniably a reliable option for a lunchtime burger/brekkie burger and for exceptional coffee. The service is impeccable...”</blockquote><figcaption>Stephen P. · Google</figcaption></figure>
+      <figure class="drag" style="--r:1.3deg"><blockquote>“Best Bacon &amp; Egg roll ever, coffee great and staff happy efficient and friendly.”</blockquote><figcaption>Google review</figcaption></figure>
+      <figure class="drag" style="--r:1deg"><blockquote>“Absolutely divine fruit toast, breakfast of poached egg, crushed avocado and hash brown was excellent...”</blockquote><figcaption>Saba · Google</figcaption></figure>
+      <figure class="drag" style="--r:-1.4deg"><blockquote>“Delicious! Surprised me with the quality, I got the beefy spud burger which was exceptional”</blockquote><figcaption>Kate V. · Google</figcaption></figure>
+      <figure class="drag" style="--r:.8deg"><blockquote>“I had the pesto scramble served with bacon on sourdough, it had fresh Parmesan shaved over the top, brilliant.”</blockquote><figcaption>Scott · Google</figcaption></figure>
+    </div>
+  </div>
+  <div class="veil"></div>
+</section>
+
+<section class="pn stop" id="visit">
+  <div class="bg"></div>
+  <div class="slate glass">
+    <div>
+      <span class="tag">Come on in</span>
+      <h2>Johnson Street, <em>Maffra</em></h2>
+      <div class="state" id="state"><i></i><span>Hours</span></div>
+      <p>138 Johnson St<br>Maffra VIC 3860</p>
+    </div>
+    <div>
+      <span class="tag">Hours</span>
+      <ul id="hours">
+        <li data-d="1"><span>Monday</span><span>7 to 2</span></li>
+        <li data-d="2"><span>Tuesday</span><span>7 to 2</span></li>
+        <li data-d="3"><span>Wednesday</span><span>7 to 2</span></li>
+        <li data-d="4"><span>Thursday</span><span>7 to 2</span></li>
+        <li data-d="0"><span>Sunday</span><span>7 to 1</span></li>
+      </ul>
+      <span class="note">Friday and Saturday hours are on their Facebook page.</span>
+    </div>
+    <div>
+      <span class="tag">Call ahead</span>
+      <p style="font:500 34px/1.1 'Cormorant Garamond',serif">(03) 5141 1161</p>
+      <p style="margin:14px 0 26px">Dine in, outdoor seating and takeaway coffee.</p>
+      <a class="go" href="#">Get directions</a>
+    </div>
+  </div>
+  <div class="veil"></div>
+</section>
+<footer>Coffee House 138 · 138 Johnson Street · Maffra, Victoria</footer>
+
+<script src="../fx/fx.js"></script>
+<script>
+(() => {
+  const mob = () => matchMedia('(max-width:820px)').matches;
+  const P = [...document.querySelectorAll('.pn')];
+  const pin = () => P.forEach(s => s.style.top = mob() ? '' : Math.min(0, innerHeight - s.offsetHeight) + 'px');
+  const lv = [document.getElementById('lv1'), document.getElementById('lv2')], cupSec = document.querySelector('.kind');
+  const cnt = document.getElementById('count'), n13 = document.getElementById('n13'), frame = document.getElementById('frame');
+  const isStatic = () => document.documentElement.classList.contains('static');
+  let counted = false;
+  function run13() { if (counted) return; counted = true; cnt.classList.add('seen'); const t0 = performance.now(); (function f(t) { const p = Math.min(1, (t - t0) / 1400); n13.textContent = Math.round(13 * (1 - Math.pow(1 - p, 3))); if (p < 1) requestAnimationFrame(f); })(t0); }
+  function tick() {
+    if (!mob()) P.forEach((s, i) => {
+      const n = P[i + 1]; if (!n) return;
+      const k = Math.min(1, Math.max(0, 1 - n.getBoundingClientRect().top / innerHeight));
+      s.style.setProperty('--k', k.toFixed(3));
+      s.style.transform = `scale(${(1 - k * .06).toFixed(4)})`;
+    });
+    const c = cnt.getBoundingClientRect();
+    if (isStatic()) { counted = true; cnt.classList.add('seen'); } else if (c.top < innerHeight * .55) run13();
+    const f = frame.getBoundingClientRect(); frame.classList.toggle('lit', f.top < innerHeight * .2 && f.bottom > innerHeight * .4 && matchMedia('(hover:none)').matches);
+    const r = cupSec.getBoundingClientRect();
+    let q = Math.min(1, Math.max(0, (innerHeight - r.top) / (innerHeight * 1.1)));
+    if (isStatic()) q = .85;
+    lv.forEach(e => e.style.transform = `translateY(${(1 - q) * 120}px)`);
+  }
+  pin(); tick();
+  addEventListener('resize', () => { pin(); tick(); });
+  addEventListener('load', () => { pin(); tick(); });
+  addEventListener('scroll', tick, { passive: true });
+
+  const t = document.getElementById('rail'); let down = false, sx = 0, sl = 0;
+  t.addEventListener('pointerdown', e => { if (e.pointerType !== 'mouse') return; down = true; sx = e.clientX; sl = t.scrollLeft; t.classList.add('grab'); });
+  addEventListener('pointerup', () => { down = false; t.classList.remove('grab'); });
+  t.addEventListener('pointermove', e => { if (!down) return; const dx = e.clientX - sx; if (Math.abs(dx) > 4) window.__dragged = true; t.scrollLeft = sl - dx; });
+
+  // live open/closed in Maffra time (Mon to Thu 7-2, Sun 7-1; Fri and Sat not shown)
+  const now = new Date(new Date().toLocaleString('en-US', { timeZone: 'Australia/Melbourne' }));
+  const d = now.getDay(), m = now.getHours() * 60 + now.getMinutes();
+  const row = document.querySelector(`#hours li[data-d="${d}"]`); if (row) row.classList.add('now');
+  const st = document.getElementById('state'), lab = st.querySelector('span');
+  if (d === 5 || d === 6) { lab.textContent = 'See Facebook for today'; }
+  else { const close = d === 0 ? 780 : 840, open = m >= 420 && m < close; st.classList.toggle('shut', !open); lab.textContent = open ? 'Open now' : (m < 420 ? 'Opens today at 7' : 'Closed for today'); }
+})();
+</script>
+</body>
+</html>
