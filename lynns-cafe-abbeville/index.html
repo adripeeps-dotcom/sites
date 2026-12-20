@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en"><head><meta name="robots" content="noindex,nofollow"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lynn's Cafe | Home style cooking in Abbeville, South Carolina</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,500;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../fx/fx.css">
+<style>
+:root{--bean:#1a1410;--mug:#241b15;--oat:#ece2cc;--butter:#c3a46a;--sage:#8aa39c;--line:rgba(236,226,204,.2)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{background:var(--bean)}
+body{background:var(--bean);color:var(--oat);font-family:'Jost',sans-serif;font-weight:300;overflow-x:clip;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.serif{font-family:'Cormorant Garamond',serif}
+.big{font-family:'Cormorant Garamond',serif;font-weight:300;line-height:.9;letter-spacing:-.01em}
+.it{font-style:italic;font-weight:300}
+.out{color:transparent;-webkit-text-stroke:1px var(--oat)}
+.lab{font-size:11px;letter-spacing:.34em;text-transform:uppercase;font-weight:400}
+
+.loader{background:var(--bean);flex-direction:column;gap:12px}
+.loader .big{font-size:110px}
+.loader .lab{color:var(--butter)}
+
+nav{position:fixed;top:16px;left:22px;right:22px;z-index:800;display:flex;justify-content:space-between;align-items:center;padding:14px 28px;border-radius:3px;background:rgba(26,20,16,.35);border:1px solid var(--line)}
+nav .links{display:flex;gap:32px}
+nav a{font-size:11px;letter-spacing:.3em;text-transform:uppercase}
+nav .mark{font-family:'Cormorant Garamond';font-size:26px;letter-spacing:.04em;font-style:italic}
+.pill{border:1px solid rgba(236,226,204,.5);padding:9px 20px;border-radius:2px;transition:.3s}
+.pill:hover{background:var(--oat);color:var(--bean)}
+
+.hero{position:relative;height:100vh;min-height:760px;overflow:hidden}
+.hero .kb img{filter:saturate(.9) brightness(.62)}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(26,20,16,.5),transparent 35%,rgba(26,20,16,.35) 70%,var(--bean));pointer-events:none}
+.hero .center{position:absolute;inset:0;z-index:3;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:0 20px}
+.hero h1{font-size:19vw;font-weight:300;font-style:italic;letter-spacing:-.02em}
+.hero .sub{font-family:'Cormorant Garamond';font-style:italic;font-size:30px;color:var(--butter);margin-top:6px}
+.hero .info{position:absolute;z-index:4;left:44px;bottom:40px;width:340px;padding:24px 26px;border-radius:3px;font-size:14px}
+.hero .info b{display:block;font-family:'Cormorant Garamond';font-size:34px;font-weight:300;line-height:1;margin-bottom:8px}
+.hero .seal{position:absolute;right:48px;bottom:40px;z-index:4;width:132px;height:132px;animation:spin 18s linear infinite}
+.hero .seal text{fill:var(--oat);font:400 11px 'Jost';letter-spacing:4px}
+
+.marq{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:14px 0;position:relative;z-index:5}
+.marq span{font-size:13px;text-transform:uppercase;letter-spacing:.3em;font-weight:300;padding-right:26px}
+.marq b{color:var(--butter);padding-right:26px;font-weight:300;font-size:13px}
+
+.col{position:relative;height:1700px;margin-top:90px}
+.col .w{position:absolute;font-size:230px;z-index:2;pointer-events:none}
+.col .ph{position:absolute;overflow:hidden;z-index:1;border-radius:3px}
+.col .ph img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.2,.8,.2,1),filter .6s;filter:saturate(.95) brightness(.92)}
+.col .ph:hover img{transform:scale(1.06);filter:saturate(1.1) brightness(1)}
+.col .ph figcaption{position:absolute;left:12px;bottom:10px;font-size:10px;letter-spacing:.3em;text-transform:uppercase;background:rgba(26,20,16,.5);padding:6px 10px;border-radius:2px}
+.col .note{position:absolute;font-family:'Cormorant Garamond';font-style:italic;font-size:32px;line-height:1.18;color:var(--butter);max-width:380px;z-index:3}
+
+.menu{padding:130px 64px 150px}
+.menu .top{display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:46px}
+.menu .top .big{font-size:140px}
+.menu .top p{font-family:'Cormorant Garamond';font-style:italic;font-size:28px;color:var(--butter);max-width:360px;text-align:right}
+.item{display:grid;grid-template-columns:80px 1fr auto;align-items:center;border-top:1px solid var(--line);padding:20px 0;position:relative;z-index:2}
+.item:last-child{border-bottom:1px solid var(--line)}
+.item .n{font-size:12px;letter-spacing:.3em;color:var(--butter)}
+.item h3{font-family:'Cormorant Garamond';font-weight:300;font-size:84px;line-height:1;color:transparent;-webkit-text-stroke:1px var(--oat);transition:color .4s,padding .5s}
+.item:hover h3{color:var(--oat);padding-left:26px}
+.item .d{text-align:right;font-family:'Cormorant Garamond';font-style:italic;font-size:24px;color:var(--butter);max-width:340px;opacity:.75;transition:opacity .3s}
+.item:hover .d{opacity:1}
+.menupic{display:flex;gap:40px;align-items:center;margin-top:60px;border:1px solid var(--line);border-radius:3px;padding:26px;background:rgba(255,255,255,.02)}
+.menupic img{width:200px;border-radius:2px;flex:none}
+.menupic p{font-family:'Cormorant Garamond';font-size:30px;font-style:italic;color:var(--oat);line-height:1.2}
+.menupic span{display:block;margin-top:12px;font-family:'Jost';font-style:normal;font-size:13px;color:rgba(236,226,204,.7)}
+
+.hs .bg{position:absolute;inset:0;z-index:0}
+.hs .bg img{width:100%;height:100%;object-fit:cover;filter:blur(8px) brightness(.35) saturate(.9);transform:scale(1.08)}
+.hs .hs-track{position:relative;z-index:2;align-items:center}
+.hs .intro{flex:0 0 520px}
+.hs .intro .big{font-size:150px}
+.hs .intro .lab{color:var(--butter);display:block;margin-top:22px}
+.rev{flex:0 0 480px;height:500px;border-radius:3px;padding:40px;display:flex;flex-direction:column;justify-content:space-between}
+.rev .q{font-family:'Cormorant Garamond';font-style:italic;font-weight:300;font-size:38px;line-height:1.12}
+.rev .who{display:flex;justify-content:space-between;align-items:center}
+.rev .stars{color:var(--butter);letter-spacing:4px;font-size:13px}
+.pic{flex:0 0 400px;height:560px;border-radius:3px;overflow:hidden}
+.pic img{width:100%;height:100%;object-fit:cover}
+.score{flex:0 0 560px;text-align:center}
+.score .big{font-size:280px;color:transparent;-webkit-text-stroke:1px var(--butter)}
+
+.visit{position:relative;min-height:900px;overflow:hidden;display:flex;align-items:center;justify-content:center;padding:120px 20px}
+.visit>img{position:absolute;inset:-10% 0;width:100%;height:120%;object-fit:cover;filter:grayscale(.4) brightness(.35)}
+.visit .ghost{position:absolute;top:90px;left:0;right:0;text-align:center;font-size:150px;z-index:1}
+.visit .panel{position:relative;z-index:2;width:700px;max-width:100%;border-radius:3px;padding:52px;margin-top:170px}
+.vg{display:grid;grid-template-columns:1fr 1fr;gap:30px;margin-bottom:38px}
+.vg .lab{color:var(--butter);display:block;margin-bottom:8px}
+.vg p{font-size:19px;line-height:1.45}
+.btn{display:inline-flex;gap:14px;border:1px solid var(--oat);padding:16px 30px;border-radius:2px;font-size:12px;letter-spacing:.3em;text-transform:uppercase;font-weight:400;transition:.3s}
+.btn:hover{background:var(--oat);color:var(--bean);gap:24px}
+footer{padding:56px 40px 28px;overflow:hidden}
+footer .big{font-size:17vw;text-align:center;font-style:italic;color:transparent;-webkit-text-stroke:1px rgba(236,226,204,.3);transition:color .6s}
+footer:hover .big{color:var(--butter);-webkit-text-stroke-color:var(--butter)}
+footer .f{display:flex;justify-content:space-between;margin-top:26px;font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:rgba(236,226,204,.5)}
+.static .hs{height:auto}.static .hs-sticky{position:relative}
+
+@media (max-width:820px){
+ nav{padding:12px 16px}nav .links{display:none}
+ .hero{height:auto;min-height:100svh;display:flex;flex-direction:column;justify-content:flex-end;padding:100px 16px 28px;gap:18px}
+ .hero .center{position:relative;inset:auto;padding:0}.hero h1{font-size:25vw}.hero .sub{font-size:22px}
+ .hero .info{position:relative;left:auto;bottom:auto;width:100%}.hero .seal{display:none}
+ .col{height:auto;margin-top:50px;padding:0 16px;display:flex;flex-direction:column;gap:20px}
+ .col .w,.col .ph,.col .note{position:relative!important;left:auto!important;top:auto!important;width:100%!important}
+ .col .w{font-size:26vw}.col .ph{height:62vw!important}.col .note{font-size:24px;max-width:none}
+ .col [data-speed]{translate:none!important}
+ .menu{padding:70px 16px}.menu .top{flex-direction:column;align-items:flex-start;gap:8px}.menu .top .big{font-size:22vw}.menu .top p{text-align:left;font-size:22px}
+ .item{grid-template-columns:34px 1fr}.item .d{display:none}.item h3{font-size:9.5vw;color:var(--oat);-webkit-text-stroke:0}
+ .menupic{flex-direction:column;align-items:flex-start;gap:16px}.menupic img{width:100%}.menupic p{font-size:24px}
+ .hs .intro .big{font-size:22vw}.rev{padding:26px!important}.rev .q{font-size:26px}.pic{height:110vw!important}.score .big{font-size:36vw}
+ .visit{min-height:0;padding:70px 14px 30px;flex-direction:column}.visit .ghost{position:relative;top:auto;font-size:14vw}.visit .panel{width:100%;margin-top:22px;padding:26px}.vg{gap:18px;grid-template-columns:1fr}.vg p{font-size:17px}
+ footer .big{font-size:24vw}footer .f{flex-direction:column;gap:8px}
+}
+</style></head><body data-book="book.html" data-pvlabel="A preview made for Lynn's Cafe">
+
+<div class="loader"><div class="big split it">Lynn's Cafe</div><div class="lab">Home style cooking &middot; Abbeville</div></div>
+
+<nav class="glass"><a class="mark" href="#top">Lynn's Cafe</a>
+<div class="links"><a href="#menu">Menu</a><a href="#reviews">Reviews</a><a href="#visit">Visit</a></div>
+<a class="pill" href="tel:8643668498" data-cursor="CALL">Call</a></nav>
+
+<section class="hero" id="top">
+<div class="kb"><img src="img/gm00.jpg" alt=""><img src="img/gm01.jpg" alt=""><img src="img/gm05.jpg" alt=""><img src="img/gm04.jpg" alt=""></div>
+<div class="center"><h1 class="big split">Lynn's Cafe</h1><div class="sub">Home style cooking on West Greenwood Street</div></div>
+<div class="info glass" data-reveal><b>Breakfast &amp; lunch, cooked fresh.</b>604 W Greenwood St, Abbeville, SC<br>Open Mon to Fri from 5:30 AM</div>
+<svg class="seal" viewBox="0 0 132 132"><defs><path id="r" d="M66,66 m-52,0 a52,52 0 1,1 104,0 a52,52 0 1,1 -104,0"/></defs><text><textPath href="#r">4.5 STARS &#10022; 328 GOOGLE REVIEWS &#10022; </textPath></text></svg>
+</section>
+
+<div class="marq"><div><span>Omelets</span><b>&#10022;</b><span>Grits &amp; Toast</span><b>&#10022;</b><span>Hash Browns</span><b>&#10022;</b><span>Biscuit &amp; Sausage Gravy</span><b>&#10022;</b><span>Burgers &amp; Fries</span><b>&#10022;</b><span>Omelets</span><b>&#10022;</b><span>Grits &amp; Toast</span><b>&#10022;</b><span>Hash Browns</span><b>&#10022;</b><span>Biscuit &amp; Sausage Gravy</span><b>&#10022;</b><span>Burgers &amp; Fries</span><b>&#10022;</b></div></div>
+
+<section class="col">
+<div class="w big it split" style="left:110px;top:50px">Grits,</div>
+<figure class="ph" data-speed=".16" style="left:780px;top:0;width:500px;height:640px"><img src="img/gm05.jpg" alt=""><figcaption>Grits, bacon &amp; toast</figcaption></figure>
+<figure class="ph" data-speed="-.1" style="left:50px;top:340px;width:380px;height:480px"><img src="img/gm04.jpg" alt=""><figcaption>Omelet plate</figcaption></figure>
+<div class="w big out split" style="left:420px;top:600px">eggs</div>
+<figure class="ph" data-speed=".22" style="left:520px;top:930px;width:560px;height:410px"><img src="img/gm01.jpg" alt=""><figcaption>Omelet, grits &amp; biscuit</figcaption></figure>
+<p class="note" data-reveal style="left:120px;top:980px">"Everything is cooked fresh." <span class="lab" style="display:block;margin-top:14px;color:var(--oat)">Heidi H. &middot; Google</span></p>
+<figure class="ph" data-speed="-.18" style="left:1150px;top:800px;width:250px;height:330px"><img src="img/gm07.jpg" alt=""><figcaption>Hash browns</figcaption></figure>
+<div class="w big it split" style="left:90px;top:1360px">&amp; coffee.</div>
+<figure class="ph" data-speed=".12" style="left:850px;top:1330px;width:340px;height:330px"><img src="img/gm08.jpg" alt=""><figcaption>Scrambled eggs &amp; bacon</figcaption></figure>
+</section>
+
+<section class="menu" id="menu">
+<div class="top"><div class="big split">The Menu</div><p data-reveal>Hover a dish. Breakfast, lunch and everything in between.</p></div>
+<div class="hoverlist">
+<div class="item" data-img="img/gm04.jpg" data-cursor="TASTE"><span class="n">01</span><h3>Omelets</h3><span class="d">with grits, toast and a biscuit</span></div>
+<div class="item" data-img="img/gm05.jpg" data-cursor="TASTE"><span class="n">02</span><h3>Grits &amp; Toast</h3><span class="d">eggs, bacon, buttered grits</span></div>
+<div class="item" data-img="img/gm07.jpg" data-cursor="TASTE"><span class="n">03</span><h3>Hash Browns</h3><span class="d">crisp, with a sausage patty</span></div>
+<div class="item" data-img="img/gm08.jpg" data-cursor="TASTE"><span class="n">04</span><h3>Biscuit &amp; Gravy</h3><span class="d">sausage gravy, crispy bacon on the side</span></div>
+<div class="item" data-img="img/gm09.jpg" data-cursor="TASTE"><span class="n">05</span><h3>Burgers &amp; Fries</h3><span class="d">burgers, hot dogs and crinkle fries for lunch</span></div>
+</div>
+<div class="menupic" data-reveal><img src="img/gm03.jpg" alt="Lynn's Cafe menu"><p>Sandwiches, plates, burgers and a special of the day.<span>Here is a look at the printed lunch menu. Call (864) 366-8498 for today's special.</span></p></div>
+</section>
+
+<section class="hs" id="reviews"><div class="hs-sticky"><div class="bg"><img src="img/gm00.jpg" alt=""></div>
+<div class="hs-track">
+<div class="intro"><div class="big split it">What</div><div class="big split">Abbeville</div><div class="big out split">says</div><span class="lab">scroll sideways &rarr;</span></div>
+<div class="rev glass"><p class="q">"Great food, just be patient. Small place and everything is cooked fresh."</p><div class="who"><span class="lab">Heidi H. &middot; Google</span><span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span></div></div>
+<div class="pic"><img src="img/gm01.jpg" alt=""></div>
+<div class="rev glass"><p class="q">"The portions are big and the food was fantastic...the coffee was good as well."</p><div class="who"><span class="lab">B D. &middot; Google</span><span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span></div></div>
+<div class="pic"><img src="img/gm09.jpg" alt=""></div>
+<div class="rev glass"><p class="q">"The staff are awesome. The food is consistent and prices are fair."</p><div class="who"><span class="lab">Randall S. &middot; Google</span><span class="stars">Google review</span></div></div>
+<div class="score"><div class="big it">4.5</div><span class="lab">328 Google reviews</span></div>
+</div></div></section>
+
+<section class="visit" id="visit"><img src="img/gm00.jpg" alt="" data-speed=".15">
+<div class="ghost big out it split">Pull up a chair</div>
+<div class="panel glass" data-reveal>
+<div class="vg"><div><span class="lab">Address</span><p>604 W Greenwood St<br>Abbeville, SC 29620</p></div><div><span class="lab">Call</span><p>(864) 366-8498</p></div>
+<div><span class="lab">Monday to Wednesday</span><p>5:30 AM &ndash; 2 PM</p></div><div><span class="lab">Thursday &amp; Friday</span><p>From 5:30 AM<br>Call for closing time</p></div><div><span class="lab">Weekend</span><p>Closed Sunday<br>Closed Saturday</p></div></div>
+<a class="btn" href="tel:8643668498" data-cursor="CALL">Call ahead <span>&rarr;</span></a></div></section>
+
+<footer><div class="big">Lynn's Cafe</div><div class="f"><span>Abbeville, South Carolina</span><span>Home style cooking</span><span>&copy; 2027</span></div></footer>
+<script src="../fx/fx.js"></script>
+</body></html>
