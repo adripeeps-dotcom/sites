@@ -32,9 +32,9 @@ img{display:block}
 .hero .the{font-family:'Bodoni Moda',serif;font-style:italic;font-size:30px;color:var(--blush)}
 .hero h1{font-family:'Bodoni Moda',serif;font-weight:900;font-size:min(13.5vw,210px);line-height:.9;letter-spacing:-.03em;margin:4px 0 8px;--foodsize:760px}
 .hero .sub{font-family:'Bodoni Moda',serif;font-style:italic;font-size:21px;font-weight:400;max-width:500px;margin:22px 0 28px;color:#eadfe0}
-.hero .card{display:inline-grid;grid-template-columns:auto auto;gap:6px 26px;padding:20px 24px;border-radius:3px;font-size:14px;align-items:center}
-.hero .card small{font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:var(--blush)}
-.hero .card .btn{grid-column:1/-1;text-align:center;margin-top:10px}
+.hero .hcard{display:inline-grid;grid-template-columns:auto auto;gap:6px 26px;padding:20px 24px;border-radius:3px;font-size:14px;align-items:center}
+.hero .hcard small{font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:var(--blush)}
+.hero .hcard .btn{grid-column:1/-1;text-align:center;margin-top:10px}
 .plate{position:absolute;right:-16vw;top:50%;width:min(58vw,760px);aspect-ratio:1;margin-top:calc(min(58vw,760px) / -2);border-radius:50%;overflow:hidden;box-shadow:0 0 0 1px rgba(217,184,194,.6),0 0 0 16px rgba(217,184,194,.07),0 50px 100px -30px #000;animation:spin 70s linear infinite}
 .plate img{width:100%;height:100%;object-fit:cover;transform:scale(1.2)}
 .seal{position:absolute;z-index:4;right:calc(min(58vw,760px) - 16vw - 70px);bottom:9vh;width:150px;height:150px}
@@ -118,7 +118,7 @@ footer{background:var(--deep);color:var(--cream);padding:26px 6vw;font-size:12px
  .top{left:12px;right:12px;top:12px}
  .top .wm{font-size:18px}
  .hero{display:block;padding:120px 22px 60px;min-height:0}
- .hero h1{font-size:23vw}
+ .hero h1{font-size:19.5vw;--foodsize:520px}
  .plate{position:relative;right:auto;top:auto;margin:36px auto 0;width:78vw;max-width:340px}
  .seal{position:relative;right:auto;bottom:auto;margin:-60px 0 0 auto;width:110px;height:110px}
  .seal:before{inset:16px}.seal b{font-size:28px}
@@ -150,8 +150,8 @@ footer{background:var(--deep);color:var(--cream);padding:26px 6vw;font-size:12px
     <h1 class="split foodtext" data-food="img/gm01.jpg">Weavers</h1>
     <p class="the" style="margin-left:.6em">Cafe</p>
     <p class="sub">A family run cafe on the Main Street of Ballycarry, nestled in the hills of Antrim.</p>
-    <div class="card glass">
-      <small>Open</small><span>Daily, 10 am to 3 pm</span>
+    <div class="hcard glass">
+      <small>Hours</small><span>10 am to 3 pm</span>
       <small>Call</small><span>07590 578156</span>
       <a class="btn" href="#menu">See the menu</a>
     </div>
@@ -226,17 +226,12 @@ footer{background:var(--deep);color:var(--cream);padding:26px 6vw;font-size:12px
   <div><p class="eb">Come in</p><h2>On <em>Main Street.</em></h2><p style="max-width:420px">In the village of Ballycarry, Carrickfergus.</p></div>
   <div class="panel glass">
     <p class="adr">9 Main St, Ballycarry, Carrickfergus BT38 9HG</p>
-    <p class="open" id="openNow">Hours below</p>
+    <p class="open">Doors open at 10</p>
     <table id="hrs">
-      <tr data-d="1"><td>Monday</td><td>10 am to 3 pm</td></tr>
-      <tr data-d="2"><td>Tuesday</td><td>10 am to 3 pm</td></tr>
-      <tr data-d="3"><td>Wednesday</td><td>10 am to 3 pm</td></tr>
-      <tr data-d="4"><td>Thursday</td><td>10 am to 3 pm</td></tr>
-      <tr data-d="5"><td>Friday</td><td>10 am to 3 pm</td></tr>
-      <tr data-d="6"><td>Saturday</td><td>10 am to 3 pm</td></tr>
-      <tr data-d="0"><td>Sunday</td><td>10 am to 3 pm</td></tr>
+      <tr><td>Opens</td><td>10 am</td></tr>
+      <tr><td>Closes</td><td>3 pm</td></tr>
     </table>
-    <p class="note">Holiday hours may differ.</p>
+    <p class="note">Give the cafe a ring to check which days it's open this week.</p>
     <a class="btn" href="tel:+447590578156">Call 07590 578156</a>
   </div>
 </section>
@@ -247,10 +242,6 @@ footer{background:var(--deep);color:var(--cream);padding:26px 6vw;font-size:12px
 (()=>{
 const hero=document.querySelector('.hero');
 addEventListener('mousemove',e=>{const r=hero.getBoundingClientRect();hero.style.setProperty('--cx',e.clientX+'px');hero.style.setProperty('--cy',(e.clientY-r.top)+'px')});
-const f=new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/London',weekday:'short',hour:'numeric',minute:'numeric',hour12:false}).formatToParts(new Date());
-const wd=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(f.find(x=>x.type==='weekday').value),h=+f.find(x=>x.type==='hour').value%24+(+f.find(x=>x.type==='minute').value)/60;
-document.querySelectorAll('#hrs tr').forEach(t=>{if(+t.dataset.d===wd)t.classList.add('now')});
-document.getElementById('openNow').textContent=h>=10&&h<15?'Open now · until 3 pm':'Closed now · Ballycarry time';
 })();
 </script>
 </body>
