@@ -1,0 +1,281 @@
+<!doctype html>
+<html lang="en">
+<head><meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Nugget Restaurant · Sitka Airport, Alaska</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,500&family=DM+Sans:wght@300;400;500&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../fx/fx.css">
+<style>
+:root{--fjord:#14222b;--deep:#0d171d;--oak:#a77544;--oakl:#c9a06b;--bone:#efe9dc;--fog:#c6ced0;--pie:#7a3b4c;--ink:#1c2a31}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--bone);color:var(--ink);font:300 17px/1.65 'DM Sans',system-ui,sans-serif;overflow-x:clip}
+img{display:block;max-width:100%}
+.ser{font-family:'Cormorant Garamond',Georgia,serif}
+.lab{font-size:11.5px;letter-spacing:.36em;text-transform:uppercase;font-weight:400}
+.cta{display:inline-block;padding:12px 24px;border:1px solid currentColor;border-radius:2px;font-size:11.5px;font-weight:500;letter-spacing:.28em;text-transform:uppercase;text-decoration:none;color:inherit;transition:.3s}
+.cta.solid{background:var(--oakl);border-color:var(--oakl);color:var(--deep)}
+.cta:hover{background:var(--bone);color:var(--deep);border-color:var(--bone)}
+
+/* top */
+.mast{position:fixed;z-index:800;top:0;left:0;right:0;display:flex;align-items:center;justify-content:space-between;padding:20px 5vw;color:var(--bone);background:linear-gradient(180deg,rgba(13,23,29,.7),rgba(13,23,29,0))}
+.mast .nm{font:600 22px 'Cormorant Garamond',serif;letter-spacing:.04em}
+.mast .nm i{font-weight:400;color:var(--oakl)}
+.mast .lk{display:flex;gap:30px;font-size:11px;letter-spacing:.3em;text-transform:uppercase}
+.mast .lk a{color:inherit;text-decoration:none;opacity:.85}
+.mast .cta{padding:9px 16px;font-size:11px}
+
+/* hero: slow crossfade of the dining room and plates */
+.sky{position:relative;height:100vh;min-height:640px;overflow:hidden;color:var(--bone);background:var(--deep)}
+.sky:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(13,23,29,.88),rgba(13,23,29,.18) 55%,rgba(13,23,29,.5));z-index:1}
+.sky .words{position:absolute;z-index:3;left:5vw;bottom:12vh;right:5vw}
+.sky .loc{color:var(--oakl);margin-bottom:18px}
+.sky h1{font:600 min(14vw,230px)/.86 'Cormorant Garamond',serif;letter-spacing:-.02em}
+.sky h1 i{display:block;font-weight:400;font-size:.46em;color:var(--oakl);letter-spacing:0;margin-bottom:.05em}
+.sky p.d{font:italic 400 min(3vw,34px)/1.25 'Cormorant Garamond',serif;max-width:640px;margin:18px 0 28px;color:#dfe5e4}
+.sky .row{display:flex;flex-wrap:wrap;gap:12px}
+.sky .tag{position:absolute;z-index:3;right:5vw;bottom:12vh;text-align:right}
+.sky .tag b{display:block;font:600 min(11vw,150px)/.8 'Cormorant Garamond',serif}
+.sky .tag span{display:block;font-size:11.5px;letter-spacing:.32em;text-transform:uppercase;color:var(--fog);margin-top:12px}
+.sky .tag .stars{color:var(--oakl);letter-spacing:.3em;margin-top:8px;font-size:15px}
+.sky .cue{position:absolute;z-index:3;left:50%;bottom:26px;width:1px;height:46px;background:linear-gradient(var(--oakl),transparent);animation:cue 2.2s ease-in-out infinite}
+@keyframes cue{50%{transform:translateY(8px);opacity:.4}}
+
+.strip{background:var(--fjord);color:var(--bone);padding:14px 0;border-top:1px solid rgba(201,160,107,.45);border-bottom:1px solid rgba(201,160,107,.45)}
+.strip>div{animation-duration:62s}
+.strip span{font-size:13px;font-weight:300;letter-spacing:.34em;text-transform:uppercase;padding:0 22px}
+.strip em{color:var(--oakl);font-style:normal;font-size:9px}
+
+/* statement */
+.lead{padding:150px 7vw 110px;max-width:1400px;margin:auto}
+.lead .lab{color:var(--oak);display:block;margin-bottom:26px}
+.lead h2{font:500 min(6.4vw,96px)/1.02 'Cormorant Garamond',serif;letter-spacing:-.015em;color:var(--fjord)}
+.lead h2 em{color:var(--pie);font-weight:400}
+.lead .two{display:grid;grid-template-columns:1fr 1fr;gap:6vw;margin-top:60px;align-items:start}
+.lead .two p{font-size:19px;color:#34444c}
+.lead blockquote{font:italic 400 30px/1.25 'Cormorant Garamond',serif;color:var(--fjord);border-left:1px solid var(--oak);padding-left:28px}
+.lead blockquote small{display:block;margin-top:14px;font:400 11px 'DM Sans';font-style:normal;letter-spacing:.3em;text-transform:uppercase;color:#7a6850}
+
+/* collage with giant words */
+.reel{position:relative;height:1420px;background:var(--bone)}
+.reel .ph{position:absolute;overflow:hidden;border-radius:3px;box-shadow:0 30px 70px rgba(13,23,29,.22);border:1px solid rgba(20,34,43,.15)}
+.reel .ph img{width:100%;height:100%;object-fit:cover}
+.reel .ph figcaption{position:absolute;left:0;bottom:0;right:0;padding:26px 16px 12px;background:linear-gradient(transparent,rgba(13,23,29,.85));color:var(--bone);font-size:11.5px;letter-spacing:.24em;text-transform:uppercase}
+.reel .gw{position:absolute;font:600 min(15vw,230px)/.85 'Cormorant Garamond',serif;letter-spacing:-.03em;color:var(--fjord);white-space:nowrap;z-index:2;pointer-events:none}
+.reel .gw.lt{color:var(--oak);font-style:italic;font-weight:400;z-index:3}
+
+/* departures board (menu) */
+.gate{background:var(--deep);color:var(--bone);padding:130px 5vw 120px}
+.gate .top{display:flex;justify-content:space-between;align-items:end;gap:40px;margin-bottom:46px}
+.gate .top h2{font:600 min(8vw,118px)/.9 'Cormorant Garamond',serif;letter-spacing:-.02em}
+.gate .top h2 i{font-weight:400;color:var(--oakl)}
+.gate .top p{max-width:380px;color:#aeb9bb;font-size:15px}
+.gate .hd{display:grid;grid-template-columns:90px 1.2fr 1.6fr 150px;gap:20px;padding:0 24px 12px;font:500 11px 'DM Mono',monospace;letter-spacing:.25em;text-transform:uppercase;color:var(--oakl);border-bottom:1px solid rgba(201,160,107,.4)}
+.leg{display:grid;grid-template-columns:90px 1.2fr 1.6fr 150px;gap:20px;align-items:center;padding:20px 24px;border-bottom:1px solid rgba(239,233,220,.1);transition:background .35s,padding .35s}
+.leg:hover{background:rgba(201,160,107,.08);padding-left:36px}
+.leg .no{font:500 14px 'DM Mono',monospace;color:var(--oakl);letter-spacing:.12em}
+.leg .fl{font:500 min(3.2vw,38px)/1.1 'DM Mono',monospace;letter-spacing:.04em;text-transform:uppercase;color:var(--bone);min-height:1.1em;white-space:nowrap}
+.leg .fl span{display:inline-block;min-width:.62em;text-align:center;background:linear-gradient(180deg,rgba(255,255,255,.07) 49%,rgba(0,0,0,.28) 50%);border-radius:2px;margin-right:2px}
+.leg .de{font-size:14.5px;color:#aeb9bb}
+.leg .st{font:500 11px 'DM Mono',monospace;letter-spacing:.22em;text-transform:uppercase;color:#9fd1c1;text-align:right}
+.gate .fine{margin-top:34px;font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:#7c8b8e}
+.gate .float{width:290px;height:290px;border-radius:3px;border:1px solid rgba(201,160,107,.55)}
+
+/* window moment */
+.win{position:relative;min-height:90vh;display:flex;align-items:flex-end;color:var(--bone);overflow:hidden;background:var(--deep)}
+.win .bg{position:absolute;inset:-8% 0;background:url(img/gm07.jpg) center/cover}
+.win:before{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(13,23,29,.9),rgba(13,23,29,.1) 60%);z-index:1}
+.win .txt{position:relative;z-index:2;padding:0 7vw 9vh;max-width:900px}
+.win h3{font:500 min(6vw,84px)/1 'Cormorant Garamond',serif;letter-spacing:-.01em}
+.win h3 i{color:var(--oakl)}
+.win p{margin-top:20px;font:italic 400 26px/1.3 'Cormorant Garamond',serif;max-width:640px}
+.win small{display:block;margin-top:12px;font-size:11px;letter-spacing:.3em;text-transform:uppercase;font-style:normal;font-family:'DM Sans';color:var(--fog)}
+
+/* voices */
+.chat{background:var(--bone)}
+.chat .hs-track{align-items:stretch;gap:28px}
+.chat .opn{flex:0 0 440px;display:flex;flex-direction:column;justify-content:center;color:var(--fjord)}
+.chat .opn h2{font:600 56px/1 'Cormorant Garamond',serif}
+.chat .opn .sc{font:600 150px/.9 'Cormorant Garamond',serif;color:var(--pie);margin-top:18px}
+.chat .opn span{font-size:11.5px;letter-spacing:.32em;text-transform:uppercase;color:#7a6850}
+.pane{flex:0 0 420px;min-height:400px;padding:38px 34px;display:flex;flex-direction:column;justify-content:space-between;background:#fbf8f1;border:1px solid rgba(20,34,43,.15);border-radius:3px;box-shadow:0 24px 50px rgba(13,23,29,.09)}
+.pane .q{font:500 29px/1.22 'Cormorant Garamond',serif;color:var(--fjord)}
+.pane .q:before{content:"\201C";display:block;font-size:76px;line-height:.55;color:var(--oak)}
+.pane cite{font:400 11px 'DM Sans';font-style:normal;letter-spacing:.3em;text-transform:uppercase;color:#7a6850}
+.pane.dk{background:var(--fjord);border-color:var(--fjord)}.pane.dk .q{color:var(--bone)}.pane.dk cite{color:var(--oakl)}
+.pane.pi{background:var(--pie);border-color:var(--pie)}.pane.pi .q{color:#f6ece8}.pane.pi .q:before{color:var(--oakl)}.pane.pi cite{color:#e6c9c0}
+
+/* visit */
+.land{position:relative;padding:130px 6vw;color:var(--bone);background:var(--deep);overflow:hidden}
+.land .bgi{position:absolute;inset:-6% 0;background:url(img/gm00.jpg) center/cover;opacity:.5}
+.land:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(13,23,29,.94),rgba(13,23,29,.55));z-index:1}
+.land .gl{position:relative;z-index:2;display:grid;grid-template-columns:1fr 1fr;gap:5vw;max-width:1100px;padding:50px;border:1px solid rgba(201,160,107,.45);border-radius:3px;background:rgba(13,23,29,.55)}
+.land h2{font:600 min(6vw,76px)/.95 'Cormorant Garamond',serif;margin:10px 0 20px}
+.land h2 i{color:var(--oakl);font-weight:400}
+.land .lab{color:var(--oakl)}
+.land table{width:100%;border-collapse:collapse;font-size:15px}
+.land td{padding:9px 0;border-bottom:1px solid rgba(239,233,220,.16)}
+.land td:last-child{text-align:right}
+.land .b{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.land .na{margin-top:18px;font:italic 400 19px 'Cormorant Garamond',serif;color:#e3d8c1}
+footer{background:var(--deep);border-top:1px solid rgba(239,233,220,.1);color:#8a999c;text-align:center;padding:30px 20px 90px;font-size:12px;letter-spacing:.24em;text-transform:uppercase}
+
+@media (max-width:820px){
+ .mast{padding:14px 18px}.mast .lk{display:none}.mast .nm{font-size:19px;white-space:nowrap}
+ .sky{min-height:620px}
+ .sky .words{left:20px;right:20px;bottom:10vh}
+ .sky h1{font-size:21vw}
+ .sky p.d{font-size:20px}
+ .sky .tag{position:absolute;right:20px;top:92px;bottom:auto}
+ .sky .tag b{font-size:21vw}
+ .lead{padding:90px 22px 70px}
+ .lead h2{font-size:10.5vw}
+ .lead .two{grid-template-columns:1fr;gap:34px;margin-top:40px}
+ .lead blockquote{font-size:25px}
+ .reel{height:auto;padding:70px 22px;display:flex;flex-direction:column;gap:16px}
+ .reel .ph{position:relative!important;left:auto!important;right:auto!important;top:auto!important;width:100%!important;height:72vw!important}
+ .reel .gw{position:relative!important;left:auto!important;right:auto!important;top:auto!important;font-size:19vw;white-space:normal}
+ .gate{padding:80px 20px}
+ .gate .top{flex-direction:column;align-items:start}.gate .top h2{font-size:17vw}
+ .gate .hd{display:none}
+ .leg{grid-template-columns:44px 1fr;gap:4px 12px;padding:18px 6px}
+ .leg .fl{font-size:5.4vw;white-space:normal;grid-column:2}
+ .leg .no{grid-row:1/3}
+ .leg .de{grid-column:2}.leg .st{grid-column:2;text-align:left}
+ .win{min-height:80vh}.win .txt{padding:0 22px 7vh}.win h3{font-size:11vw}.win p{font-size:21px}
+ .chat .opn h2{font-size:40px}.chat .opn .sc{font-size:96px}
+ .pane{min-height:310px;flex-basis:84vw;padding:28px 24px}.pane .q{font-size:24px}
+ .land{padding:80px 18px}
+ .land .gl{grid-template-columns:1fr;padding:28px 22px;gap:28px}
+ .land h2{font-size:12vw}
+}
+</style>
+</head>
+<body data-book="book.html" data-pvlabel="A preview made for The Nugget Restaurant">
+
+<header class="mast">
+  <div class="nm">The <i>Nugget</i> Restaurant</div>
+  <nav class="lk"><a href="#menu">Menu</a><a href="#voices">Reviews</a><a href="#visit">Visit</a></nav>
+  <a class="cta" href="tel:+19079662480">Call us</a>
+</header>
+
+<section class="sky">
+  <div class="kb">
+    <img src="img/gm00.jpg" alt="The dining room at The Nugget with windows onto the water">
+    <img src="img/gm01.jpg" alt="Eggs Benedict with hash browns at The Nugget">
+    <img src="img/gm07.jpg" alt="Window tables looking out at the runway">
+    <img src="img/gm02.jpg" alt="A sandwich with fries at The Nugget">
+  </div>
+  <div class="words">
+    <p class="lab loc">600 Airport Road · Sitka, Alaska</p>
+    <h1 class="split"><i>The</i>Nugget</h1>
+    <p class="d">A classic diner at the Sitka airport. Hearty breakfasts, burgers, Alaska seafood and homemade pie.</p>
+    <div class="row"><a class="cta solid" href="#menu">See the board</a><a class="cta" href="tel:+19079662480">(907) 966-2480</a></div>
+  </div>
+  <div class="tag"><b>4.5</b><div class="stars">★★★★★</div><span>250 reviews</span></div>
+  <div class="cue"></div>
+</section>
+
+<div class="strip marq"><div>
+  <span>Breakfast all day</span><em>◆</em><span>Eggs Benedict</span><em>◆</em><span>Hash browns</span><em>◆</em><span>Burgers</span><em>◆</em><span>Alaska seafood</span><em>◆</em><span>Rockfish</span><em>◆</em><span>Chicken fried steak</span><em>◆</em><span>Homemade pie</span><em>◆</em>
+  <span>Breakfast all day</span><em>◆</em><span>Eggs Benedict</span><em>◆</em><span>Hash browns</span><em>◆</em><span>Burgers</span><em>◆</em><span>Alaska seafood</span><em>◆</em><span>Rockfish</span><em>◆</em><span>Chicken fried steak</span><em>◆</em><span>Homemade pie</span><em>◆</em>
+</div></div>
+
+<section class="lead">
+  <span class="lab" data-reveal>Sitka's last good meal, and its first</span>
+  <h2 data-reveal>Where Sitka sits down before the flight, and stays for <em>the pie.</em></h2>
+  <div class="two">
+    <p data-reveal>Tucked into the corner of the Sitka airport, the Nugget is a diner with a full bar, window tables facing the runway and the ocean, and a menu that runs from breakfast to steaks to burgers. Breakfast is served all day.</p>
+    <blockquote data-reveal>&ldquo;The best last meal in Sitka.&rdquo;<small>Alan D · Google review</small></blockquote>
+  </div>
+</section>
+
+<section class="reel">
+  <figure class="ph tilt" style="left:5%;top:30px;width:33%;height:520px" data-speed=".07"><img src="img/gm03.jpg" alt="A sandwich with a side salad"><figcaption>Plate by plate</figcaption></figure>
+  <div class="gw" style="left:30%;top:120px" data-speed="-.1">Runway,</div>
+  <figure class="ph tilt" style="right:5%;top:20px;width:36%;height:430px" data-speed="-.05"><img src="img/gm05.jpg" alt="A white bear mount near the dining room"><figcaption>Sitka's welcome</figcaption></figure>
+  <div class="gw lt" style="left:44%;top:500px" data-speed=".09">ocean,</div>
+  <figure class="ph tilt" style="left:12%;top:640px;width:35%;height:470px" data-speed="-.08"><img src="img/gm09.jpg" alt="A breaded cutlet with fries"><figcaption>Fries on the side</figcaption></figure>
+  <figure class="ph tilt" style="right:8%;top:580px;width:29%;height:520px" data-speed=".05"><img src="img/gm04.jpg" alt="Cream pie topped with whipped cream"><figcaption>From the pie case</figcaption></figure>
+  <div class="gw" style="left:4%;top:1130px" data-speed="-.06">and pie.</div>
+</section>
+
+<section class="gate hoverlist" id="menu">
+  <div class="top">
+    <h2>Now serving<br><i>all day</i></h2>
+    <p>Dishes named in their reviews and shown in their photos. Hover a line to see the plate. Ask at the counter for today's pies.</p>
+  </div>
+  <div class="hd"><span>No.</span><span>Plate</span><span>Details</span><span style="text-align:right">Status</span></div>
+  <div class="leg" data-img="img/gm01.jpg"><span class="no">01</span><span class="fl" data-flip="Eggs Benedict">Eggs Benedict</span><span class="de">Hollandaise, with crisp hash browns on the plate</span><span class="st">All day</span></div>
+  <div class="leg" data-img="img/gm02.jpg"><span class="no">02</span><span class="fl" data-flip="The burger">The burger</span><span class="de">&ldquo;The best hamburger of the trip,&rdquo; with a pile of fries</span><span class="st">Now serving</span></div>
+  <div class="leg" data-img="img/gm08.jpg"><span class="no">03</span><span class="fl" data-flip="Dip sandwich">Dip sandwich</span><span class="de">On a toasted roll with au jus and a side salad</span><span class="st">Now serving</span></div>
+  <div class="leg" data-img="img/gm06.jpg"><span class="no">04</span><span class="fl" data-flip="Grilled rye">Grilled rye</span><span class="de">Griddled sandwich on rye with fries and dressing</span><span class="st">Now serving</span></div>
+  <div class="leg" data-img="img/gm09.jpg"><span class="no">05</span><span class="fl" data-flip="Chicken fried">Chicken fried</span><span class="de">Breaded and golden, with seasoned fries</span><span class="st">Now serving</span></div>
+  <div class="leg" data-img="img/gm04.jpg"><span class="no">06</span><span class="fl" data-flip="Homemade pie">Homemade pie</span><span class="de">Named in 34 reviews, with whipped cream or ice cream</span><span class="st">On the board</span></div>
+  <p class="fine">Plus Alaska seafood, rockfish, steaks and a full bar</p>
+</section>
+
+<section class="win">
+  <div class="bg" data-speed=".12"></div>
+  <div class="txt" data-reveal>
+    <h3>Watch the planes <i>land and take off.</i></h3>
+    <p>&ldquo;Watch planes land and take off and have one of the best meals in town!&rdquo;<small>Alan D · Google review</small></p>
+  </div>
+</section>
+
+<section class="chat hs" id="voices">
+  <div class="hs-sticky"><div class="hs-track">
+    <div class="opn"><h2>Said at the<br>window table</h2><div class="sc">4.5</div><span>★ from 250 reviews on Google</span></div>
+    <article class="pane"><p class="q">Love that they serve breakfast all day policy. Fastest service to pick up!</p><cite>Marisol Herrera · Google</cite></article>
+    <article class="pane dk"><p class="q">Get the pie!!! It was awesome!</p><cite>Mike Buck · Google</cite></article>
+    <article class="pane"><p class="q">The food was flavorful and cooked perfectly.</p><cite>Alan D · Google</cite></article>
+    <article class="pane pi"><p class="q">Hash browns were crispy, toast was perfect.</p><cite>Mike Buck · Google</cite></article>
+    <article class="pane dk"><p class="q">The Nugget had the best hamburger of the trip.</p><cite>Shane Murray · Google</cite></article>
+    <article class="pane"><p class="q">Prices are reasonable and staff was friendly and quick.</p><cite>Mike Buck · Google</cite></article>
+  </div></div>
+</section>
+
+<section class="land" id="visit">
+  <div class="bgi" data-speed=".08"></div>
+  <div class="gl">
+    <div>
+      <p class="lab">Check in</p>
+      <h2>At the <i>Sitka airport</i></h2>
+      <p>600 Airport Rd, Sitka, AK 99835</p>
+      <p>(907) 966-2480</p>
+      <div class="b"><a class="cta solid" href="tel:+19079662480">Call us</a><a class="cta" href="https://www.google.com/maps/place/Nugget+Restaurant/@57.0524904,-135.3655237,17z">Directions</a></div>
+      <p class="na">A full bar and breakfast all day.</p>
+    </div>
+    <div>
+      <p class="lab">Hours</p>
+      <table>
+        <tr><td>Monday</td><td>8 am to 7 pm</td></tr>
+        <tr><td>Tuesday</td><td>8 am to 7 pm</td></tr>
+        <tr><td>Wednesday</td><td>8 am to 7 pm</td></tr>
+        <tr><td>Thursday</td><td>8 am to 7 pm</td></tr>
+        <tr><td>Friday</td><td>8 am to 7 pm</td></tr>
+        <tr><td>Saturday</td><td>8 am to 7 pm</td></tr>
+        <tr><td>Sunday</td><td>8 am to 2 pm</td></tr>
+      </table>
+    </div>
+  </div>
+</section>
+
+<footer>The Nugget Restaurant · Sitka, Alaska</footer>
+
+<script src="../fx/fx.js"></script>
+<script>
+(()=>{const G='ABCDEFGHIJKLMNOPQRSTUVWXYZ';
+const els=[...document.querySelectorAll('[data-flip]')];
+els.forEach(e=>{const t=e.dataset.flip.toUpperCase();e.innerHTML=[...t].map(c=>`<span>${c===' '?'&nbsp;':c}</span>`).join('')});
+const run=e=>{if(e._d)return;e._d=1;const t=e.dataset.flip.toUpperCase(),sp=[...e.children];
+sp.forEach((s,i)=>{if(t[i]===' ')return;let n=0;const tot=8+i*2;const id=setInterval(()=>{n++;s.textContent=n>=tot?t[i]:G[Math.floor(Math.random()*26)];if(n>=tot)clearInterval(id)},45)})};
+if(location.hash==='#static'||!('IntersectionObserver' in window))return;
+const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){run(x.target);io.unobserve(x.target)}}),{threshold:.6});
+els.forEach(e=>{[...e.children].forEach(s=>{if(s.textContent.trim())s.textContent=G[Math.floor(Math.random()*26)]});io.observe(e)});})();
+</script>
+</body>
+</html>
