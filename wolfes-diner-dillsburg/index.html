@@ -12,14 +12,14 @@
 *{box-sizing:border-box}
 body{margin:0;background:var(--night);color:var(--bone);font-family:'Karla',sans-serif;font-weight:300;line-height:1.65}
 a{color:inherit;text-decoration:none}
-.top{position:fixed;z-index:60;top:0;left:0;right:0;display:flex;justify-content:space-between;align-items:center;padding:18px 4vw;background:linear-gradient(rgba(15,21,25,.85),transparent)}
+.top{position:fixed;z-index:60;top:0;left:0;right:0;display:flex;justify-content:space-between;align-items:center;padding:14px 4vw;background:rgba(15,21,25,.72);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--hair)}
 .top .nm{font-family:'Cormorant Garamond',serif;font-size:22px;font-weight:500;letter-spacing:.04em}
 .top .nm b{color:var(--neon);font-weight:500}
 .top .lk{display:flex;gap:28px;align-items:center;font-size:12px;letter-spacing:.28em;text-transform:uppercase;font-weight:400}
 .top .lk a.ph{border:1px solid var(--mint);padding:8px 16px;color:var(--mint);border-radius:2px}
 .stage{position:relative;height:100vh;min-height:620px;overflow:hidden}
 .stage:after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 30% 60%,rgba(15,21,25,.2),rgba(15,21,25,.88) 75%),linear-gradient(0deg,rgba(15,21,25,.9),transparent 50%)}
-.stage .in{position:absolute;z-index:3;left:0;right:0;bottom:12vh;text-align:center;padding:0 5vw}
+.stage .cap{position:absolute;z-index:3;left:0;right:0;bottom:12vh;text-align:center;padding:0 5vw}
 .stage .eyebrow{font-size:12px;letter-spacing:.42em;text-transform:uppercase;color:var(--mint)}
 .stage h1{font-family:'Cormorant Garamond',serif;font-weight:300;font-style:italic;font-size:min(15vw,210px);line-height:.9;margin:14px 0 12px;letter-spacing:-.02em;text-shadow:0 0 60px rgba(192,74,66,.55)}
 .stage p{font-family:'Cormorant Garamond',serif;font-size:25px;font-weight:300;margin:0 auto 30px;max-width:640px;color:#e6e1d6}
@@ -93,7 +93,7 @@ td{padding:11px 0;border-bottom:1px solid rgba(216,221,224,.14)}td+td{text-align
 footer{background:#080c0e;color:var(--mut);text-align:center;padding:38px 20px 90px;font-size:12px;letter-spacing:.22em;text-transform:uppercase}
 @media (max-width:820px){
  .top .lk a:not(.ph){display:none}.top .nm{font-size:19px}
- .stage{height:100svh}.stage .in{bottom:8vh}.stage h1{font-size:21vw}.stage p{font-size:20px}
+ .stage{height:100svh}.kb img{object-position:50% 30%}.stage .cap{bottom:8vh}.stage h1{font-size:21vw}.stage p{font-size:20px}
  .seal{width:92px;height:92px;right:16px;top:74px}.seal b{font-size:28px}.seal small{font-size:8px}
  .say{padding:90px 22px 60px}.wall{margin:0;height:auto;display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:0 14px}
  .wall figure{position:relative!important;left:auto!important;right:auto!important;top:auto!important;width:auto!important;height:46vw!important}
@@ -120,7 +120,7 @@ footer{background:#080c0e;color:var(--mut);text-align:center;padding:38px 20px 9
     <img src="img/gm09.jpg" alt="The counter and stools inside Wolfe's Diner">
   </div>
   <div class="seal"><svg viewBox="0 0 132 132"><defs><path id="c" d="M66 66m-56 0a56 56 0 1 1 112 0a56 56 0 1 1-112 0"/></defs><circle cx="66" cy="66" r="64" fill="rgba(15,21,25,.5)" stroke="#9cc2b3" stroke-opacity=".6"/><text font-size="10.5" letter-spacing="3.4" fill="#d8dde0" font-family="Karla"><textPath href="#c">GOOGLE REVIEWS · 657 · DILLSBURG ·</textPath></text></svg><div><b>4.5</b><small>stars</small></div></div>
-  <div class="in">
+  <div class="cap">
     <div class="eyebrow">Route 15 North · Dillsburg, Pennsylvania</div>
     <h1 class="split">Wolfe's Diner</h1>
     <p>A classic chrome diner with table-side jukeboxes that still play.</p>
