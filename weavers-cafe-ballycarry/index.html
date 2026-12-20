@@ -151,7 +151,7 @@ footer{background:var(--deep);color:var(--cream);padding:26px 6vw;font-size:12px
     <p class="the" style="margin-left:.6em">Cafe</p>
     <p class="sub">A family run cafe on the Main Street of Ballycarry, nestled in the hills of Antrim.</p>
     <div class="hcard glass">
-      <small>Hours</small><span>10 am to 3 pm</span>
+      <small>Open</small><span>Daily, 10 am to 3 pm</span>
       <small>Call</small><span>07590 578156</span>
       <a class="btn" href="#menu">See the menu</a>
     </div>
@@ -226,12 +226,17 @@ footer{background:var(--deep);color:var(--cream);padding:26px 6vw;font-size:12px
   <div><p class="eb">Come in</p><h2>On <em>Main Street.</em></h2><p style="max-width:420px">In the village of Ballycarry, Carrickfergus.</p></div>
   <div class="panel glass">
     <p class="adr">9 Main St, Ballycarry, Carrickfergus BT38 9HG</p>
-    <p class="open">Doors open at 10</p>
+    <p class="open" id="openNow">Open every day</p>
     <table id="hrs">
-      <tr><td>Opens</td><td>10 am</td></tr>
-      <tr><td>Closes</td><td>3 pm</td></tr>
+      <tr data-d="1"><td>Monday</td><td>10 am to 3 pm</td></tr>
+      <tr data-d="2"><td>Tuesday</td><td>10 am to 3 pm</td></tr>
+      <tr data-d="3"><td>Wednesday</td><td>10 am to 3 pm</td></tr>
+      <tr data-d="4"><td>Thursday</td><td>10 am to 3 pm</td></tr>
+      <tr data-d="5"><td>Friday</td><td>10 am to 3 pm</td></tr>
+      <tr data-d="6"><td>Saturday</td><td>10 am to 3 pm</td></tr>
+      <tr data-d="0"><td>Sunday</td><td>10 am to 3 pm</td></tr>
     </table>
-    <p class="note">Give the cafe a ring to check which days it's open this week.</p>
+    <p class="note">Holiday hours may differ.</p>
     <a class="btn" href="tel:+447590578156">Call 07590 578156</a>
   </div>
 </section>
@@ -242,6 +247,10 @@ footer{background:var(--deep);color:var(--cream);padding:26px 6vw;font-size:12px
 (()=>{
 const hero=document.querySelector('.hero');
 addEventListener('mousemove',e=>{const r=hero.getBoundingClientRect();hero.style.setProperty('--cx',e.clientX+'px');hero.style.setProperty('--cy',(e.clientY-r.top)+'px')});
+const f=new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/London',weekday:'short',hour:'numeric',minute:'numeric',hour12:false}).formatToParts(new Date());
+const wd=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(f.find(x=>x.type==='weekday').value),h=+f.find(x=>x.type==='hour').value%24+(+f.find(x=>x.type==='minute').value)/60;
+document.querySelectorAll('#hrs tr').forEach(t=>{if(+t.dataset.d===wd)t.classList.add('now')});
+document.getElementById('openNow').textContent=h>=10&&h<15?'Open now · until 3 pm':'Closed now · Ballycarry time';
 })();
 </script>
 </body>
