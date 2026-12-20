@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en"><head><meta name="robots" content="noindex,nofollow"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ō Café | Ōtorohanga</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;1,9..144,300;1,9..144,400&family=Figtree:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../fx/fx.css">
+<style>
+/* Ō Café: slides that settle over one another, dusty awning rose on warm espresso */
+:root{--esp:#241a17;--roast:#33251f;--rose:#c4897d;--rosedeep:#8f5a52;--cream:#f2e8dc;--slate:#6d8388;--mute:#b9a99c}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--esp);color:var(--cream);font-family:'Figtree',sans-serif;font-weight:300;overflow-x:clip;-webkit-font-smoothing:antialiased}
+.se{font-family:'Fraunces',serif;font-weight:300}
+.lab{font-size:12px;letter-spacing:.28em;text-transform:uppercase;font-weight:400;color:var(--rose)}
+.loader{background:var(--esp);flex-direction:column;color:var(--cream)}
+.loader .se{font-size:120px;font-style:italic}
+.loader .lab{margin-top:14px}
+.top{position:fixed;top:20px;left:28px;right:28px;z-index:800;display:flex;justify-content:space-between;align-items:center}
+.top .badge{font-family:'Fraunces',serif;font-size:20px;padding:9px 18px;border-radius:3px;background:rgba(36,26,23,.55);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border:1px solid rgba(242,232,220,.25);color:var(--cream)}
+.top a{font-size:12px;letter-spacing:.22em;text-transform:uppercase;font-weight:400;padding:12px 20px;border-radius:2px;border:1px solid var(--rose);color:var(--cream);text-decoration:none;background:rgba(36,26,23,.4)}
+.panel{position:sticky;top:0;height:100vh;min-height:720px;overflow:hidden;transform-origin:50% 0;will-change:transform,filter}
+
+.p1{background:var(--esp)}
+.p1 .bgimg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.42}
+.p1:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,var(--esp) 6%,rgba(36,26,23,.1) 60%)}
+.p1 .wrap{position:absolute;left:64px;bottom:70px;right:64px;z-index:2}
+.p1 h1{font-family:'Fraunces',serif;font-weight:300;font-size:250px;line-height:.85;font-style:italic;letter-spacing:-.02em}
+.p1 h2{font-family:'Fraunces',serif;font-weight:300;font-size:40px;margin-top:18px;color:var(--rose)}
+.p1 p{margin-top:16px;font-size:17px;max-width:500px;line-height:1.7;color:#dccfc3}
+.p1 .seal{position:absolute;right:70px;top:130px;z-index:2;width:170px;height:170px;border-radius:50%;border:1px solid var(--rose);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;animation:spin 40s linear infinite}
+.p1 .seal span{animation:spin 40s linear infinite reverse;display:flex;flex-direction:column;align-items:center}
+.p1 .seal b{font-family:'Fraunces',serif;font-weight:300;font-size:52px;line-height:1}
+.p1 .seal .lab{font-size:10px;margin-top:6px}
+@keyframes spin{to{transform:rotate(360deg)}}
+.band{position:absolute;left:0;right:0;top:78px;z-index:3;border-top:1px solid rgba(242,232,220,.2);border-bottom:1px solid rgba(242,232,220,.2);padding:14px 0;font-size:13px;letter-spacing:.25em;text-transform:uppercase;font-weight:300;white-space:nowrap;overflow:hidden;color:var(--mute);display:none}
+
+.p2{background:var(--rose);color:var(--esp);display:grid;grid-template-columns:1.1fr 1fr}
+.p2 .l{padding:110px 64px;display:flex;flex-direction:column;justify-content:center}
+.p2 .lab{color:var(--esp)}
+.p2 .huge{font-family:'Fraunces',serif;font-weight:300;font-size:270px;line-height:.9;font-style:italic}
+.p2 h3{font-family:'Fraunces',serif;font-weight:300;font-size:46px;line-height:1.1}
+.p2 p{margin-top:18px;font-size:18px;line-height:1.65;max-width:470px;font-weight:400}
+.p2 .r{position:relative}
+.p2 .r img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.p2 .tag{position:absolute;left:28px;bottom:28px;background:rgba(36,26,23,.8);color:var(--cream);font-family:'Fraunces',serif;font-style:italic;font-size:22px;padding:10px 20px;border-radius:2px}
+
+.p3{background:var(--roast);display:flex;flex-direction:column;justify-content:center}
+.p3 .head{display:flex;justify-content:space-between;align-items:flex-end;padding:0 64px 30px}
+.p3 .head h2{font-family:'Fraunces',serif;font-weight:300;font-size:110px;line-height:1}
+.p3 .head .lab{padding-bottom:16px}
+.reel{display:flex;gap:22px;overflow-x:auto;padding:10px 64px 30px;scrollbar-width:none;cursor:grab;scroll-snap-type:x proximity}
+.reel::-webkit-scrollbar{display:none}
+.reel.grabbing{cursor:grabbing;scroll-snap-type:none}
+.dish{flex:0 0 340px;height:450px;border-radius:3px;overflow:hidden;position:relative;scroll-snap-align:start;background:#000;transition:transform .5s;border:1px solid rgba(242,232,220,.18)}
+.dish:hover{transform:translateY(-8px)}
+.dish img{width:100%;height:100%;object-fit:cover;pointer-events:none;user-select:none}
+.dish .t{position:absolute;left:0;right:0;bottom:0;padding:24px;background:linear-gradient(0deg,rgba(20,13,11,.88),transparent)}
+.dish .t b{font-family:'Fraunces',serif;font-weight:400;font-size:26px;display:block}
+.dish .t span{display:block;font-size:13px;color:var(--mute);margin-top:6px;letter-spacing:.04em}
+
+.p4{background:var(--esp);padding:110px 64px 60px;display:flex;flex-direction:column;justify-content:center}
+.p4 h2{font-family:'Fraunces',serif;font-weight:300;font-size:100px;font-style:italic;line-height:1}
+.wall{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:44px}
+.note{background:#2f231e;border:1px solid rgba(196,137,125,.35);border-radius:3px;padding:34px 30px;font-family:'Fraunces',serif;font-weight:300;font-size:22px;line-height:1.4;box-shadow:0 14px 36px rgba(0,0,0,.35);transition:transform .45s}
+.note:nth-child(2){margin-top:36px}
+.note:hover{transform:translateY(-8px)}
+.note small{display:block;font-family:'Figtree',sans-serif;font-size:12px;letter-spacing:.22em;text-transform:uppercase;margin-top:20px;color:var(--rose);font-weight:400}
+
+.p5{background:#1b1311;display:grid;grid-template-columns:1fr 1fr}
+.p5 .l{padding:110px 64px;display:flex;flex-direction:column;justify-content:center}
+.p5 h2{font-family:'Fraunces',serif;font-weight:300;font-size:84px;line-height:1}
+.p5 .info{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin:38px 0}
+.p5 .info .lab{display:block;margin-bottom:8px}
+.p5 .info p{font-size:18px;line-height:1.5}
+.p5 .go{align-self:flex-start;font-size:12px;letter-spacing:.24em;text-transform:uppercase;font-weight:400;padding:17px 28px;border-radius:2px;border:1px solid var(--rose);color:var(--cream);text-decoration:none}
+.p5 .r{position:relative}.p5 .r img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+footer{background:#1b1311;padding:34px 64px;display:flex;justify-content:space-between;align-items:center;position:relative;z-index:5;border-top:1px solid rgba(242,232,220,.14)}
+footer .se{font-size:60px;font-style:italic;color:var(--rose)}
+footer .lab{color:var(--mute)}
+@media (max-width:820px){
+ .panel{position:relative;height:auto;min-height:0}
+ .top{left:12px;right:12px;top:12px}.top .badge{font-size:16px}.top a{padding:10px 14px;font-size:11px}
+ .p1{min-height:100svh}.p1 .wrap{left:22px;right:22px;bottom:44px}.p1 h1{font-size:44vw}.p1 h2{font-size:7vw}.p1 .seal{width:110px;height:110px;right:16px;top:84px}.p1 .seal b{font-size:32px}.p1 .seal .lab{font-size:8px}
+ .p2{grid-template-columns:1fr}.p2 .l{padding:64px 22px}.p2 .huge{font-size:42vw}.p2 h3{font-size:9vw}.p2 .r{height:84vw}
+ .p3{padding:64px 0}.p3 .head{flex-direction:column;align-items:flex-start;padding:0 22px 20px}.p3 .head h2{font-size:17vw}.reel{padding:10px 22px 20px}.dish{flex-basis:74vw;height:96vw}
+ .p4{padding:64px 22px}.p4 h2{font-size:16vw}.wall{grid-template-columns:1fr;gap:20px}.note{font-size:19px}.note:nth-child(2){margin-top:0}
+ .p5{grid-template-columns:1fr}.p5 .l{padding:64px 22px}.p5 h2{font-size:15vw}.p5 .info p{font-size:16px}.p5 .r{height:84vw}
+ footer{flex-direction:column;gap:10px;padding:30px 22px}footer .se{font-size:20vw}
+}
+</style></head>
+<body data-book="book.html" data-pvlabel="A preview made for Ō Café">
+<div class="loader"><div class="se split">Ō Café</div><div class="lab">Ōtorohanga</div></div>
+<div class="top"><span class="badge">Ō Café</span><a href="#" data-cursor="CALL">07 873 8714</a></div>
+
+<section class="panel p1"><img class="bgimg" src="img/gm00.jpg" alt="Ō Café on Maniapoto Street">
+<div class="seal"><span><b>4.5</b><span class="lab">466 Google reviews</span></span></div>
+<div class="wrap"><h1 class="split">Ō</h1><h2 class="se">Food for a journey.</h2>
+<p>Eggs Benedict, pulled pork focaccia, pastries and sandwiches, and a very good mocha, on Maniapoto Street in Ōtorohanga.</p></div></section>
+
+<section class="panel p2"><div class="l"><span class="lab">The people have spoken</span><div class="huge"><span class="cnt" data-to="466">0</span></div><h3>Google reviews, and the eggs Benedict keeps coming up</h3><p>Guests mention it again and again, along with friendly staff and plenty of gluten-free choices.</p></div>
+<div class="r"><img src="img/gm03.jpg" alt=""><span class="tag">eggs Benedict, plated with care</span></div></section>
+
+<section class="panel p3"><div class="head"><h2>The menu</h2><span class="lab">drag the plates</span></div>
+<div class="reel" id="reel">
+<div class="dish"><img src="img/gm01.jpg" alt=""><div class="t"><b>Eggs Benedict</b><span>a reviewer's best yet</span></div></div>
+<div class="dish"><img src="img/gm05.jpg" alt=""><div class="t"><b>Sweet breakfast plate</b><span>edible flowers and icing sugar</span></div></div>
+<div class="dish"><img src="img/gm07.jpg" alt=""><div class="t"><b>Burger &amp; fries</b><span>lunch, done properly</span></div></div>
+<div class="dish"><img src="img/gm02.jpg" alt=""><div class="t"><b>Flat white</b><span>"Their mocha is also great"</span></div></div>
+<div class="dish"><img src="img/gm03.jpg" alt=""><div class="t"><b>Cooked breakfast</b><span>bacon, mushroom, tomato, hash</span></div></div>
+<div class="dish"><img src="img/gm09.jpg" alt=""><div class="t"><b>Mocha &amp; hot chocolate</b><span>with a little fluffy on the side</span></div></div>
+</div></section>
+
+<section class="panel p4"><h2>Kind words</h2>
+<div class="wall">
+<div class="note">"I find myself constantly comparing the eggs Benedict... this one from O Cafe is still the best one that I've had!"<small>Shu Gi L. · Google</small></div>
+<div class="note">"Plenty of GF options on the menu. Customer service is great and the vibe is very friendly."<small>Anja F. · Google</small></div>
+<div class="note">"A lovely café with a wide selection of breakfast options — various pastries and sandwiches."<small>Eugina D. · Google</small></div>
+</div></section>
+
+<section class="panel p5"><div class="l"><span class="lab">Come and see us</span><h2>Maniapoto Street</h2>
+<div class="info"><div><span class="lab">Find us</span><p>35 Maniapoto Street<br>Ōtorohanga 3900</p></div><div><span class="lab">Call</span><p>07 873 8714</p></div><div><span class="lab">Mon – Fri</span><p>7:30 am – 3 pm</p></div><div><span class="lab">Sat &amp; Sun</span><p>8 am – 2 pm</p></div></div>
+<a class="go" href="#" data-cursor="GO">Get directions</a></div><div class="r"><img src="img/gm04.jpg" alt=""></div></section>
+<footer><span class="se">Ō Café</span><span class="lab">Ōtorohanga · Waikato</span></footer>
+
+<script src="../fx/fx.js"></script>
+<script>
+(()=>{
+const mob=()=>matchMedia('(max-width:820px)').matches;
+const P=[...document.querySelectorAll('.panel')];
+function stack(){if(mob()){P.forEach(p=>{p.style.transform='';p.style.filter=''});return}
+ P.forEach((p,i)=>{const n=P[i+1];if(!n){return}const r=n.getBoundingClientRect(),k=Math.min(1,Math.max(0,1-r.top/innerHeight));
+  p.style.transform=`scale(${1-k*.07})`;p.style.filter=`brightness(${1-k*.5})`;p.style.borderRadius=(k*22)+'px'})}
+addEventListener('scroll',stack,{passive:true});addEventListener('resize',stack);stack();
+const reel=document.getElementById('reel');let down=false,sx=0,sl=0,moved=0;
+reel.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse')return;down=true;moved=0;sx=e.clientX;sl=reel.scrollLeft;reel.classList.add('grabbing')});
+addEventListener('pointermove',e=>{if(!down)return;const dx=e.clientX-sx;moved=Math.max(moved,Math.abs(dx));reel.scrollLeft=sl-dx;if(moved>5)window.__dragged=true});
+addEventListener('pointerup',()=>{down=false;reel.classList.remove('grabbing')});
+document.querySelectorAll('.cnt').forEach(el=>{const to=+el.dataset.to;new IntersectionObserver((es,o)=>{es.forEach(e=>{if(!e.isIntersecting)return;o.disconnect();const s=performance.now();(function f(t){const p=Math.min(1,(t-s)/1500);el.textContent=Math.round(to*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(f)})(s)})},{threshold:.4}).observe(el)});
+})();
+</script>
+</body></html>
