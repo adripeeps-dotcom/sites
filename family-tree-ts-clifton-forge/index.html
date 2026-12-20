@@ -26,10 +26,10 @@ body{background:var(--deep);color:var(--cream);font-family:'Jost',sans-serif;fon
 .p1 h1 em{font-style:italic;color:var(--brass);font-weight:400}
 .p1 .sub{display:flex;gap:40px;align-items:flex-end;justify-content:space-between;margin-top:30px;flex-wrap:wrap}
 .p1 p{max-width:480px;font-size:17px;color:#dcd0bb}
-.p1 .seal{position:absolute;z-index:2;right:56px;top:120px;width:150px;height:150px;border-radius:50%;border:1px solid var(--brass);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;animation:spin 40s linear infinite}
+.p1 .seal{position:absolute;z-index:2;right:56px;top:120px;width:150px;height:150px;border-radius:50%;border:1px solid var(--brass);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+.p1 .seal:before{content:'';position:absolute;inset:6px;border-radius:50%;border:1px dashed rgba(184,151,95,.6);animation:spin 40s linear infinite}
 .p1 .seal b{font-family:'Cormorant Garamond';font-size:50px;font-weight:500;line-height:1;color:var(--cream)}
 .p1 .seal span{font-size:9px;letter-spacing:.26em;text-transform:uppercase;color:var(--brass)}
-.p1 .seal>*{animation:spin 40s linear infinite reverse}
 
 /* thin marquee */
 .band{position:absolute;left:0;right:0;bottom:0;z-index:3;border-top:1px solid rgba(184,151,95,.5);border-bottom:1px solid rgba(184,151,95,.5);padding:14px 0;background:rgba(42,21,18,.7);font-size:13px;letter-spacing:.28em;text-transform:uppercase;font-weight:300;color:var(--linen)}
@@ -111,7 +111,7 @@ footer{background:var(--deep);padding:30px 56px;display:flex;justify-content:spa
 <div class="top"><span class="nm">Family Tree-Ts</span><a href="#" data-cursor="CALL">(540) 816-3819</a></div>
 
 <section class="panel p1"><img class="bg" src="img/gm02.jpg" alt="">
-<div class="seal"><b>4.7</b><span>400 Google reviews</span></div>
+<div class="seal"><b>4.7</b><span>Google<br>400 reviews</span></div>
 <div class="wrap"><span class="lab">Restaurant &amp; Catering &middot; Douthat Road</span>
 <h1 class="serif split" style="margin-top:14px">Family Tree-<em>Ts</em></h1>
 <div class="sub"><p>Breakfast all day, steaks, southern fried fish and homemade fries, served by friendly folks in Clifton Forge.</p></div></div>
