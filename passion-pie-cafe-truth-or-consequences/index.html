@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="en">
+<head><meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Passion Pie Cafe · Main Avenue, Truth or Consequences</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Figtree:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../fx/fx.css">
+<style>
+:root{--teal:#1f5f63;--teal2:#154346;--adobe:#eadfcb;--heart:#8f2f2c;--saff:#c4953a;--cocoa:#2a1c19;--wall:#f4ecdc;--sage:#7e9b8f}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--cocoa);color:var(--cocoa);font:300 17px/1.65 'Figtree',system-ui,sans-serif;overflow-x:clip}
+img{display:block;max-width:100%}
+.dm{font-family:'DM Serif Display',Georgia,serif;font-weight:400}
+.kick{font-size:11.5px;letter-spacing:.36em;text-transform:uppercase;font-weight:400}
+.bt{display:inline-block;padding:12px 24px;border:1px solid currentColor;border-radius:2px;font-size:11.5px;font-weight:500;letter-spacing:.27em;text-transform:uppercase;text-decoration:none;color:inherit;transition:.3s}
+.bt:hover{background:var(--saff);border-color:var(--saff);color:var(--cocoa)}
+
+/* header */
+.hd{position:fixed;z-index:900;top:16px;left:22px;right:22px;display:flex;align-items:center;justify-content:space-between;padding:9px 10px 9px 22px;border:1px solid rgba(244,236,220,.28);border-radius:3px;background:rgba(21,67,70,.72);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);color:var(--wall)}
+.hd b{font:400 20px 'DM Serif Display',serif;letter-spacing:.01em}
+.hd b i{color:var(--saff)}
+.hd nav{display:flex;gap:28px;font-size:11px;letter-spacing:.3em;text-transform:uppercase}
+.hd nav a{text-decoration:none;opacity:.85}
+.hd .bt{padding:8px 15px;font-size:11px}
+
+/* stacking slides */
+.sl{position:sticky;top:0;min-height:100vh;overflow:hidden;transform-origin:50% 0;will-change:transform}
+.sl .shade{position:absolute;inset:0;background:#120a09;opacity:calc(var(--k,0) * .6);pointer-events:none;z-index:20}
+
+/* 1 front door */
+.door{background:var(--teal);color:var(--wall);display:grid;grid-template-columns:1.1fr .9fr;align-items:center;padding:120px 5vw 70px;gap:4vw}
+.door:before{content:"";position:absolute;inset:18px;border:1px solid rgba(244,236,220,.22);pointer-events:none}
+.door .tx{position:relative;z-index:2}
+.door .kick{color:#e7cf9c;margin-bottom:22px}
+.door h1{font:400 min(11vw,176px)/.9 'DM Serif Display',serif;letter-spacing:-.02em;--foodsize:760px}
+.door h1 small{display:block;font:italic 400 .34em/1.1 'DM Serif Display',serif;color:var(--saff);margin-bottom:.15em;letter-spacing:0}
+.door p.s{font-size:20px;max-width:520px;margin:26px 0 30px;color:#e5ecea}
+.door .row{display:flex;flex-wrap:wrap;gap:12px}
+.door .fine{display:flex;flex-wrap:wrap;gap:6px 26px;margin-top:34px;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:#cbd9d6}
+.door .arch{position:relative;justify-self:center;width:min(36vw,470px);aspect-ratio:3/4;border-radius:999px 999px 6px 6px;overflow:hidden;border:1px solid rgba(244,236,220,.55);box-shadow:0 0 0 12px rgba(244,236,220,.06),0 40px 90px rgba(0,0,0,.4)}
+.door .arch img{width:100%;height:100%;object-fit:cover;transition:transform 1.6s}
+.door .arch:hover img{transform:scale(1.05)}
+.door .seal{position:absolute;z-index:3;right:5vw;bottom:9vh;width:138px;height:138px;display:grid;place-items:center}
+.door .seal svg{position:absolute;inset:0;width:100%;height:100%;animation:rot 28s linear infinite}
+.door .seal text{font:500 10px 'Figtree';letter-spacing:.3em;fill:var(--wall);text-transform:uppercase}
+.door .seal:before{content:"";position:absolute;inset:20px;border-radius:50%;background:var(--heart);border:1px solid rgba(244,236,220,.55)}
+.door .seal b{position:relative;font:400 36px/1 'DM Serif Display',serif;text-align:center}
+.door .seal b span{display:block;font:400 9px 'Figtree';letter-spacing:.28em;text-transform:uppercase;color:#f0d8a8;margin-top:3px}
+@keyframes rot{to{transform:rotate(360deg)}}
+.heart{display:inline-block;width:.72em;height:.72em;margin:0 .1em;vertical-align:-.04em;color:var(--heart);animation:beat 2.6s ease-in-out infinite}
+@keyframes beat{0%,100%{transform:scale(1)}12%{transform:scale(1.14)}24%{transform:scale(1)}36%{transform:scale(1.08)}}
+
+/* 2 mural */
+.wall{display:flex;align-items:flex-end;color:var(--wall);background:#1a0f0d}
+.wall>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+.wall:before{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(26,15,13,.9),rgba(26,15,13,.1) 65%);z-index:1}
+.wall .tx{position:relative;z-index:2;padding:0 6vw 10vh;max-width:980px}
+.wall .kick{color:#e7cf9c}
+.wall h2{font:400 min(8vw,118px)/.95 'DM Serif Display',serif;letter-spacing:-.015em;margin:14px 0 22px}
+.wall h2 i{color:var(--saff)}
+.wall p{font:italic 400 28px/1.3 'DM Serif Display',serif;max-width:640px}
+.wall small{display:block;margin-top:14px;font:400 11px 'Figtree';letter-spacing:.3em;text-transform:uppercase;font-style:normal;color:#d9cdb8}
+.wall .tag{position:absolute;z-index:2;top:110px;right:6vw;padding:10px 18px;border:1px solid rgba(244,236,220,.5);border-radius:2px;font-size:11px;letter-spacing:.3em;text-transform:uppercase;background:rgba(26,15,13,.4)}
+
+/* 3 the case: drag reel */
+.casep{background:var(--adobe);display:flex;flex-direction:column;justify-content:center;padding:12vh 0 9vh}
+.casep .top{display:flex;justify-content:space-between;align-items:end;gap:30px;padding:0 6vw 5vh}
+.casep h2{font:400 min(7vw,104px)/.92 'DM Serif Display',serif;color:var(--teal2);letter-spacing:-.015em}
+.casep h2 i{color:var(--heart)}
+.casep .top p{max-width:340px;font-size:15px;color:#5b4a42}
+.rail{display:flex;gap:24px;overflow-x:auto;padding:0 6vw 24px;cursor:grab;scrollbar-width:none}
+.rail::-webkit-scrollbar{display:none}
+.rail.down{cursor:grabbing}
+.card{flex:0 0 330px;background:var(--wall);border:1px solid rgba(42,28,25,.16);border-radius:3px;overflow:hidden;box-shadow:0 22px 44px -26px rgba(42,28,25,.55)}
+.card .im{height:300px;background:var(--teal);overflow:hidden}
+.card .im img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s;pointer-events:none;-webkit-user-drag:none}
+.card:hover .im img{transform:scale(1.06)}
+.card .im.txt{display:flex;align-items:center;justify-content:center;padding:26px;text-align:center;font:italic 400 28px/1.15 'DM Serif Display',serif;color:var(--wall)}
+.card .im.txt.r{background:var(--heart)}.card .im.txt.s{background:var(--saff);color:var(--cocoa)}
+.card .b{padding:20px 22px 24px}
+.card h3{font:400 26px/1.1 'DM Serif Display',serif;color:var(--teal2)}
+.card span{display:block;margin-top:8px;font-size:14px;color:#5b4a42}
+.card em{display:block;margin-top:10px;font:400 10.5px 'Figtree';font-style:normal;letter-spacing:.28em;text-transform:uppercase;color:var(--heart)}
+.casep .hint{padding:8px 6vw 0;font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:#7a675c}
+
+/* 4 notes */
+.notes{background:var(--teal2);color:var(--wall);padding:14vh 6vw 10vh;display:flex;flex-direction:column;justify-content:center}
+.notes .hh{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:5vh}
+.notes h2{font:400 min(7vw,100px)/.92 'DM Serif Display',serif}
+.notes h2 i{color:var(--saff)}
+.notes .sc{text-align:right}
+.notes .sc b{display:block;font:400 min(11vw,150px)/.85 'DM Serif Display',serif}
+.notes .sc span{font-size:11.5px;letter-spacing:.32em;text-transform:uppercase;color:#cbd9d6}
+.pad{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.pad figure{padding:26px 22px 20px;background:var(--wall);color:var(--cocoa);border-radius:2px;border:1px solid rgba(42,28,25,.15);box-shadow:0 20px 38px -22px rgba(0,0,0,.6);transform:rotate(var(--r,0deg));transition:transform .4s}
+.pad figure:hover{transform:rotate(0) translateY(-6px)}
+.pad figure:nth-child(3n+2){background:#f1dfb4}
+.pad figure:nth-child(4n+3){background:#f3d6cc}
+.pad blockquote{font:italic 400 21px/1.3 'DM Serif Display',serif}
+.pad figcaption{margin-top:14px;font-size:10.5px;letter-spacing:.26em;text-transform:uppercase;color:#7a675c}
+.pad .w2{grid-column:span 2}
+
+/* 5 visit */
+.stop{display:flex;align-items:center;justify-content:center;color:var(--wall);background:var(--cocoa);padding:120px 6vw}
+.stop>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.stop:before{content:"";position:absolute;inset:0;background:rgba(26,15,13,.72);z-index:1}
+.stop .box{position:relative;z-index:2;display:grid;grid-template-columns:1.1fr .9fr;gap:5vw;max-width:1080px;width:100%;padding:52px;border:1px solid rgba(244,236,220,.4);border-radius:3px;background:rgba(21,67,70,.62);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.stop .kick{color:#e7cf9c}
+.stop h2{font:400 min(6.4vw,84px)/.95 'DM Serif Display',serif;margin:12px 0 20px}
+.stop h2 i{color:var(--saff)}
+.stop table{width:100%;border-collapse:collapse;font-size:15px}
+.stop td{padding:10px 0;border-bottom:1px solid rgba(244,236,220,.2)}
+.stop td:last-child{text-align:right}
+.stop .row{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.stop .nb{margin-top:16px;font:italic 400 18px 'DM Serif Display',serif;color:#ecdcb8}
+.ft{position:relative;z-index:30;background:#120a09;color:#9c8b82;text-align:center;padding:30px 20px 90px;font-size:12px;letter-spacing:.24em;text-transform:uppercase}
+
+@media (max-width:820px){
+ .hd nav{display:none}.hd b{font-size:17px;white-space:nowrap}.hd{padding:8px 8px 8px 16px}
+ .sl{position:relative;min-height:auto;transform:none!important}
+ .sl .shade{display:none}
+ .door{grid-template-columns:1fr;padding:110px 22px 60px;gap:36px}
+ .door:before{inset:10px}
+ .door h1{font-size:17vw;--foodsize:520px}
+ .door p.s{font-size:18px}
+ .door .arch{width:74vw}
+ .door .seal{position:relative;right:auto;bottom:auto;margin:-70px 0 0 auto;width:116px;height:116px}
+ .door .seal b{font-size:29px}
+ .wall{min-height:84vh}.wall .tx{padding:0 22px 7vh}.wall h2{font-size:12.5vw}.wall p{font-size:22px}.wall .tag{top:92px;right:18px}
+ .casep{padding:80px 0 60px}.casep .top{flex-direction:column;align-items:start;padding:0 22px 30px}.casep h2{font-size:15vw}
+ .rail{padding:0 22px 20px}.card{flex-basis:76vw}.card .im{height:62vw}
+ .notes{padding:80px 22px}.notes .hh{flex-direction:column;align-items:start}.notes h2{font-size:15vw}.notes .sc{text-align:left}
+ .pad{grid-template-columns:1fr}.pad .w2{grid-column:auto}.pad figure{transform:none}
+ .stop{padding:80px 18px}.stop .box{grid-template-columns:1fr;padding:28px 22px;gap:28px}.stop h2{font-size:12vw}
+}
+</style>
+</head>
+<body data-book="book.html" data-pvlabel="A preview made for Passion Pie Cafe">
+
+<header class="hd">
+  <b>Passion Pie <i>Cafe</i></b>
+  <nav><a href="#case">The case</a><a href="#notes">Reviews</a><a href="#stop">Visit</a></nav>
+  <a class="bt" href="tel:+15758946848">Call the cafe</a>
+</header>
+
+<section class="sl door" id="top">
+  <div class="tx">
+    <p class="kick">406 Main Avenue · Truth or Consequences, New Mexico</p>
+    <h1 class="split foodtext" data-food="img/gm03.jpg"><small>Passion Pie</small>Cafe</h1>
+    <p class="s">Coffee, quiche, crepes and pie, with plenty of gluten-free and plant-based goodies on the menu.</p>
+    <div class="row"><a class="bt" href="#case">See the case</a><a class="bt" href="tel:+15758946848">(575) 894-6848</a></div>
+    <div class="fine"><span>Thu to Sun</span><span>7 am to 1 pm</span><span>Women owned</span></div>
+  </div>
+  <div class="arch"><img src="img/gm00.jpg" alt="The teal-trimmed front of Passion Pie Cafe on Main Avenue"></div>
+  <div class="seal">
+    <svg viewBox="0 0 138 138" aria-hidden="true"><defs><path id="pp" d="M69,69 m-56,0 a56,56 0 1,1 112,0 a56,56 0 1,1 -112,0"/></defs><text><textPath href="#pp">836 Google reviews · Main Avenue · T or C ·</textPath></text></svg>
+    <b>4.6<span>Stars</span></b>
+  </div>
+  <div class="shade"></div>
+</section>
+
+<section class="sl wall" id="wall">
+  <img src="img/gm05.jpg" alt="The heart mural inside Passion Pie Cafe">
+  <p class="tag">Women owned</p>
+  <div class="tx" data-reveal>
+    <p class="kick">Inside the cafe</p>
+    <h2>A mural, a heart<br>and <i>a little art.</i></h2>
+    <p>&ldquo;The owner is also very personable and the cozy little place has lots of art to look at, including the menus on the wall.&rdquo;<small>Arisana Tolomei · Google review</small></p>
+  </div>
+  <div class="shade"></div>
+</section>
+
+<section class="sl casep" id="case">
+  <div class="top">
+    <h2>From the<br><i>pastry case</i></h2>
+    <p>Quiche, waffles and crepes are named most in their reviews. Drag the reel, or swipe, to see more of what the cafe makes.</p>
+  </div>
+  <div class="rail" id="rail">
+    <article class="card"><div class="im"><img src="img/gm08.jpg" alt="A waffle with a fried egg"></div><div class="b"><h3>Waffles</h3><span>A golden waffle with eggs for breakfast</span><em>Named in 82 reviews</em></div></article>
+    <article class="card"><div class="im txt r">Quiche of the day</div><div class="b"><h3>Quiche</h3><span>Like a mushroom, pesto and parmesan quiche with a cup of soup</span><em>Named in 86 reviews</em></div></article>
+    <article class="card"><div class="im"><img src="img/gm03.jpg" alt="A crepe in a checkered basket with a slice of pie"></div><div class="b"><h3>Crepes</h3><span>Sweet or savory, served in a checkered basket</span><em>Named in 45 reviews</em></div></article>
+    <article class="card"><div class="im"><img src="img/gm06.jpg" alt="A pie slice with banana, whipped cream and peanuts"></div><div class="b"><h3>Pie by the slice</h3><span>Whipped cream, banana and peanuts on top</span><em>The name on the door</em></div></article>
+    <article class="card"><div class="im"><img src="img/gm02.jpg" alt="A chocolate tart with caramel and crumble"></div><div class="b"><h3>Chocolate &amp; caramel</h3><span>A chocolate-topped sweet with a caramel drizzle</span><em>From the case</em></div></article>
+    <article class="card"><div class="im txt s">Sonoran sausage roll</div><div class="b"><h3>Savory rolls &amp; tarts</h3><span>One reviewer will not leave town without a sonoran sausage roll</span><em>Savory side</em></div></article>
+    <article class="card"><div class="im"><img src="img/gm01.jpg" alt="A savory crepe filled with egg"></div><div class="b"><h3>Breakfast croissants</h3><span>Eggs and cheese, a croissant on the side</span><em>All morning</em></div></article>
+    <article class="card"><div class="im"><img src="img/gm09.jpg" alt="The pastry case at Passion Pie Cafe"></div><div class="b"><h3>Gluten-free goodies</h3><span>&ldquo;Genuinely wonderful,&rdquo; says one regular</span><em>Ask at the counter</em></div></article>
+  </div>
+  <p class="hint">Coffee, tea, prickly pear tea &amp; plant-based options too</p>
+  <div class="shade"></div>
+</section>
+
+<section class="sl notes" id="notes">
+  <div class="hh">
+    <h2>Stuck to<br><i>the wall</i></h2>
+    <div class="sc"><b>4.6</b><span>★★★★★ · 836 reviews on Google</span></div>
+  </div>
+  <div class="pad">
+    <figure class="w2" style="--r:-1.2deg"><blockquote>&ldquo;Easily our favorite eatery in town and always a pleasure to visit. Cool vibe and delicious food.&rdquo;</blockquote><figcaption>Maja Hawkes · Google</figcaption></figure>
+    <figure style="--r:1.6deg"><blockquote>&ldquo;Creative drinks, like prickly pear tea and many plant based options.&rdquo;</blockquote><figcaption>Maja Hawkes · Google</figcaption></figure>
+    <figure style="--r:-1.8deg"><blockquote>&ldquo;The pastry selection is great, too.&rdquo;</blockquote><figcaption>Maja Hawkes · Google</figcaption></figure>
+    <figure style="--r:1.2deg"><blockquote>&ldquo;Great gluten-free options, service was great. Amazing atmosphere, food tastes great!&rdquo;</blockquote><figcaption>Kathleen Defnet · Google</figcaption></figure>
+    <figure class="w2" style="--r:-.8deg"><blockquote>&ldquo;Every time we come through town I always make sure to stop here to eat and get the best coffee I&rsquo;ve ever had.&rdquo;</blockquote><figcaption>Kimberly Clark · Google</figcaption></figure>
+    <figure style="--r:1.9deg"><blockquote>&ldquo;Both were delicious and filling for a great price.&rdquo;</blockquote><figcaption>Arisana Tolomei · Google</figcaption></figure>
+  </div>
+  <div class="shade"></div>
+</section>
+
+<section class="sl stop" id="stop">
+  <img src="img/gm04.jpg" alt="The counter and pastry case at Passion Pie Cafe">
+  <div class="box">
+    <div>
+      <p class="kick">Come on in</p>
+      <h2>Main Avenue, <i>T or C</i></h2>
+      <p>406 Main Ave, Truth or Consequences, NM 87901</p>
+      <div class="row"><a class="bt" href="tel:+15758946848">(575) 894-6848</a><a class="bt" href="https://www.google.com/maps/search/?api=1&query=Passion+Pie+Cafe+406+Main+Ave+Truth+or+Consequences+NM">Directions</a></div>
+      <p class="nb">Holiday hours may differ, so call ahead.</p>
+    </div>
+    <div>
+      <p class="kick">Hours</p>
+      <table>
+        <tr><td>Monday to Wednesday</td><td>Closed</td></tr>
+        <tr><td>Thursday</td><td>7 am to 1 pm</td></tr>
+        <tr><td>Friday</td><td>7 am to 1 pm</td></tr>
+        <tr><td>Saturday</td><td>7 am to 1 pm</td></tr>
+        <tr><td>Sunday</td><td>7 am to 1 pm</td></tr>
+      </table>
+    </div>
+  </div>
+  <div class="shade"></div>
+</section>
+<footer class="ft">Passion Pie Cafe · Truth or Consequences, New Mexico</footer>
+
+<script src="../fx/fx.js"></script>
+<script>
+(()=>{const mob=()=>matchMedia('(max-width:820px)').matches;
+const S=[...document.querySelectorAll('.sl')];
+const pin=()=>S.forEach(s=>s.style.top=mob()?'':Math.min(0,innerHeight-s.offsetHeight)+'px');
+function tick(){if(mob())return;S.forEach((s,i)=>{const n=S[i+1];if(!n)return;
+const k=Math.min(1,Math.max(0,1-n.getBoundingClientRect().top/innerHeight));
+s.style.setProperty('--k',k.toFixed(3));s.style.transform=`scale(${(1-k*.06).toFixed(4)})`})}
+pin();tick();addEventListener('resize',()=>{pin();tick()});addEventListener('load',()=>{pin();tick()});addEventListener('scroll',tick,{passive:true});
+const t=document.getElementById('rail');let down=false,sx=0,sl=0;
+t.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse')return;down=true;sx=e.clientX;sl=t.scrollLeft;t.classList.add('down')});
+addEventListener('pointerup',()=>{down=false;t.classList.remove('down')});
+t.addEventListener('pointermove',e=>{if(!down)return;const dx=e.clientX-sx;if(Math.abs(dx)>4)window.__dragged=true;t.scrollLeft=sl-dx});
+})();
+</script>
+</body>
+</html>
