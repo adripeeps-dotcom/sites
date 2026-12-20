@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="en">
+<head><meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Grandma's House Cafe · Lancaster, South Carolina</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,900;1,400;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../fx/fx.css">
+<style>
+:root{--plum:#43212f;--plum2:#2f1520;--rose:#c9959b;--blush:#efd9d6;--cream:#f8f1ea;--mocha:#9c7260;--berry:#8c3b4f;--ink:#241619}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--cream);color:var(--ink);font-family:'Jost',system-ui,sans-serif;font-weight:300;line-height:1.65;overflow-x:clip}
+img{display:block}
+.pf{font-family:'Playfair Display',Georgia,serif}
+.tag{font-size:12px;letter-spacing:.34em;text-transform:uppercase;font-weight:400}
+.pill{display:inline-block;padding:12px 22px;border:1px solid currentColor;border-radius:2px;font-size:12px;font-weight:400;letter-spacing:.26em;text-transform:uppercase;color:inherit;text-decoration:none;transition:background .3s,color .3s,border-color .3s}
+.pill:hover{background:var(--rose);border-color:var(--rose);color:var(--plum2)}
+
+/* top bar */
+.bar{position:fixed;z-index:800;top:16px;left:22px;right:22px;display:flex;align-items:center;justify-content:space-between;padding:10px 12px 10px 22px;border:1px solid rgba(239,217,214,.25);border-radius:3px;background:rgba(47,21,32,.6);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);color:var(--blush)}
+.bar .nm{font-family:'Playfair Display',serif;font-weight:600;font-size:17px}
+.bar .nm i{font-weight:400;color:var(--rose)}
+.bar .nv{display:flex;gap:28px;font-size:11px;letter-spacing:.3em;text-transform:uppercase}
+.bar .nv a{color:inherit;text-decoration:none;opacity:.8}
+.bar .pill{padding:9px 16px;font-size:11px}
+
+/* hero */
+.open{position:relative;min-height:100vh;background:var(--plum);color:var(--blush);overflow:hidden;display:grid;grid-template-columns:1.2fr .8fr;align-items:center;padding:130px 6vw 90px}
+.open:before{content:"";position:absolute;width:640px;height:640px;left:calc(var(--cx,30vw) - 320px);top:calc(var(--cy,40vh) - 320px);border-radius:50%;background:radial-gradient(circle,rgba(201,149,155,.28),rgba(201,149,155,0) 66%);pointer-events:none;transition:left .5s ease-out,top .5s ease-out}
+.open:after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,rgba(255,255,255,.02) 0 1px,transparent 1px 90px),repeating-linear-gradient(90deg,rgba(255,255,255,.02) 0 1px,transparent 1px 90px);pointer-events:none}
+.open .txt{position:relative;z-index:3}
+.open .adr{color:#dcc3c3;margin-bottom:24px}
+.open .the{font-family:'Playfair Display',serif;font-style:italic;font-size:34px;color:var(--rose);line-height:1}
+.open h1{font-family:'Playfair Display',serif;font-weight:900;font-size:min(10.5vw,168px);line-height:.92;letter-spacing:-.03em;margin:4px 0 0;--foodsize:760px}
+.open .hc{font-family:'Playfair Display',serif;font-style:italic;font-size:min(6.4vw,88px);line-height:1;margin-left:.5em;color:var(--blush)}
+.open .lede{font-family:'Playfair Display',serif;font-style:italic;font-size:21px;max-width:500px;margin:28px 0;color:#ead8d6}
+.open .info{display:inline-grid;grid-template-columns:auto auto;gap:6px 24px;padding:20px 24px;border-radius:3px;font-size:14px;align-items:center}
+.open .info small{font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:var(--rose)}
+.open .info .pill{grid-column:1/-1;text-align:center;margin-top:10px}
+.round{position:absolute;right:-16vw;top:50%;width:min(58vw,760px);aspect-ratio:1;margin-top:calc(min(58vw,760px) / -2);border-radius:50%;overflow:hidden;box-shadow:0 0 0 1px rgba(201,149,155,.6),0 0 0 20px rgba(239,217,214,.05),0 0 0 21px rgba(201,149,155,.3),0 50px 110px rgba(0,0,0,.5);animation:spin 100s linear infinite;z-index:1}
+.round img{width:100%;height:100%;object-fit:cover;transform:scale(1.2)}
+.stamp{position:absolute;z-index:4;right:calc(min(58vw,760px) - 16vw - 70px);bottom:9vh;width:150px;height:150px}
+.stamp svg{width:100%;height:100%;animation:spin 28s linear infinite}
+.stamp text{font:400 10.5px 'Jost',sans-serif;letter-spacing:.3em;fill:var(--blush);text-transform:uppercase}
+.stamp b{position:absolute;inset:0;z-index:2;display:flex;flex-direction:column;align-items:center;justify-content:center;font-family:'Playfair Display',serif;font-weight:900;font-size:38px;line-height:1;color:var(--blush)}
+.stamp b span{font:400 10px 'Jost';letter-spacing:.3em;color:var(--rose);margin-top:5px}
+.stamp:before{content:"";position:absolute;inset:22px;border-radius:50%;background:var(--plum2);border:1px solid rgba(201,149,155,.6)}
+
+/* thin band */
+.ribbon{background:var(--plum2);color:var(--blush);padding:14px 0;border-top:1px solid rgba(201,149,155,.5);border-bottom:1px solid rgba(201,149,155,.5)}
+.ribbon>div{animation-duration:60s}
+.ribbon span{font-size:13px;font-weight:300;letter-spacing:.34em;text-transform:uppercase;padding:0 22px}
+.ribbon i{color:var(--rose);font-style:normal;font-size:9px}
+
+/* statement */
+.made{padding:150px 6vw 120px;display:grid;grid-template-columns:1.3fr 1fr;gap:6vw;align-items:end}
+.made h2{font-family:'Playfair Display',serif;font-weight:900;font-size:min(9vw,136px);line-height:.94;letter-spacing:-.03em;color:var(--plum)}
+.made h2 em{display:block;font-weight:400;color:var(--berry)}
+.made blockquote{border-left:1px solid var(--mocha);padding:6px 0 6px 30px}
+.made blockquote p{font-family:'Playfair Display',serif;font-style:italic;font-size:32px;line-height:1.27;color:var(--plum)}
+.made cite{display:block;margin-top:18px;font-style:normal;font-size:12px;letter-spacing:.3em;text-transform:uppercase;color:var(--mocha)}
+.made .para{grid-column:1/-1;max-width:740px;font-size:19px;color:#4a3a3d}
+
+/* signature: the picnic basket cloth, breakfast all day */
+.cloth{position:relative;padding:140px 6vw;color:var(--plum2);background-color:#fbf4ee;background-image:linear-gradient(90deg,rgba(140,59,79,.13) 50%,transparent 50%),linear-gradient(rgba(140,59,79,.13) 50%,transparent 50%);background-size:64px 64px;overflow:hidden}
+.cloth:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(251,244,238,.0),rgba(251,244,238,.92) 55%)}
+.cloth .row{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:6vw;align-items:center}
+.cloth .pic{aspect-ratio:4/5;max-height:640px;overflow:hidden;border-radius:3px;border:1px solid rgba(67,33,47,.2);box-shadow:0 30px 70px rgba(67,33,47,.22);transform:rotate(-2.4deg)}
+.cloth .pic img{width:100%;height:100%;object-fit:cover}
+.cloth h3{font-family:'Playfair Display',serif;font-weight:900;font-size:min(8vw,118px);line-height:.92;letter-spacing:-.03em;color:var(--berry)}
+.cloth h3 em{display:block;font-weight:400;color:var(--plum)}
+.cloth p{margin-top:24px;max-width:480px;font-size:18px}
+.cloth .hrs{margin-top:28px;display:flex;gap:14px;flex-wrap:wrap}
+.cloth .hrs span{border:1px solid rgba(67,33,47,.35);padding:8px 14px;font-size:12px;letter-spacing:.24em;text-transform:uppercase;border-radius:2px;background:rgba(251,244,238,.8)}
+
+/* collage */
+.walls{padding:130px 6vw;background:var(--blush);display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:80px;gap:22px}
+.walls figure{position:relative;overflow:hidden;border-radius:3px;border:1px solid rgba(67,33,47,.18);box-shadow:0 26px 60px rgba(67,33,47,.16)}
+.walls figure img{width:100%;height:100%;object-fit:cover;transition:transform 1.4s}
+.walls figure:hover img{transform:scale(1.06)}
+.walls figcaption{position:absolute;left:0;right:0;bottom:0;padding:28px 16px 12px;background:linear-gradient(transparent,rgba(47,21,32,.78));color:#fbf4ee;font-size:12px;letter-spacing:.22em;text-transform:uppercase}
+.k1{grid-column:1/6;grid-row:1/7}.k2{grid-column:6/10;grid-row:2/6}.k3{grid-column:10/13;grid-row:1/5}.k4{grid-column:10/13;grid-row:5/9}.k5{grid-column:3/9;grid-row:7/11}
+.walls .say{grid-column:1/3;grid-row:7/11;align-self:center;font-family:'Playfair Display',serif;font-style:italic;font-size:22px;line-height:1.3;color:var(--plum)}
+.walls .say small{display:block;margin-top:12px;font:400 11px 'Jost';letter-spacing:.28em;text-transform:uppercase;color:var(--mocha);font-style:normal}
+.walls .giant{grid-column:9/13;grid-row:9/11;align-self:end;text-align:right;font-family:'Playfair Display',serif;font-weight:900;font-size:min(7.4vw,112px);line-height:.88;color:var(--plum);letter-spacing:-.03em}
+
+/* menu */
+.carte{position:relative;background:var(--plum2);color:var(--blush);padding:130px 6vw 110px}
+.carte .hd{display:grid;grid-template-columns:1fr 1fr;gap:6vw;align-items:end;margin-bottom:64px}
+.carte h2{font-family:'Playfair Display',serif;font-weight:900;font-size:min(8vw,120px);line-height:.94;letter-spacing:-.03em}
+.carte h2 i{display:block;font-weight:400;color:var(--rose)}
+.carte .hd p{font-size:17px;color:#d9c2c3;max-width:460px}
+.carte .cols{display:grid;grid-template-columns:repeat(3,1fr);gap:48px}
+.carte h3{font-size:12px;letter-spacing:.36em;text-transform:uppercase;font-weight:400;color:var(--rose);padding-bottom:14px;border-bottom:1px solid rgba(201,149,155,.4);margin-bottom:6px}
+.carte .dish{padding:16px 0;border-bottom:1px solid rgba(239,217,214,.12);transition:padding .35s,color .3s}
+.carte .dish:hover{padding-left:14px;color:#fff}
+.carte .dish b{display:block;font-family:'Playfair Display',serif;font-weight:600;font-size:23px}
+.carte .dish span{font-size:14px;color:#c9aeb0}
+.carte .ft{margin-top:44px;font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:#b89a9d}
+
+/* reviews */
+.praise{background:var(--cream)}
+.praise .hs-sticky{align-items:center}
+.praise .hs-track{align-items:stretch}
+.praise .score{flex:0 0 360px;display:flex;flex-direction:column;justify-content:center;color:var(--plum)}
+.praise .score b{font-family:'Playfair Display',serif;font-weight:900;font-size:190px;line-height:.9;letter-spacing:-.04em;color:var(--berry)}
+.praise .score .st{color:var(--mocha);letter-spacing:.3em;font-size:22px}
+.praise .score span{font-size:12px;letter-spacing:.3em;text-transform:uppercase;margin-top:12px}
+.praise .quote{flex:0 0 420px;background:#fff;border:1px solid rgba(67,33,47,.15);border-radius:3px;padding:44px 36px;box-shadow:0 22px 50px rgba(67,33,47,.1);display:flex;flex-direction:column;justify-content:space-between}
+.praise .quote:nth-child(even){background:var(--blush)}
+.praise .quote p{font-family:'Playfair Display',serif;font-style:italic;font-size:27px;line-height:1.3;color:var(--plum)}
+.praise .quote small{margin-top:28px;font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:var(--mocha)}
+
+/* visit */
+.drop{position:relative;min-height:100vh;display:flex;align-items:center;justify-content:flex-end;padding:100px 6vw}
+.drop>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.drop:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(47,21,32,.1),rgba(47,21,32,.62));z-index:1}
+.drop .glass{position:relative;z-index:2;max-width:520px;padding:40px;border-radius:3px;color:var(--cream);background:rgba(47,21,32,.5)}
+.drop h2{font-family:'Playfair Display',serif;font-weight:900;font-size:56px;line-height:1;margin:10px 0 14px}
+.drop h2 i{font-weight:400;color:var(--rose)}
+.drop table{width:100%;margin:20px 0;border-collapse:collapse;font-size:15px}
+.drop td{padding:8px 0;border-bottom:1px solid rgba(239,217,214,.2)}
+.drop td:last-child{text-align:right}
+.drop .btns{display:flex;gap:12px;flex-wrap:wrap}
+footer{background:var(--plum2);color:#b89a9d;text-align:center;padding:34px;font-size:12px;letter-spacing:.3em;text-transform:uppercase}
+
+/* phones */
+@media (max-width:820px){
+ .bar{left:10px;right:10px;top:10px;padding:8px 10px 8px 14px}.bar .nv{display:none}.bar .nm{font-size:15px}
+ .open{display:block;padding:100px 22px 70px;min-height:0}
+ .open h1{font-size:19vw}.open .hc{font-size:11vw;margin-left:.2em}
+ .open .lede{font-size:18px}
+ .round{position:relative;right:auto;top:auto;margin:40px auto 0;width:78vw;max-width:420px}
+ .stamp{position:absolute;right:16px;bottom:24px;width:110px;height:110px}
+ .stamp b{font-size:28px}
+ .made{display:block;padding:80px 22px}.made h2{font-size:15vw}.made blockquote{margin-top:34px}.made blockquote p{font-size:25px}.made .para{margin-top:28px;font-size:17px}
+ .cloth{padding:80px 22px}.cloth:before{background:rgba(251,244,238,.86)}.cloth .row{display:block}.cloth .pic{max-height:420px;margin-bottom:40px}.cloth h3{font-size:16vw}
+ .walls{display:flex;flex-direction:column;gap:16px;padding:70px 22px}.walls figure{height:240px}.walls .say{font-size:20px}.walls .giant{font-size:14vw;text-align:left}
+ .carte{padding:80px 22px}.carte .hd{display:block}.carte h2{font-size:15vw}.carte .hd p{margin-top:20px}.carte .cols{display:block}.carte .cols section{margin-top:34px}
+ .praise .score{flex:0 0 70vw}.praise .score b{font-size:120px}.praise .quote{flex:0 0 82vw;padding:30px 24px}.praise .quote p{font-size:22px}
+ .drop{display:block;padding:0}.drop>img{position:relative;height:300px}.drop:before{display:none}.drop .glass{max-width:none;border-radius:0;padding:34px 22px;background:var(--plum2)}.drop h2{font-size:40px}
+}
+</style>
+</head>
+<body data-book="book.html" data-pvlabel="A preview made for The Grandma's House Cafe">
+
+<header class="bar">
+  <span class="nm">The Grandma's <i>House Cafe</i></span>
+  <nav class="nv"><a href="#menu">Menu</a><a href="#words">Reviews</a><a href="#visit">Visit</a></nav>
+  <a class="pill" href="tel:+18032834485">Call</a>
+</header>
+
+<section class="open">
+  <div class="txt">
+    <p class="tag adr">2704 Flat Creek Rd · Lancaster, South Carolina</p>
+    <div class="the">The</div>
+    <h1 class="split foodtext" data-food="img/gm03.jpg">Grandma's</h1>
+    <div class="hc">House Cafe</div>
+    <p class="lede">Homemade pasta, breakfast all day, a big menu with something for everyone, and desserts you can't leave without.</p>
+    <div class="info glass">
+      <small>Mon &amp; Tue</small><span>11 am to 9 pm</span>
+      <small>Wed to Sat</small><span>9 am to 9 pm</span>
+      <small>Sunday</small><span>9 am to 7 pm</span>
+      <a class="pill" href="#menu">See the menu</a>
+    </div>
+  </div>
+  <div class="round"><img src="img/gm04.jpg" alt="Blackened salmon with lemon from The Grandma's House Cafe"></div>
+  <div class="stamp">
+    <svg viewBox="0 0 150 150" aria-hidden="true"><defs><path id="rg" d="M75,75 m-62,0 a62,62 0 1,1 124,0 a62,62 0 1,1 -124,0"/></defs><text><textPath href="#rg">374 Google reviews · Lancaster SC ·</textPath></text></svg>
+    <b>4.5<span>Stars</span></b>
+  </div>
+</section>
+
+<div class="ribbon marq"><div>
+  <span>Homemade pasta</span><i>●</i><span>Philly cheesesteak</span><i>●</i><span>Breakfast all day</span><i>●</i><span>Chicken carbonara</span><i>●</i><span>Mozzarella sticks</span><i>●</i><span>Lobster ravioli</span><i>●</i><span>Cheesecake</span><i>●</i><span>Tiramisu</span><i>●</i>
+  <span>Homemade pasta</span><i>●</i><span>Philly cheesesteak</span><i>●</i><span>Breakfast all day</span><i>●</i><span>Chicken carbonara</span><i>●</i><span>Mozzarella sticks</span><i>●</i><span>Lobster ravioli</span><i>●</i><span>Cheesecake</span><i>●</i><span>Tiramisu</span><i>●</i>
+</div></div>
+
+<section class="made">
+  <h2 data-reveal>Made with love<em>like at home</em></h2>
+  <blockquote data-reveal>
+    <p>“The food is always amazingly fresh, delicious, and clearly made with love.”</p>
+    <cite>Melissa Hatten · Google review</cite>
+  </blockquote>
+  <p class="para" data-reveal>On Flat Creek Road in Lancaster, behind the pink-lettered sign, Grandma's House puts out a surprisingly big menu: Italian pasta dishes, steaks, burritos, sandwiches, salads and a long case of desserts, with plenty of room for the whole family.</p>
+</section>
+
+<section class="cloth">
+  <div class="row">
+    <div class="pic" data-reveal><img src="img/gm01.jpg" alt="Fried potatoes and toast at The Grandma's House Cafe"></div>
+    <div>
+      <h3 data-reveal>Breakfast,<em>all day long.</em></h3>
+      <p data-reveal>Pancakes, fried potatoes, eggs, bacon and grits, whenever the craving hits. Pull up a seat any day of the week.</p>
+      <div class="hrs" data-reveal><span>Wed to Sat · 9 am</span><span>Sun · 9 am</span><span>Mon &amp; Tue · 11 am</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="walls">
+  <figure class="k1 tilt" data-reveal><img src="img/gm00.jpg" alt="The front of The Grandma's House Cafe"><figcaption>The pink-lettered front</figcaption></figure>
+  <figure class="k2 tilt" data-reveal><img src="img/gm03.jpg" alt="A red-checkered basket of cheesy wings with lemon"><figcaption>Baskets, lemon, sauce</figcaption></figure>
+  <figure class="k3 tilt" data-reveal><img src="img/gm07.jpg" alt="Boxed desserts from the cafe"><figcaption>The dessert case</figcaption></figure>
+  <figure class="k4 tilt" data-reveal><img src="img/gm04.jpg" alt="Blackened salmon with lemon"><figcaption>Blackened salmon</figcaption></figure>
+  <figure class="k5 tilt" data-reveal><img src="img/gm09.jpg" alt="Club sandwich with hash browns"><figcaption>Club sandwich</figcaption></figure>
+  <p class="say" data-reveal>“Everything is homemade, including the pasta!”<small>Casey Robinson · Google</small></p>
+  <div class="giant" data-speed=".08">Pasta,<br>pancakes,<br>pie.</div>
+</section>
+
+<section class="carte hoverlist" id="menu">
+  <div class="hd">
+    <h2>Something<i>for everyone</i></h2>
+    <p>A taste of the menu, drawn from the dishes reviewers name most: homemade pasta, cafe classics, breakfast and sweets.</p>
+  </div>
+  <div class="cols">
+    <section>
+      <h3>Pasta &amp; Italian</h3>
+      <div class="dish" data-img="img/gm04.jpg"><b>Chicken carbonara</b><span>Homemade pasta, a reviewer favorite</span></div>
+      <div class="dish"><b>Chicken alfredo</b><span>Creamy and made in house</span></div>
+      <div class="dish"><b>Lobster ravioli</b><span>Another one reviewers call out by name</span></div>
+      <div class="dish"><b>Cajun pasta</b><span>A regular pick in the reviews</span></div>
+      <div class="dish"><b>Sweet cheesy bread</b><span>Starter or side, loved by regulars</span></div>
+    </section>
+    <section>
+      <h3>From the grill &amp; kitchen</h3>
+      <div class="dish" data-img="img/gm09.jpg"><b>Philly cheesesteak</b><span>Tender steak with melted cheese</span></div>
+      <div class="dish" data-img="img/gm08.jpg"><b>Chicken tenders &amp; fries</b><span>Crisp, golden, with dipping sauce</span></div>
+      <div class="dish"><b>Ribeye</b><span>A top mention in the reviews</span></div>
+      <div class="dish"><b>Ranch burrito</b><span>Fresh and loaded</span></div>
+      <div class="dish"><b>Mozzarella sticks</b><span>A must-have starter</span></div>
+      <div class="dish"><b>Caesar salad</b><span>Very good, say reviewers</span></div>
+    </section>
+    <section>
+      <h3>Breakfast &amp; sweets</h3>
+      <div class="dish" data-img="img/gm01.jpg"><b>Fried potatoes &amp; eggs</b><span>With bacon, pancakes or grits, all day</span></div>
+      <div class="dish" data-img="img/gm06.jpg"><b>Chilaquiles plate</b><span>Eggs, black beans, avocado and salsa</span></div>
+      <div class="dish" data-img="img/gm07.jpg"><b>Cheesecake</b><span>From the dessert case</span></div>
+      <div class="dish"><b>Tiramisu</b><span>Delicious, says one reviewer</span></div>
+    </section>
+  </div>
+  <p class="ft">Ask the staff for today's full menu</p>
+</section>
+
+<section class="praise hs" id="words">
+  <div class="hs-sticky">
+    <div class="hs-track">
+      <div class="score"><b>4.5</b><div class="st">★★★★★</div><span>374 reviews on Google</span></div>
+      <article class="quote"><p>“This place is amazing, from the service, portions, price and atmosphere.”</p><small>Google review</small></article>
+      <article class="quote"><p>“The Philly cheesesteak is hands down one of my favorite dishes on the menu!”</p><small>Jose Meza · Google</small></article>
+      <article class="quote"><p>“If you're looking for a hidden gem in Lancaster, SC, Grandma's House Cafe is it!”</p><small>Melissa Hatten · Google</small></article>
+      <article class="quote"><p>“Everything was cooked perfectly and had that true homemade, comfort food feel that you just don't find everywhere anymore.”</p><small>Charlene Forrest · Google</small></article>
+      <article class="quote"><p>“It's really cute inside! ... It looks very clean and calm inside!”</p><small>Casey Robinson · Google</small></article>
+      <article class="quote"><p>“We loved dining here! Great food and service. Fresh and flavorful!”</p><small>Honey Gold · Google</small></article>
+    </div>
+  </div>
+</section>
+
+<section class="drop" id="visit">
+  <img src="img/gm00.jpg" alt="The front of The Grandma's House Cafe on Flat Creek Road">
+  <div class="glass">
+    <p class="tag">Come on in</p>
+    <h2>Flat Creek Rd, <i>Lancaster</i></h2>
+    <p>2704 Flat Creek Rd, Lancaster, SC 29720</p>
+    <table>
+      <tr><td>Monday &amp; Tuesday</td><td>11 am to 9 pm</td></tr>
+      <tr><td>Wednesday to Saturday</td><td>9 am to 9 pm</td></tr>
+      <tr><td>Sunday</td><td>9 am to 7 pm</td></tr>
+    </table>
+    <div class="btns"><a class="pill" href="tel:+18032834485">(803) 283-4485</a><a class="pill" href="https://www.google.com/maps/place/The+Grandma's+House+Cafe/@34.7025956,-80.6924612,17z">Directions</a></div>
+  </div>
+</section>
+
+<footer>The Grandma's House Cafe · Lancaster, South Carolina</footer>
+<script src="../fx/fx.js"></script>
+</body>
+</html>
