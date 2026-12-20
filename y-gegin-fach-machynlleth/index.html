@@ -200,13 +200,10 @@ nav .call{padding:9px 16px;font-size:11px}
       <p class="eb">Come by</p>
       <h2>On Heol <em>Maengwyn.</em></h2>
       <p class="adr">39 Heol Maengwyn, Machynlleth SY20 8EB</p>
-      <p class="open" id="openNow">Hours below</p>
+      <p class="open">Croeso · Welcome</p>
       <table id="hrs">
-        <tr data-d="1"><td>Monday</td><td>9 am to 4 pm</td></tr>
-        <tr data-d="2"><td>Tuesday</td><td>Closed</td></tr>
-        <tr data-d="3"><td>Wednesday</td><td>9 am to 4 pm</td></tr>
-        <tr data-d="0"><td>Sunday</td><td>10 am to 4 pm</td></tr>
-        <tr><td>Thursday to Saturday</td><td>Call to check</td></tr>
+        <tr><td>Sunday</td><td>10 am to 4 pm</td></tr>
+        <tr><td>Monday to Saturday</td><td>Ring for today's hours</td></tr>
       </table>
       <a class="btn" href="tel:+441654703679">01654 703679</a>
     </div>
@@ -223,12 +220,6 @@ const r=document.getElementById('reel');let dn=false,sx=0,sl=0;
 r.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse')return;dn=true;sx=e.clientX;sl=r.scrollLeft;r.classList.add('grabbing')});
 addEventListener('pointermove',e=>{if(!dn)return;const d=e.clientX-sx;if(Math.abs(d)>4)window.__dragged=true;r.scrollLeft=sl-d});
 addEventListener('pointerup',()=>{dn=false;r.classList.remove('grabbing')});
-const f=new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/London',weekday:'short',hour:'numeric',minute:'numeric',hour12:false}).formatToParts(new Date());
-const wd=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(f.find(x=>x.type==='weekday').value),h=+f.find(x=>x.type==='hour').value%24+(+f.find(x=>x.type==='minute').value)/60;
-document.querySelectorAll('#hrs tr').forEach(t=>{if(t.dataset.d!==undefined&&+t.dataset.d===wd)t.classList.add('now')});
-const o={0:[10,16],1:[9,16],3:[9,16]}[wd];
-if(o)document.getElementById('openNow').textContent=h>=o[0]&&h<o[1]?'Open now · until 4 pm':'Closed now · Machynlleth time';
-else if(wd===2)document.getElementById('openNow').textContent='Closed on Tuesdays';
 })();
 </script>
 </body>
