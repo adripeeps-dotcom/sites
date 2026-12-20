@@ -1,0 +1,317 @@
+<!doctype html>
+<html lang="en">
+<head><meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jamie's Diner · Tyrone, PA</title>
+<meta name="description" content="Jamie's Diner, a smalltown diner at 1302 Pennsylvania Ave in Tyrone, PA. Breakfast, lunch and dinner, open daily.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Figtree:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../fx/fx.css">
+<style>
+:root{
+  --wine:#4f1d27; --wine2:#3a141c; --ink:#16110f; --cream:#f3ece1; --paper:#faf6ef;
+  --ember:#b4703c; --ash:#8a7f78; --rule:rgba(22,17,15,.14); --ruleL:rgba(243,236,225,.2);
+  --serif:'Instrument Serif',Georgia,serif; --sans:'Figtree',system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--cream);color:var(--ink);font-family:var(--sans);font-weight:300;line-height:1.65;-webkit-font-smoothing:antialiased}
+img{display:block}
+a{color:inherit;text-decoration:none}
+em{font-style:italic}
+
+/* top bar */
+.bar{position:fixed;top:18px;left:28px;right:28px;z-index:800;display:flex;align-items:center;justify-content:space-between;padding:12px 14px 12px 24px;border:1px solid var(--ruleL);border-radius:3px;background:rgba(30,14,18,.52);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);color:var(--cream)}
+.bar .mark{font-family:var(--serif);font-size:24px;letter-spacing:.01em;line-height:1}
+.bar .mark i{color:#d9a274;font-style:italic}
+.bar .links{display:flex;gap:30px;font-size:12px;letter-spacing:.2em;text-transform:uppercase;font-weight:400}
+.bar .links a{opacity:.8;transition:opacity .3s}
+.bar .links a:hover{opacity:1}
+.bar .call{font-size:11.5px;letter-spacing:.2em;text-transform:uppercase;font-weight:500;border:1px solid rgba(243,236,225,.55);padding:10px 18px;border-radius:2px;transition:background .3s,color .3s}
+.bar .call:hover{background:var(--cream);color:var(--wine)}
+
+/* hero */
+.open{position:relative;height:100vh;min-height:640px;color:var(--cream);overflow:hidden;background:var(--ink)}
+.open .kb img{filter:saturate(.9) brightness(.86)}
+.open .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(22,17,15,.45) 0%,rgba(22,17,15,.05) 35%,rgba(40,12,18,.78) 100%)}
+.open .copy{position:absolute;left:6vw;right:6vw;bottom:9vh;display:grid;grid-template-columns:1fr auto;align-items:end;gap:40px}
+.open .kick{font-size:12px;letter-spacing:.32em;text-transform:uppercase;font-weight:400;margin-bottom:18px;display:flex;align-items:center;gap:14px}
+.open .kick:before{content:"";width:46px;height:1px;background:currentColor;opacity:.7}
+.open h1{font-family:var(--serif);font-weight:400;font-size:clamp(70px,11.5vw,184px);line-height:.88;letter-spacing:-.015em}
+.open .say{font-family:var(--serif);font-style:italic;font-size:clamp(22px,2.3vw,34px);margin-top:16px;color:#ecd3bd}
+.ring{width:170px;height:170px;position:relative;flex:none}
+.ring svg{width:100%;height:100%;animation:spin 26s linear infinite}
+.ring text{font:400 10.5px var(--sans);letter-spacing:.34em;text-transform:uppercase;fill:var(--cream)}
+.ring .mid{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+.ring .mid b{font-family:var(--serif);font-weight:400;font-size:46px;line-height:1}
+.ring .mid small{font-size:10px;letter-spacing:.22em;text-transform:uppercase;opacity:.8;margin-top:4px}
+.ring:before{content:"";position:absolute;inset:26px;border:1px solid var(--ruleL);border-radius:50%}
+
+/* hairline dish ticker */
+.marq.ticker{background:var(--wine2);color:#e9d8c6;border-top:1px solid rgba(233,216,198,.22);border-bottom:1px solid rgba(233,216,198,.22);padding:14px 0;font-size:13px;letter-spacing:.26em;text-transform:uppercase;font-weight:300}
+.ticker span{padding:0 26px}
+.ticker span.dot{padding:0;color:#c9895a}
+
+/* welcome */
+.hello{padding:150px 8vw 120px;display:grid;grid-template-columns:1.1fr .9fr;gap:8vw;align-items:start}
+.hello .lab,.sec-lab{font-size:11.5px;letter-spacing:.32em;text-transform:uppercase;color:var(--ember);font-weight:500;display:block;margin-bottom:26px}
+.hello h2{font-family:var(--serif);font-weight:400;font-size:clamp(46px,5.6vw,88px);line-height:1;letter-spacing:-.01em;color:var(--wine)}
+.hello h2 em{color:var(--ember)}
+.hello .txt{padding-top:44px;font-size:18px;max-width:440px;color:#3b302b}
+.hello .txt p+p{margin-top:18px}
+.facts{margin-top:40px;border-top:1px solid var(--rule)}
+.facts div{display:flex;justify-content:space-between;gap:20px;padding:15px 0;border-bottom:1px solid var(--rule);font-size:14px}
+.facts div span:first-child{letter-spacing:.18em;text-transform:uppercase;font-size:11.5px;color:var(--ash);font-weight:400;padding-top:2px}
+
+/* checker hairline */
+.check{height:18px;background:repeating-conic-gradient(var(--ink) 0 25%,transparent 0 50%) 0 0/18px 18px;opacity:.09;margin:0 8vw}
+
+/* parallax collage */
+.col{position:relative;height:1880px;margin:60px 0 0}
+.col .ph{position:absolute;overflow:hidden;border-radius:3px;box-shadow:0 24px 60px rgba(40,18,14,.16)}
+.col .ph img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.2,.8,.2,1)}
+.col .ph:hover img{transform:scale(1.05)}
+.col .ph figcaption{position:absolute;left:14px;bottom:12px;font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--cream);font-weight:400;text-shadow:0 1px 8px rgba(0,0,0,.5)}
+.col .w{position:absolute;font-family:var(--serif);font-weight:400;font-size:clamp(90px,12vw,200px);line-height:.85;color:var(--wine);letter-spacing:-.02em;white-space:nowrap;z-index:2;pointer-events:none}
+.col .w.it{font-style:italic;color:var(--ember)}
+.col .w.ghost{color:transparent;-webkit-text-stroke:1px var(--wine)}
+.p1{left:6vw;top:0;width:30vw;height:40vw}
+.p2{right:7vw;top:120px;width:38vw;height:27vw}
+.p3{left:38vw;top:700px;width:24vw;height:34vw}
+.p4{left:5vw;top:1130px;width:34vw;height:25vw}
+.p5{right:6vw;top:1000px;width:27vw;height:38vw}
+.w1{left:30vw;top:560px}
+.w2{right:5vw;top:860px}
+.w3{left:9vw;top:1560px}
+
+/* hover menu: a guest check */
+.menu{background:var(--paper);padding:140px 8vw 130px;border-top:1px solid var(--rule)}
+.menu-head{display:flex;justify-content:space-between;align-items:end;gap:40px;margin-bottom:60px}
+.menu-head h2{font-family:var(--serif);font-weight:400;font-size:clamp(48px,6vw,96px);line-height:.95;color:var(--wine)}
+.menu-head p{max-width:330px;font-size:15px;color:#5a4c45}
+.ticket{border:1px solid var(--rule);border-radius:3px;background:#fffdf8;box-shadow:0 18px 50px rgba(60,30,20,.07)}
+.ticket .tt{display:flex;justify-content:space-between;padding:16px 28px;border-bottom:1px solid var(--rule);font-size:11px;letter-spacing:.26em;text-transform:uppercase;color:var(--ash);font-weight:400}
+.dish{display:grid;grid-template-columns:70px 1fr auto;align-items:baseline;gap:20px;padding:26px 28px;border-bottom:1px solid var(--rule);transition:background .35s,padding .35s}
+.dish:last-child{border-bottom:0}
+.dish .no{font-size:12px;letter-spacing:.16em;color:var(--ash)}
+.dish h3{font-family:var(--serif);font-weight:400;font-size:clamp(28px,3vw,44px);line-height:1.05;color:var(--ink);transition:color .35s}
+.dish h3 small{display:block;font-family:var(--sans);font-size:14px;color:#6b5d55;margin-top:6px;letter-spacing:0}
+.dish .tag{font-size:11px;letter-spacing:.22em;text-transform:uppercase;border:1px solid var(--rule);padding:7px 12px;border-radius:2px;color:#6b5d55;white-space:nowrap}
+.dish:hover{background:#f6ede2;padding-left:40px}
+.dish:hover h3{color:var(--wine)}
+.menu .float{width:300px;height:380px;border-radius:3px}
+.menu .note{margin-top:28px;font-size:14px;color:#6b5d55;display:flex;gap:12px;align-items:center}
+.menu .note:before{content:"";width:30px;height:1px;background:var(--ember)}
+
+/* numbers */
+.nums{background:var(--wine);color:var(--cream);display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--ruleL)}
+.nums div{padding:56px 3vw;border-right:1px solid var(--ruleL)}
+.nums div:last-child{border-right:0}
+.nums b{display:block;font-family:var(--serif);font-weight:400;font-size:clamp(44px,5vw,76px);line-height:1}
+.nums span{display:block;margin-top:12px;font-size:11.5px;letter-spacing:.24em;text-transform:uppercase;opacity:.75;font-weight:400}
+
+/* sideways reviews */
+.words{background:var(--ink);color:var(--cream)}
+.words .hs-track{align-items:center}
+.words .intro{flex:0 0 380px;display:flex;flex-direction:column;justify-content:center;padding-right:30px}
+.words .intro h2{font-family:var(--serif);font-weight:400;font-size:clamp(48px,5vw,80px);line-height:.95}
+.words .intro h2 em{color:#d9a274}
+.words .intro p{margin-top:22px;font-size:15px;opacity:.7}
+.rv{flex:0 0 430px;height:min(480px,68vh);border:1px solid var(--ruleL);border-radius:3px;padding:40px 36px;display:flex;flex-direction:column;justify-content:space-between;background:linear-gradient(160deg,rgba(255,255,255,.04),rgba(255,255,255,0));transition:border-color .4s,transform .4s}
+.rv:hover{border-color:rgba(217,162,116,.6);transform:translateY(-6px)}
+.rv .st{color:#d9a274;letter-spacing:.3em;font-size:12px}
+.rv q{font-family:var(--serif);font-size:30px;line-height:1.18;quotes:none;margin:26px 0}
+.rv q:before{content:"\201C";color:#d9a274}
+.rv q:after{content:"\201D";color:#d9a274}
+.rv cite{font-style:normal;font-size:12px;letter-spacing:.2em;text-transform:uppercase;opacity:.7;font-weight:400}
+.rv.ph{padding:0;overflow:hidden;border:0}
+.rv.ph img{width:100%;height:100%;object-fit:cover}
+
+/* visit */
+.visit{position:relative;min-height:100vh;display:flex;align-items:center;padding:120px 8vw;color:var(--cream);overflow:hidden}
+.visit .bg{position:absolute;inset:-12% 0;background:url(img/gm00.jpg) center/cover;filter:brightness(.55) saturate(.85)}
+.visit .bg:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(58,20,28,.7),rgba(22,17,15,.2))}
+.visit .panel{position:relative;z-index:2;width:min(560px,100%);padding:48px 46px;border-radius:4px}
+.visit h2{font-family:var(--serif);font-weight:400;font-size:clamp(46px,5vw,74px);line-height:.95}
+.visit h2 em{color:#e4b48a}
+.visit .rows{margin-top:30px;border-top:1px solid var(--ruleL)}
+.visit .rows div{display:grid;grid-template-columns:120px 1fr;gap:16px;padding:15px 0;border-bottom:1px solid var(--ruleL);font-size:15.5px}
+.visit .rows span{font-size:11px;letter-spacing:.24em;text-transform:uppercase;opacity:.7;padding-top:3px;font-weight:400}
+.visit .btns{display:flex;gap:12px;margin-top:30px;flex-wrap:wrap}
+.visit .btns a{font-size:11.5px;letter-spacing:.22em;text-transform:uppercase;font-weight:500;border:1px solid rgba(243,236,225,.6);padding:14px 22px;border-radius:2px;transition:background .3s,color .3s}
+.visit .btns a.fill{background:var(--cream);color:var(--wine);border-color:var(--cream)}
+.visit .btns a:hover{background:var(--cream);color:var(--wine)}
+
+footer{background:var(--wine2);color:#d8c7b7;padding:60px 8vw 110px;display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;font-size:13px}
+footer .big{font-family:var(--serif);font-size:clamp(40px,6vw,92px);line-height:.9;color:var(--cream)}
+footer .big i{color:#d9a274}
+
+@media (max-width:820px){
+  .bar{left:12px;right:12px;top:12px;padding:9px 9px 9px 16px}
+  .bar .links{display:none}
+  .bar .mark{font-size:20px;white-space:nowrap}
+  .bar .call{font-size:10.5px;padding:9px 12px;letter-spacing:.12em;white-space:nowrap}
+  .ring .mid small{font-size:8px;letter-spacing:.12em}
+  .open{min-height:600px;height:92vh}
+  .open .copy{left:22px;right:22px;bottom:96px;grid-template-columns:1fr;gap:26px}
+  .open h1{font-size:19vw}
+  .open .kick{font-size:10.5px;letter-spacing:.24em}
+  .ring{width:120px;height:120px}
+  .ring text{font-size:9.5px}
+  .ring .mid b{font-size:32px}
+  .ring:before{inset:20px}
+  .marq.ticker{font-size:11.5px;padding:12px 0}
+  .ticker span{padding:0 16px}
+  .hello{grid-template-columns:1fr;padding:90px 22px 70px;gap:10px}
+  .hello .txt{padding-top:16px;font-size:16.5px}
+  .check{margin:0 22px}
+  .col{margin-top:20px}
+  .col .w{white-space:normal}
+  .menu{padding:90px 18px}
+  .menu-head{flex-direction:column;align-items:flex-start;gap:16px;margin-bottom:36px}
+  .ticket .tt{padding:14px 16px;font-size:10px;letter-spacing:.18em}
+  .dish{grid-template-columns:34px 1fr;gap:10px;padding:20px 16px}
+  .dish .tag{grid-column:2;justify-self:start;margin-top:6px;font-size:10px}
+  .dish:hover{padding-left:16px}
+  .dish h3{font-size:27px}
+  .nums{grid-template-columns:1fr 1fr}
+  .nums div{padding:34px 22px;border-bottom:1px solid var(--ruleL)}
+  .nums div:nth-child(2n){border-right:0}
+  .words .intro{padding:0 4px}
+  .rv{padding:30px 24px}
+  .rv q{font-size:25px}
+  .rv{height:auto}
+  .rv.ph{min-height:320px !important}
+  .visit{padding:90px 16px 110px;min-height:0}
+  .visit .panel{padding:32px 22px}
+  .visit .rows div{grid-template-columns:1fr;gap:4px}
+  footer{padding:50px 22px 110px}
+}
+</style>
+</head>
+<body data-book="book.html" data-pvlabel="A preview made for Jamie's Diner">
+
+<header class="bar">
+  <a class="mark" href="#top">Jamie's <i>Diner</i></a>
+  <nav class="links"><a href="#menu">Menu</a><a href="#reviews">Reviews</a><a href="#visit">Visit</a></nav>
+  <a class="call" href="tel:+18146829944" data-cursor="call">(814) 682-9944</a>
+</header>
+
+<section class="open" id="top">
+  <div class="kb">
+    <img src="img/gm09.jpg" alt="Cheese omelet with home fries and toast at Jamie's Diner">
+    <img src="img/gm04.jpg" alt="The checkerboard dining room at Jamie's Diner">
+    <img src="img/gm05.jpg" alt="A full breakfast plate at Jamie's Diner">
+  </div>
+  <div class="veil"></div>
+  <div class="copy">
+    <div>
+      <p class="kick">Smalltown diner · Tyrone, PA</p>
+      <h1 class="split">Jamie's Diner</h1>
+      <p class="say" data-reveal>Relax, we'll do the cooking.</p>
+    </div>
+    <div class="ring" data-cursor="4.3">
+      <svg viewBox="0 0 170 170" aria-hidden="true"><defs><path id="rp" d="M85,85 m-70,0 a70,70 0 1,1 140,0 a70,70 0 1,1 -140,0"/></defs>
+        <text><textPath href="#rp">Breakfast · Lunch · Dinner · Open daily ·</textPath></text></svg>
+      <div class="mid"><b>4.3</b><small>100 on Google</small></div>
+    </div>
+  </div>
+</section>
+
+<div class="marq ticker" aria-hidden="true"><div>
+  <span>Cheese omelet</span><span class="dot">✦</span><span>Home fries</span><span class="dot">✦</span><span>Scrapple</span><span class="dot">✦</span><span>Breakfast burrito</span><span class="dot">✦</span><span>Loaded banana French toast</span><span class="dot">✦</span><span>Meatloaf sandwich</span><span class="dot">✦</span><span>Cheese steak sub</span><span class="dot">✦</span><span>Fresh coffee</span><span class="dot">✦</span>
+  <span>Cheese omelet</span><span class="dot">✦</span><span>Home fries</span><span class="dot">✦</span><span>Scrapple</span><span class="dot">✦</span><span>Breakfast burrito</span><span class="dot">✦</span><span>Loaded banana French toast</span><span class="dot">✦</span><span>Meatloaf sandwich</span><span class="dot">✦</span><span>Cheese steak sub</span><span class="dot">✦</span><span>Fresh coffee</span><span class="dot">✦</span>
+</div></div>
+
+<section class="hello">
+  <div data-reveal>
+    <span class="lab">On Pennsylvania Ave</span>
+    <h2>We cook so you <em>don't</em> have to.</h2>
+  </div>
+  <div class="txt" data-reveal>
+    <p>A smalltown diner in Tyrone with breakfast, lunch and dinner, open every day of the week.</p>
+    <p>Tables full of locals, a checkerboard floor, a full plate and a fresh pot of coffee. Today's special is always posted on Facebook.</p>
+    <div class="facts">
+      <div><span>Google</span><span>4.3 ★ from 100 reviews</span></div>
+      <div><span>Service</span><span>Dine-in · Takeout</span></div>
+      <div><span>Friday</span><span>Doors open at 6 AM</span></div>
+    </div>
+  </div>
+</section>
+
+<div class="check"></div>
+
+<section class="col" aria-label="Photos">
+  <figure class="ph p1" data-speed=".08"><img src="img/gm03.jpg" alt="Jamie's Diner roadside sign"><figcaption>The sign on Pennsylvania Ave</figcaption></figure>
+  <figure class="ph p2" data-speed="-.06"><img src="img/gm01.jpg" alt="Dining room full of guests"><figcaption>The dining room</figcaption></figure>
+  <span class="w w1" data-speed=".14">Relax,</span>
+  <figure class="ph p3" data-speed="-.1"><img src="img/gm06.jpg" alt="Loaded banana French toast"><figcaption>Loaded banana French toast</figcaption></figure>
+  <span class="w w2 it" data-speed="-.12">we'll do</span>
+  <figure class="ph p4" data-speed=".07"><img src="img/gm00.jpg" alt="Jamie's Diner from the parking lot"><figcaption>1302 Pennsylvania Ave</figcaption></figure>
+  <figure class="ph p5" data-speed="-.08"><img src="img/gm08.jpg" alt="Double cheeseburger with fries"><figcaption>Burger &amp; fries</figcaption></figure>
+  <span class="w w3 ghost" data-speed=".1">the cooking.</span>
+</section>
+
+<section class="menu" id="menu">
+  <div class="menu-head">
+    <div><span class="sec-lab">From the griddle &amp; the grill</span><h2 class="split">What Tyrone orders</h2></div>
+    <p data-reveal>The plates your reviewers keep naming. Hover a line to see it on the table.</p>
+  </div>
+  <div class="ticket hoverlist" data-reveal>
+    <div class="tt"><span>Guest check · Jamie's Diner</span><span>Table for you</span></div>
+    <div class="dish" data-img="img/gm09.jpg"><span class="no">01</span><h3>Cheese omelet<small>with home fries and toast</small></h3><span class="tag">Breakfast</span></div>
+    <div class="dish" data-img="img/gm06.jpg"><span class="no">02</span><h3>Loaded banana French toast<small>"seriously loaded," says one reviewer</small></h3><span class="tag">Breakfast</span></div>
+    <div class="dish" data-img="img/gm05.jpg"><span class="no">03</span><h3>Eggs, bacon, ham &amp; toast<small>home fries and a pancake on the side</small></h3><span class="tag">Breakfast</span></div>
+    <div class="dish" data-img="img/gm02.jpg"><span class="no">04</span><h3>Cheese steak sub<small>piled high on a long roll</small></h3><span class="tag">Lunch</span></div>
+    <div class="dish" data-img="img/gm08.jpg"><span class="no">05</span><h3>Double cheeseburger<small>with a heap of fries</small></h3><span class="tag">Lunch</span></div>
+    <div class="dish"><span class="no">06</span><h3>Meatloaf sandwich<small>"HOLY CROW" delicious, says a Tyrone local</small></h3><span class="tag">Lunch</span></div>
+  </div>
+  <p class="note">Scrapple and breakfast burritos too, and the day's special on Facebook.</p>
+</section>
+
+<section class="nums">
+  <div data-reveal><b>4.3</b><span>Stars on Google</span></div>
+  <div data-reveal><b>100</b><span>Google reviews</span></div>
+  <div data-reveal><b>7 AM</b><span>Open every day</span></div>
+  <div data-reveal><b>6 AM</b><span>On Fridays</span></div>
+</section>
+
+<section class="hs words" id="reviews">
+  <div class="hs-sticky">
+    <div class="hs-track">
+      <div class="intro"><span class="sec-lab">Google reviews</span><h2>Said at the <em>counter</em></h2><p>Real words from 100 Google reviews. 4.3 stars.</p></div>
+      <article class="rv"><span class="st">★★★★★</span><q>Fantastic food. Fast and friendly service. Homey atmosphere 10 of 10 experience!</q><cite>Madison Hills</cite></article>
+      <article class="rv"><span class="st">★★★★★</span><q>Food was hot, fresh and delicious. I had a cheese omelet, home fries and scrappel. Primo.</q><cite>Carl Meiss</cite></article>
+      <article class="rv ph"><img src="img/gm02.jpg" alt="Cheese steak sub at Jamie's Diner"></article>
+      <article class="rv"><span class="st">★★★★★</span><q>...Jamie's is now my go-to every week. Food is great and coffee is always fresh.</q><cite>Andrew Sault</cite></article>
+      <article class="rv"><span class="st">★★★★★</span><q>I got the meatloaf sandwich and he got the cheese steak sub, and HOLY CROW both were delicious!</q><cite>Madison Hills</cite></article>
+      <article class="rv"><span class="st">★★★★★</span><q>The loaded banana French toast was seriously loaded</q><cite>Grant Butler</cite></article>
+      <article class="rv"><span class="st">★★★★☆</span><q>...everyone was pleasant, and it was obvious they enjoyed working there.</q><cite>Martain Ferguson</cite></article>
+    </div>
+  </div>
+</section>
+
+<section class="visit" id="visit">
+  <div class="bg" data-speed=".06"></div>
+  <div class="panel glass" data-reveal>
+    <span class="sec-lab" style="color:#e4b48a">Visit</span>
+    <h2>Pull up a <em>chair.</em></h2>
+    <div class="rows">
+      <div><span>Address</span><p>1302 Pennsylvania Ave<br>Tyrone, PA 16686</p></div>
+      <div><span>Phone</span><p>(814) 682-9944</p></div>
+      <div><span>Hours</span><p>Saturday to Thursday 7 AM – 7 PM<br>Friday 6 AM – 7 PM</p></div>
+      <div><span>Meals</span><p>Breakfast, lunch &amp; dinner · Dine-in or takeout</p></div>
+    </div>
+    <div class="btns"><a class="fill" href="tel:+18146829944">Call the diner</a><a href="#visit">Directions</a></div>
+  </div>
+</section>
+
+<footer>
+  <div class="big">Jamie's <i>Diner</i></div>
+  <div>1302 Pennsylvania Ave · Tyrone, PA 16686<br>(814) 682-9944 · Open daily</div>
+</footer>
+
+<script src="../fx/fx.js"></script>
+</body>
+</html>
