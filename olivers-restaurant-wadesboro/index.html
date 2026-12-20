@@ -24,7 +24,7 @@ h1,h2,h3{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;line-hei
 .hero{display:grid;place-items:center;color:var(--cr);text-align:center;background:var(--coal2)}
 .hero .back{position:absolute;inset:0}
 .hero .back::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 50% 55%,rgba(20,16,16,.55),rgba(20,16,16,.88))}
-.hero .frame{position:relative;z-index:2;padding:9vh 5vw;width:min(980px,92vw);border:1px solid rgba(243,236,224,.28);margin:6vh 0}
+.hero .frame{position:relative;z-index:2;padding:9vh 5vw;width:min(980px,92vw);border:1px solid rgba(243,236,224,.28);margin:6vh 0;background:rgba(20,16,16,.62);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
 .hero .frame::before{content:"";position:absolute;inset:8px;border:1px solid rgba(185,154,98,.35);pointer-events:none}
 .hero .cap{color:var(--brass)}
 .hero h1{font-size:clamp(72px,12vw,190px);font-weight:500;margin:26px 0 4px}
