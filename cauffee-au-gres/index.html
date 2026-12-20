@@ -1,0 +1,417 @@
+<!doctype html>
+<html lang="en">
+<head><meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cauffee · Espresso Bar &amp; Bakery · Au Gres, Michigan</title>
+<meta name="description" content="Cauffee, espresso bar and from-scratch bakery on W Huron Rd in Au Gres, Michigan. Coffee, baked goods, bubble tea, breakfast and lunch, custom cakes and pies.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gloock&family=Newsreader:ital,opsz,wght@0,6..72,300;1,6..72,300;1,6..72,400&family=Figtree:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../fx/fx.css">
+<style>
+:root{
+  --siding:#7f9180; --sage:#55695a; --forest:#2c3f33; --ink:#1c211d;
+  --cream:#f3eee3; --paper:#faf7f0; --jam:#93443d; --blush:#e9d7cf; --oat:#d9ccb4;
+  --line:rgba(28,33,29,.16); --lineL:rgba(243,238,227,.22);
+  --serif:'Gloock',Georgia,serif; --ital:'Newsreader',Georgia,serif; --sans:'Figtree',system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html{overflow-x:clip}
+body{margin:0;background:var(--forest);color:var(--ink);font:300 17px/1.65 var(--sans);overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+
+/* ---------- top bar ---------- */
+.bar{position:fixed;inset:0 0 auto 0;z-index:60;display:flex;justify-content:space-between;align-items:center;padding:20px 44px;mix-blend-mode:normal;pointer-events:none}
+.bar>*{pointer-events:auto}
+.mark{display:flex;align-items:center;gap:12px;padding:7px 16px 7px 8px;border-radius:40px;background:rgba(44,63,51,.62);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border:1px solid rgba(243,238,227,.18);text-decoration:none;font:400 21px/1 var(--serif);letter-spacing:.06em;color:var(--paper);text-shadow:0 1px 14px rgba(0,0,0,.25)}
+.mark i{width:34px;height:34px;border:1px solid currentColor;border-radius:50%;display:grid;place-items:center;font:italic 300 15px/1 var(--ital)}
+.bar nav{display:flex;gap:26px;padding:13px 22px;border-radius:40px;background:rgba(44,63,51,.62);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border:1px solid rgba(243,238,227,.18);font:400 11.5px/1 var(--sans);letter-spacing:.22em;text-transform:uppercase;color:var(--paper)}
+.bar nav a{text-decoration:none;padding-bottom:4px;border-bottom:1px solid transparent;transition:border-color .3s}
+.bar nav a:hover{border-color:currentColor}
+
+/* ---------- stacking slides ---------- */
+.deck{position:relative}
+.slide{position:sticky;top:0;height:100vh;min-height:640px;overflow:hidden}
+.slide>.face{position:absolute;inset:0;transform-origin:50% 0;transform:scale(calc(1 - var(--p,0)*.07));filter:brightness(calc(1 - var(--p,0)*.55));border-radius:calc(var(--p,0)*18px);overflow:hidden;will-change:transform}
+.slide+.slide>.face{box-shadow:0 -24px 60px rgba(0,0,0,.28)}
+
+/* 1 hero */
+.s-hero .face{background:var(--cream);display:grid;grid-template-columns:1.05fr .95fr;grid-template-rows:100%}
+.s-hero .txt{padding:150px 6vw 90px 7vw;display:flex;flex-direction:column;justify-content:center;position:relative}
+.s-hero .eyebrow{font:400 11.5px/1 var(--sans);letter-spacing:.3em;text-transform:uppercase;color:var(--sage);margin-bottom:26px;display:flex;align-items:center;gap:14px}
+.s-hero .eyebrow:before{content:"";width:46px;height:1px;background:currentColor}
+.s-hero h1{font:400 clamp(76px,10.4vw,168px)/.9 var(--serif);margin:0;color:var(--forest);letter-spacing:-.015em}
+.s-hero .sub{font:italic 300 clamp(22px,2.1vw,32px)/1.3 var(--ital);color:var(--sage);margin:22px 0 0}
+.s-hero .lede{max-width:470px;margin:26px 0 34px;color:#3c463f}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 24px;border:1px solid var(--forest);font:500 11.5px/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;text-decoration:none;color:var(--forest);transition:background .3s,color .3s}
+.btn:hover,.btn.full{background:var(--forest);color:var(--paper)}
+.btn.full:hover{background:transparent;color:var(--forest)}
+.s-hero .pic{position:relative;padding:110px 5vw 84px 0;min-height:0}
+.arch{position:relative;height:100%;border-radius:999px 999px 4px 4px;overflow:hidden;border:1px solid var(--line)}
+.arch img{width:100%;height:100%;object-fit:cover;object-position:50% 38%;transform:scale(1.06) translateY(calc(var(--my,.5)*-14px));transition:transform .6s ease-out}
+.seal{position:absolute;left:-74px;bottom:150px;width:150px;height:150px;border-radius:50%;background:var(--paper);border:1px solid var(--line);display:grid;place-items:center;box-shadow:0 18px 40px rgba(28,33,29,.14)}
+.seal svg{position:absolute;inset:8px;width:calc(100% - 16px);height:calc(100% - 16px);animation:turn 22s linear infinite}
+.seal text{font:500 9.6px var(--sans);letter-spacing:.18em;text-transform:uppercase;fill:var(--sage)}
+.seal b{font:400 40px/1 var(--serif);color:var(--forest);text-align:center}
+.seal b small{display:block;font:300 10px/1 var(--sans);letter-spacing:.2em;color:var(--jam);margin-top:4px}
+@keyframes turn{to{transform:rotate(360deg)}}
+.ticker{position:absolute;left:0;right:0;bottom:0;border-top:1px solid var(--line);background:var(--paper);padding:14px 0;z-index:3;line-height:1}
+.ticker>div{vertical-align:top}
+.ticker span{font:300 13px/1 var(--sans);letter-spacing:.24em;text-transform:uppercase;color:var(--forest);padding:0 22px}
+.ticker em{font-style:normal;color:var(--jam);opacity:.7}
+
+/* 2 from scratch */
+.s-scratch .face{background:var(--forest);color:var(--cream);display:grid;grid-template-columns:.9fr 1.1fr}
+.s-scratch .ph{position:relative;overflow:hidden}
+.s-scratch .ph img{width:100%;height:100%;object-fit:cover;object-position:50% 45%}
+.s-scratch .ph figcaption{position:absolute;left:24px;bottom:24px;font:italic 300 15px/1 var(--ital);color:var(--paper);background:rgba(28,33,29,.45);backdrop-filter:blur(8px);padding:10px 14px;border:1px solid var(--lineL);border-radius:2px}
+.s-scratch .body{padding:120px 7vw 80px 6vw;display:flex;flex-direction:column;justify-content:center}
+.kicker{font:400 11.5px/1 var(--sans);letter-spacing:.3em;text-transform:uppercase;color:var(--oat);margin:0 0 22px}
+.s-scratch h2{font:400 clamp(44px,5.2vw,82px)/1 var(--serif);margin:0 0 30px}
+.s-scratch h2 em{font:italic 300 1em/1 var(--ital);color:var(--oat)}
+.said{border-left:1px solid var(--lineL);padding:4px 0 4px 26px;margin:0 0 34px;font:italic 300 clamp(20px,1.8vw,27px)/1.45 var(--ital);color:#e9e3d6;max-width:560px}
+.said cite{display:block;margin-top:12px;font:400 11px/1 var(--sans);font-style:normal;letter-spacing:.22em;text-transform:uppercase;color:var(--siding)}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--lineL);max-width:600px}
+.facts div{padding:20px 14px 0 0}
+.facts b{display:block;font:400 34px/1 var(--serif);color:var(--paper)}
+.facts span{font:300 13px/1.4 var(--sans);color:#bfc7bf}
+
+/* 3 the case (menu) */
+.s-case .face{background:var(--paper);display:grid;grid-template-columns:1fr 330px}
+.s-case .board{padding:104px 4.5vw 60px 6vw;display:flex;flex-direction:column;justify-content:center}
+.s-case h2{font:400 clamp(40px,4.4vw,66px)/1 var(--serif);margin:0;color:var(--forest)}
+.s-case .note{font:italic 300 19px/1.4 var(--ital);color:var(--sage);margin:10px 0 30px}
+.cols{display:grid;grid-template-columns:repeat(3,1fr);gap:0 38px}
+.grp h3{font:500 11.5px/1 var(--sans);letter-spacing:.26em;text-transform:uppercase;color:var(--jam);margin:0 0 6px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.grp ul{list-style:none;margin:0 0 26px;padding:0}
+.grp li{position:relative;padding:11px 0 10px;border-bottom:1px solid var(--line);font:400 21px/1.15 var(--ital);color:var(--ink);transition:padding .35s,color .35s;cursor:default}
+.grp li small{display:block;font:300 13px/1.4 var(--sans);color:#6a726b;margin-top:3px}
+.grp li:hover{padding-left:12px;color:var(--jam)}
+.s-case aside{position:relative;border-left:1px solid var(--line);overflow:hidden}
+.s-case aside img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .6s,transform 1.2s;transform:scale(1.08)}
+.s-case aside img.on{opacity:1;transform:scale(1)}
+.s-case aside p{position:absolute;left:18px;right:18px;bottom:18px;margin:0;padding:12px 14px;background:rgba(250,247,240,.9);border:1px solid var(--line);border-radius:2px;font:italic 300 15px/1.35 var(--ital);color:var(--forest)}
+
+/* 4 reel */
+.s-reel .face{background:var(--ink);color:var(--cream);display:flex;flex-direction:column;justify-content:center;padding:96px 0 70px}
+.reelhead{display:flex;justify-content:space-between;align-items:flex-end;padding:0 6vw 34px;gap:30px}
+.reelhead h2{font:400 clamp(40px,4.6vw,70px)/1 var(--serif);margin:0}
+.reelhead h2 em{font:italic 300 1em var(--ital);color:var(--oat)}
+.reelhead p{margin:0;font:400 11px/1.6 var(--sans);letter-spacing:.24em;text-transform:uppercase;color:var(--siding);text-align:right}
+.reel{display:flex;gap:22px;overflow-x:auto;padding:0 6vw 10px;scrollbar-width:none;cursor:grab;user-select:none;-webkit-user-select:none}
+.reel::-webkit-scrollbar{display:none}
+.reel.down{cursor:grabbing}
+.reel figure{flex:0 0 auto;margin:0;width:min(30vw,380px)}
+.reel figure:nth-child(even){margin-top:46px}
+.reel .fr{height:min(50vh,440px);overflow:hidden;border-radius:3px;border:1px solid var(--lineL)}
+.reel img{width:100%;height:100%;object-fit:cover;pointer-events:none;transition:transform .9s cubic-bezier(.2,.8,.2,1)}
+.reel figure:hover img{transform:scale(1.06)}
+.reel figcaption{display:flex;justify-content:space-between;gap:12px;padding-top:12px;font:italic 300 17px/1.3 var(--ital);color:#e4ddcf}
+.reel figcaption span{font:400 10.5px/1.6 var(--sans);letter-spacing:.2em;color:var(--siding);font-style:normal}
+.prog{margin:28px 6vw 0;height:1px;background:var(--lineL);position:relative}
+.prog i{position:absolute;left:0;top:-1px;height:3px;width:18%;background:var(--oat);transition:left .15s linear}
+
+/* 5 sticky-note review wall */
+.s-wall .face{background:var(--siding);display:grid;grid-template-columns:330px 1fr}
+.score{background:var(--sage);color:var(--paper);padding:120px 40px 60px 6vw;display:flex;flex-direction:column;justify-content:center;border-right:1px solid var(--lineL)}
+.score b{font:400 124px/.85 var(--serif)}
+.score .st{letter-spacing:.3em;color:var(--oat);margin:16px 0 8px;font-size:15px}
+.score p{margin:0;font:300 14px/1.5 var(--sans);color:#dfe5dd}
+.score ul{list-style:none;padding:0;margin:30px 0 0;border-top:1px solid var(--lineL)}
+.score li{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid var(--lineL);font:400 11px/1 var(--sans);letter-spacing:.18em;text-transform:uppercase;color:#e7ebe5}
+.notes{position:relative;padding:104px 4vw 60px;display:grid;grid-template-columns:repeat(3,1fr);gap:26px;align-content:center;align-items:start}
+.sn{position:relative;padding:26px 24px 22px;border-radius:2px;border:1px solid rgba(28,33,29,.1);box-shadow:0 14px 30px rgba(28,33,29,.18);font:italic 300 18px/1.45 var(--ital);color:var(--ink);rotate:var(--r,0deg);transition:rotate .4s,translate .4s,box-shadow .4s}
+.sn:before{content:"";position:absolute;top:-9px;left:50%;width:74px;height:18px;margin-left:-37px;background:rgba(243,238,227,.55);border:1px solid rgba(255,255,255,.4);rotate:calc(var(--r,0deg) * -1.4)}
+.sn:hover{rotate:0deg;translate:0 -6px;box-shadow:0 22px 40px rgba(28,33,29,.24)}
+.sn cite{display:block;margin-top:14px;font:500 10.5px/1 var(--sans);font-style:normal;letter-spacing:.2em;text-transform:uppercase;color:var(--sage)}
+.sn.a{background:var(--paper)}.sn.b{background:var(--blush)}.sn.c{background:#e4e8dc}.sn.d{background:var(--oat)}
+.sn.wide{grid-column:span 2}
+
+/* 6 visit */
+.s-visit .face{background:var(--forest)}
+.s-visit .bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.8)}
+.s-visit .face:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(28,33,29,.78),rgba(28,33,29,.25) 70%)}
+.vcard{position:absolute;z-index:2;left:6vw;top:50%;transform:translateY(-46%);width:min(560px,88vw);padding:40px 42px;border-radius:4px;color:var(--paper)}
+.vcard h2{font:400 clamp(42px,4.4vw,64px)/1 var(--serif);margin:0 0 6px}
+.vcard .open{display:inline-flex;align-items:center;gap:9px;font:400 11px/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;margin:8px 0 22px;color:var(--oat)}
+.vcard .open i{width:7px;height:7px;border-radius:50%;background:#9fbf98}
+.vcard .open.shut i{background:#c98a80}
+.vrow{display:grid;grid-template-columns:110px 1fr;gap:16px;padding:12px 0;border-top:1px solid var(--lineL);font-size:15.5px}
+.vrow>span{font:400 10.5px/2 var(--sans);letter-spacing:.22em;text-transform:uppercase;color:var(--siding)}
+.hrs{display:grid;grid-template-columns:auto 1fr;gap:2px 18px}
+.hrs .today{color:var(--oat);font-weight:400}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.tags em{font:400 10.5px/1 var(--sans);font-style:normal;letter-spacing:.18em;text-transform:uppercase;padding:8px 11px;border:1px solid var(--lineL);border-radius:2px}
+.vcard .btns{margin-top:24px}
+.vcard .btn{border-color:var(--paper);color:var(--paper)}
+.vcard .btn.full{background:var(--paper);color:var(--forest)}
+.foot{position:absolute;z-index:2;right:44px;bottom:28px;font:400 10.5px/1.7 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:rgba(243,238,227,.7);text-align:right}
+
+/* reveals */
+[data-reveal]{opacity:0;translate:0 26px;transition:opacity 1s,translate 1s cubic-bezier(.2,.8,.2,1)}
+[data-reveal].in{opacity:1;translate:0 0}
+
+/* ---------- phone ---------- */
+@media (max-width:820px){
+  body{font-size:16px}
+  .bar{padding:14px 18px;background:rgba(44,63,51,.86);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--lineL)}
+  .bar nav{display:none}
+  .mark{font-size:18px}.mark i{width:28px;height:28px;font-size:13px}
+  .slide{position:relative;height:auto;min-height:0}
+  .slide>.face{position:relative;inset:auto;transform:none;filter:none;border-radius:0;box-shadow:none!important}
+  .s-hero .face{display:flex;flex-direction:column}
+  .s-hero .pic{order:1}.s-hero .txt{order:2}.s-hero .ticker{order:3}
+  .s-hero .pic{padding:76px 18px 0;height:auto}
+  .arch{height:auto;aspect-ratio:4/4.4}
+  .seal{left:auto;right:14px;bottom:-40px;width:116px;height:116px}
+  .seal b{font-size:31px}
+  .s-hero .txt{padding:46px 22px 34px}
+  .s-hero h1{font-size:20vw}
+  .s-hero .lede{margin:20px 0 26px}
+  .ticker{position:relative;margin-top:6px}
+  .s-case aside p{display:none}
+  .mark{background:none;border:0;backdrop-filter:none;-webkit-backdrop-filter:none;padding:0}
+  .s-scratch .face{display:block}
+  .s-scratch .ph{height:94vw}
+  .s-scratch .body{padding:46px 22px 54px}
+  .facts b{font-size:28px}
+  .s-case .face{display:block}
+  .s-case .board{padding:54px 22px 30px}
+  .cols{grid-template-columns:1fr;gap:0}
+  .grp li{font-size:19px}
+  .s-case aside{height:84vw;border-left:0;border-top:1px solid var(--line)}
+  .s-reel .face{padding:56px 0 54px}
+  .reelhead{flex-direction:column;align-items:flex-start;padding:0 22px 24px;gap:12px}
+  .reelhead p{text-align:left}
+  .reel{padding:0 22px 10px;gap:14px;scroll-snap-type:x mandatory}
+  .reel figure{width:72vw;scroll-snap-align:start}
+  .reel figure:nth-child(even){margin-top:0}
+  .reel .fr{height:92vw}
+  .prog{margin:22px 22px 0}
+  .s-wall .face{display:block}
+  .score{padding:54px 22px 40px}
+  .score b{font-size:96px}
+  .notes{grid-template-columns:1fr;padding:44px 22px 56px;gap:28px}
+  .sn.wide{grid-column:auto}
+  .s-visit .face{min-height:0;padding:0 0 110px}
+  .s-visit .bg{position:relative;height:70vw}
+  .s-visit .face:after{display:none}
+  .vcard{position:relative;left:auto;top:auto;transform:none;width:auto;margin:-60px 14px 0;padding:30px 22px;background:rgba(44,63,51,.92)}
+  .vrow{grid-template-columns:1fr;gap:4px}
+  .foot{position:static;text-align:center;padding:26px 22px 0}
+}
+</style>
+</head>
+<body data-book="book.html" data-pvlabel="A preview made for Cauffee">
+
+<header class="bar">
+  <a class="mark" href="#top"><i>c</i>CAUFFEE</a>
+  <nav><a href="#scratch">Bakery</a><a href="#case">Menu</a><a href="#reel">Photos</a><a href="#wall">Reviews</a><a href="#visit">Visit</a></nav>
+</header>
+
+<main class="deck">
+
+  <!-- 1 -->
+  <section class="slide s-hero" id="top">
+    <div class="face">
+      <div class="txt">
+        <div class="eyebrow">121 W Huron Rd · Au Gres, Michigan</div>
+        <h1 class="split">Cauffee</h1>
+        <p class="sub">espresso bar &amp; bakery</p>
+        <p class="lede" data-reveal>Coffee, baked goods, bubble tea, and breakfast and lunch on US-23 in Au Gres. Custom cakes, pies and big batch orders, too.</p>
+        <div class="btns" data-reveal><a class="btn full" href="#case">See the menu</a><a class="btn" href="tel:+19898760340">Call (989) 876-0340</a></div>
+      </div>
+      <div class="pic">
+        <div class="arch"><img src="img/gm00.jpg" alt="The Cauffee espresso bar and bakery sign on the sage green building"></div>
+        <div class="seal">
+          <svg viewBox="0 0 100 100" aria-hidden="true"><defs><path id="ring" d="M50,50 m-41,0 a41,41 0 1,1 82,0 a41,41 0 1,1 -82,0"/></defs><text><textPath href="#ring" textLength="252">249 Google reviews · women-owned · Au Gres ·</textPath></text></svg>
+          <b>4.9<small>★★★★★</small></b>
+        </div>
+      </div>
+      <div class="ticker marq"><div>
+        <span>Crème brûlée latte</span><em>·</em><span>Cinnamon roll latte</span><em>·</em><span>Iced chai</span><em>·</em><span>Donut muffins</span><em>·</em><span>Blackberry turnovers</span><em>·</em><span>Currant scones</span><em>·</em><span>Strawberry rhubarb jam</span><em>·</em><span>Bubble tea</span><em>·</em><span>Breakfast pockets</span><em>·</em><span>Custom cakes</span><em>·</em>
+        <span>Crème brûlée latte</span><em>·</em><span>Cinnamon roll latte</span><em>·</em><span>Iced chai</span><em>·</em><span>Donut muffins</span><em>·</em><span>Blackberry turnovers</span><em>·</em><span>Currant scones</span><em>·</em><span>Strawberry rhubarb jam</span><em>·</em><span>Bubble tea</span><em>·</em><span>Breakfast pockets</span><em>·</em><span>Custom cakes</span><em>·</em>
+      </div></div>
+    </div>
+  </section>
+
+  <!-- 2 -->
+  <section class="slide s-scratch" id="scratch">
+    <div class="face">
+      <figure class="ph" style="margin:0"><img src="img/gm02.jpg" alt="Cauffee's pastry case with turnovers, muffins and scones on polka dot stands"><figcaption>Hand-lettered, every tier</figcaption></figure>
+      <div class="body">
+        <p class="kicker">The bakery case</p>
+        <h2 data-reveal>Baked here,<br><em>in Au Gres.</em></h2>
+        <blockquote class="said" data-reveal>"We serve coffee, baked goods, bubble tea, and breakfast and lunch items! Custom cakes, pies and big batch orders :)"<cite>Cauffee, in their own words</cite></blockquote>
+        <div class="facts" data-reveal>
+          <div><b>4.9</b><span>stars from 249 Google reviews</span></div>
+          <div><b>7 AM</b><span>doors open, every day of the week</span></div>
+          <div><b>46</b><span>reviews that talk about the baked goods</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3 -->
+  <section class="slide s-case" id="case">
+    <div class="face">
+      <div class="board">
+        <h2 data-reveal>What's in the case</h2>
+        <p class="note">Named on their own case cards and by the regulars in their reviews.</p>
+        <div class="cols">
+          <div class="grp">
+            <h3>Espresso bar</h3>
+            <ul>
+              <li data-pic="img/gm03.jpg">Crème brûlée latte<small>flavor made in house</small></li>
+              <li data-pic="img/gm03.jpg">Cinnamon roll latte<small>hot or iced</small></li>
+              <li data-pic="img/gm06.jpg">Iced chai latte<small>add a shot of espresso</small></li>
+              <li data-pic="img/gm06.jpg">Bubble tea</li>
+            </ul>
+          </div>
+          <div class="grp">
+            <h3>From the case</h3>
+            <ul>
+              <li data-pic="img/gm02.jpg">Donut muffins</li>
+              <li data-pic="img/gm02.jpg">Strawberry rhubarb jam muffins</li>
+              <li data-pic="img/gm02.jpg">Blackberry turnovers</li>
+              <li data-pic="img/gm02.jpg">Currant scones<small>plus blueberry and banana nut muffins</small></li>
+            </ul>
+          </div>
+          <div class="grp">
+            <h3>Breakfast, lunch &amp; orders</h3>
+            <ul>
+              <li data-pic="img/gm08.jpg">Breakfast pockets</li>
+              <li data-pic="img/gm08.jpg">Pizza pockets</li>
+              <li data-pic="img/gm07.jpg">Strawberry rhubarb jam<small>made in house, by the jar</small></li>
+              <li data-pic="img/gm01.jpg">Custom cakes &amp; pies<small>and big batch orders</small></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <aside id="caseside">
+        <img class="on" src="img/gm02.jpg" alt="">
+        <img src="img/gm03.jpg" alt="">
+        <img src="img/gm06.jpg" alt="">
+        <img src="img/gm07.jpg" alt="">
+        <img src="img/gm01.jpg" alt="">
+        <img src="img/gm08.jpg" alt="">
+        <p>Hover a line to see it.</p>
+      </aside>
+    </div>
+  </section>
+
+  <!-- 4 -->
+  <section class="slide s-reel" id="reel">
+    <div class="face">
+      <div class="reelhead">
+        <h2 data-reveal>A morning <em>at Cauffee</em></h2>
+        <p>Drag or swipe to look around<br>← →</p>
+      </div>
+      <div class="reel" id="reelstrip">
+        <figure><div class="fr"><img src="img/gm02.jpg" alt="Pastry case"></div><figcaption>The pastry case<span>01</span></figcaption></figure>
+        <figure><div class="fr"><img src="img/gm03.jpg" alt="Two iced lattes"></div><figcaption>Two iced lattes, to go<span>02</span></figcaption></figure>
+        <figure><div class="fr"><img src="img/gm01.jpg" alt="A custom first birthday cake"></div><figcaption>A custom first-birthday cake<span>03</span></figcaption></figure>
+        <figure><div class="fr"><img src="img/gm06.jpg" alt="The espresso bar"></div><figcaption>Behind the espresso bar<span>04</span></figcaption></figure>
+        <figure><div class="fr"><img src="img/gm07.jpg" alt="Jars of strawberry rhubarb jam"></div><figcaption>Strawberry rhubarb jam<span>05</span></figcaption></figure>
+        <figure><div class="fr"><img src="img/gm08.jpg" alt="The dining room"></div><figcaption>The dining room<span>06</span></figcaption></figure>
+        <figure><div class="fr"><img src="img/gm04.jpg" alt="Framed prints over the cafe tables"></div><figcaption>The gallery wall<span>07</span></figcaption></figure>
+        <figure><div class="fr"><img src="img/gm05.jpg" alt="Cauffee sign outside"></div><figcaption>Out front on W Huron Rd<span>08</span></figcaption></figure>
+      </div>
+      <div class="prog"><i id="reelbar"></i></div>
+    </div>
+  </section>
+
+  <!-- 5 -->
+  <section class="slide s-wall" id="wall">
+    <div class="face">
+      <div class="score">
+        <b>4.9</b>
+        <div class="st">★★★★★</div>
+        <p>From 249 reviews on Google.</p>
+        <ul><li>Baked goods<span>46</span></li><li>Muffin<span>18</span></li><li>Outdoor seating<span>10</span></li><li>Crème brûlée latte<span>5</span></li></ul>
+      </div>
+      <div class="notes">
+        <div class="sn a" style="--r:-2.2deg" data-reveal>"Nothing beats the crème brûlée latte! I ordered a custom cake for my son's birthday and it was perfect."<cite>Danielle K.</cite></div>
+        <div class="sn b" style="--r:1.6deg" data-reveal>"If I'm in Au Gres, I'll literally come here every single day. It's so consistently good."<cite>Jenna L.</cite></div>
+        <div class="sn c" style="--r:-1deg" data-reveal>"Great espresso, great coffee, great bakery items, great customer service... worth the drive."<cite>Nirmeen C.</cite></div>
+        <div class="sn d wide" style="--r:1.1deg" data-reveal>"The pastries are to die for... Original and new, while staying to the classics. Highly recommended, and a must stop in the area."<cite>Jeanne R.</cite></div>
+        <div class="sn a" style="--r:-1.8deg" data-reveal>"Clean and well lit with awning and patio... Good spot for midday pick me up"<cite>Mollie C.</cite></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6 -->
+  <section class="slide s-visit" id="visit">
+    <div class="face">
+      <img class="bg" src="img/gm08.jpg" alt="Inside Cauffee: black cafe chairs, plants and big windows">
+      <div class="vcard glass">
+        <h2>Come by.</h2>
+        <div class="open" id="openNow"><i></i><span>Open daily from 7 AM</span></div>
+        <div class="vrow"><span>Find us</span><div>121 W Huron Rd<br>Au Gres, MI 48703</div></div>
+        <div class="vrow"><span>Call</span><div><a href="tel:+19898760340">(989) 876-0340</a></div></div>
+        <div class="vrow"><span>Hours</span><div class="hrs" id="hrs">
+          <span data-d="1">Monday</span><span data-d="1">7 AM – 4 PM</span>
+          <span data-d="2">Tuesday</span><span data-d="2">7 AM – 4 PM</span>
+          <span data-d="3">Wednesday</span><span data-d="3">7 AM – 4 PM</span>
+          <span data-d="4">Thursday</span><span data-d="4">7 AM – 4 PM</span>
+          <span data-d="5">Friday</span><span data-d="5">7 AM – 4 PM</span>
+          <span data-d="6">Saturday</span><span data-d="6">7 AM – 3:30 PM</span>
+          <span data-d="0">Sunday</span><span data-d="0">7 AM – 3:30 PM</span>
+        </div></div>
+        <div class="tags"><em>Women-owned</em><em>LGBTQ+ friendly</em><em>Patio</em><em>Custom orders</em></div>
+        <div class="btns"><a class="btn full" href="#top">Order a custom cake</a><a class="btn" href="#top">Directions</a></div>
+      </div>
+      <div class="foot">Cauffee · Espresso Bar &amp; Bakery<br>Au Gres, Michigan</div>
+    </div>
+  </section>
+
+</main>
+
+<script src="../fx/fx.js"></script>
+<script>
+(() => {
+  const slides = [...document.querySelectorAll('.slide')];
+  const mob = () => matchMedia('(max-width:820px)').matches;
+  function stack() {
+    slides.forEach((s, i) => {
+      const nx = slides[i + 1], f = s.querySelector('.face');
+      if (!nx || mob()) { f.style.setProperty('--p', 0); return; }
+      const t = nx.getBoundingClientRect().top;
+      f.style.setProperty('--p', Math.min(1, Math.max(0, 1 - t / innerHeight)).toFixed(3));
+    });
+  }
+  addEventListener('scroll', stack, { passive: true }); addEventListener('resize', stack); stack();
+
+  // menu lines swap the side photo
+  const side = [...document.querySelectorAll('#caseside img')];
+  document.querySelectorAll('.grp li').forEach(li => li.addEventListener('mouseenter', () => {
+    side.forEach(im => im.classList.toggle('on', im.getAttribute('src') === li.dataset.pic));
+  }));
+
+  // drag-to-scroll reel
+  const r = document.getElementById('reelstrip'), bar = document.getElementById('reelbar');
+  let down = false, sx = 0, sl = 0, moved = 0, v = 0, lx = 0;
+  r.addEventListener('pointerdown', e => { if (e.pointerType !== 'mouse') return; down = true; moved = 0; sx = lx = e.clientX; sl = r.scrollLeft; r.classList.add('down'); r.setPointerCapture(e.pointerId); });
+  r.addEventListener('pointermove', e => { if (!down) return; const dx = e.clientX - sx; moved = Math.max(moved, Math.abs(dx)); v = e.clientX - lx; lx = e.clientX; r.scrollLeft = sl - dx; if (moved > 5) window.__dragged = true; });
+  const up = () => { if (!down) return; down = false; r.classList.remove('down'); (function glide() { if (Math.abs(v) < .5) return; r.scrollLeft -= v; v *= .92; requestAnimationFrame(glide); })(); };
+  r.addEventListener('pointerup', up); r.addEventListener('pointercancel', up);
+  const prog = () => { const m = r.scrollWidth - r.clientWidth; bar.style.left = (m > 0 ? r.scrollLeft / m * 82 : 0) + '%'; };
+  r.addEventListener('scroll', prog, { passive: true }); prog();
+
+  // live open / closed in Au Gres time
+  try {
+    const now = new Date(new Date().toLocaleString('en-US', { timeZone: 'America/Detroit' }));
+    const d = now.getDay(), m = now.getHours() * 60 + now.getMinutes();
+    const close = (d === 0 || d === 6) ? 15 * 60 + 30 : 16 * 60;
+    document.querySelectorAll('#hrs [data-d="' + d + '"]').forEach(s => s.classList.add('today'));
+    const o = document.getElementById('openNow'), open = m >= 420 && m < close;
+    o.classList.toggle('shut', !open);
+    o.querySelector('span').textContent = open ? 'Open now · until ' + (close === 960 ? '4 PM' : '3:30 PM') : 'Closed now · opens 7 AM';
+  } catch (e) {}
+})();
+</script>
+</body>
+</html>
