@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="en">
+<head><meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Weavers Cafe · 9 Main Street, Ballycarry</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,600;0,6..96,900;1,6..96,400;1,6..96,500&family=Figtree:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../fx/fx.css">
+<style>
+:root{--plum:#4b3345;--deep:#2e1f2a;--blush:#d9b8c2;--rose:#b98393;--cream:#f7f1ea;--oak:#b88a58;--ink:#241a21}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--cream);color:var(--ink);font-family:'Figtree',system-ui,sans-serif;font-weight:300;line-height:1.65;overflow-x:clip}
+img{display:block}
+.bd{font-family:'Bodoni Moda',Georgia,serif}
+.eb{font-size:12px;letter-spacing:.36em;text-transform:uppercase;font-weight:400}
+.btn{display:inline-block;padding:12px 22px;border:1px solid currentColor;border-radius:2px;font-size:12px;font-weight:400;letter-spacing:.26em;text-transform:uppercase;color:inherit;text-decoration:none;transition:.3s}
+.btn:hover{background:var(--blush);border-color:var(--blush);color:var(--deep)}
+.top{position:fixed;z-index:800;top:18px;left:24px;right:24px;display:flex;align-items:center;justify-content:space-between;padding:10px 12px 10px 22px;border:1px solid rgba(247,241,234,.22);border-radius:3px;color:var(--cream);background:rgba(46,31,42,.45);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.top .wm{font-family:'Bodoni Moda',serif;font-style:italic;font-size:22px}
+.top .links{display:flex;gap:28px;font-size:11px;letter-spacing:.3em;text-transform:uppercase}
+.top .links a{color:inherit;text-decoration:none;opacity:.8}
+.top .call{padding:9px 16px;font-size:11px}
+
+/* hero */
+.hero{position:relative;min-height:100vh;background:var(--plum);color:var(--cream);overflow:hidden;display:grid;grid-template-columns:1.15fr .85fr;align-items:center;padding:130px 6vw 90px}
+.hero:before{content:"";position:absolute;width:640px;height:640px;left:calc(var(--cx,30vw) - 320px);top:calc(var(--cy,40vh) - 320px);border-radius:50%;background:radial-gradient(circle,rgba(217,184,194,.3),transparent 66%);pointer-events:none;transition:left .6s ease-out,top .6s ease-out}
+.hero .copy{position:relative;z-index:3}
+.hero .addr{color:var(--blush);margin-bottom:22px}
+.hero .the{font-family:'Bodoni Moda',serif;font-style:italic;font-size:30px;color:var(--blush)}
+.hero h1{font-family:'Bodoni Moda',serif;font-weight:900;font-size:min(13.5vw,210px);line-height:.9;letter-spacing:-.03em;margin:4px 0 8px;--foodsize:760px}
+.hero .sub{font-family:'Bodoni Moda',serif;font-style:italic;font-size:21px;font-weight:400;max-width:500px;margin:22px 0 28px;color:#eadfe0}
+.hero .card{display:inline-grid;grid-template-columns:auto auto;gap:6px 26px;padding:20px 24px;border-radius:3px;font-size:14px;align-items:center}
+.hero .card small{font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:var(--blush)}
+.hero .card .btn{grid-column:1/-1;text-align:center;margin-top:10px}
+.plate{position:absolute;right:-16vw;top:50%;width:min(58vw,760px);aspect-ratio:1;margin-top:calc(min(58vw,760px) / -2);border-radius:50%;overflow:hidden;box-shadow:0 0 0 1px rgba(217,184,194,.6),0 0 0 16px rgba(217,184,194,.07),0 50px 100px -30px #000;animation:spin 70s linear infinite}
+.plate img{width:100%;height:100%;object-fit:cover;transform:scale(1.2)}
+.seal{position:absolute;z-index:4;right:calc(min(58vw,760px) - 16vw - 70px);bottom:9vh;width:150px;height:150px}
+.seal svg{width:100%;height:100%;animation:spin 26s linear infinite}
+.seal text{font:500 10.5px 'Figtree',sans-serif;letter-spacing:.3em;fill:var(--cream);text-transform:uppercase}
+.seal b{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;font-family:'Bodoni Moda',serif;font-weight:900;font-size:40px;line-height:1}
+.seal b span{font:400 10px 'Figtree';letter-spacing:.3em;color:var(--blush);margin-top:5px}
+.seal:before{content:"";position:absolute;inset:22px;border-radius:50%;background:var(--deep);border:1px solid rgba(217,184,194,.6)}
+
+.marq{background:var(--deep);color:var(--cream);padding:14px 0;border-top:1px solid rgba(217,184,194,.5);border-bottom:1px solid rgba(217,184,194,.5)}
+.marq>div{animation-duration:50s}
+.marq span{font-size:13px;font-weight:300;letter-spacing:.34em;text-transform:uppercase;padding:0 22px}
+.marq i{color:var(--blush);font-style:normal;font-size:9px}
+
+/* statement */
+.stmt{padding:150px 6vw 120px;display:grid;grid-template-columns:1.3fr 1fr;gap:6vw;align-items:end}
+.stmt h2{font-family:'Bodoni Moda',serif;font-weight:900;font-size:min(9vw,140px);line-height:.92;letter-spacing:-.03em;color:var(--plum)}
+.stmt h2 em{font-weight:400;color:var(--rose)}
+.stmt .r p{font-size:18px;max-width:420px}
+.pull{margin-top:28px;padding-left:20px;border-left:1px solid var(--rose);font-family:'Bodoni Moda',serif;font-style:italic;font-size:24px;line-height:1.35}
+.pull small{display:block;font:400 11px 'Figtree';letter-spacing:.28em;text-transform:uppercase;font-style:normal;margin-top:10px;color:var(--rose)}
+
+/* collage */
+.coll{position:relative;padding:40px 6vw 140px;display:grid;grid-template-columns:repeat(12,1fr);gap:22px;align-items:start}
+.coll figure{position:relative;overflow:hidden;border-radius:2px}
+.coll img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s}
+.coll figure:hover img{transform:scale(1.05)}
+.coll figcaption{position:absolute;left:14px;bottom:12px;font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:#fff;text-shadow:0 1px 8px rgba(0,0,0,.6)}
+.c1{grid-column:1/6;height:560px}.c2{grid-column:6/9;height:380px;margin-top:90px}.c3{grid-column:9/13;height:520px}
+.c4{grid-column:2/6;height:380px}.c5{grid-column:6/13;height:380px}
+
+/* carta */
+.carta{background:var(--deep);color:var(--cream);padding:130px 6vw 120px}
+.carta .eb{color:var(--blush)}
+.carta h2{font-family:'Bodoni Moda',serif;font-weight:900;font-size:min(7.5vw,112px);line-height:.95;letter-spacing:-.02em;margin:12px 0 56px}
+.carta h2 em{font-weight:400;color:var(--blush)}
+.groups{display:grid;grid-template-columns:repeat(3,1fr);gap:34px}
+.grp{border-top:1px solid rgba(247,241,234,.28);padding-top:20px}
+.grp h3{font-family:'Bodoni Moda',serif;font-style:italic;font-weight:400;font-size:30px;color:var(--blush);margin-bottom:14px}
+.grp figure{height:240px;overflow:hidden;border-radius:2px;margin-bottom:16px}
+.grp figure img{width:100%;height:100%;object-fit:cover;transition:transform .9s}
+.grp:hover figure img{transform:scale(1.07)}
+.grp li{list-style:none;padding:9px 0;border-bottom:1px solid rgba(247,241,234,.14)}
+.grp li b{font-weight:400;font-size:17px;display:block}
+.grp li span{font-size:14px;opacity:.7}
+
+/* atmosphere */
+.atm{position:relative;height:90vh;min-height:560px;overflow:hidden;color:var(--cream)}
+.atm img{position:absolute;inset:0;width:100%;height:120%;object-fit:cover;filter:brightness(.55)}
+.atm div{position:absolute;z-index:2;left:6vw;bottom:12vh;max-width:640px}
+.atm h2{font-family:'Bodoni Moda',serif;font-weight:400;font-style:italic;font-size:min(6vw,84px);line-height:1}
+.atm p{margin-top:16px;font-size:18px}
+
+/* voices */
+.voices{background:var(--cream)}
+.voices .intro{flex:0 0 420px}
+.intro b{font-family:'Bodoni Moda',serif;font-weight:900;font-size:150px;line-height:1;color:var(--plum)}
+.intro span{display:block;font-size:12px;letter-spacing:.3em;text-transform:uppercase;margin-bottom:10px}
+.intro p{font-family:'Bodoni Moda',serif;font-style:italic;font-size:21px}
+.card{flex:0 0 400px;padding:34px 30px;background:#fff;border:1px solid rgba(36,26,33,.12);border-radius:3px;box-shadow:0 20px 40px -28px rgba(36,26,33,.4)}
+.card .st{color:var(--rose);letter-spacing:.2em;font-size:13px}
+.card p{font-family:'Bodoni Moda',serif;font-size:21px;line-height:1.4;margin:10px 0 18px}
+.card small{font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:#7a6b75}
+
+/* visit */
+.visit{background:var(--plum);color:var(--cream);padding:130px 6vw;display:grid;grid-template-columns:1fr 1fr;gap:6vw;align-items:center}
+.visit .eb{color:var(--blush)}
+.visit h2{font-family:'Bodoni Moda',serif;font-weight:900;font-size:min(7vw,104px);line-height:.95;margin:12px 0 22px}
+.visit h2 em{font-weight:400;color:var(--blush)}
+.visit .panel{padding:36px 38px;border-radius:3px}
+.visit .adr{font-family:'Bodoni Moda',serif;font-size:21px}
+.visit .open{font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--blush);margin:8px 0 14px}
+.visit table{border-collapse:collapse;width:100%;font-size:15px;margin-bottom:22px}
+.visit td{padding:8px 0;border-bottom:1px solid rgba(247,241,234,.2)}
+.visit td:last-child{text-align:right}
+.visit tr.now td{color:var(--blush)}
+.visit .note{font-size:13px;opacity:.7;margin-bottom:18px}
+footer{background:var(--deep);color:var(--cream);padding:26px 6vw;font-size:12px;letter-spacing:.2em;text-transform:uppercase;text-align:center;opacity:.9}
+
+@media(max-width:820px){
+ .top{left:12px;right:12px;top:12px}
+ .top .wm{font-size:18px}
+ .hero{display:block;padding:120px 22px 60px;min-height:0}
+ .hero h1{font-size:23vw}
+ .plate{position:relative;right:auto;top:auto;margin:36px auto 0;width:78vw;max-width:340px}
+ .seal{position:relative;right:auto;bottom:auto;margin:-60px 0 0 auto;width:110px;height:110px}
+ .seal:before{inset:16px}.seal b{font-size:28px}
+ .stmt{display:block;padding:70px 22px}.stmt h2{font-size:15vw;margin-bottom:26px}
+ .coll{display:flex;flex-direction:column;padding:20px 22px 70px}
+ .coll figure{height:72vw!important;margin:0!important}
+ .carta{padding:70px 22px}.carta h2{font-size:12vw}
+ .groups{display:block}.grp{margin-bottom:34px}
+ .atm div{left:22px;right:22px;bottom:50px}.atm h2{font-size:10vw}
+ .voices .intro{flex-basis:70vw}.intro b{font-size:100px}
+ .card{padding:26px 22px}
+ .visit{display:block;padding:70px 22px}.visit h2{font-size:13vw}
+ .visit .panel{padding:26px 20px;margin-top:20px}
+}
+</style>
+</head>
+<body data-book="book.html" data-pvlabel="A preview made for Weavers Cafe">
+
+<nav class="top">
+  <span class="wm">Weavers</span>
+  <div class="links"><a href="#menu">Menu</a><a href="#voices">Reviews</a><a href="#visit">Visit</a></div>
+  <a class="btn call" href="tel:+447590578156">Call</a>
+</nav>
+
+<section class="hero" id="top">
+  <div class="copy">
+    <p class="eb addr">9 Main Street · Ballycarry</p>
+    <p class="the">The</p>
+    <h1 class="split foodtext" data-food="img/gm01.jpg">Weavers</h1>
+    <p class="the" style="margin-left:.6em">Cafe</p>
+    <p class="sub">A family run cafe on the Main Street of Ballycarry, nestled in the hills of Antrim.</p>
+    <div class="card glass">
+      <small>Open</small><span>Daily, 10 am to 3 pm</span>
+      <small>Call</small><span>07590 578156</span>
+      <a class="btn" href="#menu">See the menu</a>
+    </div>
+  </div>
+  <div class="plate"><img src="img/gm01.jpg" alt="A cooked breakfast with potato bread, egg, sausage and bacon"></div>
+  <div class="seal"><svg viewBox="0 0 140 140" aria-hidden="true"><defs><path id="c" d="M70,70 m-56,0 a56,56 0 1,1 112,0 a56,56 0 1,1 -112,0"/></defs><text><textPath href="#c">113 GOOGLE REVIEWS · BALLYCARRY ·</textPath></text></svg><b>4.8<span>STARS</span></b></div>
+</section>
+
+<div class="marq"><div>
+  <span>Ulster fry</span><i>&#9670;</i><span>Chicken &amp; leek pie</span><i>&#9670;</i><span>Beef &amp; Guinness pie</span><i>&#9670;</i><span>Sandwiches</span><i>&#9670;</i><span>Baked potatoes</span><i>&#9670;</i><span>Soup</span><i>&#9670;</i><span>Sausage rolls</span><i>&#9670;</i><span>Homemade cakes</span><i>&#9670;</i><span>Hot chocolate</span><i>&#9670;</i>
+  <span>Ulster fry</span><i>&#9670;</i><span>Chicken &amp; leek pie</span><i>&#9670;</i><span>Beef &amp; Guinness pie</span><i>&#9670;</i><span>Sandwiches</span><i>&#9670;</i><span>Baked potatoes</span><i>&#9670;</i><span>Soup</span><i>&#9670;</i><span>Sausage rolls</span><i>&#9670;</i><span>Homemade cakes</span><i>&#9670;</i><span>Hot chocolate</span><i>&#9670;</i>
+</div></div>
+
+<section class="stmt">
+  <h2 data-reveal>Fresh from <em>the kitchen,</em> served with a smile.</h2>
+  <div class="r" data-reveal>
+    <p>Pies, fries, soup and sandwiches made to order, with cakes for after. Everyone is welcome at Weavers.</p>
+    <div class="pull">“Lovely, friendly cafe, the food was great and service excellent!”<small>Kin downs · Google</small></div>
+  </div>
+</section>
+
+<section class="coll">
+  <figure class="c1" data-reveal><img src="img/gm00.jpg" alt="The bright dining room with white brick and blush chairs"><figcaption>The dining room</figcaption></figure>
+  <figure class="c2" data-reveal data-speed=".05"><img src="img/gm03.jpg" alt="A roast dinner with cakes behind"><figcaption>Sunday-style roast</figcaption></figure>
+  <figure class="c3" data-reveal><img src="img/gm07.jpg" alt="A burger with chips"><figcaption>Burger &amp; chips</figcaption></figure>
+  <figure class="c4" data-reveal><img src="img/gm05.jpg" alt="Soup with a club sandwich"><figcaption>Soup &amp; sandwich</figcaption></figure>
+  <figure class="c5" data-reveal data-speed=".04"><img src="img/gm08.jpg" alt="Trays of freshly baked pies" style="object-position:50% 40%"><figcaption>Pies from the oven</figcaption></figure>
+</section>
+
+<section class="carta" id="menu">
+  <p class="eb">What is on offer</p>
+  <h2 data-reveal>The <em>kitchen</em> at Weavers</h2>
+  <div class="groups">
+    <div class="grp" data-reveal>
+      <h3>Fries &amp; breakfasts</h3>
+      <figure><img src="img/gm01.jpg" alt="Ulster fry"></figure>
+      <ul><li><b>The fry</b><span>Potato bread, egg, sausage, bacon</span></li><li><b>Cheese toastie</b></li><li><b>Hot chocolate</b></li></ul>
+    </div>
+    <div class="grp" data-reveal>
+      <h3>Pies &amp; plates</h3>
+      <figure><img src="img/gm08.jpg" alt="Baked pies"></figure>
+      <ul><li><b>Chicken &amp; leek pie</b></li><li><b>Beef &amp; Guinness pie</b></li><li><b>Sausage rolls</b></li><li><b>Burgers &amp; chips</b></li></ul>
+    </div>
+    <div class="grp" data-reveal>
+      <h3>Sandwiches &amp; sweets</h3>
+      <figure><img src="img/gm04.jpg" alt="Trays of fresh fillings"></figure>
+      <ul><li><b>Sandwiches &amp; baked potatoes</b><span>Built from a counter of fresh fillings</span></li><li><b>Soup</b></li><li><b>Cakes</b></li></ul>
+    </div>
+  </div>
+</section>
+
+<section class="atm">
+  <img src="img/gm09.jpg" alt="Tables in the cafe" data-speed=".08">
+  <div><h2 data-reveal>Room for a party, <br>or just a cuppa.</h2><p data-reveal>“Was at birthday party when they served the food never had party food as nice.”<br><small>Pauline McCartan · Google</small></p></div>
+</section>
+
+<section class="voices hs" id="voices">
+  <div class="hs-sticky">
+    <div class="hs-track">
+      <div class="intro"><span>Google reviews</span><b>4.8</b><p>113 reviews, with friendly staff mentioned most.</p></div>
+      <article class="card"><div class="st">★★★★★</div><p>“The Chicken n Leek pie and the Beef n Guinness pie were fabulous.”</p><small>Google review</small></article>
+      <article class="card"><div class="st">★★★★★</div><p>“Lovely wee spot. Staff are good people”</p><small>Gareth McCracken</small></article>
+      <article class="card"><div class="st">★★★★★</div><p>“...the fry’s are yummy, pies, cakes, sausage rolls and sandwiches...”</p><small>Jean Armstrong</small></article>
+      <article class="card"><div class="st">★★★★★</div><p>“Freshly cooked food, fries, baked potatoes, sandwiches etc.”</p><small>Google review</small></article>
+      <article class="card"><div class="st">★★★★★</div><p>“...the food is beautiful. It’s lovely there.”</p><small>Rio</small></article>
+      <article class="card"><div class="st">★★★★★</div><p>“Will definitely be back to sample more of their homemade goodies.”</p><small>Kin downs</small></article>
+    </div>
+  </div>
+</section>
+
+<section class="visit" id="visit">
+  <div><p class="eb">Come in</p><h2>On <em>Main Street.</em></h2><p style="max-width:420px">A short drive from Carrickfergus, in the village of Ballycarry.</p></div>
+  <div class="panel glass">
+    <p class="adr">9 Main St, Ballycarry, Carrickfergus BT38 9HG</p>
+    <p class="open" id="openNow">Hours below</p>
+    <table id="hrs">
+      <tr data-d="1"><td>Monday</td><td>10 am to 3 pm</td></tr>
+      <tr data-d="2"><td>Tuesday</td><td>10 am to 3 pm</td></tr>
+      <tr data-d="3"><td>Wednesday</td><td>10 am to 3 pm</td></tr>
+      <tr data-d="4"><td>Thursday</td><td>10 am to 3 pm</td></tr>
+      <tr data-d="5"><td>Friday</td><td>10 am to 3 pm</td></tr>
+      <tr data-d="6"><td>Saturday</td><td>10 am to 3 pm</td></tr>
+      <tr data-d="0"><td>Sunday</td><td>10 am to 3 pm</td></tr>
+    </table>
+    <p class="note">Holiday hours may differ.</p>
+    <a class="btn" href="tel:+447590578156">Call 07590 578156</a>
+  </div>
+</section>
+<footer>Weavers Cafe · Ballycarry</footer>
+
+<script src="../fx/fx.js"></script>
+<script>
+(()=>{
+const hero=document.querySelector('.hero');
+addEventListener('mousemove',e=>{const r=hero.getBoundingClientRect();hero.style.setProperty('--cx',e.clientX+'px');hero.style.setProperty('--cy',(e.clientY-r.top)+'px')});
+const f=new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/London',weekday:'short',hour:'numeric',minute:'numeric',hour12:false}).formatToParts(new Date());
+const wd=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(f.find(x=>x.type==='weekday').value),h=+f.find(x=>x.type==='hour').value%24+(+f.find(x=>x.type==='minute').value)/60;
+document.querySelectorAll('#hrs tr').forEach(t=>{if(+t.dataset.d===wd)t.classList.add('now')});
+document.getElementById('openNow').textContent=h>=10&&h<15?'Open now · until 3 pm':'Closed now · Ballycarry time';
+})();
+</script>
+</body>
+</html>
