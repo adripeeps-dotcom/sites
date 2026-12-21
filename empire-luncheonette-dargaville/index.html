@@ -17,124 +17,124 @@ img{display:block}
 .pl{display:inline-block;padding:12px 22px;border:1px solid currentColor;border-radius:2px;font-size:12px;font-weight:400;letter-spacing:.26em;text-transform:uppercase;color:inherit;text-decoration:none;transition:background .3s,color .3s,border-color .3s}
 .pl:hover{background:var(--mint);border-color:var(--mint);color:var(--teal2)}
 /* thin checker rule (floor of the luncheonette) */
-.chk{height:14px;background:repeating-conic-gradient(var(--ink) 0 25%,var(--cream) 0 50%) 0 0/28px 28px;opacity:.9}
+.tiles{height:14px;background:repeating-conic-gradient(var(--ink) 0 25%,var(--cream) 0 50%) 0 0/28px 28px;opacity:.9}
 /* top bar */
-.top{position:fixed;z-index:800;top:0;left:0;right:0;display:flex;justify-content:space-between;align-items:center;padding:18px 4vw;color:var(--cream);transition:background .4s,border-color .4s;border-bottom:1px solid transparent}
-.top.solid{background:rgba(19,51,49,.94);border-bottom-color:rgba(143,205,189,.3);backdrop-filter:blur(8px)}
-.top .nm{font-family:'Instrument Serif',serif;font-style:italic;font-size:26px}
-.top .nm b{font-family:'Outfit';font-style:normal;font-weight:400;font-size:11px;letter-spacing:.34em;text-transform:uppercase;margin-left:10px;color:var(--mint)}
-.top nav{display:flex;gap:28px;align-items:center;font-size:11px;letter-spacing:.3em;text-transform:uppercase}
-.top nav a{color:inherit;text-decoration:none;opacity:.85}
+.head{position:fixed;z-index:800;top:0;left:0;right:0;display:flex;justify-content:space-between;align-items:center;padding:18px 4vw;color:var(--cream);transition:background .4s,border-color .4s;border-bottom:1px solid transparent}
+.head.solid{background:rgba(19,51,49,.94);border-bottom-color:rgba(143,205,189,.3);backdrop-filter:blur(8px)}
+.head .nm{font-family:'Instrument Serif',serif;font-style:italic;font-size:26px}
+.head .nm b{font-family:'Outfit';font-style:normal;font-weight:400;font-size:11px;letter-spacing:.34em;text-transform:uppercase;margin-left:10px;color:var(--mint)}
+.head nav{display:flex;gap:28px;align-items:center;font-size:11px;letter-spacing:.32em;text-transform:uppercase}
+.head nav a{color:inherit;text-decoration:none;opacity:.85}
 /* hero: solid teal, food-texture title, spinning burger plate */
 .hero{position:relative;min-height:100vh;background:var(--teal);color:var(--cream);overflow:hidden;display:flex;align-items:center;padding:120px 5vw 80px}
 .hero:before{content:"";position:absolute;width:620px;height:620px;left:calc(var(--cx,30vw) - 310px);top:calc(var(--cy,40vh) - 310px);border-radius:50%;background:radial-gradient(circle,rgba(143,205,189,.26),rgba(143,205,189,0) 66%);pointer-events:none;transition:left .5s ease-out,top .5s ease-out}
 .hero .txt{position:relative;z-index:3;max-width:900px}
 .hero .adr{color:var(--mint);margin-bottom:22px}
 .hero h1{font-family:'Abril Fatface',serif;font-weight:400;font-size:min(19vw,290px);line-height:.88;letter-spacing:-.02em;--foodsize:820px}
-.hero .lun{font-family:'Instrument Serif',serif;font-style:italic;font-size:min(9vw,128px);line-height:.9;margin:-2px 0 0 .12em;color:var(--mint)}
+.hero .tag2{font-family:'Instrument Serif',serif;font-style:italic;font-size:min(9vw,128px);line-height:.9;margin:-2px 0 0 .12em;color:var(--mint)}
 .hero .lede{font-family:'Instrument Serif',serif;font-style:italic;font-size:25px;max-width:520px;margin:26px 0 28px;color:#d6e5df}
-.hero .card{display:inline-grid;grid-template-columns:auto auto;gap:6px 24px;padding:20px 26px;border-radius:3px;font-size:14px;align-items:center}
-.hero .card small{font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:var(--mint)}
+.hero .card{display:inline-grid;grid-template-columns:auto auto;gap:6px 24px;padding:20px 26px;border-radius:4px;font-size:14px;align-items:center}
+.hero .card small{font-size:11px;letter-spacing:.32em;text-transform:uppercase;color:var(--mint)}
 .hero .card .pl{grid-column:1/-1;text-align:center;margin-top:10px}
-.disc{position:absolute;right:-13vw;top:50%;width:min(56vw,740px);aspect-ratio:1;margin-top:calc(min(56vw,740px) / -2);border-radius:50%;overflow:hidden;box-shadow:0 0 0 1px rgba(143,205,189,.6),0 0 0 18px rgba(246,240,227,.05),0 0 0 19px rgba(143,205,189,.28),0 50px 110px rgba(0,0,0,.45);animation:spin 110s linear infinite;z-index:1}
-.disc img{width:100%;height:100%;object-fit:cover;transform:scale(1.25)}
-.seal{position:absolute;z-index:4;right:calc(min(56vw,740px) - 13vw - 66px);bottom:8vh;width:150px;height:150px}
-.seal svg{width:100%;height:100%;animation:spin 30s linear infinite}
-.seal text{font:400 10.5px 'Outfit',sans-serif;letter-spacing:.3em;fill:var(--cream);text-transform:uppercase}
-.seal:before{content:"";position:absolute;inset:22px;border-radius:50%;background:var(--teal2);border:1px solid rgba(143,205,189,.6)}
-.seal b{position:absolute;inset:0;z-index:2;display:flex;flex-direction:column;align-items:center;justify-content:center;font-family:'Abril Fatface',serif;font-weight:400;font-size:38px;line-height:1}
-.seal b span{font:400 10px 'Outfit';letter-spacing:.3em;color:var(--mint);margin-top:5px}
+.plate{position:absolute;right:-13vw;top:50%;width:min(56vw,740px);aspect-ratio:1;margin-top:calc(min(56vw,740px) / -2);border-radius:50%;overflow:hidden;box-shadow:0 0 0 1px rgba(143,205,189,.6),0 0 0 18px rgba(246,240,227,.05),0 0 0 19px rgba(143,205,189,.28),0 50px 110px rgba(0,0,0,.45);animation:spin 110s linear infinite;z-index:1}
+.plate img{width:100%;height:100%;object-fit:cover;transform:scale(1.25)}
+.rosette{position:absolute;z-index:4;right:calc(min(56vw,740px) - 13vw - 66px);bottom:8vh;width:150px;height:150px}
+.rosette svg{width:100%;height:100%;animation:spin 30s linear infinite}
+.rosette text{font:400 10.5px 'Outfit',sans-serif;letter-spacing:.32em;fill:var(--cream);text-transform:uppercase}
+.rosette:before{content:"";position:absolute;inset:22px;border-radius:50%;background:var(--teal2);border:1px solid rgba(143,205,189,.6)}
+.rosette b{position:absolute;inset:0;z-index:2;display:flex;flex-direction:column;align-items:center;justify-content:center;font-family:'Abril Fatface',serif;font-weight:400;font-size:38px;line-height:1}
+.rosette b span{font:400 10px 'Outfit';letter-spacing:.32em;color:var(--mint);margin-top:5px}
 /* hairline marquee */
-.band{background:var(--teal2);color:var(--chalk);padding:14px 0;border-top:1px solid rgba(143,205,189,.5);border-bottom:1px solid rgba(143,205,189,.5)}
-.band>div{animation-duration:56s}
-.band span{font-size:13px;letter-spacing:.32em;text-transform:uppercase;padding:0 22px}
-.band i{font-style:normal;color:var(--cherry);font-size:9px}
+.strip{background:var(--teal2);color:var(--chalk);padding:14px 0;border-top:1px solid rgba(143,205,189,.5);border-bottom:1px solid rgba(143,205,189,.5)}
+.strip>div{animation-duration:56s}
+.strip span{font-size:13px;letter-spacing:.32em;text-transform:uppercase;padding:0 22px}
+.strip i{font-style:normal;color:var(--cherry);font-size:9px}
 /* statement */
-.said{padding:150px 6vw 110px;display:grid;grid-template-columns:1.25fr 1fr;gap:6vw;align-items:end}
-.said h2{font-family:'Abril Fatface',serif;font-weight:400;font-size:min(8.6vw,128px);line-height:.95;letter-spacing:-.015em;color:var(--teal)}
-.said h2 em{display:block;font-family:'Instrument Serif',serif;font-weight:400;color:var(--cherry)}
-.said blockquote{border-left:1px solid var(--cherry);padding:6px 0 6px 30px}
-.said blockquote p{font-family:'Instrument Serif',serif;font-size:34px;line-height:1.2;color:var(--teal2)}
-.said cite{display:block;margin-top:18px;font-style:normal;font-size:12px;letter-spacing:.3em;text-transform:uppercase;color:#6b7c78}
-.said .para{grid-column:1/-1;max-width:720px;font-size:19px;color:#3d4a48}
+.tale{padding:150px 6vw 110px;display:grid;grid-template-columns:1.25fr 1fr;gap:6vw;align-items:end}
+.tale h2{font-family:'Abril Fatface',serif;font-weight:400;font-size:min(8.6vw,128px);line-height:.95;letter-spacing:-.015em;color:var(--teal)}
+.tale h2 em{display:block;font-family:'Instrument Serif',serif;font-weight:400;color:var(--cherry)}
+.tale blockquote{border-left:1px solid var(--cherry);padding:6px 0 6px 30px}
+.tale blockquote p{font-family:'Instrument Serif',serif;font-size:34px;line-height:1.2;color:var(--teal2)}
+.tale cite{display:block;margin-top:18px;font-style:normal;font-size:12px;letter-spacing:.32em;text-transform:uppercase;color:#6b7c78}
+.tale .para{grid-column:1/-1;max-width:720px;font-size:19px;color:#3d4a48}
 /* cabinet */
-.cab{position:relative;background:var(--chalk);padding:130px 6vw;overflow:hidden}
-.cab .row{display:grid;grid-template-columns:.9fr 1.1fr;gap:6vw;align-items:center}
-.cab .pic{aspect-ratio:3/4;max-height:700px;overflow:hidden;border-radius:3px;border:1px solid rgba(28,71,69,.25);box-shadow:0 30px 70px rgba(28,71,69,.22);transform:rotate(2deg)}
-.cab .pic img{width:100%;height:100%;object-fit:cover}
-.cab h3{font-family:'Abril Fatface',serif;font-weight:400;font-size:min(8vw,118px);line-height:.92;color:var(--cherry)}
-.cab h3 em{display:block;font-family:'Instrument Serif',serif;font-weight:400;color:var(--teal)}
-.cab p{margin-top:24px;max-width:480px;font-size:18px}
-.cab .hrs{margin-top:26px;display:flex;gap:12px;flex-wrap:wrap}
-.cab .hrs span{border:1px solid rgba(28,71,69,.4);padding:8px 14px;font-size:12px;letter-spacing:.24em;text-transform:uppercase;border-radius:2px}
+.case{position:relative;background:var(--chalk);padding:140px 5.5vw;overflow:hidden}
+.case .row{display:grid;grid-template-columns:.9fr 1.1fr;gap:6vw;align-items:center}
+.case .pic{aspect-ratio:3/4;max-height:700px;overflow:hidden;border-radius:4px;border:1px solid rgba(28,71,69,.25);box-shadow:0 30px 70px rgba(28,71,69,.22);transform:rotate(2deg)}
+.case .pic img{width:100%;height:100%;object-fit:cover}
+.case h3{font-family:'Abril Fatface',serif;font-weight:400;font-size:min(8vw,118px);line-height:.9;color:var(--cherry)}
+.case h3 em{display:block;font-family:'Instrument Serif',serif;font-weight:400;color:var(--teal)}
+.case p{margin-top:24px;max-width:480px;font-size:18px}
+.case .hrs{margin-top:26px;display:flex;gap:12px;flex-wrap:wrap}
+.case .hrs span{border:1px solid rgba(28,71,69,.4);padding:8px 14px;font-size:12px;letter-spacing:.24em;text-transform:uppercase;border-radius:2px}
 /* walls */
-.walls{padding:130px 6vw 120px;background:var(--cream);display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:80px;gap:22px}
-.walls figure{position:relative;overflow:hidden;border-radius:3px;border:1px solid rgba(28,71,69,.2);box-shadow:0 26px 60px rgba(28,71,69,.16)}
-.walls figure img{width:100%;height:100%;object-fit:cover;transition:transform 1.4s}
-.walls figure:hover img{transform:scale(1.06)}
-.walls figcaption{position:absolute;left:0;right:0;bottom:0;padding:28px 16px 12px;background:linear-gradient(transparent,rgba(19,51,49,.8));color:var(--cream);font-size:12px;letter-spacing:.22em;text-transform:uppercase}
+.snaps{padding:140px 5.5vw 120px;background:var(--cream);display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:86px;gap:26px}
+.snaps figure{position:relative;overflow:hidden;border-radius:4px;border:1px solid rgba(28,71,69,.2);box-shadow:0 26px 60px rgba(28,71,69,.16)}
+.snaps figure img{width:100%;height:100%;object-fit:cover;transition:transform 1.4s}
+.snaps figure:hover img{transform:scale(1.06)}
+.snaps figcaption{position:absolute;left:0;right:0;bottom:0;padding:28px 16px 12px;background:linear-gradient(transparent,rgba(19,51,49,.8));color:var(--cream);font-size:12px;letter-spacing:.22em;text-transform:uppercase}
 .w1{grid-column:1/6;grid-row:1/6}.w2{grid-column:6/10;grid-row:2/7}.w3{grid-column:10/13;grid-row:1/5}.w4{grid-column:10/13;grid-row:5/9}.w5{grid-column:2/6;grid-row:6/10}.w6{grid-column:6/10;grid-row:7/10}
-.walls .say{grid-column:1/2;grid-row:9/10}
-.walls .giant{grid-column:6/13;grid-row:10/12;align-self:center;font-family:'Abril Fatface',serif;font-size:min(7vw,104px);line-height:.92;color:var(--teal);letter-spacing:-.015em;text-align:right}
-.walls .giant em{font-family:'Instrument Serif',serif;color:var(--cherry);font-weight:400}
-.walls .note{grid-column:1/6;grid-row:10/12;align-self:center;font-family:'Instrument Serif',serif;font-size:25px;line-height:1.25;color:var(--teal2)}
-.walls .note small{display:block;margin-top:10px;font:400 11px 'Outfit';letter-spacing:.28em;text-transform:uppercase;color:#6b7c78}
+.snaps .say{grid-column:1/2;grid-row:9/10}
+.snaps .huge{grid-column:6/13;grid-row:10/12;align-self:center;font-family:'Abril Fatface',serif;font-size:min(7vw,104px);line-height:.9;color:var(--teal);letter-spacing:-.015em;text-align:right}
+.snaps .huge em{font-family:'Instrument Serif',serif;color:var(--cherry);font-weight:400}
+.snaps .note{grid-column:1/6;grid-row:10/12;align-self:center;font-family:'Instrument Serif',serif;font-size:25px;line-height:1.25;color:var(--teal2)}
+.snaps .note small{display:block;margin-top:10px;font:400 11px 'Outfit';letter-spacing:.28em;text-transform:uppercase;color:#6b7c78}
 /* menu */
-.carte{background:var(--teal2);color:var(--chalk);padding:130px 6vw 110px}
-.carte .hd{display:grid;grid-template-columns:1fr 1fr;gap:6vw;align-items:end;margin-bottom:60px}
-.carte h2{font-family:'Abril Fatface',serif;font-weight:400;font-size:min(8vw,120px);line-height:.94;letter-spacing:-.015em}
-.carte h2 i{display:block;font-family:'Instrument Serif',serif;color:var(--mint)}
-.carte .hd p{font-size:17px;color:#b9cdc7;max-width:460px}
-.carte .cols{display:grid;grid-template-columns:repeat(3,1fr);gap:48px}
-.carte h3{font-size:12px;letter-spacing:.36em;text-transform:uppercase;font-weight:400;color:var(--mint);padding-bottom:14px;border-bottom:1px solid rgba(143,205,189,.4);margin-bottom:6px}
-.carte .dish{padding:16px 0;border-bottom:1px solid rgba(246,240,227,.12);transition:padding .35s,color .3s}
-.carte .dish:hover{padding-left:14px;color:#fff}
-.carte .dish b{display:block;font-family:'Instrument Serif',serif;font-weight:400;font-size:27px}
-.carte .dish span{font-size:14px;color:#a9c0b9}
-.carte .ft{margin-top:44px;font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:#8fa8a1}
+.board{background:var(--teal2);color:var(--chalk);padding:140px 5.5vw 110px}
+.board .hd{display:grid;grid-template-columns:1fr 1fr;gap:6vw;align-items:end;margin-bottom:60px}
+.board h2{font-family:'Abril Fatface',serif;font-weight:400;font-size:min(8vw,120px);line-height:.94;letter-spacing:-.015em}
+.board h2 i{display:block;font-family:'Instrument Serif',serif;color:var(--mint)}
+.board .hd p{font-size:17px;color:#b9cdc7;max-width:460px}
+.board .cols{display:grid;grid-template-columns:repeat(3,1fr);gap:48px}
+.board h3{font-size:12px;letter-spacing:.36em;text-transform:uppercase;font-weight:400;color:var(--mint);padding-bottom:14px;border-bottom:1px solid rgba(143,205,189,.4);margin-bottom:6px}
+.board .ln{padding:16px 0;border-bottom:1px solid rgba(246,240,227,.12);transition:padding .35s,color .3s}
+.board .ln:hover{padding-left:14px;color:#fff}
+.board .ln b{display:block;font-family:'Instrument Serif',serif;font-weight:400;font-size:27px}
+.board .ln span{font-size:14px;color:#a9c0b9}
+.board .ft{margin-top:44px;font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:#8fa8a1}
 /* reviews */
-.praise{background:var(--chalk)}
-.praise .hs-sticky{align-items:center}
-.praise .hs-track{align-items:stretch}
-.praise .score{flex:0 0 360px;display:flex;flex-direction:column;justify-content:center;color:var(--teal)}
-.praise .score b{font-family:'Abril Fatface',serif;font-weight:400;font-size:190px;line-height:.9;color:var(--cherry)}
-.praise .score .st{color:var(--teal);letter-spacing:.3em;font-size:22px}
-.praise .score span{font-size:12px;letter-spacing:.3em;text-transform:uppercase;margin-top:12px}
-.praise .quote{flex:0 0 420px;background:#fff;border:1px solid rgba(28,71,69,.16);border-radius:3px;padding:44px 36px;box-shadow:0 22px 50px rgba(28,71,69,.1);display:flex;flex-direction:column;justify-content:space-between}
-.praise .quote:nth-child(even){background:var(--teal);color:var(--cream);border-color:transparent}
-.praise .quote p{font-family:'Instrument Serif',serif;font-size:29px;line-height:1.25}
-.praise .quote small{margin-top:28px;font-size:11px;letter-spacing:.3em;text-transform:uppercase;opacity:.7}
+.kind{background:var(--chalk)}
+.kind .hs-sticky{align-items:center}
+.kind .hs-track{align-items:stretch}
+.kind .tally{flex:0 0 360px;display:flex;flex-direction:column;justify-content:center;color:var(--teal)}
+.kind .tally b{font-family:'Abril Fatface',serif;font-weight:400;font-size:190px;line-height:.9;color:var(--cherry)}
+.kind .tally .st{color:var(--teal);letter-spacing:.32em;font-size:22px}
+.kind .tally span{font-size:12px;letter-spacing:.32em;text-transform:uppercase;margin-top:12px}
+.kind .wordcard{flex:0 0 420px;background:#fff;border:1px solid rgba(28,71,69,.16);border-radius:4px;padding:44px 36px;box-shadow:0 22px 50px rgba(28,71,69,.1);display:flex;flex-direction:column;justify-content:space-between}
+.kind .wordcard:nth-child(even){background:var(--teal);color:var(--cream);border-color:transparent}
+.kind .wordcard p{font-family:'Instrument Serif',serif;font-size:29px;line-height:1.25}
+.kind .wordcard small{margin-top:28px;font-size:11px;letter-spacing:.32em;text-transform:uppercase;opacity:.7}
 /* visit */
-.drop{position:relative;min-height:100vh;display:flex;align-items:center;justify-content:flex-end;padding:100px 6vw}
-.drop>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.drop:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(19,51,49,.15),rgba(19,51,49,.7));z-index:1}
-.drop .glass{position:relative;z-index:2;max-width:520px;padding:40px;border-radius:3px;color:var(--cream);background:rgba(19,51,49,.55)}
-.drop h2{font-family:'Abril Fatface',serif;font-weight:400;font-size:54px;line-height:1;margin:10px 0 14px}
-.drop h2 i{font-family:'Instrument Serif',serif;color:var(--mint)}
-.drop table{width:100%;margin:20px 0;border-collapse:collapse;font-size:15px}
-.drop td{padding:8px 0;border-bottom:1px solid rgba(246,240,227,.2)}
-.drop td:last-child{text-align:right}
-.drop .btns{display:flex;gap:12px;flex-wrap:wrap}
-.drop .op{display:block;margin-top:4px;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--mint)}
-footer{background:var(--teal2);color:#8fa8a1;text-align:center;padding:34px 20px 90px;font-size:12px;letter-spacing:.3em;text-transform:uppercase}
+.stopin{position:relative;min-height:100vh;display:flex;align-items:center;justify-content:flex-end;padding:100px 6vw}
+.stopin>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.stopin:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(19,51,49,.15),rgba(19,51,49,.7));z-index:1}
+.stopin .glass{position:relative;z-index:2;max-width:520px;padding:40px;border-radius:4px;color:var(--cream);background:rgba(19,51,49,.55)}
+.stopin h2{font-family:'Abril Fatface',serif;font-weight:400;font-size:54px;line-height:1;margin:10px 0 14px}
+.stopin h2 i{font-family:'Instrument Serif',serif;color:var(--mint)}
+.stopin table{width:100%;margin:20px 0;border-collapse:collapse;font-size:15px}
+.stopin td{padding:8px 0;border-bottom:1px solid rgba(246,240,227,.2)}
+.stopin td:last-child{text-align:right}
+.stopin .btns{display:flex;gap:12px;flex-wrap:wrap}
+.stopin .op{display:block;margin-top:4px;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--mint)}
+footer{background:var(--teal2);color:#8fa8a1;text-align:center;padding:34px 20px 90px;font-size:12px;letter-spacing:.32em;text-transform:uppercase}
 @media (max-width:820px){
- .top{padding:12px 16px}.top nav a:not(.pl){display:none}.top .nm{font-size:21px}.top .nm b{display:none}.top .pl{padding:9px 14px}
+ .head{padding:12px 16px}.head nav a:not(.pl){display:none}.head .nm{font-size:21px}.head .nm b{display:none}.head .pl{padding:9px 14px}
  .hero{display:block;padding:100px 22px 70px;min-height:0}
- .hero h1{font-size:25vw}.hero .lun{font-size:14vw}.hero .lede{font-size:21px}
- .disc{position:relative;right:auto;top:auto;margin:40px auto 0;width:78vw;max-width:420px}
- .seal{right:14px;bottom:20px;width:108px;height:108px}.seal b{font-size:28px}
- .said{display:block;padding:80px 22px}.said h2{font-size:15vw}.said blockquote{margin-top:34px}.said blockquote p{font-size:26px}.said .para{margin-top:26px;font-size:17px}
- .cab{padding:80px 22px}.cab .row{display:block}.cab .pic{max-height:440px;margin-bottom:40px}.cab h3{font-size:16vw}
- .walls{display:flex;flex-direction:column;gap:16px;padding:70px 22px}.walls figure{height:250px}.walls .giant{font-size:14vw;text-align:left}.walls .note{font-size:22px}
- .carte{padding:80px 22px}.carte .hd{display:block}.carte h2{font-size:15vw}.carte .hd p{margin-top:20px}.carte .cols{display:block}.carte .cols section{margin-top:34px}
- .praise .score{flex:0 0 70vw}.praise .score b{font-size:120px}.praise .quote{flex:0 0 82vw;padding:30px 24px}.praise .quote p{font-size:23px}
- .drop{display:block;padding:0}.drop>img{position:relative;height:300px}.drop:before{display:none}.drop .glass{max-width:none;border-radius:0;padding:34px 22px;background:var(--teal2)}.drop h2{font-size:38px}
+ .hero h1{font-size:25vw}.hero .tag2{font-size:14vw}.hero .lede{font-size:21px}
+ .plate{position:relative;right:auto;top:auto;margin:40px auto 0;width:78vw;max-width:420px}
+ .rosette{right:14px;bottom:20px;width:108px;height:108px}.rosette b{font-size:28px}
+ .tale{display:block;padding:80px 22px}.tale h2{font-size:15vw}.tale blockquote{margin-top:34px}.tale blockquote p{font-size:26px}.tale .para{margin-top:26px;font-size:17px}
+ .case{padding:80px 22px}.case .row{display:block}.case .pic{max-height:440px;margin-bottom:40px}.case h3{font-size:16vw}
+ .snaps{display:flex;flex-direction:column;gap:16px;padding:70px 22px}.snaps figure{height:250px}.snaps .huge{font-size:14vw;text-align:left}.snaps .note{font-size:22px}
+ .board{padding:80px 22px}.board .hd{display:block}.board h2{font-size:15vw}.board .hd p{margin-top:20px}.board .cols{display:block}.board .cols section{margin-top:34px}
+ .kind .tally{flex:0 0 70vw}.kind .tally b{font-size:120px}.kind .wordcard{flex:0 0 82vw;padding:30px 24px}.kind .wordcard p{font-size:23px}
+ .stopin{display:block;padding:0}.stopin>img{position:relative;height:300px}.stopin:before{display:none}.stopin .glass{max-width:none;border-radius:0;padding:34px 22px;background:var(--teal2)}.stopin h2{font-size:38px}
 }
 </style>
 </head>
 <body data-book="book.html" data-pvlabel="A preview made for Empire Luncheonette">
 
-<header class="top">
+<header class="head">
   <span class="nm">Empire<b>Luncheonette</b></span>
   <nav><a href="#menu">Menu</a><a href="#words">Reviews</a><a href="#visit">Visit</a><a class="pl" href="tel:+6494397558">Call</a></nav>
 </header>
@@ -143,7 +143,7 @@ footer{background:var(--teal2);color:#8fa8a1;text-align:center;padding:34px 20px
   <div class="txt">
     <p class="tag adr">18 Hokianga Road · Dargaville</p>
     <h1 class="split foodtext" data-food="img/gm01.jpg">Empire</h1>
-    <div class="lun">Luncheonette</div>
+    <div class="tag2">Luncheonette</div>
     <p class="lede">An old-style cafe with a jukebox in the corner, a cabinet of homemade slices and savouries, and breakfast and lunch on the menu.</p>
     <div class="card glass">
       <small>Mon to Fri</small><span>8 am to 3 pm</span>
@@ -151,19 +151,19 @@ footer{background:var(--teal2);color:#8fa8a1;text-align:center;padding:34px 20px
       <a class="pl" href="#menu">See the menu</a>
     </div>
   </div>
-  <div class="disc"><img src="img/gm09.jpg" alt="A burger with egg, lettuce and bacon on a floral plate at Empire Luncheonette"></div>
-  <div class="seal">
+  <div class="plate"><img src="img/gm09.jpg" alt="A burger with egg, lettuce and bacon on a floral plate at Empire Luncheonette"></div>
+  <div class="rosette">
     <svg viewBox="0 0 150 150" aria-hidden="true"><defs><path id="rg" d="M75,75 m-62,0 a62,62 0 1,1 124,0 a62,62 0 1,1 -124,0"/></defs><text><textPath href="#rg">89 Google reviews · Dargaville ·</textPath></text></svg>
     <b>4.5<span>Stars</span></b>
   </div>
 </section>
 
-<div class="band marq"><div>
+<div class="strip marq"><div>
   <span>Homemade slices</span><i>●</i><span>Toasted sandwiches</span><i>●</i><span>Pies</span><i>●</i><span>Hot savouries</span><i>●</i><span>Muffins</span><i>●</i><span>Cooked breakfast</span><i>●</i><span>Burgers</span><i>●</i><span>Lemon meringue</span><i>●</i>
   <span>Homemade slices</span><i>●</i><span>Toasted sandwiches</span><i>●</i><span>Pies</span><i>●</i><span>Hot savouries</span><i>●</i><span>Muffins</span><i>●</i><span>Cooked breakfast</span><i>●</i><span>Burgers</span><i>●</i><span>Lemon meringue</span><i>●</i>
 </div></div>
 
-<section class="said">
+<section class="tale">
   <h2 data-reveal>Frames on the wall,<em>a jukebox in the corner.</em></h2>
   <blockquote data-reveal>
     <p>“Loved the funky atmosphere with old frames and a jukebox.”</p>
@@ -172,9 +172,9 @@ footer{background:var(--teal2);color:#8fa8a1;text-align:center;padding:34px 20px
   <p class="para" data-reveal>A retro corner on Hokianga Road with black-and-white portraits on the walls, pastel chairs, a red jukebox and a window lettered in aqua script. Stop in on the way to Kai Iwi Lakes and see what is in the cabinet.</p>
 </section>
 
-<div class="chk"></div>
+<div class="tiles"></div>
 
-<section class="cab">
+<section class="case">
   <div class="row">
     <div class="pic" data-reveal><img src="img/gm04.jpg" alt="The cabinet at Empire Luncheonette with sandwiches and slices"></div>
     <div>
@@ -185,7 +185,7 @@ footer{background:var(--teal2);color:#8fa8a1;text-align:center;padding:34px 20px
   </div>
 </section>
 
-<section class="walls">
+<section class="snaps">
   <figure class="w1 tilt" data-reveal><img src="img/gm00.jpg" alt="The retro dining room with a red jukebox and framed portraits"><figcaption>The jukebox corner</figcaption></figure>
   <figure class="w2 tilt" data-reveal><img src="img/gm01.jpg" alt="A grazing board with cheeses, crackers, charcuterie and fresh orange juice"><figcaption>A grazing board</figcaption></figure>
   <figure class="w3 tilt" data-reveal><img src="img/gm05.jpg" alt="A slice of lemon meringue pie"><figcaption>Lemon meringue</figcaption></figure>
@@ -193,10 +193,10 @@ footer{background:var(--teal2);color:#8fa8a1;text-align:center;padding:34px 20px
   <figure class="w5 tilt" data-reveal><img src="img/gm06.jpg" alt="The small gallery of local artists at the back of the cafe"><figcaption>Local artists at the back</figcaption></figure>
   <figure class="w6 tilt" data-reveal><img src="img/gm03.jpg" alt="The aqua lettered window of Empire Luncheonette"><figcaption>The lettered window</figcaption></figure>
   <p class="note" data-reveal>“We were pleasantly surprised at all the art &amp; deco inside.”<small>Selina T. · Google</small></p>
-  <div class="giant" data-speed=".08">Pies, slices,<br><em>and a chat.</em></div>
+  <div class="huge" data-speed=".08">Pies, slices,<br><em>and a chat.</em></div>
 </section>
 
-<section class="carte hoverlist" id="menu">
+<section class="board hoverlist" id="menu">
   <div class="hd">
     <h2>Something<i>for the road</i></h2>
     <p>A taste of what reviewers and their own pages name: breakfast, toasted sandwiches, pies and a cabinet of homemade sweets.</p>
@@ -204,42 +204,42 @@ footer{background:var(--teal2);color:#8fa8a1;text-align:center;padding:34px 20px
   <div class="cols">
     <section>
       <h3>Breakfast &amp; lunch</h3>
-      <div class="dish" data-img="img/gm01.jpg"><b>Cooked breakfast</b><span>Real value for money, says one guest</span></div>
-      <div class="dish" data-img="img/gm09.jpg"><b>Burgers</b><span>Stacked high and served on china</span></div>
-      <div class="dish" data-img="img/gm04.jpg"><b>Toasted sandwiches</b><span>Pick your own fillings</span></div>
-      <div class="dish" data-img="img/gm04.jpg"><b>Dietary requests</b><span>The kitchen goes out of its way, a guest says</span></div>
+      <div class="ln" data-img="img/gm01.jpg"><b>Cooked breakfast</b><span>Real value for money, says one guest</span></div>
+      <div class="ln" data-img="img/gm09.jpg"><b>Burgers</b><span>Stacked high and served on china</span></div>
+      <div class="ln" data-img="img/gm04.jpg"><b>Toasted sandwiches</b><span>Pick your own fillings</span></div>
+      <div class="ln" data-img="img/gm04.jpg"><b>Dietary requests</b><span>The kitchen goes out of its way, a guest says</span></div>
     </section>
     <section>
       <h3>From the cabinet</h3>
-      <div class="dish" data-img="img/gm04.jpg"><b>Takeaway pies</b><span>Grab a few for the road</span></div>
-      <div class="dish" data-img="img/gm04.jpg"><b>Hot savouries</b><span>Straight from the cabinet</span></div>
-      <div class="dish" data-img="img/gm04.jpg"><b>Homemade slices</b><span>Baked in house</span></div>
-      <div class="dish" data-img="img/gm04.jpg"><b>Muffins</b><span>Fresh in the cabinet</span></div>
+      <div class="ln" data-img="img/gm04.jpg"><b>Takeaway pies</b><span>Grab a few for the road</span></div>
+      <div class="ln" data-img="img/gm04.jpg"><b>Hot savouries</b><span>Straight from the cabinet</span></div>
+      <div class="ln" data-img="img/gm04.jpg"><b>Homemade slices</b><span>Baked in house</span></div>
+      <div class="ln" data-img="img/gm04.jpg"><b>Muffins</b><span>Fresh in the cabinet</span></div>
     </section>
     <section>
       <h3>Sweet things</h3>
-      <div class="dish" data-img="img/gm05.jpg"><b>Lemon meringue</b><span>A tall, pillowy slice</span></div>
-      <div class="dish" data-img="img/gm07.jpg"><b>Cookies and cream cheesecake</b><span>Served on rose china</span></div>
-      <div class="dish" data-img="img/gm01.jpg"><b>Grazing boards</b><span>Cheeses, crackers and charcuterie</span></div>
+      <div class="ln" data-img="img/gm05.jpg"><b>Lemon meringue</b><span>A tall, pillowy slice</span></div>
+      <div class="ln" data-img="img/gm07.jpg"><b>Cookies and cream cheesecake</b><span>Served on rose china</span></div>
+      <div class="ln" data-img="img/gm01.jpg"><b>Grazing boards</b><span>Cheeses, crackers and charcuterie</span></div>
     </section>
   </div>
   <p class="ft">Ask at the counter for today's cabinet</p>
 </section>
 
-<section class="praise hs" id="words">
+<section class="kind hs" id="words">
   <div class="hs-sticky">
     <div class="hs-track">
-      <div class="score"><b>4.5</b><div class="st">★★★★★</div><span>89 reviews on Google</span></div>
-      <article class="quote"><p>“Absolutely perfect food! Everything we ordered was fresh, delicious, and beautifully presented.”</p><small>Jessica Stott · Google</small></article>
-      <article class="quote"><p>“What a little gem this place is. ... Most of her cabinet offerings are home made, and delish.”</p><small>Selina T. · Google</small></article>
-      <article class="quote"><p>“Wow!! ... Loved the funky atmosphere with old frames and a jukebox.”</p><small>Vinola Naicker · Google</small></article>
-      <article class="quote"><p>“Delicious breakfast, real value for money, and the coffee was great. Friendly staff too.”</p><small>Colleen M. · Google</small></article>
-      <article class="quote"><p>“Been there twice now very impressed nice food good price. Great asset to dargaville.”</p><small>Keith L. · Google</small></article>
+      <div class="tally"><b>4.5</b><div class="st">★★★★★</div><span>89 reviews on Google</span></div>
+      <article class="wordcard"><p>“Absolutely perfect food! Everything we ordered was fresh, delicious, and beautifully presented.”</p><small>Jessica Stott · Google</small></article>
+      <article class="wordcard"><p>“What a little gem this place is. ... Most of her cabinet offerings are home made, and delish.”</p><small>Selina T. · Google</small></article>
+      <article class="wordcard"><p>“Wow!! ... Loved the funky atmosphere with old frames and a jukebox.”</p><small>Vinola Naicker · Google</small></article>
+      <article class="wordcard"><p>“Delicious breakfast, real value for money, and the coffee was great. Friendly staff too.”</p><small>Colleen M. · Google</small></article>
+      <article class="wordcard"><p>“Been there twice now very impressed nice food good price. Great asset to dargaville.”</p><small>Keith L. · Google</small></article>
     </div>
   </div>
 </section>
 
-<section class="drop" id="visit">
+<section class="stopin" id="visit">
   <img src="img/gm03.jpg" alt="The front window of Empire Luncheonette on Hokianga Road">
   <div class="glass">
     <p class="tag">Come on in</p>
@@ -256,7 +256,7 @@ footer{background:var(--teal2);color:#8fa8a1;text-align:center;padding:34px 20px
 
 <footer>Empire Luncheonette · 18 Hokianga Road, Dargaville</footer>
 <script>
-(()=>{const b=document.querySelector(".top");const f=()=>b&&b.classList.toggle("solid",scrollY>innerHeight*.6);addEventListener("scroll",f,{passive:true});f();
+(()=>{const b=document.querySelector(".head");const f=()=>b&&b.classList.toggle("solid",scrollY>innerHeight*.6);addEventListener("scroll",f,{passive:true});f();
 try{const p=new Intl.DateTimeFormat("en-NZ",{timeZone:"Pacific/Auckland",weekday:"short",hour:"numeric",minute:"numeric",hour12:false}).formatToParts(new Date());const g=t=>p.find(x=>x.type===t).value;const d=g("weekday"),m=(+g("hour")%24)*60+ +g("minute");const wk=["Mon","Tue","Wed","Thu","Fri"].includes(d);document.getElementById("openNow").textContent=(wk&&m>=480&&m<900)?"Open now · until 3 PM":"Closed now · see hours";}catch(e){}})();
 </script>
 <script src="../fx/fx.js"></script>
