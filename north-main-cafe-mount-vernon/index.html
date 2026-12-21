@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="en">
+<head><meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>North Main Café · Coffee &amp; breakfast in Mount Vernon, Ohio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,900;1,9..144,300;1,9..144,400&family=Hanken+Grotesk:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../fx/fx.css">
+<style>
+:root{--brick:#74382a;--brick-deep:#4b2219;--copper:#c58a62;--shiplap:#f3eee5;--oat:#e5dccd;--coal:#1f1c1a;--moss:#7e8a77;--ink:#2b2420}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--shiplap);color:var(--ink);font-family:'Hanken Grotesk',system-ui,sans-serif;font-weight:300;line-height:1.7;overflow-x:clip}
+img{display:block}
+.fr{font-family:'Fraunces',Georgia,serif}
+.cap{font-size:11.5px;letter-spacing:.36em;text-transform:uppercase;font-weight:400}
+.btn{display:inline-block;padding:12px 24px;border:1px solid currentColor;border-radius:1px;font-size:11.5px;font-weight:400;letter-spacing:.28em;text-transform:uppercase;color:inherit;text-decoration:none;transition:background .35s,color .35s,border-color .35s}
+.btn:hover{background:var(--copper);border-color:var(--copper);color:var(--brick-deep)}
+
+/* masthead */
+.mast{position:fixed;z-index:800;top:14px;left:20px;right:20px;display:flex;align-items:center;justify-content:space-between;padding:10px 12px 10px 22px;border:1px solid rgba(243,238,229,.22);border-radius:2px;background:rgba(75,34,25,.62);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);color:var(--shiplap)}
+.mast .nm{font-family:'Fraunces',serif;font-weight:500;font-size:18px;letter-spacing:.01em}
+.mast .nm em{font-weight:300;color:var(--copper)}
+.mast .lk{display:flex;gap:30px;font-size:11px;letter-spacing:.3em;text-transform:uppercase}
+.mast .lk a{color:inherit;text-decoration:none;opacity:.8}
+.mast .btn{padding:9px 16px;font-size:10.5px}
+
+/* stage */
+.stage{position:relative;min-height:100vh;background:var(--brick);color:var(--oat);overflow:hidden;display:grid;grid-template-columns:1.15fr .85fr;align-items:center;padding:132px 6vw 96px}
+.stage:before{content:"";position:absolute;width:700px;height:700px;left:calc(var(--cx,30vw) - 350px);top:calc(var(--cy,40vh) - 350px);border-radius:50%;background:radial-gradient(circle,rgba(197,138,98,.3),rgba(197,138,98,0) 65%);pointer-events:none;transition:left .6s ease-out,top .6s ease-out}
+.stage:after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,rgba(243,238,229,.035) 0 1px,transparent 1px 74px);pointer-events:none}
+.stage .col1{position:relative;z-index:3}
+.stage .where{color:#e0c3ae;margin-bottom:26px}
+.stage h1{font-family:'Fraunces',serif;font-weight:900;font-size:min(12.6vw,196px);line-height:.88;letter-spacing:-.035em;--foodsize:820px}
+.stage .cafe{display:block;font-family:'Fraunces',serif;font-style:italic;font-weight:300;font-size:min(7vw,100px);line-height:1;margin:6px 0 0 .1em;color:var(--copper)}
+.stage .says{font-family:'Fraunces',serif;font-style:italic;font-weight:300;font-size:22px;max-width:480px;margin:30px 0 32px;color:#ecd8c8}
+.stage .card{display:inline-grid;grid-template-columns:auto auto;gap:6px 26px;padding:22px 26px;border-radius:2px;font-size:14px;align-items:center}
+.stage .card small{font-size:10.5px;letter-spacing:.32em;text-transform:uppercase;color:var(--copper)}
+.stage .card .btn{grid-column:1/-1;text-align:center;margin-top:12px}
+.disc{position:absolute;right:-15vw;top:50%;width:min(56vw,740px);aspect-ratio:1;margin-top:calc(min(56vw,740px) / -2);border-radius:50%;overflow:hidden;box-shadow:0 0 0 1px rgba(197,138,98,.65),0 0 0 18px rgba(243,238,229,.05),0 0 0 19px rgba(197,138,98,.28);animation:spin 90s linear infinite}
+.disc img{width:100%;height:100%;object-fit:cover;transform:scale(1.25)}
+.seal{position:absolute;z-index:4;right:calc(min(56vw,740px) - 15vw - 64px);bottom:8vh;width:156px;height:156px}
+.seal svg{width:100%;height:100%;animation:spin 30s linear infinite reverse}
+.seal text{font:400 10.5px 'Hanken Grotesk',sans-serif;letter-spacing:.3em;fill:var(--oat);text-transform:uppercase}
+.seal b{position:absolute;inset:0;z-index:2;display:flex;flex-direction:column;align-items:center;justify-content:center;font-family:'Fraunces',serif;font-weight:900;font-size:40px;line-height:1;color:var(--shiplap)}
+.seal b span{font:400 9.5px 'Hanken Grotesk';letter-spacing:.3em;color:var(--copper);margin-top:6px}
+.seal:before{content:"";position:absolute;inset:24px;border-radius:50%;background:var(--brick-deep);border:1px solid rgba(197,138,98,.6)}
+
+/* hairline ticker */
+.tick{background:var(--brick-deep);color:var(--oat);padding:14px 0;border-top:1px solid rgba(197,138,98,.45);border-bottom:1px solid rgba(197,138,98,.45)}
+.tick>div{animation-duration:64s}
+.tick span{font-size:13px;letter-spacing:.34em;text-transform:uppercase;padding:0 22px}
+.tick i{color:var(--copper);font-style:normal;font-size:8px}
+
+/* small town statement */
+.town{padding:150px 6vw 110px;display:grid;grid-template-columns:1.25fr 1fr;gap:6vw;align-items:end}
+.town h2{font-family:'Fraunces',serif;font-weight:900;font-size:min(9.2vw,142px);line-height:.92;letter-spacing:-.035em;color:var(--brick-deep)}
+.town h2 em{display:block;font-weight:300;font-style:italic;color:var(--brick)}
+.town figure{border-left:1px solid var(--moss);padding:4px 0 4px 30px}
+.town figure p{font-family:'Fraunces',serif;font-style:italic;font-weight:300;font-size:30px;line-height:1.3;color:var(--coal)}
+.town figcaption{margin-top:18px;font-size:11.5px;letter-spacing:.3em;text-transform:uppercase;color:var(--brick)}
+.town .body{grid-column:1/-1;max-width:720px;font-size:19px;color:#51463f}
+
+/* roasted in house */
+.roast{position:relative;padding:140px 6vw;background:var(--coal);color:var(--oat);overflow:hidden}
+.roast .pair{position:relative;display:grid;grid-template-columns:.9fr 1.1fr;gap:7vw;align-items:center}
+.roast .shot{aspect-ratio:3/4;max-height:660px;overflow:hidden;border-radius:2px;border:1px solid rgba(197,138,98,.35);box-shadow:0 34px 80px rgba(0,0,0,.5);transform:rotate(2deg)}
+.roast .shot img{width:100%;height:100%;object-fit:cover}
+.roast h3{font-family:'Fraunces',serif;font-weight:900;font-size:min(8.4vw,126px);line-height:.9;letter-spacing:-.035em;color:var(--shiplap)}
+.roast h3 em{display:block;font-weight:300;font-style:italic;color:var(--copper)}
+.roast p{margin-top:26px;max-width:470px;font-size:18px;color:#d3c6b8}
+.roast .days{margin-top:30px;display:flex;gap:12px;flex-wrap:wrap}
+.roast .days span{border:1px solid rgba(197,138,98,.5);padding:8px 14px;font-size:11.5px;letter-spacing:.24em;text-transform:uppercase;border-radius:1px}
+
+/* photo collage */
+.loft{padding:130px 6vw;background:var(--oat);display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:84px;gap:20px}
+.loft figure{position:relative;overflow:hidden;border-radius:2px;border:1px solid rgba(75,34,25,.18);box-shadow:0 24px 56px rgba(75,34,25,.15)}
+.loft figure img{width:100%;height:100%;object-fit:cover;transition:transform 1.5s}
+.loft figure:hover img{transform:scale(1.07)}
+.loft figcaption{position:absolute;left:0;right:0;bottom:0;padding:30px 16px 12px;background:linear-gradient(transparent,rgba(31,28,26,.75));color:var(--shiplap);font-size:11.5px;letter-spacing:.24em;text-transform:uppercase}
+.p1{grid-column:1/5;grid-row:1/7}.p2{grid-column:5/9;grid-row:2/6}.p3{grid-column:9/13;grid-row:1/6}.p4{grid-column:3/8;grid-row:7/11}.p5{grid-column:8/11;grid-row:6/10}
+.loft .note{grid-column:1/3;grid-row:7/11;align-self:center;font-family:'Fraunces',serif;font-style:italic;font-weight:300;font-size:22px;line-height:1.32;color:var(--brick-deep)}
+.loft .note small{display:block;margin-top:12px;font:400 11px 'Hanken Grotesk';letter-spacing:.28em;text-transform:uppercase;color:var(--brick);font-style:normal}
+.loft .big{grid-column:9/13;grid-row:10/12;align-self:end;text-align:right;font-family:'Fraunces',serif;font-weight:900;font-size:min(7.2vw,108px);line-height:.88;letter-spacing:-.035em;color:var(--brick-deep)}
+
+/* carte */
+.carte{position:relative;background:var(--brick-deep);color:var(--oat);padding:130px 6vw 110px}
+.carte .top{display:grid;grid-template-columns:1fr 1fr;gap:6vw;align-items:end;margin-bottom:64px}
+.carte h2{font-family:'Fraunces',serif;font-weight:900;font-size:min(8vw,120px);line-height:.92;letter-spacing:-.035em}
+.carte h2 i{display:block;font-weight:300;color:var(--copper)}
+.carte .top p{font-size:17px;color:#dcc9b8;max-width:450px}
+.carte .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:48px}
+.carte h4{font-size:11.5px;letter-spacing:.36em;text-transform:uppercase;font-weight:400;color:var(--copper);padding-bottom:14px;border-bottom:1px solid rgba(197,138,98,.4);margin-bottom:6px}
+.carte .item{padding:16px 0;border-bottom:1px solid rgba(243,238,229,.12);transition:padding .35s,color .3s}
+.carte .item:hover{padding-left:14px;color:#fff}
+.carte .item b{display:block;font-family:'Fraunces',serif;font-weight:500;font-size:23px}
+.carte .item span{font-size:14px;color:#c7b3a2}
+.carte .foot{margin-top:44px;font-size:12.5px;letter-spacing:.22em;text-transform:uppercase;color:#b49c8a}
+
+/* reviews */
+.voices{background:var(--shiplap)}
+.voices .hs-sticky{align-items:center}
+.voices .hs-track{align-items:stretch}
+.voices .tally{flex:0 0 360px;display:flex;flex-direction:column;justify-content:center;color:var(--brick-deep)}
+.voices .tally b{font-family:'Fraunces',serif;font-weight:900;font-size:190px;line-height:.9;letter-spacing:-.045em;color:var(--brick)}
+.voices .tally .st{color:var(--moss);letter-spacing:.3em;font-size:22px}
+.voices .tally span{font-size:11.5px;letter-spacing:.3em;text-transform:uppercase;margin-top:12px}
+.voices .say{flex:0 0 420px;background:#fffdf8;border:1px solid rgba(75,34,25,.16);border-radius:2px;padding:44px 36px;box-shadow:0 22px 50px rgba(75,34,25,.09);display:flex;flex-direction:column;justify-content:space-between}
+.voices .say:nth-child(even){background:var(--oat)}
+.voices .say p{font-family:'Fraunces',serif;font-style:italic;font-weight:300;font-size:26px;line-height:1.32;color:var(--coal)}
+.voices .say small{margin-top:28px;font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:var(--brick)}
+
+/* find us */
+.find{position:relative;min-height:100vh;display:flex;align-items:center;justify-content:flex-start;padding:100px 6vw}
+.find>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.find:before{content:"";position:absolute;inset:0;background:linear-gradient(270deg,rgba(31,28,26,.05),rgba(31,28,26,.66));z-index:1}
+.find .panel{position:relative;z-index:2;max-width:520px;padding:40px;border-radius:2px;color:var(--shiplap);background:rgba(31,28,26,.5)}
+.find h2{font-family:'Fraunces',serif;font-weight:900;font-size:54px;line-height:1;margin:10px 0 14px}
+.find h2 i{font-weight:300;color:var(--copper)}
+.find table{width:100%;margin:20px 0;border-collapse:collapse;font-size:15px}
+.find td{padding:8px 0;border-bottom:1px solid rgba(243,238,229,.2)}
+.find td:last-child{text-align:right}
+.find .acts{display:flex;gap:12px;flex-wrap:wrap}
+footer{background:var(--coal);color:#a39384;text-align:center;padding:34px;font-size:12px;letter-spacing:.3em;text-transform:uppercase}
+
+@media (max-width:820px){
+ .mast{left:10px;right:10px;top:10px;padding:8px 10px 8px 14px}.mast .lk{display:none}.mast .nm{font-size:16px}
+ .stage{display:block;padding:100px 22px 70px;min-height:0}
+ .stage h1{font-size:19vw}.stage .cafe{font-size:11vw}
+ .stage .says{font-size:19px}
+ .disc{position:relative;right:auto;top:auto;margin:40px auto 0;width:80vw;max-width:420px}
+ .seal{position:absolute;right:14px;bottom:20px;width:112px;height:112px}.seal b{font-size:28px}
+ .town{display:block;padding:80px 22px}.town h2{font-size:16vw}.town figure{margin-top:34px}.town figure p{font-size:24px}.town .body{margin-top:26px;font-size:17px}
+ .roast{padding:80px 22px}.roast .pair{display:block}.roast .shot{max-height:430px;margin-bottom:40px}.roast h3{font-size:17vw}
+ .loft{display:flex;flex-direction:column;gap:16px;padding:70px 22px}.loft figure{height:240px}.loft .note{font-size:20px}.loft .big{font-size:15vw;text-align:left}
+ .carte{padding:80px 22px}.carte .top{display:block}.carte h2{font-size:15vw}.carte .top p{margin-top:20px}.carte .grid{display:block}.carte .grid section{margin-top:34px}
+ .voices .tally{flex:0 0 70vw}.voices .tally b{font-size:120px}.voices .say{flex:0 0 82vw;padding:30px 24px}.voices .say p{font-size:21px}
+ .find{display:block;padding:0}.find>img{position:relative;height:300px}.find:before{display:none}.find .panel{max-width:none;border-radius:0;padding:34px 22px;background:var(--coal)}.find h2{font-size:40px}
+}
+</style>
+</head>
+<body data-book="book.html" data-pvlabel="A preview made for North Main Café">
+
+<header class="mast">
+  <span class="nm">North Main <em>Café</em></span>
+  <nav class="lk"><a href="#menu">Menu</a><a href="#voices">Reviews</a><a href="#visit">Visit</a></nav>
+  <a class="btn" href="tel:+17403266574">Call</a>
+</header>
+
+<section class="stage">
+  <div class="col1">
+    <p class="cap where">108 N Main St · Mount Vernon, Ohio</p>
+    <h1 class="split foodtext" data-food="img/gm04.jpg">North Main</h1>
+    <span class="cafe">Café</span>
+    <p class="says">Small town coffee shop and café. Breakfast and lunch, with coffee roasted in house.</p>
+    <div class="card glass">
+      <small>Tuesday to Friday</small><span>7:30 am to 2 pm</span>
+      <small>Saturday</small><span>7:30 am to 12:30 pm</span>
+      <small>Sunday &amp; Monday</small><span>Closed</span>
+      <a class="btn" href="#menu">See the menu</a>
+    </div>
+  </div>
+  <div class="disc"><img src="img/gm02.jpg" alt="Two lattes with rosetta latte art at North Main Café"></div>
+  <div class="seal">
+    <svg viewBox="0 0 150 150" aria-hidden="true"><defs><path id="ring" d="M75,75 m-62,0 a62,62 0 1,1 124,0 a62,62 0 1,1 -124,0"/></defs><text><textPath href="#ring">586 Google reviews · Mount Vernon ·</textPath></text></svg>
+    <b>4.7<span>Stars</span></b>
+  </div>
+</section>
+
+<div class="tick marq"><div>
+  <span>In-house roasted coffee</span><i>●</i><span>Cran turkey wrap</span><i>●</i><span>Biscuits &amp; gravy</span><i>●</i><span>Hash browns</span><i>●</i><span>Sausage &amp; biscuit bowl</span><i>●</i><span>Iced mocha latte</span><i>●</i><span>Breakfast all day Saturday</span><i>●</i>
+  <span>In-house roasted coffee</span><i>●</i><span>Cran turkey wrap</span><i>●</i><span>Biscuits &amp; gravy</span><i>●</i><span>Hash browns</span><i>●</i><span>Sausage &amp; biscuit bowl</span><i>●</i><span>Iced mocha latte</span><i>●</i><span>Breakfast all day Saturday</span><i>●</i>
+</div></div>
+
+<section class="town">
+  <h2 data-reveal>Small town,<em>big mornings</em></h2>
+  <figure data-reveal>
+    <p>“This is a gem that looks like local folks know is terrific, so I was glad to stop in while passing through.”</p>
+    <figcaption>Jim Rollins · Google review</figcaption>
+  </figure>
+  <p class="body" data-reveal>A loft-style room of shiplap, black metal chairs and big windows on North Main Street. Order at the counter, find a table, and they bring it out to you. Breakfast, lunch, tea and coffee, all in one place.</p>
+</section>
+
+<section class="roast">
+  <div class="pair">
+    <div class="shot" data-reveal><img src="img/gm01.jpg" alt="A hand holding a mug of black coffee by the window at North Main Café"></div>
+    <div>
+      <h3 data-reveal>Roasted<em>right here.</em></h3>
+      <p data-reveal>In-house roasted coffee, poured hot by the window or iced over a latte. Pair it with a biscuit bowl, a wrap or a croissant sandwich and call it a morning.</p>
+      <div class="days" data-reveal><span>Tue to Fri · 7:30 am</span><span>Sat · 7:30 am</span><span>Sat · all-day breakfast</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="loft">
+  <figure class="p1 tilt" data-reveal><img src="img/gm00.jpg" alt="Sunlit dining room with shiplap walls and big windows"><figcaption>The sunlit loft</figcaption></figure>
+  <figure class="p2 tilt" data-reveal><img src="img/gm06.jpg" alt="Fried egg on toast with a mug of coffee"><figcaption>Egg on toast</figcaption></figure>
+  <figure class="p3 tilt" data-reveal><img src="img/gm08.jpg" alt="A wrap with fries and a coffee to go"><figcaption>Wrap &amp; fries</figcaption></figure>
+  <figure class="p4 tilt" data-reveal><img src="img/gm03.jpg" alt="The counter and dining room of North Main Café"><figcaption>The counter</figcaption></figure>
+  <figure class="p5 tilt" data-reveal><img src="img/gm05.jpg" alt="The brick building on North Main Street"><figcaption>On North Main</figcaption></figure>
+  <p class="note" data-reveal>“They’ve got a great menu with tons of options for coffee, tea, breakfast, and lunch.”<small>Jesse Bock · Google</small></p>
+  <div class="big" data-speed=".08">Coffee,<br>wraps,<br>biscuits.</div>
+</section>
+
+<section class="carte hoverlist" id="menu">
+  <div class="top">
+    <h2>Something<i>for every hour</i></h2>
+    <p>A taste of the menu, drawn from the dishes in their photos and the ones reviewers name most.</p>
+  </div>
+  <div class="grid">
+    <section>
+      <h4>Breakfast</h4>
+      <div class="item" data-img="img/gm04.jpg"><b>Croissant breakfast sandwich</b><span>Served with a cup of fresh fruit</span></div>
+      <div class="item" data-img="img/gm06.jpg"><b>Egg on toast</b><span>Fried egg, with a mug of coffee</span></div>
+      <div class="item"><b>Sausage &amp; biscuit bowl</b><span>Fluffy biscuits, well seasoned</span></div>
+      <div class="item"><b>Biscuits &amp; gravy</b><span>A regular mention in the reviews</span></div>
+      <div class="item"><b>Hash browns</b><span>On the plate with breakfast</span></div>
+    </section>
+    <section>
+      <h4>Lunch</h4>
+      <div class="item" data-img="img/gm08.jpg"><b>Wraps &amp; fries</b><span>Reviewers mention the wraps most</span></div>
+      <div class="item"><b>Cran turkey wrap</b><span>Named again and again on Google</span></div>
+      <div class="item" data-img="img/gm07.jpg"><b>Savory slice &amp; side salad</b><span>Fresh greens on the plate</span></div>
+    </section>
+    <section>
+      <h4>Coffee &amp; tea</h4>
+      <div class="item" data-img="img/gm01.jpg"><b>House-roasted coffee</b><span>Hot, black, by the window</span></div>
+      <div class="item" data-img="img/gm02.jpg"><b>Lattes</b><span>With latte art on top</span></div>
+      <div class="item" data-img="img/gm09.jpg"><b>Iced mocha latte</b><span>One reviewer's pick, "really good"</span></div>
+      <div class="item"><b>Tea</b><span>Right on the menu with the coffee</span></div>
+    </section>
+  </div>
+  <p class="foot">Ask at the counter for today's full menu</p>
+</section>
+
+<section class="voices hs" id="voices">
+  <div class="hs-sticky">
+    <div class="hs-track">
+      <div class="tally"><b>4.7</b><div class="st">★★★★★</div><span>586 reviews on Google</span></div>
+      <article class="say"><p>“This is a gem that looks like local folks know is terrific, so I was glad to stop in while passing through.”</p><small>Jim Rollins · Google</small></article>
+      <article class="say"><p>“The staff was welcoming and efficient. ... The food was hot and delicious.”</p><small>Sandra Clapp · Google</small></article>
+      <article class="say"><p>“All the food I’ve ordered on multiple occasions has exceeded my expectations every time”</p><small>Corine Jones · Google</small></article>
+      <article class="say"><p>“Stopped into North Main Cafe today and got an iced mocha latte, it was really good!”</p><small>Jesse Bock · Google</small></article>
+      <article class="say"><p>“...It was well seasoned, fluffy biscuits and more than filling portion.”</p><small>Sandra Clapp · Google</small></article>
+    </div>
+  </div>
+</section>
+
+<section class="find" id="visit">
+  <img src="img/gm05.jpg" alt="North Main Café in the brick building on North Main Street">
+  <div class="panel">
+    <p class="cap">Come on in</p>
+    <h2>North Main St, <i>Mount Vernon</i></h2>
+    <p>108 N Main St, Mt Vernon, OH 43050</p>
+    <table>
+      <tr><td>Tuesday to Friday</td><td>7:30 am to 2 pm</td></tr>
+      <tr><td>Saturday</td><td>7:30 am to 12:30 pm</td></tr>
+      <tr><td>Sunday &amp; Monday</td><td>Closed</td></tr>
+    </table>
+    <div class="acts"><a class="btn" href="tel:+17403266574">(740) 326-6574</a><a class="btn" href="https://www.google.com/maps/place/North+Main+Caf%C3%A9/@40.3948112,-82.484914,17z">Directions</a></div>
+  </div>
+</section>
+
+<footer>North Main Café · Mount Vernon, Ohio</footer>
+<script src="../fx/fx.js"></script>
+</body>
+</html>
