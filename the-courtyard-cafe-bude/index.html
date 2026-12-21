@@ -1,0 +1,296 @@
+<!doctype html>
+<html lang="en">
+<head><meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Courtyard Cafe · Lansdown Road, Bude</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Figtree:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../fx/fx.css">
+<style>
+:root{--tide:#1f4650;--abyss:#142e35;--sand:#efe6d6;--shell:#f8f3ea;--brick:#a8553c;--gull:#9db8bd;--ink:#16262a;--sun:#d3a65a}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--shell);color:var(--ink);font-family:'Figtree',system-ui,sans-serif;font-weight:300;line-height:1.65;overflow-x:clip}
+img{display:block}
+.cap{font-size:12px;letter-spacing:.34em;text-transform:uppercase;font-weight:400}
+.pill{display:inline-block;padding:12px 22px;border:1px solid currentColor;border-radius:2px;font-size:12px;font-weight:500;letter-spacing:.24em;text-transform:uppercase;color:inherit;text-decoration:none;transition:background .3s,color .3s}
+.pill:hover{background:var(--sun);border-color:var(--sun);color:var(--abyss)}
+
+.nav{position:fixed;z-index:800;top:18px;left:24px;right:24px;display:flex;align-items:center;justify-content:space-between;padding:10px 12px 10px 22px;border:1px solid rgba(239,230,214,.25);border-radius:3px;background:rgba(20,46,53,.6);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);color:var(--sand)}
+.nav .mark{font-family:'Young Serif',serif;font-size:17px}
+.nav .mark i{color:var(--sun);font-style:normal}
+.nav .go{display:flex;gap:28px;font-size:11px;letter-spacing:.3em;text-transform:uppercase}
+.nav .go a{color:inherit;text-decoration:none;opacity:.8}
+.nav .pill{padding:9px 16px;font-size:11px}
+
+/* hero */
+.front{position:relative;min-height:100vh;background:var(--tide);color:var(--sand);overflow:hidden;display:grid;grid-template-columns:1.2fr .8fr;align-items:center;padding:130px 6vw 90px}
+.front:before{content:"";position:absolute;width:640px;height:640px;left:calc(var(--cx,30vw) - 320px);top:calc(var(--cy,40vh) - 320px);border-radius:50%;background:radial-gradient(circle,rgba(211,166,90,.26),rgba(211,166,90,0) 66%);pointer-events:none;transition:left .5s ease-out,top .5s ease-out}
+.front .words{position:relative;z-index:3}
+.front .where{color:var(--gull);margin-bottom:22px}
+.front h1{font-family:'Young Serif',serif;font-weight:400;font-size:min(13vw,200px);line-height:.88;letter-spacing:-.03em;--foodsize:760px}
+.front .sec{display:block;font-family:'Young Serif',serif;font-size:min(5.6vw,78px);color:var(--sun);margin:8px 0 0 .1em;line-height:1}
+.front .tag{font-family:'Young Serif',serif;font-size:22px;max-width:500px;margin:28px 0 28px;color:#e5ddcc}
+.front .box{display:inline-grid;grid-template-columns:auto auto;gap:6px 26px;padding:20px 24px;border-radius:3px;font-size:14px}
+.front .box small{font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:var(--sun)}
+.front .box .pill{grid-column:1/-1;text-align:center;margin-top:10px}
+.disc{position:absolute;right:-16vw;top:50%;width:min(58vw,740px);aspect-ratio:1;margin-top:calc(min(58vw,740px) / -2);border-radius:50%;overflow:hidden;box-shadow:0 0 0 1px rgba(211,166,90,.6),0 0 0 20px rgba(239,230,214,.06),0 0 0 21px rgba(211,166,90,.3),0 50px 110px rgba(0,0,0,.45);animation:round 90s linear infinite;z-index:1}
+.disc img{width:100%;height:100%;object-fit:cover;transform:scale(1.2)}
+.badge{position:absolute;z-index:4;right:calc(min(58vw,740px) - 16vw - 70px);bottom:9vh;width:150px;height:150px}
+.badge svg{width:100%;height:100%;animation:round 24s linear infinite}
+.badge text{font:500 10.5px 'Figtree',sans-serif;letter-spacing:.3em;fill:var(--sand);text-transform:uppercase}
+.badge b{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;font-family:'Young Serif',serif;font-weight:400;font-size:40px;line-height:1;color:var(--sand)}
+.badge b span{font:400 10px 'Figtree';letter-spacing:.3em;color:var(--sun);margin-top:5px}
+.badge:before{content:"";position:absolute;inset:22px;border-radius:50%;background:var(--abyss);border:1px solid rgba(211,166,90,.6)}
+@keyframes round{to{transform:rotate(360deg)}}
+
+.marq{background:var(--abyss);color:var(--sand);padding:14px 0;border-top:1px solid rgba(211,166,90,.5);border-bottom:1px solid rgba(211,166,90,.5)}
+.marq>div{animation-duration:48s}
+.marq span{font-size:13px;font-weight:300;letter-spacing:.32em;text-transform:uppercase;padding:0 22px}
+.marq i{color:var(--sun);font-style:normal;font-size:9px}
+
+/* statement */
+.claim{padding:150px 6vw 120px;display:grid;grid-template-columns:1.25fr 1fr;gap:6vw;align-items:end}
+.claim h2{font-family:'Young Serif',serif;font-weight:400;font-size:min(8.6vw,130px);line-height:.94;letter-spacing:-.025em;color:var(--tide)}
+.claim h2 em{display:block;font-style:normal;color:var(--brick)}
+.claim blockquote{border-left:1px solid var(--brick);padding:6px 0 6px 30px}
+.claim blockquote p{font-family:'Young Serif',serif;font-size:30px;line-height:1.28;color:var(--tide)}
+.claim cite{display:block;margin-top:18px;font-style:normal;font-size:12px;letter-spacing:.3em;text-transform:uppercase;color:#7a6b58}
+.claim .intro{grid-column:1/-1;max-width:740px;font-size:19px;color:#3a4a4d;margin-top:8px}
+
+/* the door: patio doors swing open on scroll */
+.doors{position:relative;height:200vh;background:var(--abyss)}
+.doors .pin{position:sticky;top:0;height:100vh;overflow:hidden}
+.doors .view{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.doors .tint{position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,32,37,.1),rgba(14,32,37,.72))}
+.leaf{position:absolute;top:0;bottom:0;width:50%;background:linear-gradient(90deg,#c9d6d3,#dbe4e1);border:1px solid rgba(20,46,53,.4);z-index:2;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.leaf.l{left:0;transform:translateX(calc(var(--lift,0) * -101%))}
+.leaf.r{right:0;transform:translateX(calc(var(--lift,0) * 101%))}
+.leaf:before{content:"";position:absolute;inset:7vh 5vw;border:1px solid rgba(20,46,53,.35);background:repeating-linear-gradient(90deg,transparent 0 33%,rgba(20,46,53,.18) 33% calc(33% + 1px))}
+.leaf .knob{position:absolute;top:50%;width:10px;height:70px;border-radius:5px;border:1px solid var(--tide);background:rgba(20,46,53,.2)}
+.leaf.l .knob{right:22px}.leaf.r .knob{left:22px}
+.sign{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);z-index:3;opacity:calc(1 - var(--lift,0) * 3);text-align:center;color:var(--abyss);pointer-events:none}
+.sign b{display:block;font-family:'Young Serif',serif;font-weight:400;font-size:66px;line-height:1}
+.sign span{font-size:12px;letter-spacing:.34em;text-transform:uppercase}
+.doors .say{position:absolute;left:6vw;bottom:10vh;z-index:1;color:var(--shell);max-width:640px}
+.doors .say h3{font-family:'Young Serif',serif;font-weight:400;font-size:min(6vw,72px);line-height:1;text-shadow:0 6px 40px rgba(0,0,0,.6)}
+.doors .say p{margin-top:16px;font-size:18px;text-shadow:0 2px 16px rgba(0,0,0,.7)}
+
+/* collage */
+.pane{position:relative;padding:130px 6vw;background:var(--sand);display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:80px;gap:22px}
+.pane figure{position:relative;overflow:hidden;border-radius:3px;box-shadow:0 26px 60px rgba(20,46,53,.18);border:1px solid rgba(31,70,80,.2)}
+.pane figure img{width:100%;height:100%;object-fit:cover;transition:transform 1.4s}
+.pane figure:hover img{transform:scale(1.06)}
+.pane figcaption{position:absolute;left:0;right:0;bottom:0;padding:30px 16px 12px;background:linear-gradient(transparent,rgba(14,32,37,.82));color:var(--shell);font-size:12px;letter-spacing:.22em;text-transform:uppercase}
+.a1{grid-column:1/5;grid-row:1/8}.a2{grid-column:5/9;grid-row:2/6}.a3{grid-column:9/13;grid-row:1/7}.a4{grid-column:5/13;grid-row:7/11}
+.pane .quip{grid-column:1/5;grid-row:8/11;align-self:center;font-family:'Young Serif',serif;font-size:22px;line-height:1.3;color:var(--tide)}
+.pane .quip small{display:block;margin-top:12px;font:400 11px 'Figtree';letter-spacing:.28em;text-transform:uppercase;color:#7a6b58}
+.pane .giant{grid-column:9/13;grid-row:7/11;align-self:end;font-family:'Young Serif',serif;font-size:min(7.4vw,110px);line-height:.88;color:var(--brick);text-align:right;letter-spacing:-.025em}
+
+/* menu */
+.carta{background:var(--abyss);color:var(--sand);padding:130px 6vw}
+.carta .head{display:flex;justify-content:space-between;align-items:end;gap:40px;margin-bottom:56px;border-bottom:1px solid rgba(211,166,90,.35);padding-bottom:26px}
+.carta .head h2{font-family:'Young Serif',serif;font-weight:400;font-size:min(7.6vw,108px);line-height:.92;letter-spacing:-.025em}
+.carta .head h2 i{font-style:normal;color:var(--sun)}
+.carta .head p{max-width:350px;color:#bccbcd;font-size:15px}
+.grid3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:36px}
+.grid3 section{border:1px solid rgba(211,166,90,.28);border-radius:3px;padding:30px 28px;background:rgba(239,230,214,.025)}
+.grid3 h3{font-size:11px;letter-spacing:.38em;text-transform:uppercase;font-weight:500;color:var(--sun);margin-bottom:18px}
+.item{padding:14px 0;border-bottom:1px solid rgba(239,230,214,.1);transition:padding .3s}
+.item:last-child{border:0}
+.item:hover{padding-left:10px}
+.item b{display:block;font-family:'Young Serif',serif;font-weight:400;font-size:21px;color:var(--shell);line-height:1.25}
+.item span{font-size:13.5px;color:#a9bcbf}
+.carta .foot{margin-top:38px;font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:#8fa4a8}
+.carta .float{width:270px;height:340px;border-radius:3px;border:1px solid rgba(211,166,90,.5)}
+
+/* reviews */
+.voice{background:var(--shell)}
+.voice .hs-track{align-items:stretch}
+.voice .lead{flex:0 0 420px;display:flex;flex-direction:column;justify-content:center;color:var(--tide)}
+.voice .lead b{font-family:'Young Serif',serif;font-weight:400;font-size:170px;line-height:.85;letter-spacing:-.04em}
+.voice .lead span{font-size:12px;letter-spacing:.34em;text-transform:uppercase;color:#7a6b58;margin-top:14px}
+.voice .lead .st{color:var(--brick);letter-spacing:.3em;font-size:18px;margin-top:10px}
+.say2{flex:0 0 430px;min-height:410px;display:flex;flex-direction:column;justify-content:space-between;padding:40px 36px;background:#fff;border:1px solid rgba(31,70,80,.16);border-radius:3px;box-shadow:0 24px 50px rgba(20,46,53,.10)}
+.say2 p{font-family:'Young Serif',serif;font-size:26px;line-height:1.3;color:var(--tide)}
+.say2 p:before{content:"“";display:block;font-size:70px;line-height:.6;color:var(--brick)}
+.say2 small{font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:#7a6b58}
+.say2:nth-child(even){background:var(--tide);border-color:var(--tide)}.say2:nth-child(even) p{color:var(--sand)}.say2:nth-child(even) small{color:var(--sun)}
+
+/* visit */
+.come{position:relative;min-height:100vh;display:flex;align-items:center;justify-content:flex-end;padding:120px 6vw;color:var(--shell)}
+.come>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.come:before{content:"";position:absolute;inset:0;background:linear-gradient(270deg,rgba(14,32,37,.92),rgba(14,32,37,.55) 60%,rgba(14,32,37,.25));z-index:1}
+.come .card2{position:relative;z-index:2;max-width:560px;padding:44px 42px;border-radius:3px;background:rgba(20,46,53,.62);border:1px solid rgba(211,166,90,.45)}
+.come h2{font-family:'Young Serif',serif;font-weight:400;font-size:60px;line-height:.98;letter-spacing:-.02em;margin:8px 0 22px}
+.come h2 i{font-style:normal;color:var(--sun)}
+.come .cap{color:var(--sun)}
+.come table{width:100%;border-collapse:collapse;margin:24px 0;font-size:15px}
+.come td{padding:9px 0;border-bottom:1px solid rgba(239,230,214,.16)}
+.come td:last-child{text-align:right}
+.come .btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:8px}
+.come .dog{margin-top:20px;font-family:'Young Serif',serif;font-size:18px;color:#e0d8c6}
+footer{background:var(--ink);color:#9fb0b3;text-align:center;padding:34px 20px 90px;font-size:12px;letter-spacing:.24em;text-transform:uppercase}
+
+@media (max-width:820px){
+ .front{grid-template-columns:1fr;padding:120px 22px 60px;min-height:auto}
+ .front h1{font-size:19vw;--foodsize:520px}
+ .front .sec{font-size:9vw}
+ .front .tag{font-size:19px}
+ .front .box{display:grid;width:100%;font-size:13px}
+ .nav .go{display:none}.nav .mark{white-space:nowrap;font-size:15px}.nav{padding:8px 8px 8px 16px}
+ .disc{position:relative;right:auto;top:auto;margin:40px auto 0;width:84vw}
+ .badge{position:relative;right:auto;bottom:auto;margin:-70px 0 0 auto;width:118px;height:118px}.badge b{font-size:30px}
+ .claim{grid-template-columns:1fr;padding:90px 22px;gap:40px}.claim h2{font-size:15vw}.claim blockquote p{font-size:24px}
+ .doors{height:160vh}
+ .sign b{font-size:40px}
+ .doors .say{left:22px;right:22px;bottom:8vh}.doors .say h3{font-size:11vw}.doors .say p{font-size:16px}
+ .pane{display:flex;flex-direction:column;gap:16px;padding:80px 22px}.pane figure{height:72vw}.pane .giant{font-size:16vw;text-align:left}
+ .carta{padding:90px 22px}.carta .head{flex-direction:column;align-items:start}.carta .head h2{font-size:15vw}
+ .grid3{grid-template-columns:1fr;gap:22px}
+ .voice .lead b{font-size:84px}
+ .say2{min-height:330px;padding:30px 26px}.say2 p{font-size:22px}
+ .come{padding:90px 18px;min-height:auto}.come .card2{padding:30px 24px}.come h2{font-size:44px}
+ .come:before{background:rgba(14,32,37,.78)}
+}
+</style>
+</head>
+<body data-book="book.html" data-pvlabel="A preview made for The Courtyard Cafe">
+
+<header class="nav">
+  <span class="mark">The Courtyard <i>Cafe</i></span>
+  <nav class="go"><a href="#menu">Menu</a><a href="#voice">Reviews</a><a href="#visit">Visit</a></nav>
+  <a class="pill" href="tel:+447863115876">Call the cafe</a>
+</header>
+
+<section class="front">
+  <div class="words">
+    <p class="cap where">Lansdown Road · Bude · Cornwall</p>
+    <h1 class="split foodtext" data-food="img/gm08.jpg">Courtyard</h1>
+    <span class="sec">Cafe, by the sea</span>
+    <p class="tag">Coffee, treats and ice cream in a little glass-fronted cafe with a sunny brick courtyard.</p>
+    <div class="box glass">
+      <small>Every day</small><span>9:30 am to 4 pm</span>
+      <small>Dogs</small><span>Very welcome</span>
+      <a class="pill" href="#menu">See the menu</a>
+    </div>
+  </div>
+  <div class="disc"><img src="img/gm01.jpg" alt="A hot dog with crispy onions on a plate at The Courtyard Cafe"></div>
+  <div class="badge">
+    <svg viewBox="0 0 150 150" aria-hidden="true"><defs><path id="ring" d="M75,75 m-62,0 a62,62 0 1,1 124,0 a62,62 0 1,1 -124,0"/></defs><text><textPath href="#ring">55 Google reviews · Bude · Cornwall ·</textPath></text></svg>
+    <b>4.8<span>Stars</span></b>
+  </div>
+</section>
+
+<div class="marq"><div>
+  <span>Steak pasty</span><i>●</i><span>Cheese &amp; bacon panini</span><i>●</i><span>Hot dog &amp; milkshake</span><i>●</i><span>Cream tea</span><i>●</i><span>Rolo cake</span><i>●</i><span>Cookie dough brownie</span><i>●</i><span>Iced coffee</span><i>●</i><span>Doggy ice creams</span><i>●</i>
+  <span>Steak pasty</span><i>●</i><span>Cheese &amp; bacon panini</span><i>●</i><span>Hot dog &amp; milkshake</span><i>●</i><span>Cream tea</span><i>●</i><span>Rolo cake</span><i>●</i><span>Cookie dough brownie</span><i>●</i><span>Iced coffee</span><i>●</i><span>Doggy ice creams</span><i>●</i>
+</div></div>
+
+<section class="claim">
+  <h2 data-reveal>Best cakes<em>in Bude</em></h2>
+  <blockquote data-reveal>
+    <p>“Best cakes in Bude, indulge in the rolo or crème egg cake plus other flavour yet to try.”</p>
+    <cite>Rick Wright · Google review</cite>
+  </blockquote>
+  <p class="intro" data-reveal>A glass-walled pavilion on Lansdown Road with a hand-roasted Cornish coffee board out front, a cabinet of cakes by the till, a freezer of ice cream and a courtyard of brick and café chairs in the sun.</p>
+</section>
+
+<section class="doors" id="doors">
+  <div class="pin">
+    <img class="view" src="img/gm09.jpg" alt="Through the open cafe doors to the brick courtyard">
+    <div class="tint"></div>
+    <div class="say">
+      <h3>Doors open, courtyard waiting.</h3>
+      <p>“i travelled down to Bude from Birmingham for a week away and tried every coffee shop in the area. but The Courtyard Cafe was without a doubt the best one i had been to.”<br><small class="cap">Bradley Taylor-jones · Google review</small></p>
+    </div>
+    <div class="leaf l"><span class="knob"></span></div>
+    <div class="leaf r"><span class="knob"></span></div>
+    <div class="sign"><b>Open</b><span>Scroll to step in</span></div>
+  </div>
+</section>
+
+<section class="pane">
+  <figure class="a1 tilt" data-reveal><img src="img/gm00.jpg" alt="The cafe pavilion and courtyard tables on the brick paving"><figcaption>The courtyard</figcaption></figure>
+  <figure class="a2 tilt" data-reveal><img src="img/gm06.jpg" alt="The till, ice cream freezer and cake domes inside the cafe"><figcaption>Cakes by the till</figcaption></figure>
+  <figure class="a3 tilt" data-reveal><img src="img/gm05.jpg" alt="The Courtyard Cafe front under a blue sky"><figcaption>Under the Bude sky</figcaption></figure>
+  <figure class="a4 tilt" data-reveal><img src="img/gm02.jpg" alt="Inside the cafe with tables and the open kitchen"><figcaption>Inside</figcaption></figure>
+  <p class="quip" data-reveal>“Friendly staff, nice atmosphere, dog friendly and vegan options as well.”<small>Rick Wright · Google</small></p>
+  <div class="giant" data-speed=".08">Brick,<br>glass,<br>sunshine.</div>
+</section>
+
+<section class="carta hoverlist" id="menu">
+  <div class="head">
+    <h2>Something<br><i>savoury, something sweet</i></h2>
+    <p>Dishes as guests have written them up on Google, plus the cakes and ice cream on the counter.</p>
+  </div>
+  <div class="grid3">
+    <section>
+      <h3>Hot food</h3>
+      <div class="item" data-img="img/gm01.jpg"><b>Hot dog</b><span>With crispy onions and a milkshake on the side</span></div>
+      <div class="item"><b>Steak pasty</b><span>Served with crisps and salad</span></div>
+      <div class="item"><b>Cheese &amp; onion pasty</b><span>With a glass of iced coffee</span></div>
+      <div class="item"><b>Cheese &amp; bacon panini</b><span>Toasted, with crisps and salad</span></div>
+    </section>
+    <section>
+      <h3>Cakes &amp; bakes</h3>
+      <div class="item" data-img="img/gm06.jpg"><b>Rolo cake</b><span>From the counter</span></div>
+      <div class="item"><b>Crème egg cake</b><span>From the counter</span></div>
+      <div class="item"><b>Cookie dough brownie</b><span>One reviewer's pick of the cakes</span></div>
+      <div class="item"><b>Scones &amp; cream tea</b><span>Mentioned by guests</span></div>
+    </section>
+    <section>
+      <h3>Cold &amp; sweet</h3>
+      <div class="item" data-img="img/gm08.jpg"><b>Ice cream</b><span>A freezer of flavours, scooped to order</span></div>
+      <div class="item"><b>Milkshakes</b><span>Mentioned by guests</span></div>
+      <div class="item"><b>Iced coffee</b><span>With coffee hand roasted in Cornwall</span></div>
+      <div class="item"><b>Doggy ice creams</b><span>For your four-legged guest</span></div>
+    </section>
+  </div>
+  <p class="foot">Vegan options available · please tell the team about any allergies</p>
+</section>
+
+<section class="voice hs" id="voice">
+  <div class="hs-sticky">
+    <div class="hs-track">
+      <div class="lead"><b>4.8</b><div class="st">★★★★★</div><span>55 reviews on Google</span></div>
+      <article class="say2"><p>Simple menu with well prepared food at good prices.</p><small>Google review</small></article>
+      <article class="say2"><p>Absolutely perfect food, quick service and friendly staff.</p><small>Matthew Kerrod · Google</small></article>
+      <article class="say2"><p>Had a nice hot dog and milkshake, friendly service would recommend and return</p><small>Google review</small></article>
+      <article class="say2"><p>Pasty and panini were delicious.</p><small>Graham Brown · Google</small></article>
+      <article class="say2"><p>Friendly staff, nice atmosphere, dog friendly and vegan options as well.</p><small>Rick Wright · Google</small></article>
+    </div>
+  </div>
+</section>
+
+<section class="come" id="visit">
+  <img src="img/gm03.jpg" alt="The sunny courtyard of The Courtyard Cafe on Lansdown Road">
+  <div class="card2">
+    <p class="cap">Come and sit in the sun</p>
+    <h2>Lansdown Road, <i>Bude</i></h2>
+    <p>5 Lansdown Mews, Lansdown Road, Bude, Cornwall EX23 8BH</p>
+    <table>
+      <tr><td>Monday to Sunday</td><td>9:30 am to 4 pm</td></tr>
+    </table>
+    <div class="btns"><a class="pill" href="tel:+447863115876">07863 115876</a><a class="pill" href="https://www.google.com/maps/search/The+Courtyard+Cafe+Lansdown+Road+Bude">Directions</a></div>
+    <p class="dog">Dogs are very welcome.</p>
+  </div>
+</section>
+
+<footer>The Courtyard Cafe · Bude, Cornwall</footer>
+
+<script src="../fx/fx.js"></script>
+<script>
+(() => {
+  const d = document.getElementById('doors');
+  function t() {
+    const r = d.getBoundingClientRect(), p = Math.min(1, Math.max(0, -r.top / (d.offsetHeight - innerHeight) * 1.6));
+    d.style.setProperty('--lift', p.toFixed(3));
+  }
+  addEventListener('scroll', t, { passive: true }); addEventListener('resize', t); t();
+})();
+</script>
+</body>
+</html>
