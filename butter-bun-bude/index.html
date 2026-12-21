@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="en">
+<head><meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Butter Bun · Belle Vue, Bude</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Outfit:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../fx/fx.css">
+<style>
+:root{--slate:#23282a;--chalk:#f2eee3;--lime:#a7c35c;--deep:#3f5a27;--butter:#eadfba;--smoke:#8d948f}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--slate);color:var(--chalk);font-family:'Outfit',system-ui,sans-serif;font-weight:300;line-height:1.7;overflow-x:clip}
+img{display:block;max-width:100%}
+em{font-family:'DM Serif Display',Georgia,serif;font-style:italic;font-weight:400}
+.tag{font-size:12px;letter-spacing:.32em;text-transform:uppercase;font-weight:400;color:var(--lime)}
+.btn{display:inline-block;padding:11px 24px;border:1px solid currentColor;border-radius:2px;font-size:12px;font-weight:400;letter-spacing:.24em;text-transform:uppercase;color:inherit;text-decoration:none;transition:background .3s,color .3s}
+.btn:hover{background:var(--lime);border-color:var(--lime);color:var(--slate)}
+h2{font-family:'DM Serif Display',serif;font-weight:400;line-height:1.02}
+
+.panel{position:sticky;top:0;min-height:100vh;overflow:hidden;transform-origin:50% 0;will-change:transform}
+.panel .shade{position:absolute;inset:0;background:#000;opacity:calc(var(--k,0)*.6);pointer-events:none;z-index:9}
+
+/* opening */
+.open{display:flex;align-items:center;padding:0 7vw}
+.open .wall{position:absolute;inset:0}
+.open .wall img{width:100%;height:100%;object-fit:cover;animation:slow 30s ease-in-out infinite alternate}
+@keyframes slow{from{transform:scale(1.04)}to{transform:scale(1.13) translate(1.5%,-1%)}}
+.open .wall:after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,rgba(35,40,42,.94) 20%,rgba(35,40,42,.55) 60%,rgba(35,40,42,.25))}
+.open .copy{position:relative;z-index:2;max-width:760px}
+.open h1{font-family:'DM Serif Display',serif;font-weight:400;font-size:clamp(88px,15vw,230px);line-height:.84;letter-spacing:-.025em}
+.open h1 em{color:var(--lime);display:block;margin-left:.5em}
+.open .line{font-size:clamp(18px,1.7vw,24px);margin:26px 0 30px;max-width:520px;color:var(--butter)}
+.open .meta{display:flex;gap:28px;flex-wrap:wrap;margin-top:34px;font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--smoke)}
+.stamp{position:absolute;right:6vw;bottom:10vh;z-index:3;width:150px;height:150px;border-radius:50%;border:1px solid rgba(242,238,227,.45);background:rgba(35,40,42,.7);color:var(--butter)}
+.stamp svg{position:absolute;inset:0;width:100%;height:100%;animation:turn 26s linear infinite}
+.stamp text{font-size:10.5px;letter-spacing:.22em;text-transform:uppercase;fill:currentColor;font-family:Outfit}
+.stamp b{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;font-family:'DM Serif Display',serif;font-weight:400;font-size:44px;color:var(--chalk);line-height:1}
+.stamp b i{font:400 9px/1 Outfit;letter-spacing:.3em;text-transform:uppercase;color:var(--lime);margin-top:5px}
+@keyframes turn{to{transform:rotate(360deg)}}
+
+/* bread and filling */
+.fill{background:var(--butter);color:var(--slate);display:grid;grid-template-columns:1.05fr .95fr;gap:6vw;align-items:center;padding:12vh 7vw}
+.fill h2{font-size:clamp(46px,6.2vw,100px);color:var(--deep);margin:14px 0 24px}
+.fill p{max-width:470px;color:#454a40}
+.fill .quote{margin-top:28px;padding:4px 0 4px 22px;border-left:1px solid var(--deep);font-family:'DM Serif Display',serif;font-style:italic;font-size:25px;line-height:1.35}
+.fill .quote small{display:block;font:400 11px/1.4 Outfit;font-style:normal;letter-spacing:.26em;text-transform:uppercase;color:#76796a;margin-top:10px}
+.duo{position:relative;height:74vh;min-height:480px}
+.duo img{position:absolute;object-fit:cover;border-radius:3px;box-shadow:0 22px 54px rgba(35,40,42,.28)}
+.duo .one{right:0;top:0;width:60%;height:90%}
+.duo .two{left:0;bottom:0;width:50%;height:52%}
+
+/* chalkboard */
+.board{background:#1c2022;display:grid;grid-template-columns:.85fr 1.15fr;gap:5vw;align-items:center;padding:12vh 7vw;border-top:1px solid rgba(242,238,227,.14)}
+.board h2{font-size:clamp(46px,6vw,98px);margin:14px 0 20px}
+.board h2 em{color:var(--lime)}
+.board p{color:var(--butter);max-width:410px}
+.cols{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border:1px solid rgba(242,238,227,.22);border-radius:3px;background:rgba(242,238,227,.03)}
+.cols div{padding:26px 22px;border-right:1px solid rgba(242,238,227,.16)}
+.cols div:last-child{border-right:0}
+.cols h3{font-family:'DM Serif Display',serif;font-weight:400;font-size:25px;color:var(--lime);margin-bottom:14px}
+.cols li{list-style:none;font-size:15px;padding:6px 0;border-bottom:1px solid rgba(242,238,227,.1);transition:padding .25s,color .25s}
+.cols li:hover{padding-left:8px;color:var(--lime)}
+.board .foot{grid-column:1/-1;font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--smoke)}
+
+/* drag strip */
+.strip{background:var(--deep);display:flex;flex-direction:column;justify-content:center;padding:10vh 0}
+.strip .head{padding:0 7vw;margin-bottom:34px}
+.strip h2{font-size:clamp(42px,5.4vw,86px);margin-top:10px}
+.strip h2 em{color:var(--butter)}
+.rail{display:flex;gap:22px;overflow-x:auto;padding:0 7vw 14px;scroll-snap-type:x proximity;cursor:grab;scrollbar-width:none}
+.rail::-webkit-scrollbar{display:none}
+.rail.grab{cursor:grabbing;scroll-snap-type:none}
+.rail figure{flex:0 0 min(28vw,400px);height:56vh;min-height:360px;position:relative;scroll-snap-align:start;border-radius:3px;overflow:hidden;border:1px solid rgba(242,238,227,.25)}
+.rail img{width:100%;height:100%;object-fit:cover;pointer-events:none}
+.rail figcaption{position:absolute;left:0;right:0;bottom:0;padding:30px 16px 12px;font-size:11px;letter-spacing:.24em;text-transform:uppercase;background:linear-gradient(transparent,rgba(20,24,20,.82))}
+
+/* words */
+.words{background:var(--chalk);color:var(--slate);padding:11vh 7vw;display:flex;flex-direction:column;justify-content:center}
+.words .hd{display:flex;align-items:flex-end;gap:4vw;flex-wrap:wrap;margin-bottom:44px}
+.words .num{font-family:'DM Serif Display',serif;font-size:clamp(110px,14vw,200px);line-height:.8;color:var(--deep)}
+.words .hd .st{color:var(--deep);letter-spacing:.2em;margin-bottom:6px}
+.words .hd span{font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:#6c7066}
+.wall{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.wall article{background:var(--slate);color:var(--chalk);padding:28px 24px;border-radius:3px;box-shadow:0 16px 36px rgba(35,40,42,.25);display:flex;flex-direction:column;justify-content:space-between;gap:22px}
+.wall article:nth-child(odd){transform:rotate(-1.3deg)}
+.wall article:nth-child(even){transform:rotate(1.2deg) translateY(16px)}
+.wall p{font-family:'DM Serif Display',serif;font-style:italic;font-size:22px;line-height:1.32}
+.wall small{font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--lime)}
+
+/* find */
+.find{background:var(--slate);display:grid;grid-template-columns:1fr 1fr;min-height:100vh}
+.find .pic{position:relative}
+.find .pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.find .pic:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent 60%,var(--slate))}
+.find .txt{padding:12vh 7vw 12vh 4vw;display:flex;flex-direction:column;justify-content:center}
+.find h2{font-size:clamp(46px,5.2vw,82px);margin:12px 0 8px}
+.find h2 em{color:var(--lime)}
+.find table{width:100%;max-width:460px;border-collapse:collapse;margin:22px 0 28px;font-size:14px}
+.find td{padding:9px 0;border-bottom:1px solid rgba(242,238,227,.18)}
+.find td:last-child{text-align:right}
+.find .acts{display:flex;gap:12px;flex-wrap:wrap}
+.find .sm{margin-top:38px;font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:rgba(242,238,227,.42)}
+
+@media (max-width:820px){
+ .panel{position:relative;min-height:auto;transform:none!important}
+ .panel .shade{display:none}
+ .open{min-height:100vh;padding:0 22px 70px;align-items:flex-end}
+ .open h1 em{margin-left:.3em}
+ .stamp{right:18px;top:78px;bottom:auto;width:100px;height:100px}.stamp b{font-size:30px}
+ .fill,.board{grid-template-columns:1fr;padding:70px 22px;gap:40px}
+ .duo{height:420px;min-height:0}
+ .cols{grid-template-columns:1fr}.cols div{border-right:0;border-bottom:1px solid rgba(242,238,227,.16)}.cols div:last-child{border-bottom:0}
+ .strip{padding:70px 0}.strip .head{padding:0 22px}.rail{padding:0 22px 12px}.rail figure{flex-basis:72vw;height:360px;min-height:0}
+ .words{padding:70px 22px}.wall{grid-template-columns:1fr}.wall article:nth-child(n){transform:none}
+ .find{grid-template-columns:1fr}.find .pic{height:300px}.find .pic:after{background:linear-gradient(transparent 60%,var(--slate))}.find .txt{padding:44px 22px 60px}
+}
+</style>
+</head>
+<body data-book="book.html" data-pvlabel="A preview made for Butter Bun">
+
+<section class="panel open" id="top">
+  <div class="wall"><img src="img/gm00.jpg" alt="Butter Bun dining room with lime green chairs and a chalkboard menu"></div>
+  <div class="stamp"><svg viewBox="0 0 150 150" aria-hidden="true"><defs><path id="ring" d="M75,75 m-60,0 a60,60 0 1,1 120,0 a60,60 0 1,1 -120,0"/></defs><text><textPath href="#ring">80 Google reviews · Belle Vue · Bude · Cornwall ·</textPath></text></svg><b>4.6<i>Stars</i></b></div>
+  <div class="copy">
+    <p class="tag">22A Belle Vue · Bude · Cornwall</p>
+    <h1>Butter<em>Bun</em></h1>
+    <p class="line">Baps, wraps, doorstop sandwiches, jackets and toasties, made fresh on Belle Vue.</p>
+    <a class="btn" href="#menu" style="color:var(--chalk)">See the menu</a>
+    <div class="meta"><span>Mon to Thu 10 am to 3 pm</span><span>Sun 10 am to 3 pm</span></div>
+  </div>
+  <div class="shade"></div>
+</section>
+
+<section class="panel fill">
+  <div data-reveal>
+    <p class="tag">Soft bread, generous fillings</p>
+    <h2>Proper <em>doorstop</em> sandwiches</h2>
+    <p>A small green-and-slate cafe on Belle Vue, with a chalkboard menu running from breakfast baps to hot wraps, jacket potatoes and toasties, and a cabinet of cakes by the counter.</p>
+    <div class="quote">&ldquo;The sandwiches are wonderful: proper doorstop sandwiches with soft fresh bread and VERY generous fillings.&rdquo;<small>Louise Goacher &middot; Google</small></div>
+  </div>
+  <div class="duo" data-reveal>
+    <img class="one tilt" src="img/gm03.jpg" alt="The Butter Bun shopfront with its green logo on Belle Vue">
+    <img class="two tilt" src="img/gm08.jpg" alt="A toasted panini with pesto and tomato">
+  </div>
+  <div class="shade"></div>
+</section>
+
+<section class="panel board" id="menu">
+  <div data-reveal>
+    <p class="tag">Straight off the chalkboard</p>
+    <h2>Eat in, or <em>take it away</em></h2>
+    <p>Breakfast baps and wraps, sandwiches and salads on white, granary, wrap or sub, hot wraps, jacket potatoes, toasties and paninis.</p>
+  </div>
+  <div class="cols" data-reveal>
+    <div><h3>Breakfast</h3><ul><li>Bacon or sausage bap</li><li>Halloumi, avocado &amp; tomato</li><li>The Ultimate</li><li>Beans or eggs on toast</li><li>Hash browns</li></ul></div>
+    <div><h3>Sandwiches</h3><ul><li>3 cheese &amp; chutney</li><li>Coronation chicken</li><li>Prawn Marie Rose</li><li>Sweet potato falafel</li><li>Chilli burrito</li></ul></div>
+    <div><h3>Hot food</h3><ul><li>Jacket potatoes</li><li>Mozzarella, tomato &amp; pesto</li><li>Pepperoni &amp; mozzarella</li><li>Bacon, brie &amp; cranberry</li><li>Tuna melt</li></ul></div>
+  </div>
+  <p class="foot" data-reveal>As written on the chalkboard menu in the cafe</p>
+  <div class="shade"></div>
+</section>
+
+<section class="panel strip">
+  <div class="head" data-reveal>
+    <p class="tag">Drag to look around</p>
+    <h2>Belle Vue, <em>bite by bite</em></h2>
+  </div>
+  <div class="rail" id="rail">
+    <figure><img src="img/gm01.jpg" alt="Meatball sub, falafel sub, hot wraps and a bowl of chilli"><figcaption>Subs, wraps and chilli</figcaption></figure>
+    <figure><img src="img/gm04.jpg" alt="A cappuccino with a heart in chocolate on top"><figcaption>A heart on the cappuccino</figcaption></figure>
+    <figure><img src="img/gm06.jpg" alt="The cabinet of cakes and fillings by the counter"><figcaption>The counter cabinet</figcaption></figure>
+    <figure><img src="img/gm02.jpg" alt="Looking down the cafe with the chalkboard menu on the wall"><figcaption>Down the room</figcaption></figure>
+    <figure><img src="img/gm09.jpg" alt="A cappuccino on a round table beside a green chair"><figcaption>Coffee by the window</figcaption></figure>
+    <figure><img src="img/gm07.jpg" alt="The Butter Bun sign over the door"><figcaption>Number 22A</figcaption></figure>
+  </div>
+  <div class="shade"></div>
+</section>
+
+<section class="panel words">
+  <div class="hd" data-reveal>
+    <div class="num">4.6</div>
+    <div><div class="st">★★★★★</div><span>80 reviews on Google</span></div>
+  </div>
+  <div class="wall">
+    <article data-reveal><p>&ldquo;Sandwiches tasted fresh and homemade, miles better than any meal deal sandwich.&rdquo;</p><small>Google review</small></article>
+    <article data-reveal><p>&ldquo;What absolute gem of a place. A very warm welcome.&rdquo;</p><small>Rob Chugg &middot; Google</small></article>
+    <article data-reveal><p>&ldquo;Excellent food, with great portions. Friendly staff, with aircon &amp; dog friendly!&rdquo;</p><small>Kat McGinty-Gregor &middot; Google</small></article>
+    <article data-reveal><p>&ldquo;Great little place to eat, affordable and cosy.&rdquo;</p><small>Traveler111 &middot; Google</small></article>
+  </div>
+  <div class="shade"></div>
+</section>
+
+<section class="panel find" id="visit">
+  <div class="pic"><img src="img/gm07.jpg" alt="Butter Bun on Belle Vue, Bude"></div>
+  <div class="txt">
+    <p class="tag">Come in</p>
+    <h2>22A Belle Vue, <em>Bude</em></h2>
+    <p>Bude, Cornwall EX23 8JS</p>
+    <table>
+      <tr><td>Monday to Thursday</td><td>10 am to 3 pm</td></tr>
+      <tr><td>Sunday</td><td>10 am to 3 pm</td></tr>
+      <tr><td>Friday and Saturday</td><td>Please call ahead</td></tr>
+    </table>
+    <div class="acts"><a class="btn" href="tel:+441288350874">01288 350874</a><a class="btn" href="https://www.google.com/maps/search/Butter+Bun+22A+Belle+Vue+Bude">Directions</a></div>
+    <p class="sm">Butter Bun · Bude, Cornwall</p>
+  </div>
+</section>
+
+<script src="../fx/fx.js"></script>
+<script>
+(() => {
+  const mob = () => matchMedia('(max-width:820px)').matches;
+  const P = [...document.querySelectorAll('.panel')];
+  const pin = () => P.forEach(s => s.style.top = mob() ? '' : Math.min(0, innerHeight - s.offsetHeight) + 'px');
+  function tick() {
+    if (mob()) return;
+    P.forEach((s, i) => {
+      const n = P[i + 1]; if (!n) return;
+      const k = Math.min(1, Math.max(0, 1 - n.getBoundingClientRect().top / innerHeight));
+      s.style.setProperty('--k', k.toFixed(3));
+      s.style.transform = `scale(${(1 - k * .05).toFixed(4)})`;
+    });
+  }
+  pin(); tick();
+  addEventListener('resize', () => { pin(); tick(); });
+  addEventListener('load', () => { pin(); tick(); });
+  addEventListener('scroll', tick, { passive: true });
+  const t = document.getElementById('rail'); let d = false, sx = 0, sl = 0;
+  t.addEventListener('pointerdown', e => { if (e.pointerType !== 'mouse') return; d = true; sx = e.clientX; sl = t.scrollLeft; t.classList.add('grab'); });
+  addEventListener('pointerup', () => { d = false; t.classList.remove('grab'); });
+  addEventListener('pointermove', e => { if (d) t.scrollLeft = sl - (e.clientX - sx); });
+})();
+</script>
+</body>
+</html>
