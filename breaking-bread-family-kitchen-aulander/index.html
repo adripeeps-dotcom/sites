@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="en">
+<head><meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Breaking Bread Family Kitchen · Aulander, North Carolina</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Figtree:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../fx/fx.css">
+<style>
+:root{--denim:#243649;--denim2:#1a2735;--brick:#8a4a3a;--butter:#dcbf72;--cream:#f4eee0;--sky:#9db4c8}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--denim2);color:var(--cream);font-family:'Figtree',system-ui,sans-serif;font-weight:300;line-height:1.7;overflow-x:clip}
+img{display:block;max-width:100%}
+.eyebrow{font-size:12px;letter-spacing:.32em;text-transform:uppercase;font-weight:400;color:var(--butter)}
+.pill{display:inline-block;padding:11px 24px;border:1px solid currentColor;border-radius:2px;font-size:12px;font-weight:400;letter-spacing:.24em;text-transform:uppercase;color:inherit;text-decoration:none;transition:background .3s,color .3s}
+.pill:hover{background:var(--butter);border-color:var(--butter);color:var(--denim2)}
+.dsp{font-family:'DM Serif Display',Georgia,serif;font-weight:400;line-height:.98}
+.dsp em{color:var(--butter)}
+
+/* hero crossfade */
+.hero{position:relative;min-height:100vh;display:flex;flex-direction:column;justify-content:flex-end;padding:0 6vw 12vh;overflow:hidden}
+.hero .fade{position:absolute;inset:0}
+.hero .fade img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;animation:cf 18s infinite}
+.hero .fade img:nth-child(1){animation-delay:0s;object-position:50% 38%}
+.hero .fade img:nth-child(2){animation-delay:6s;object-position:50% 60%}
+.hero .fade img:nth-child(3){animation-delay:12s}
+@keyframes cf{0%{opacity:0;transform:scale(1.04)}8%{opacity:1}33%{opacity:1}41%{opacity:0;transform:scale(1.12)}100%{opacity:0}}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(26,39,53,.5),rgba(26,39,53,.15) 35%,rgba(26,39,53,.92))}
+.hero>*:not(.fade){position:relative;z-index:2}
+.hero h1{font-size:clamp(60px,10vw,168px);max-width:12ch}
+.hero .sub{font-size:clamp(17px,1.6vw,21px);max-width:540px;margin:22px 0 28px;color:#dfe6ec}
+.hero .facts{display:flex;gap:10px 34px;flex-wrap:wrap;margin-top:34px;font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--sky)}
+.stamp{position:absolute;z-index:3;right:6vw;top:12vh;width:130px;height:130px;border-radius:50%;border:1px solid rgba(244,238,224,.4);background:rgba(26,39,53,.7)}
+.stamp svg{position:absolute;inset:0;animation:turn 26s linear infinite}
+.stamp text{font-size:10.2px;letter-spacing:.2em;text-transform:uppercase;fill:var(--cream)}
+.stamp b{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;font-family:'DM Serif Display',serif;font-size:38px;font-weight:400;line-height:1}
+.stamp b small{font:400 9px 'Figtree';letter-spacing:.3em;text-transform:uppercase;color:var(--butter);margin-top:4px}
+@keyframes turn{to{transform:rotate(360deg)}}
+
+/* hairline marquee */
+.band{overflow:hidden;white-space:nowrap;padding:14px 0;border-top:1px solid rgba(244,238,224,.22);border-bottom:1px solid rgba(244,238,224,.22);background:var(--denim2)}
+.band div{display:inline-block;animation:roll 36s linear infinite;font-size:13px;letter-spacing:.3em;text-transform:uppercase;color:var(--sky)}
+.band i{font-style:normal;margin:0 24px;color:var(--butter)}
+@keyframes roll{to{transform:translateX(-50%)}}
+
+/* collage with weaving words */
+.col{position:relative;background:var(--denim);padding:16vh 6vw;min-height:150vh;overflow:hidden}
+.col .word{position:absolute;left:-2vw;font-family:'DM Serif Display',serif;font-size:clamp(90px,17vw,270px);line-height:1;white-space:nowrap;color:transparent;-webkit-text-stroke:1px rgba(220,191,114,.4);z-index:1;pointer-events:none;will-change:transform}
+.col .w1{top:6%}.col .w2{top:48%;left:auto;right:-2vw}
+.col .p{position:absolute;z-index:2;border-radius:2px;overflow:hidden;box-shadow:0 26px 60px rgba(0,0,0,.4);will-change:transform}
+.col .p img{width:100%;height:100%;object-fit:cover}
+.col .p1{left:8vw;top:12%;width:32vw;height:56vh}
+.col .p2{right:9vw;top:26%;width:26vw;height:42vh}
+.col .p3{left:30vw;top:60%;width:30vw;height:40vh}
+.col .cap{position:absolute;z-index:3;right:8vw;bottom:9%;max-width:340px}
+.col .cap p{font-size:16px;color:#d5dde5}
+.col .cap h2{font-size:clamp(32px,3.2vw,50px);margin:10px 0 12px}
+
+/* menu hover */
+.mn{background:var(--cream);color:var(--denim2);padding:14vh 6vw;display:grid;grid-template-columns:1fr 1fr;gap:6vw;align-items:center;position:relative}
+.mn h2{font-size:clamp(46px,6vw,98px);color:var(--denim);margin:12px 0 20px}
+.mn h2 em{color:var(--brick)}
+.mn .eyebrow{color:var(--brick)}
+.mn .blurb{max-width:400px;color:#4a5560}
+.mn ol{list-style:none;border-top:1px solid rgba(26,39,53,.25)}
+.mn li{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:16px 0;border-bottom:1px solid rgba(26,39,53,.14);cursor:default;font-family:'DM Serif Display',serif;font-size:clamp(24px,2.3vw,34px);transition:padding .3s,color .3s}
+.mn li small{font:400 11px 'Figtree';letter-spacing:.22em;text-transform:uppercase;color:#7a8791}
+.mn li:hover{padding-left:16px;color:var(--brick)}
+.mn .note{margin-top:18px;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:#7a8791}
+#float{position:fixed;z-index:20;width:240px;height:300px;border-radius:2px;overflow:hidden;pointer-events:none;opacity:0;transform:translate(-50%,-50%) scale(.9);transition:opacity .25s,transform .25s;box-shadow:0 24px 60px rgba(0,0,0,.4);border:1px solid rgba(255,255,255,.4)}
+#float img{width:100%;height:100%;object-fit:cover}
+#float.on{opacity:1;transform:translate(-50%,-50%) scale(1)}
+
+/* sideways reviews */
+.rv{background:var(--brick);padding:12vh 0 12vh 6vw}
+.rv .hd{display:flex;align-items:flex-end;gap:5vw;margin-bottom:40px;flex-wrap:wrap;padding-right:6vw}
+.rv .n{font-family:'DM Serif Display',serif;font-size:clamp(110px,14vw,210px);line-height:.8}
+.rv .hd p{font-size:12px;letter-spacing:.3em;text-transform:uppercase}
+.track{display:flex;gap:22px;overflow-x:auto;padding:0 6vw 16px 0;scroll-snap-type:x proximity;scrollbar-width:none;cursor:grab}
+.track::-webkit-scrollbar{display:none}
+.track.grab{cursor:grabbing;scroll-snap-type:none}
+.track article{flex:0 0 min(78vw,400px);scroll-snap-align:start;background:rgba(26,39,53,.42);border:1px solid rgba(244,238,224,.28);border-radius:3px;padding:30px 26px;display:flex;flex-direction:column;justify-content:space-between;gap:24px}
+.track q{quotes:none;font-family:'DM Serif Display',serif;font-size:25px;line-height:1.3}
+.track small{font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--butter)}
+
+/* glass visit */
+.vis{position:relative;min-height:100vh;display:flex;align-items:center;padding:12vh 6vw;overflow:hidden}
+.vis>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 45%}
+.vis:before{content:"";position:absolute;inset:0;background:rgba(18,28,40,.5);z-index:1}
+.glass{position:relative;z-index:2;max-width:540px;padding:44px 42px;background:rgba(26,39,53,.55);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid rgba(244,238,224,.3);border-radius:4px}
+.glass h2{font-size:clamp(40px,4.6vw,70px);margin:12px 0 6px}
+.glass .ad{color:var(--sky)}
+.glass table{width:100%;border-collapse:collapse;margin:22px 0 26px;font-size:15px}
+.glass td{padding:9px 0;border-bottom:1px solid rgba(244,238,224,.2)}
+.glass td:last-child{text-align:right}
+.glass .row{display:flex;gap:12px;flex-wrap:wrap}
+.glass .fine{margin-top:28px;font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:rgba(244,238,224,.55)}
+
+@media (max-width:820px){
+ .hero{padding:0 22px 64px}.stamp{right:18px;top:78px;width:96px;height:96px}.stamp b{font-size:27px}
+ .hero h1{font-size:clamp(54px,16vw,90px)}
+ .col{min-height:0;padding:70px 22px;display:flex;flex-direction:column;gap:22px}
+ .col .word,.col .p,.col .cap{position:relative;left:auto;right:auto;top:auto;bottom:auto;width:100%}
+ .col .word{font-size:25vw}.col .w2{text-align:right}
+ .col .p{height:300px;transform:none!important}
+ .col .p3{display:none}
+ .mn{grid-template-columns:1fr;padding:70px 22px;gap:36px}
+ #float{display:none}
+ .rv{padding:70px 0 70px 22px}
+ .vis{padding:70px 22px}.glass{padding:32px 24px}
+}
+</style>
+</head>
+<body data-book="book.html" data-pvlabel="A preview made for Breaking Bread Family Kitchen">
+
+<header class="hero" id="top">
+  <div class="fade">
+    <img src="img/gm04.jpg" alt="East Main Street in downtown Aulander under a blue sky">
+    <img src="img/gm00.jpg" alt="A wrap with fries on a yellow checked tablecloth">
+    <img src="img/gm01.jpg" alt="A bacon burger with fries in a takeout box">
+  </div>
+  <div class="stamp"><svg viewBox="0 0 130 130" aria-hidden="true"><defs><path id="ring" d="M65,65 m-52,0 a52,52 0 1,1 104,0 a52,52 0 1,1 -104,0"/></defs><text><textPath href="#ring">27 Google reviews · Aulander · North Carolina ·</textPath></text></svg><b>4.8<small>Stars</small></b></div>
+  <p class="eyebrow">111 E Main St &middot; Aulander, North Carolina</p>
+  <h1 class="dsp">Breaking <em>Bread</em> Family Kitchen</h1>
+  <p class="sub">Burgers, wraps and homemade daily specials, cooked by a family on East Main Street.</p>
+  <div><a class="pill" href="#menu">See the menu</a></div>
+  <div class="facts"><span>Tue to Fri 11 am to 8 pm</span><span>Sat 8 am to 2 pm</span><span>Sun 11 am to 3 pm</span></div>
+</header>
+
+<div class="band"><div><i>&bull;</i>Cheeseburgers<i>&bull;</i>Onion rings<i>&bull;</i>Fries<i>&bull;</i>Wraps<i>&bull;</i>Daily specials<i>&bull;</i>Live music Friday nights<i>&bull;</i>Cheeseburgers<i>&bull;</i>Onion rings<i>&bull;</i>Fries<i>&bull;</i>Wraps<i>&bull;</i>Daily specials<i>&bull;</i>Live music Friday nights</div></div>
+
+<section class="col" id="story">
+  <div class="word w1" data-par="-.12">family owned</div>
+  <div class="p p1" data-par=".08"><img src="img/gm00.jpg" alt="Wrap and fries on yellow gingham"></div>
+  <div class="p p2" data-par="-.06"><img src="img/gm01.jpg" alt="Bacon burger and fries"></div>
+  <div class="p p3" data-par=".1"><img src="img/gm02.jpg" alt="A takeout plate with a sandwich and sauce"></div>
+  <div class="word w2" data-par=".14">home cooked</div>
+  <div class="cap" data-reveal>
+    <p class="eyebrow">Come on in</p>
+    <h2 class="dsp">Hot, fresh and <em>made by family</em></h2>
+    <p>&ldquo;Great Family business with great food!&rdquo; And on Friday evenings from 5 to 7, the band plays.</p>
+  </div>
+</section>
+
+<section class="mn" id="menu">
+  <div data-reveal>
+    <p class="eyebrow">What guests order</p>
+    <h2 class="dsp">Diner plates, <em>done right</em></h2>
+    <p class="blurb">Burgers with the fixings, wraps, fries and onion rings, plus a homemade special each day. Hover a dish.</p>
+  </div>
+  <div data-reveal>
+    <ol>
+      <li data-img="img/gm01.jpg">Cheeseburger<small>Burger</small></li>
+      <li data-img="img/gm01.jpg">Bacon burger with the works<small>Burger</small></li>
+      <li data-img="img/gm00.jpg">Wrap and fries<small>Plate</small></li>
+      <li data-img="img/gm00.jpg">Fries<small>Side</small></li>
+      <li data-img="img/gm02.jpg">Onion rings<small>Side</small></li>
+      <li data-img="img/gm02.jpg">Daily specials<small>Ask today</small></li>
+    </ol>
+    <p class="note">Dishes as named by guests in their Google reviews</p>
+  </div>
+</section>
+<div id="float"><img src="img/gm01.jpg" alt=""></div>
+
+<section class="rv">
+  <div class="hd" data-reveal><div class="n">4.8</div><div><p>&#9733;&#9733;&#9733;&#9733;&#9733;</p><p>27 reviews on Google</p></div></div>
+  <div class="track" id="track">
+    <article><q>&ldquo;Great Family business with great food!&rdquo;</q><small>Charles Cloe &middot; Google</small></article>
+    <article><q>&ldquo;It was really good &amp; hot &amp; fresh. I knew the owners &amp; they are both really nice.&rdquo;</q><small>Kayla Britt &middot; Google</small></article>
+    <article><q>&ldquo;Band plays on friday night (5 to 7) and the food is great.&rdquo;</q><small>Joseph St. John &middot; Google</small></article>
+    <article><q>&ldquo;What a great find... EVERYTHING was delicious. The hamburger patty was tender and fresh.&rdquo;</q><small>Tammy Hetrick &middot; Google</small></article>
+    <article><q>&ldquo;The onion rings were nice and crispy. Hubby loved the fries too. Very friendly. Reasonable prices.&rdquo;</q><small>Tammy Hetrick &middot; Google</small></article>
+  </div>
+</section>
+
+<section class="vis" id="visit">
+  <img src="img/gm04.jpg" alt="Main Street in Aulander">
+  <div class="glass" data-reveal>
+    <p class="eyebrow">Find us</p>
+    <h2 class="dsp">111 E Main St, <em>Aulander</em></h2>
+    <p class="ad">Aulander, North Carolina 27805</p>
+    <table>
+      <tr><td>Monday</td><td>Closed</td></tr>
+      <tr><td>Tuesday to Friday</td><td>11 am to 8 pm</td></tr>
+      <tr><td>Saturday</td><td>8 am to 2 pm</td></tr>
+      <tr><td>Sunday</td><td>11 am to 3 pm</td></tr>
+    </table>
+    <div class="row"><a class="pill" href="tel:+12523868071">(252) 386-8071</a><a class="pill" href="https://www.google.com/maps/search/Breaking+Bread+Family+Kitchen+111+E+Main+St+Aulander+NC">Directions</a></div>
+    <p class="fine">Breaking Bread Family Kitchen · Aulander, NC</p>
+  </div>
+</section>
+
+<script src="../fx/fx.js"></script>
+<script>
+(() => {
+  const mob = () => matchMedia('(max-width:820px)').matches;
+  const P = [...document.querySelectorAll('[data-par]')];
+  function par() {
+    if (mob()) return;
+    const sec = document.getElementById('story').getBoundingClientRect();
+    const d = (innerHeight / 2 - (sec.top + sec.height / 2));
+    P.forEach(e => e.style.transform = `translateY(${(d * parseFloat(e.dataset.par)).toFixed(1)}px)`);
+  }
+  addEventListener('scroll', par, { passive: true }); addEventListener('load', par); par();
+  const f = document.getElementById('float'), fi = f.querySelector('img');
+  document.querySelectorAll('.mn li').forEach(li => {
+    li.addEventListener('mouseenter', () => { fi.src = li.dataset.img; f.classList.add('on'); });
+    li.addEventListener('mouseleave', () => f.classList.remove('on'));
+    li.addEventListener('mousemove', e => { f.style.left = (e.clientX + 170) + 'px'; f.style.top = e.clientY + 'px'; });
+  });
+  const t = document.getElementById('track'); let d = false, sx = 0, sl = 0;
+  t.addEventListener('pointerdown', e => { if (e.pointerType !== 'mouse') return; d = true; sx = e.clientX; sl = t.scrollLeft; t.classList.add('grab'); });
+  addEventListener('pointerup', () => { d = false; t.classList.remove('grab'); });
+  addEventListener('pointermove', e => { if (d) t.scrollLeft = sl - (e.clientX - sx); });
+})();
+</script>
+</body>
+</html>
