@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="en">
+<head><meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bill's Family Restaurant · Peach Orchard Road, Augusta, Georgia</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Karla:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../fx/fx.css">
+<style>
+:root{--booth:#2d4a3f;--boothdk:#1e342c;--coke:#99302c;--pine:#c79a62;--milk:#f7f1e3;--sand:#e8dcc3;--bark:#2a211b}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--milk);color:var(--bark);font-family:'Karla',system-ui,sans-serif;font-weight:300;line-height:1.7;overflow-x:clip}
+img{display:block;max-width:100%}
+em{font-family:'Young Serif',Georgia,serif;font-style:normal;font-weight:400}
+.small{font-size:12px;letter-spacing:.33em;text-transform:uppercase;font-weight:400}
+.cta{display:inline-block;padding:11px 22px;border:1px solid currentColor;border-radius:2px;font-size:12px;font-weight:400;letter-spacing:.25em;text-transform:uppercase;color:inherit;text-decoration:none;transition:background .3s,color .3s,border-color .3s}
+.cta:hover{background:var(--milk);color:var(--coke);border-color:var(--milk)}
+h2{font-family:'Young Serif',Georgia,serif;font-weight:400}
+
+/* front: booth green */
+.front{position:relative;min-height:100vh;background:var(--booth);color:var(--milk);display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:2vw;overflow:hidden;padding:96px 5vw 74px 7vw;isolation:isolate}
+.front:before{content:"";position:absolute;width:600px;height:600px;border-radius:50%;left:calc(var(--mx,.35)*100% - 300px);top:calc(var(--my,.4)*100% - 300px);background:radial-gradient(closest-side,rgba(199,154,98,.2),transparent);z-index:-1;transition:left .8s ease-out,top .8s ease-out}
+.say{position:relative;z-index:2}
+.say .small{color:var(--pine);margin-bottom:18px}
+h1.foodtext{font-family:'Young Serif',serif;font-weight:400;font-size:clamp(76px,12.4vw,200px);line-height:.92;letter-spacing:-.02em;--foodsize:700px}
+.say .fam{font-family:'Young Serif',serif;font-size:clamp(26px,3.2vw,46px);color:var(--pine);margin-top:6px}
+.say p.l{max-width:520px;margin:22px 0 28px;font-size:17px;color:#e3dac3}
+.when{display:inline-grid;grid-template-columns:auto auto;gap:5px 24px;padding:20px 24px;border:1px solid rgba(247,241,227,.3);border-radius:4px;background:rgba(0,0,0,.16);backdrop-filter:blur(9px);-webkit-backdrop-filter:blur(9px);font-size:14px}
+.when small{letter-spacing:.2em;text-transform:uppercase;font-size:11px;color:var(--pine);align-self:center}
+.when .cta{grid-column:1/-1;justify-self:start;margin-top:10px}
+.platter{position:relative;z-index:1;justify-self:end;width:min(46vw,640px);aspect-ratio:1;border-radius:50%;overflow:hidden;border:1px solid rgba(247,241,227,.5);box-shadow:0 30px 80px rgba(0,0,0,.4);animation:whirl 100s linear infinite}
+.platter img{width:100%;height:100%;object-fit:cover}
+@keyframes whirl{to{transform:rotate(360deg)}}
+.cap{position:absolute;right:6vw;bottom:7vh;z-index:3;width:144px;height:144px;border-radius:50%;background:rgba(153,48,44,.94);border:1px solid rgba(247,241,227,.4);color:var(--milk)}
+.cap svg{position:absolute;inset:0;width:100%;height:100%;animation:whirl 24s linear infinite}
+.cap text{font-size:10.8px;letter-spacing:.2em;text-transform:uppercase;fill:currentColor;font-family:'Karla'}
+.cap b{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;font-family:'Young Serif',serif;font-size:40px;font-weight:400;line-height:1}
+.cap b small{font-family:'Karla';font-size:9px;letter-spacing:.3em;text-transform:uppercase;color:var(--sand);margin-top:4px}
+
+/* signboard ticker */
+.strip{background:var(--coke);color:var(--milk);padding:14px 0;border-top:1px solid rgba(247,241,227,.4);border-bottom:1px solid rgba(247,241,227,.4)}
+.strip>div{animation-duration:58s}
+.strip span{font-size:13px;font-weight:300;letter-spacing:.32em;text-transform:uppercase;padding:0 22px}
+.strip i{color:var(--sand);font-style:normal;font-size:9px}
+
+/* welcome */
+.warm{padding:112px 5vw 80px;display:grid;grid-template-columns:1.05fr .95fr;gap:6vw;align-items:center;max-width:1380px;margin:auto}
+.warm h2{font-size:clamp(46px,6.8vw,108px);line-height:1;color:var(--booth);letter-spacing:-.015em}
+.warm h2 em{display:block;color:var(--coke)}
+.warm q{display:block;font-family:'Young Serif',serif;font-size:clamp(20px,2vw,28px);line-height:1.42;border-left:1px solid var(--coke);padding-left:24px;margin-bottom:24px;quotes:none}
+.warm q small{display:block;font-family:'Karla';font-size:11px;letter-spacing:.26em;text-transform:uppercase;color:#756a5c;margin-top:12px}
+.warm p.t{max-width:500px;color:#3d332b}
+
+/* photo wall */
+.wall{position:relative;height:1240px;max-width:1380px;margin:0 auto;padding:0 4vw}
+.wall figure{position:absolute;margin:0;border-radius:3px;overflow:hidden;box-shadow:0 18px 48px rgba(42,33,27,.22);background:#fff}
+.wall img{width:100%;height:100%;object-fit:cover}
+.wall figcaption{position:absolute;left:0;right:0;bottom:0;padding:24px 13px 9px;font-size:11px;letter-spacing:.26em;text-transform:uppercase;color:#fff;background:linear-gradient(transparent,rgba(26,18,12,.72))}
+.a1{left:3%;top:20px;width:25%;height:480px}
+.a2{left:31%;top:90px;width:34%;height:370px}
+.a3{right:3%;top:10px;width:27%;height:440px}
+.a4{left:9%;top:590px;width:28%;height:500px}
+.a5{left:40%;top:540px;width:24%;height:520px}
+.a6{right:5%;top:520px;width:27%;height:460px}
+.giant{position:absolute;left:28%;top:470px;font-family:'Young Serif',serif;font-size:clamp(58px,9.6vw,150px);line-height:.92;color:var(--coke);opacity:.1;pointer-events:none;white-space:nowrap;letter-spacing:-.02em}
+
+/* menu board */
+.menu{background:var(--boothdk);color:var(--milk);padding:104px 5vw}
+.menu .top{max-width:1080px;margin:0 auto 46px;display:grid;grid-template-columns:1fr 1fr;gap:5vw;align-items:end}
+.menu h2{font-size:clamp(44px,6vw,92px);line-height:1;letter-spacing:-.015em}
+.menu h2 i{font-style:normal;color:var(--pine)}
+.menu .top p{color:#d9d0b8;max-width:420px}
+.pair{max-width:1080px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:0 5vw}
+.pair h3{font-family:'Karla';font-size:12px;letter-spacing:.32em;text-transform:uppercase;color:var(--pine);font-weight:400;padding:24px 0 7px;border-bottom:1px solid rgba(247,241,227,.35)}
+.d{display:block;padding:16px 2px;border-bottom:1px solid rgba(247,241,227,.14);transition:padding .35s,color .3s}
+.d b{display:block;font-family:'Young Serif',serif;font-weight:400;font-size:24px}
+.d span{font-size:14px;color:rgba(247,241,227,.68)}
+.d:hover{padding-left:16px;color:var(--pine)}
+.menu .nb{max-width:1080px;margin:32px auto 0;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:rgba(247,241,227,.52)}
+
+/* dining room */
+.room{display:grid;grid-template-columns:1.1fr 1fr;min-height:78vh;background:var(--sand)}
+.room img{width:100%;height:100%;object-fit:cover}
+.room div{padding:8vw 5vw;display:flex;flex-direction:column;justify-content:center;gap:20px}
+.room h2{font-size:clamp(38px,5.2vw,76px);line-height:1;color:var(--booth);letter-spacing:-.015em}
+.room h2 em{color:var(--coke)}
+
+/* reviews */
+.praise{background:var(--coke);color:var(--milk)}
+.praise .hs-track{align-items:stretch;padding-left:7vw}
+.tot{flex:0 0 310px;display:flex;flex-direction:column;justify-content:center}
+.tot b{font-family:'Young Serif',serif;font-weight:400;font-size:144px;line-height:.9}
+.tot .s{color:var(--sand);letter-spacing:.2em;margin:8px 0}
+.tot span{font-size:12px;letter-spacing:.28em;text-transform:uppercase}
+.card{flex:0 0 430px;border:1px solid rgba(247,241,227,.3);border-radius:4px;padding:40px 34px;display:flex;flex-direction:column;justify-content:space-between;background:rgba(247,241,227,.07);box-shadow:0 14px 40px rgba(0,0,0,.28)}
+.card p{font-family:'Young Serif',serif;font-size:25px;line-height:1.4}
+.card small{font-size:11px;letter-spacing:.26em;text-transform:uppercase;color:var(--sand);margin-top:24px}
+
+/* where */
+.where{position:relative;min-height:88vh;display:flex;align-items:center;justify-content:flex-start;padding:80px 5vw;overflow:hidden}
+.where>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.where:before{content:"";position:absolute;inset:0;background:rgba(20,14,10,.34);z-index:1}
+.sign{position:relative;z-index:2;max-width:500px;padding:38px;border:1px solid rgba(247,241,227,.38);border-radius:4px;background:rgba(30,52,44,.74);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);color:var(--milk)}
+.sign .small{color:var(--pine)}
+.sign h2{font-size:42px;line-height:1.08;margin:8px 0 10px}
+.sign table{width:100%;border-collapse:collapse;margin:18px 0 22px;font-size:14px}
+.sign td{padding:7px 0;border-bottom:1px solid rgba(247,241,227,.2)}
+.sign td:last-child{text-align:right}
+.sign .go{display:flex;gap:12px;flex-wrap:wrap}
+footer{background:var(--bark);color:rgba(247,241,227,.58);text-align:center;padding:30px 20px;font-size:12px;letter-spacing:.3em;text-transform:uppercase}
+
+@media (max-width:820px){
+ .front{grid-template-columns:1fr;padding:92px 20px 58px;min-height:auto}
+ .platter{justify-self:center;width:78vw;max-width:350px;margin-top:40px}
+ h1.foodtext{font-size:25vw;--foodsize:400px}
+ .cap{right:16px;top:78px;bottom:auto;width:98px;height:98px}.cap b{font-size:27px}
+ .warm{grid-template-columns:1fr;padding:64px 20px 36px}
+ .wall{height:auto;padding:0 18px;display:grid;grid-template-columns:1fr 1fr;gap:12px}
+ .wall figure{position:relative;inset:auto;width:auto;height:236px}
+ .a1{grid-column:1/-1;height:300px}
+ .giant{display:none}
+ .menu{padding:64px 20px}.menu .top,.pair{grid-template-columns:1fr}
+ .room{grid-template-columns:1fr}.room img{height:330px}.room div{padding:46px 20px}
+ .tot b{font-size:92px}.card{padding:28px 22px}.card p{font-size:21px}
+ .where{padding:250px 16px 40px;justify-content:center;align-items:flex-end}
+ .where>img{height:290px;bottom:auto}.where:before{height:290px;bottom:auto}
+ .sign{padding:26px 20px}
+}
+</style>
+</head>
+<body data-book="book.html" data-pvlabel="A preview made for Bill's Family Restaurant">
+
+<section class="front">
+  <div class="say">
+    <p class="small">2518 Peach Orchard Road · Augusta, Georgia</p>
+    <h1 class="split foodtext" data-food="img/gm07.jpg">Bill's</h1>
+    <div class="fam">Family Restaurant</div>
+    <p class="l">Homestyle breakfast and lunch, grits on the side, hand-made patties off the grill, and a dining room that feels like home.</p>
+    <div class="when">
+      <small>Mon to Fri</small><span>7 am to 3 pm</span>
+      <small>Saturday</small><span>7 am to 1 pm</span>
+      <small>Sunday</small><span>Closed</span>
+      <a class="cta" href="#menu">See the menu</a>
+    </div>
+  </div>
+  <div class="platter"><img src="img/gm01.jpg" alt="A breakfast spread of eggs, ham, pancakes, biscuits and coffee at Bill's"></div>
+  <div class="cap"><svg viewBox="0 0 144 144" aria-hidden="true"><defs><path id="c" d="M72,72 m-59,0 a59,59 0 1,1 118,0 a59,59 0 1,1 -118,0"/></defs><text><textPath href="#c">817 Google reviews · Augusta · Georgia ·</textPath></text></svg><b>4.4<small>Stars</small></b></div>
+</section>
+
+<div class="strip marq"><div>
+  <span>Grits</span><i>◆</i><span>Fried pork chop</span><i>◆</i><span>Liver and onions</span><i>◆</i><span>Cornbread</span><i>◆</i><span>Bacon cheeseburger</span><i>◆</i><span>Fresh-cut fries</span><i>◆</i><span>Biscuits</span><i>◆</i><span>Dessert with lunch</span><i>◆</i>
+  <span>Grits</span><i>◆</i><span>Fried pork chop</span><i>◆</i><span>Liver and onions</span><i>◆</i><span>Cornbread</span><i>◆</i><span>Bacon cheeseburger</span><i>◆</i><span>Fresh-cut fries</span><i>◆</i><span>Biscuits</span><i>◆</i><span>Dessert with lunch</span><i>◆</i>
+</div></div>
+
+<section class="warm">
+  <h2 data-reveal>Old school,<em>always welcome</em></h2>
+  <div>
+    <q data-reveal>&ldquo;Old school decor brought back memories from childhood.&rdquo;<small>Ann Smith &middot; Google</small></q>
+    <p class="t" data-reveal>Knotty pine walls, Coca-Cola signs, a gumball machine by the counter and a green-roofed building that says Breakfast and Lunch right on the front. Bill's is family owned, and guests say the staff treat you like family too.</p>
+  </div>
+</section>
+
+<section class="wall" aria-label="Photos of Bill's Family Restaurant">
+  <figure class="a1 tilt" data-reveal><img src="img/gm00.jpg" alt="The Bill's Family Restaurant sign on Peach Orchard Road"><figcaption>The sign out front</figcaption></figure>
+  <figure class="a2 tilt" data-reveal><img src="img/gm06.jpg" alt="The green-roofed building with a Breakfast and Lunch sign"><figcaption>Breakfast and lunch</figcaption></figure>
+  <figure class="a3 tilt" data-reveal><img src="img/gm04.jpg" alt="Eggs, grits and breakfast meat on a plate"><figcaption>Eggs and grits</figcaption></figure>
+  <figure class="a4 tilt" data-reveal><img src="img/gm08.jpg" alt="Burger patty on a bun with potatoes"><figcaption>Hand-made patty</figcaption></figure>
+  <figure class="a5 tilt" data-reveal><img src="img/gm09.jpg" alt="Lunch plate with greens, rice and sides"><figcaption>Lunch plate</figcaption></figure>
+  <figure class="a6 tilt" data-reveal><img src="img/gm02.jpg" alt="Gumball machine and Coca-Cola sign by the counter"><figcaption>By the counter</figcaption></figure>
+  <div class="giant" data-speed=".08">Grits, gravy,<br>good morning.</div>
+</section>
+
+<section class="menu" id="menu">
+  <div class="top">
+    <h2>Pull up<br><i>a chair</i></h2>
+    <p>Dishes as Bill's regulars have written them up on Google. Lunch comes with dessert, one guest says.</p>
+  </div>
+  <div class="pair">
+    <section>
+      <h3>Breakfast</h3>
+      <div class="d" data-img="img/gm01.jpg"><b>Eggs, ham and biscuits</b><span>Served with coffee at the table</span></div>
+      <div class="d" data-img="img/gm04.jpg"><b>Grits and eggs</b><span>Over easy, with breakfast meat</span></div>
+      <div class="d"><b>Pancakes</b><span>On the side of the big breakfast</span></div>
+      <div class="d"><b>Toast and hot coffee</b><span>Hearty conversation included</span></div>
+    </section>
+    <section>
+      <h3>Lunch</h3>
+      <div class="d" data-img="img/gm07.jpg"><b>Bacon cheeseburger with egg</b><span>A real hand-made patty, fresh-cut fries</span></div>
+      <div class="d"><b>Fried pork chop</b><span>Named by the regulars</span></div>
+      <div class="d"><b>Liver and onions</b><span>Old-school and on the menu</span></div>
+      <div class="d" data-img="img/gm09.jpg"><b>Plate with greens and cornbread</b><span>And dessert to finish</span></div>
+    </section>
+  </div>
+  <p class="nb">Menu as described in guest reviews</p>
+</section>
+
+<section class="room">
+  <img src="img/gm05.jpg" alt="The knotty pine dining room with red booths and Coca-Cola signs">
+  <div>
+    <p class="small" style="color:var(--coke)">The dining room</p>
+    <h2>Knotty pine and <em>red booths</em></h2>
+    <p>Neighbors hang out with locals over a warm breakfast. The staff are attentive, the prices are easy and nobody is in a hurry to move you along.</p>
+    <p><a class="cta" href="#where" style="color:var(--booth)">Plan a visit</a></p>
+  </div>
+</section>
+
+<section class="praise hs" id="praise">
+  <div class="hs-sticky">
+    <div class="hs-track">
+      <div class="tot"><b>4.4</b><div class="s">★★★★★</div><span>817 reviews on Google</span></div>
+      <article class="card"><p>&ldquo;Great home cooked meals, nice people &amp; very friendly service.&rdquo;</p><small>Google review</small></article>
+      <article class="card"><p>&ldquo;Wow! This diner is awesome! Great food and staff.&rdquo;</p><small>Jeannine &middot; Google</small></article>
+      <article class="card"><p>&ldquo;This is a REAL hand made patty and grilled to perfection.&rdquo;</p><small>Rob &ldquo;The-Prez&rdquo; Milhous &middot; Google</small></article>
+      <article class="card"><p>&ldquo;This is most definitely like a southern granny's recipe book.&rdquo;</p><small>Amber Peppers &middot; Google</small></article>
+      <article class="card"><p>&ldquo;Yummy food served up quickly and not slack in portion size.&rdquo;</p><small>Google review</small></article>
+    </div>
+  </div>
+</section>
+
+<section class="where" id="where">
+  <img src="img/gm00.jpg" alt="Bill's Family Restaurant sign on Peach Orchard Road">
+  <div class="sign">
+    <p class="small">Come hungry</p>
+    <h2>2518 Peach Orchard Rd, <em>Augusta</em></h2>
+    <p>Augusta, Georgia 30906</p>
+    <table>
+      <tr><td>Monday to Friday</td><td>7 am to 3 pm</td></tr>
+      <tr><td>Saturday</td><td>7 am to 1 pm</td></tr>
+      <tr><td>Sunday</td><td>Closed</td></tr>
+    </table>
+    <div class="go"><a class="cta" href="tel:+17067904613">(706) 790-4613</a><a class="cta" href="https://www.google.com/maps/search/Bill%27s+Family+Restaurant+2518+Peach+Orchard+Rd+Augusta+GA">Directions</a></div>
+  </div>
+</section>
+
+<footer>Bill's Family Restaurant · Augusta, Georgia</footer>
+<script src="../fx/fx.js"></script>
+</body>
+</html>
