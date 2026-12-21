@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="en">
+<head><meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Galley · On the Esplanade, Oamaru</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;1,6..72,300;1,6..72,400&family=Work+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../fx/fx.css">
+<style>
+:root{--deep:#1b3342;--tide:#2c4d5f;--rust:#8c4a2d;--ember:#c07a4e;--sand:#efe7d8;--foam:#f8f4ec;--mist:#a9bcc4;--ink:#17242c}
+*{box-sizing:border-box}
+body{margin:0;background:var(--foam);color:var(--ink);font-family:'Work Sans',sans-serif;font-weight:300;line-height:1.7}
+a{color:inherit;text-decoration:none}
+/* rail: wordmark centred over a hairline */
+.rail{position:fixed;z-index:70;top:0;left:0;right:0;display:flex;justify-content:space-between;align-items:center;padding:20px 4vw;color:var(--foam);transition:background .4s,border-color .4s;border-bottom:1px solid transparent}
+.rail.on{background:rgba(27,51,66,.95);border-bottom-color:rgba(169,188,196,.35);backdrop-filter:blur(8px)}
+.rail .wm{font-family:'Newsreader',serif;font-size:27px;font-weight:300;letter-spacing:.02em}
+.rail .wm em{color:var(--ember)}
+.rail .lk{display:flex;gap:28px;font-size:12px;letter-spacing:.26em;text-transform:uppercase;font-weight:400}
+/* shore hero */
+.shore{position:relative;height:100vh;min-height:640px;color:var(--foam);overflow:hidden;display:flex;align-items:center;justify-content:center;text-align:center}
+.shore:after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at center,rgba(23,36,44,.35),rgba(23,36,44,.72))}
+.shore .mid{position:relative;z-index:3;padding:0 6vw}
+.shore .loc{font-size:12px;letter-spacing:.42em;text-transform:uppercase;color:var(--mist);font-weight:400}
+.shore h1{font-family:'Newsreader',serif;font-weight:300;font-size:min(20vw,300px);line-height:.85;margin:14px 0 8px;letter-spacing:-.03em}
+.shore .tl{font-family:'Newsreader',serif;font-style:italic;font-weight:300;font-size:27px;margin:0 auto 30px;max-width:620px;color:#e4dccd}
+.go{display:inline-block;padding:12px 26px;border:1px solid rgba(248,244,236,.7);font-size:12px;letter-spacing:.26em;text-transform:uppercase;font-weight:400;border-radius:2px;margin:4px 6px;transition:all .3s}
+.go:hover,.go.fill{background:var(--foam);color:var(--deep)}
+.tag{position:absolute;z-index:3;left:4vw;bottom:5vh;display:flex;align-items:baseline;gap:14px;border-top:1px solid rgba(248,244,236,.4);padding-top:10px}
+.tag b{font-family:'Newsreader',serif;font-weight:300;font-size:56px;line-height:1}
+.tag span{font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--mist);line-height:1.4}
+.scroll{position:absolute;z-index:3;right:4vw;bottom:5vh;font-size:11px;letter-spacing:.34em;text-transform:uppercase;color:var(--mist);writing-mode:vertical-rl;animation:nudge 3.4s ease-in-out infinite}
+@keyframes nudge{50%{transform:translateY(10px)}}
+/* wave ticker */
+.marq{background:var(--deep);color:#cfd9dc;padding:14px 0;border-top:1px solid rgba(192,122,78,.55);border-bottom:1px solid rgba(192,122,78,.55)}
+.marq span{font-size:13px;letter-spacing:.3em;text-transform:uppercase;padding-right:26px}
+.marq em{font-style:normal;color:var(--ember);font-size:10px;padding-right:26px}
+.marq>div{animation-duration:50s}
+/* statement with numbers */
+.view{padding:140px 7vw 110px;background:var(--sand)}
+.view .k{font-size:12px;letter-spacing:.4em;text-transform:uppercase;color:var(--rust);font-weight:500}
+.view h2{font-family:'Newsreader',serif;font-weight:300;font-size:clamp(38px,5.2vw,82px);line-height:1.06;margin:22px 0 0;max-width:1100px;color:var(--deep)}
+.view h2 em{color:var(--rust)}
+.nums{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:80px;border-top:1px solid rgba(27,51,66,.3)}
+.nums div{padding:30px 30px 0 0}
+.nums div+div{padding-left:30px;border-left:1px solid rgba(27,51,66,.2)}
+.nums b{display:block;font-family:'Newsreader',serif;font-weight:300;font-size:min(9vw,120px);line-height:1;color:var(--rust)}
+.nums span{font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--tide)}
+.nums small{display:block;margin-top:6px;color:#5d6d74;font-size:14px;letter-spacing:.02em}
+/* panorama collage */
+.pano{position:relative;height:1240px;margin:100px 3vw 30px}
+.pano figure{position:absolute;margin:0;overflow:hidden;border-radius:2px;box-shadow:0 30px 60px rgba(27,51,66,.2)}
+.pano figure img{width:100%;height:100%;object-fit:cover;display:block}
+.pano figcaption{position:absolute;left:0;right:0;bottom:0;padding:34px 16px 12px;background:linear-gradient(transparent,rgba(23,36,44,.75));color:var(--foam);font-size:11px;letter-spacing:.28em;text-transform:uppercase;font-weight:400}
+.pano .wd{position:absolute;font-family:'Newsreader',serif;font-weight:300;font-style:italic;font-size:178px;line-height:.9;color:var(--deep);z-index:2;pointer-events:none;letter-spacing:-.03em}
+.pano .wd.r{color:var(--rust);font-style:normal}
+/* quote band over photo */
+.band{position:relative;padding:150px 8vw;color:var(--foam);overflow:hidden;text-align:center}
+.band .bg{position:absolute;inset:-12% 0;background:url(img/gm03.jpg) center/cover}
+.band:before{content:"";position:absolute;inset:0;z-index:1;background:rgba(23,36,44,.7)}
+.band blockquote{position:relative;z-index:2;margin:0 auto;max-width:900px;font-family:'Newsreader',serif;font-weight:300;font-size:clamp(30px,3.8vw,56px);line-height:1.18}
+.band cite{position:relative;z-index:2;display:block;margin-top:26px;font-style:normal;font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:var(--ember)}
+/* menu */
+.fare{padding:130px 7vw;background:var(--foam);display:grid;grid-template-columns:1.2fr 1fr;gap:6vw}
+.fare .k{font-size:12px;letter-spacing:.4em;text-transform:uppercase;color:var(--rust);font-weight:500}
+.fare h2{font-family:'Newsreader',serif;font-weight:300;font-size:clamp(40px,5vw,78px);margin:10px 0 8px;line-height:1}
+.fare .s{color:#59676d;margin:0 0 28px;max-width:500px}
+.fare .row{display:flex;justify-content:space-between;gap:20px;align-items:baseline;border-bottom:1px solid rgba(27,51,66,.2);padding:20px 0;transition:padding .4s,color .3s}
+.fare .row:hover{padding-left:16px;color:var(--rust)}
+.fare .row h3{font-family:'Newsreader',serif;font-weight:400;font-size:clamp(26px,2.7vw,38px);margin:0;line-height:1.1}
+.fare .row small{font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:#6b7a80;text-align:right;flex:0 0 auto;max-width:42%}
+.fare .win{position:sticky;top:12vh;align-self:start;height:74vh;border-radius:999px 999px 2px 2px;overflow:hidden;border:1px solid rgba(27,51,66,.25)}
+.fare .win img{width:100%;height:100%;object-fit:cover}
+.fare .note{font-size:14px;color:#59676d;margin-top:22px}
+.fare .list{min-width:0}
+/* reviews */
+.waves{background:var(--tide);color:var(--foam)}
+.waves .intro{flex:0 0 420px;display:flex;flex-direction:column;justify-content:center}
+.waves .intro h2{font-family:'Newsreader',serif;font-weight:300;font-size:64px;line-height:1;margin:0 0 18px}
+.waves .intro p{margin:0;color:#c3d1d6}
+.waves .sc{margin-top:26px;border-top:1px solid rgba(248,244,236,.3);padding-top:14px;display:flex;align-items:baseline;gap:14px}
+.waves .sc b{font-family:'Newsreader',serif;font-weight:300;font-size:64px;color:var(--ember)}
+.waves .sc span{font-size:12px;letter-spacing:.22em;text-transform:uppercase}
+.pane{flex:0 0 400px;min-height:410px;background:var(--deep);border:1px solid rgba(248,244,236,.15);border-radius:3px;padding:38px 34px;display:flex;flex-direction:column;justify-content:space-between;box-shadow:0 16px 36px rgba(0,0,0,.2)}
+.pane.lt{background:var(--sand);color:var(--deep);border-color:transparent}
+.pane.ph{padding:0;overflow:hidden}.pane.ph img{width:100%;height:100%;object-fit:cover}
+.pane .q{font-family:'Newsreader',serif;font-size:26px;line-height:1.32;font-weight:300}
+.pane .st{color:var(--ember);letter-spacing:.3em;font-size:13px}
+.pane cite{font-style:normal;font-size:11px;letter-spacing:.26em;text-transform:uppercase;border-top:1px solid currentColor;padding-top:12px;opacity:.75}
+/* visit */
+.dock{position:relative;padding:150px 6vw;color:var(--foam);overflow:hidden}
+.dock .bg{position:absolute;inset:-10% 0;background:url(img/gm08.jpg) center/cover}
+.dock:before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(23,36,44,.9),rgba(23,36,44,.4))}
+.dock .pane2{position:relative;z-index:2;max-width:980px;display:grid;grid-template-columns:1.1fr 1fr;border:1px solid rgba(248,244,236,.3);background:rgba(23,36,44,.55);border-radius:3px}
+.dock .pane2>div{padding:50px 46px}
+.dock .pane2>div+div{border-left:1px solid rgba(248,244,236,.25)}
+.dock .k{font-size:12px;letter-spacing:.36em;text-transform:uppercase;color:var(--ember)}
+.dock h2{font-family:'Newsreader',serif;font-weight:300;font-size:54px;line-height:1;margin:12px 0 22px}
+.dock p{margin:0 0 8px;font-size:17px}
+.dock table{width:100%;border-collapse:collapse;font-size:15px}
+.dock td{padding:10px 0;border-bottom:1px solid rgba(248,244,236,.16)}
+.dock td+td{text-align:right}
+.dock .now{display:inline-block;margin-top:12px;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--ember)}
+.dock .acts{margin-top:24px}
+footer{background:var(--ink);color:#9fb0b7;text-align:center;padding:38px 20px 90px;font-size:12px;letter-spacing:.24em;text-transform:uppercase}
+@media (max-width:820px){
+  .rail{padding:14px 18px}.rail .lk a:not(.t){display:none}.rail .wm{font-size:22px}
+  .shore{min-height:600px;height:100svh}.shore h1{font-size:25vw}.shore .tl{font-size:20px}
+  .tag{left:18px;bottom:24px}.tag b{font-size:38px}.scroll{display:none}
+  .view{padding:80px 22px}.nums{grid-template-columns:1fr;margin-top:50px}
+  .nums div,.nums div+div{padding:22px 0;border-left:0;border-bottom:1px solid rgba(27,51,66,.2)}
+  .pano{margin:40px 18px}.pano figure{height:280px!important}
+  .band{padding:90px 22px}
+  .fare{grid-template-columns:1fr;padding:80px 22px;gap:36px}
+  .fare .win{position:relative;top:0;height:70vw;border-radius:999px 999px 2px 2px}
+  .fare .row{flex-direction:column;gap:4px}.fare .row small{text-align:left;max-width:none}
+  .waves .intro h2{font-size:42px}
+  .pane{min-height:290px;padding:28px 24px}.pane .q{font-size:21px}
+  .dock{padding:80px 16px}.dock .pane2{grid-template-columns:1fr}.dock .pane2>div{padding:34px 24px}
+  .dock .pane2>div+div{border-left:0;border-top:1px solid rgba(248,244,236,.25)}.dock h2{font-size:40px}
+}
+</style>
+</head>
+<body data-book="book.html" data-pvlabel="A preview made for The Galley">
+
+<div class="rail">
+  <div class="wm">The <em>Galley</em></div>
+  <div class="lk"><a href="#menu">Menu</a><a href="#talk">Reviews</a><a href="#visit">Visit</a><a class="t" href="tel:+6434340475">Call</a></div>
+</div>
+
+<header class="shore">
+  <div class="kb">
+    <img src="img/gm02.jpg" alt="The Galley, a rust-coloured building on the Oamaru waterfront">
+    <img src="img/gm03.jpg" alt="Window seats looking out over the harbour from The Galley">
+    <img src="img/gm08.jpg" alt="The Galley beside the bay with the harbour behind">
+    <img src="img/gm04.jpg" alt="The steps and verandah of The Galley">
+  </div>
+  <div class="mid">
+    <div class="loc">1 Esplanade · Oamaru</div>
+    <h1 class="split">The Galley</h1>
+    <p class="tl">Breakfast, lunch and coffee right on the water's edge.</p>
+    <a class="go fill" href="#menu">See the menu</a><a class="go" href="tel:+6434340475">03 434 0475</a>
+  </div>
+  <div class="tag"><b>4.5</b><span>767 Google<br>reviews</span></div>
+  <div class="scroll">Scroll</div>
+</header>
+
+<div class="marq"><div>
+  <span>Harbour view</span><em>◆</em><span>Blue cod</span><em>◆</em><span>Scones</span><em>◆</em><span>Salmon avocado rosti stack</span><em>◆</em><span>Fried chicken waffles</span><em>◆</em><span>Chilli scrambled eggs</span><em>◆</em><span>Good coffee</span><em>◆</em>
+  <span>Harbour view</span><em>◆</em><span>Blue cod</span><em>◆</em><span>Scones</span><em>◆</em><span>Salmon avocado rosti stack</span><em>◆</em><span>Fried chicken waffles</span><em>◆</em><span>Chilli scrambled eggs</span><em>◆</em><span>Good coffee</span><em>◆</em>
+</div></div>
+
+<section class="view">
+  <div class="k" data-reveal>Open every day</div>
+  <h2 data-reveal>A little rust-coloured building on the edge of the bay, with <em>a window seat on the harbour.</em></h2>
+  <div class="nums">
+    <div data-reveal><b>46</b><span>Reviews name the harbour view</span><small>Google reviewers, in their own words</small></div>
+    <div data-reveal><b>17</b><span>Reviews name the scones</span><small>Baked goods by the counter</small></div>
+    <div data-reveal><b>11</b><span>Reviews name the blue cod</span><small>Fish and chips by the sea</small></div>
+  </div>
+</section>
+
+<section class="pano">
+  <figure style="left:1%;top:0;width:30%;height:620px" data-speed=".08"><img src="img/gm01.jpg" alt="Tea and a flat white on the windowsill with the bay beyond"><figcaption>Tea with a view</figcaption></figure>
+  <div class="wd" style="left:22%;top:80px" data-speed="-.12">Salt air,</div>
+  <figure style="right:3%;top:40px;width:44%;height:460px" data-speed="-.05"><img src="img/gm00.jpg" alt="Inside The Galley with the counter, cabinet and tables"><figcaption>The counter and cabinet</figcaption></figure>
+  <div class="wd r" style="left:34%;top:500px" data-speed=".1">scones</div>
+  <figure style="left:9%;top:640px;width:34%;height:480px" data-speed="-.08"><img src="img/gm06.jpg" alt="Battered fish, chips and salad on a plate"><figcaption>Fish and chips</figcaption></figure>
+  <figure style="right:7%;top:610px;width:34%;height:460px" data-speed=".06"><img src="img/gm07.jpg" alt="A coffee with latte art"><figcaption>Latte art</figcaption></figure>
+  <div class="wd" style="left:46%;top:1060px" data-speed="-.06">and the bay.</div>
+</section>
+
+<section class="band">
+  <div class="bg" data-speed=".1"></div>
+  <blockquote data-reveal>“Everything you could want in a cafe! An amazing view, lovely staff and a brilliant menu.”</blockquote>
+  <cite data-reveal>Rachel Dalley · Google review</cite>
+</section>
+
+<section class="fare hoverlist" id="menu">
+  <div class="list">
+    <div class="k">What guests order</div>
+    <h2>From the pass</h2>
+    <p class="s">The dishes reviewers name, with the room and the water behind them. Hover a line to see the plate.</p>
+    <div class="row" data-img="img/gm06.jpg"><h3>Blue cod and chips</h3><small>Named in 11 reviews</small></div>
+    <div class="row" data-img="img/gm00.jpg"><h3>Scones</h3><small>Named in 17 reviews</small></div>
+    <div class="row" data-img="img/gm00.jpg"><h3>Salmon avocado rosti stack</h3><small>“Both lovely”</small></div>
+    <div class="row" data-img="img/gm00.jpg"><h3>Fried chicken waffles</h3><small>A breakfast pick</small></div>
+    <div class="row" data-img="img/gm05.jpg"><h3>Chilli scrambled eggs</h3><small>“Recommend”</small></div>
+    <div class="row" data-img="img/gm05.jpg"><h3>Wraps</h3><small>Vegan options made on request</small></div>
+    <div class="row" data-img="img/gm07.jpg"><h3>Coffee</h3><small>“Good coffee”</small></div>
+    <p class="note">Drawn from Google reviews. Ask at the counter for today's full menu.</p>
+  </div>
+  <div class="win"><img src="img/gm03.jpg" alt="Window seats over the harbour"></div>
+</section>
+
+<section class="waves hs" id="talk">
+  <div class="hs-sticky"><div class="hs-track">
+    <div class="intro">
+      <h2>Said by the sea</h2>
+      <p>Real words from Google reviews.</p>
+      <div class="sc"><b>4.5</b><span>★ from 767 reviews</span></div>
+    </div>
+    <div class="pane"><div class="st">★★★★★</div><div class="q">“Delicious food at a great price, and the staff are so friendly. Lovely location right by the sea.”</div><cite>Amber Knight · Google</cite></div>
+    <div class="pane lt"><div class="st">★★★★★</div><div class="q">“Fantastic breakfast here today, at a great location. We had the Salmon Avocado Rosti Stack &amp; Fried Chicken Waffles, they were both lovely.”</div><cite>Vicki · Google</cite></div>
+    <div class="pane ph"><img src="img/gm01.jpg" alt="Tea and coffee on the windowsill overlooking the bay"></div>
+    <div class="pane"><div class="st">★★★★★</div><div class="q">“An amazing view, lovely staff and a brilliant menu.”</div><cite>Rachel Dalley · Google</cite></div>
+    <div class="pane lt"><div class="st">★★★★★</div><div class="q">“The atmosphere and view are lovely, and the service was genuinely warm and friendly.”</div><cite>Das Karnickel · Google</cite></div>
+    <div class="pane"><div class="st">★★★★★</div><div class="q">“Good coffee and delicious food. Staffs are friendly. Service is fast.”</div><cite>Thu Uyen Vo · Google</cite></div>
+  </div></div>
+</section>
+
+<section class="dock" id="visit">
+  <div class="bg" data-speed=".1"></div>
+  <div class="pane2">
+    <div>
+      <div class="k">Come down to the water</div>
+      <h2>Oamaru</h2>
+      <p>1 Esplanade, South Hill<br>Oamaru 9400</p>
+      <p>03 434 0475</p>
+      <span class="now" id="now"></span>
+      <div class="acts"><a class="go fill" href="tel:+6434340475">Call</a><a class="go" href="https://maps.google.com/?q=The+Galley+1+Esplanade+Oamaru">Directions</a></div>
+    </div>
+    <div>
+      <div class="k">Hours</div>
+      <table>
+        <tr><td>Monday</td><td>8:30 AM – 4 PM</td></tr>
+        <tr><td>Tuesday</td><td>8:30 AM – 4 PM</td></tr>
+        <tr><td>Wednesday</td><td>8:30 AM – 4 PM</td></tr>
+        <tr><td>Thursday</td><td>8:30 AM – 4 PM</td></tr>
+        <tr><td>Friday</td><td>8:30 AM – 4 PM</td></tr>
+        <tr><td>Saturday</td><td>8:30 AM – 4 PM</td></tr>
+        <tr><td>Sunday</td><td>8:30 AM – 4 PM</td></tr>
+      </table>
+    </div>
+  </div>
+</section>
+
+<footer>The Galley · 1 Esplanade, Oamaru</footer>
+<script>
+(()=>{const b=document.querySelector(".rail");const f=()=>b&&b.classList.toggle("on",scrollY>innerHeight*.6);addEventListener("scroll",f,{passive:true});f();
+try{const p=new Intl.DateTimeFormat("en-NZ",{timeZone:"Pacific/Auckland",hour:"numeric",minute:"numeric",hour12:false}).formatToParts(new Date());const g=t=>+p.find(x=>x.type===t).value;const m=(g("hour")%24)*60+g("minute");document.getElementById("now").textContent=(m>=510&&m<960)?"Open now · until 4 PM":"Closed now · opens 8:30 AM";}catch(e){}})();
+</script>
+<script src="../fx/fx.js"></script>
+</body>
+</html>
