@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="en">
+<head><meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Southern Harmony Cafe · The Cafe in the Manor · Ridge Manor, Florida</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../fx/fx.css">
+<style>
+:root{--coal:#1d1a17;--butter:#eadfb8;--paper:#f6f0df;--brick:#85463a;--oak:#b0803f;--moss:#56685a}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--coal);font-family:'DM Sans',system-ui,sans-serif;font-weight:300;line-height:1.7;overflow-x:clip}
+img{display:block;max-width:100%}
+.serif,h1,h2,h3{font-family:'Libre Caslon Text',Georgia,serif}
+em{font-style:italic}
+.kick{font-size:12px;letter-spacing:.36em;text-transform:uppercase;font-weight:400}
+.btn{display:inline-block;padding:11px 24px;border:1px solid currentColor;border-radius:2px;font-size:12px;font-weight:400;letter-spacing:.25em;text-transform:uppercase;color:inherit;text-decoration:none;transition:background .3s,color .3s,border-color .3s}
+.btn:hover{background:var(--oak);border-color:var(--oak);color:var(--coal)}
+
+/* hero: crossfade */
+.top{position:relative;min-height:100vh;color:var(--paper);display:flex;align-items:flex-end;padding:0 6vw 12vh;overflow:hidden}
+.top:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,16,13,.5) 0%,rgba(20,16,13,.12) 38%,rgba(20,16,13,.86) 100%);z-index:1}
+.top .box{position:relative;z-index:2;max-width:900px}
+.top .kick{color:var(--butter);margin-bottom:16px}
+.top h1{font-weight:700;font-size:clamp(60px,10.4vw,168px);line-height:.92;letter-spacing:-.025em}
+.top h1 em{display:block;color:var(--butter);font-weight:400;font-size:.62em;letter-spacing:-.01em}
+.top p.lead{max-width:540px;margin:22px 0 28px;color:#ece3cd;font-size:17px}
+.top .hours{margin-top:30px;font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--butter)}
+.roundel{position:absolute;right:6vw;top:12vh;z-index:3;width:146px;height:146px;border-radius:50%;background:rgba(29,26,23,.82);border:1px solid rgba(246,240,223,.4);color:var(--butter)}
+.roundel svg{position:absolute;inset:0;width:100%;height:100%;animation:r 30s linear infinite}
+.roundel text{font-size:10.4px;letter-spacing:.2em;text-transform:uppercase;fill:currentColor;font-family:'DM Sans'}
+.roundel b{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;font-family:'Libre Caslon Text',serif;font-size:40px;color:var(--paper);line-height:1}
+.roundel b small{font-family:'DM Sans';font-size:9px;letter-spacing:.3em;text-transform:uppercase;color:var(--oak);font-weight:400;margin-top:3px}
+@keyframes r{to{transform:rotate(360deg)}}
+
+/* thin ticker */
+.ticker{background:var(--coal);color:var(--butter);padding:14px 0;border-bottom:1px solid rgba(234,223,184,.4)}
+.ticker>div{animation-duration:62s}
+.ticker span{font-size:13px;font-weight:300;letter-spacing:.34em;text-transform:uppercase;padding:0 22px}
+.ticker i{color:var(--oak);font-style:normal;font-size:9px}
+
+/* intro */
+.intro{max-width:1100px;margin:0 auto;padding:130px 6vw 70px;text-align:center}
+.intro h2{font-weight:400;font-size:clamp(34px,4.6vw,70px);line-height:1.12;letter-spacing:-.015em}
+.intro h2 em{color:var(--brick)}
+.intro p{max-width:600px;margin:26px auto 0;color:#463e36}
+
+/* parallax collage with giant words */
+.scatter{position:relative;height:1300px;max-width:1440px;margin:0 auto}
+.scatter figure{position:absolute;margin:0;overflow:hidden;border-radius:2px;box-shadow:0 20px 54px rgba(29,26,23,.22)}
+.scatter img{width:100%;height:100%;object-fit:cover}
+.p1{left:5%;top:30px;width:30%;height:430px}
+.p2{left:56%;top:0;width:34%;height:350px}
+.p3{left:38%;top:200px;width:23%;height:500px}
+.p4{left:7%;top:620px;width:25%;height:520px}
+.p5{left:62%;top:520px;width:28%;height:420px}
+.p6{left:35%;top:830px;width:22%;height:360px}
+.word{position:absolute;font-family:'Libre Caslon Text',serif;font-weight:700;line-height:.9;letter-spacing:-.03em;color:var(--brick);opacity:.2;pointer-events:none;white-space:nowrap;z-index:0}
+.w1{left:14%;top:420px;font-size:clamp(70px,11vw,170px)}
+.w2{left:40%;top:1010px;font-size:clamp(60px,9vw,140px);color:var(--moss)}
+
+/* hover menu */
+.fare{background:var(--coal);color:var(--paper);padding:120px 6vw 100px}
+.fare .hd{max-width:1200px;margin:0 auto 40px}
+.fare h2{font-weight:400;font-size:clamp(44px,6vw,96px);line-height:1;letter-spacing:-.02em}
+.fare h2 em{color:var(--oak)}
+.hoverlist{position:relative;max-width:1200px;margin:0 auto;border-top:1px solid rgba(246,240,223,.28)}
+.row{display:grid;grid-template-columns:70px 1fr auto;align-items:baseline;gap:20px;padding:20px 0;border-bottom:1px solid rgba(246,240,223,.14);transition:padding .35s,color .3s}
+.row small{font-size:12px;letter-spacing:.2em;color:var(--oak)}
+.row b{font-family:'Libre Caslon Text',serif;font-weight:400;font-size:clamp(26px,3.4vw,46px);line-height:1.1}
+.row span{font-size:13px;color:rgba(246,240,223,.62);text-align:right;max-width:260px}
+.row:hover{padding-left:18px;color:var(--butter)}
+.fare .fine{max-width:1200px;margin:26px auto 0;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:rgba(246,240,223,.5)}
+
+/* patio band */
+.patio{position:relative;min-height:84vh;display:flex;align-items:center;color:var(--paper);overflow:hidden}
+.patio>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.patio:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(20,16,13,.78),rgba(20,16,13,.15) 70%);z-index:1}
+.patio .in{position:relative;z-index:2;padding:0 6vw;max-width:640px}
+.patio h2{font-weight:400;font-size:clamp(38px,5vw,76px);line-height:1.04;margin:12px 0 18px;letter-spacing:-.02em}
+.patio h2 em{color:var(--butter)}
+
+/* reviews */
+.talk{background:var(--butter);color:var(--coal)}
+.talk .hs-track{align-items:stretch;padding-left:7vw}
+.tally{flex:0 0 330px;display:flex;flex-direction:column;justify-content:center}
+.tally b{font-family:'Libre Caslon Text',serif;font-weight:700;font-size:148px;line-height:.9;color:var(--brick)}
+.tally .s{color:var(--brick);letter-spacing:.2em;margin:8px 0}
+.tally span{font-size:12px;letter-spacing:.3em;text-transform:uppercase}
+.quote{flex:0 0 450px;border:1px solid rgba(29,26,23,.28);border-radius:3px;padding:44px 36px;display:flex;flex-direction:column;justify-content:space-between;background:rgba(246,240,223,.55);box-shadow:0 12px 34px rgba(29,26,23,.12)}
+.quote p{font-family:'Libre Caslon Text',serif;font-style:italic;font-size:25px;line-height:1.42}
+.quote small{font-size:11px;letter-spacing:.26em;text-transform:uppercase;color:var(--brick);margin-top:26px}
+
+/* visit */
+.drop{position:relative;min-height:90vh;display:flex;align-items:center;justify-content:flex-end;padding:90px 6vw;overflow:hidden}
+.drop>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.drop:before{content:"";position:absolute;inset:0;background:rgba(20,16,13,.35);z-index:1}
+.panel{position:relative;z-index:2;max-width:500px;padding:40px;border:1px solid rgba(246,240,223,.38);border-radius:3px;background:rgba(29,26,23,.66);backdrop-filter:blur(13px);-webkit-backdrop-filter:blur(13px);color:var(--paper)}
+.panel .kick{color:var(--oak)}
+.panel h2{font-weight:700;font-size:40px;line-height:1.08;margin:8px 0 10px}
+.panel h2 em{font-weight:400;color:var(--butter)}
+.panel dl{margin:18px 0 24px;font-size:14px}
+.panel dl div{display:flex;justify-content:space-between;gap:20px;padding:8px 0;border-bottom:1px solid rgba(246,240,223,.2)}
+.panel dd{text-align:right}
+.panel .acts{display:flex;gap:12px;flex-wrap:wrap}
+footer{background:var(--coal);color:rgba(246,240,223,.55);text-align:center;padding:32px 20px;font-size:12px;letter-spacing:.3em;text-transform:uppercase}
+
+@media (max-width:820px){
+ .top{padding:0 22px 64px}
+ .roundel{right:18px;top:80px;width:98px;height:98px}.roundel b{font-size:27px}
+ .intro{padding:76px 22px 36px}
+ .scatter{height:auto;padding:0 20px;display:grid;grid-template-columns:1fr 1fr;gap:14px}
+ .scatter figure{position:relative;inset:auto;width:auto;height:230px}
+ .p1{grid-column:1/-1;height:290px}
+ .word{display:none}
+ .fare{padding:70px 22px}
+ .row{grid-template-columns:36px 1fr;gap:10px}.row span{grid-column:2;text-align:left;max-width:none}
+ .patio{min-height:70vh;align-items:flex-end;padding-bottom:50px}.patio:before{background:linear-gradient(0deg,rgba(20,16,13,.8),rgba(20,16,13,.1) 80%)}.patio .in{padding:0 22px}
+ .tally b{font-size:96px}.quote{padding:30px 24px}.quote p{font-size:21px}
+ .drop{padding:260px 18px 40px;align-items:flex-end;justify-content:center}
+ .drop>img{height:300px;bottom:auto}.drop:before{height:300px;bottom:auto}
+ .panel{padding:28px 22px}
+}
+</style>
+</head>
+<body data-book="book.html" data-pvlabel="A preview made for Southern Harmony Cafe">
+
+<section class="top">
+  <div class="kb">
+    <img src="img/gm04.jpg" alt="Southern Harmony Cafe storefront with flower pots by the door">
+    <img src="img/gm01.jpg" alt="Cinnamon beignets on a Southern Harmony mug">
+    <img src="img/gm02.jpg" alt="Brick-walled dining room with wooden tables">
+    <img src="img/gm05.jpg" alt="Eggs, biscuit, grits and gravy on a wooden table">
+  </div>
+  <div class="roundel"><svg viewBox="0 0 146 146" aria-hidden="true"><defs><path id="o" d="M73,73 m-60,0 a60,60 0 1,1 120,0 a60,60 0 1,1 -120,0"/></defs><text><textPath href="#o">1,157 Google reviews · Ridge Manor · Florida ·</textPath></text></svg><b>4.8<small>Stars</small></b></div>
+  <div class="box">
+    <p class="kick">34508 Cortez Blvd · Ridge Manor, Florida</p>
+    <h1>Southern Harmony <em>the Cafe in the Manor</em></h1>
+    <p class="lead">A quaint small-town cafe serving southern, home cooked meals, with cinnamon beignets, bourbon pecan pancakes and a patio under the beams.</p>
+    <a class="btn" href="#fare" style="color:var(--paper)">See the menu</a>
+    <p class="hours">Breakfast and lunch &middot; call (352) 608-4355</p>
+  </div>
+</section>
+
+<div class="ticker marq"><div>
+  <span>Cinnamon beignets</span><i>◆</i><span>Bourbon pecan pancakes</span><i>◆</i><span>Gumbo</span><i>◆</i><span>Smothered chicken</span><i>◆</i><span>Loaded nachos</span><i>◆</i><span>Banana pudding</span><i>◆</i><span>Pineapple cole slaw</span><i>◆</i><span>Crispy fries</span><i>◆</i>
+  <span>Cinnamon beignets</span><i>◆</i><span>Bourbon pecan pancakes</span><i>◆</i><span>Gumbo</span><i>◆</i><span>Smothered chicken</span><i>◆</i><span>Loaded nachos</span><i>◆</i><span>Banana pudding</span><i>◆</i><span>Pineapple cole slaw</span><i>◆</i><span>Crispy fries</span><i>◆</i>
+</div></div>
+
+<section class="intro">
+  <p class="kick" style="color:var(--brick)" data-reveal>Warm, peaceful and inviting</p>
+  <h2 data-reveal>A little brick cafe where the owners and staff <em>become family</em></h2>
+  <p data-reveal>Wooden tables, a honey-colored counter, a shelf of hot sauces and a chalkboard that says welcome. Southern Harmony cooks down-home dishes with a Cajun streak, and regulars say it is worth the wait at mealtime.</p>
+</section>
+
+<section class="scatter" aria-label="Photos of Southern Harmony Cafe">
+  <figure class="p1 tilt" data-reveal><img src="img/gm00.jpg" alt="The painted Cafe in the Manor wall outside"></figure>
+  <figure class="p2 tilt" data-reveal><img src="img/gm03.jpg" alt="The counter, bar stools and chalkboard inside"></figure>
+  <figure class="p3 tilt" data-reveal><img src="img/gm07.jpg" alt="Banana pudding topped with whipped cream and caramel"></figure>
+  <figure class="p4 tilt" data-reveal><img src="img/gm06.jpg" alt="Shelf of hot sauces and preserves"></figure>
+  <figure class="p5 tilt" data-reveal><img src="img/gm08.jpg" alt="Covered patio with tables under wooden beams"></figure>
+  <figure class="p6 tilt" data-reveal><img src="img/gm09.jpg" alt="Dessert piled with whipped cream and berry sauce"></figure>
+  <div class="word w1" data-speed=".1">Beignets &amp; biscuits,</div>
+  <div class="word w2" data-speed=".16">grits &amp; gravy.</div>
+</section>
+
+<section class="fare" id="fare">
+  <div class="hd" data-reveal>
+    <p class="kick" style="color:var(--oak)">Hover and look</p>
+    <h2>What the regulars <em>order</em></h2>
+  </div>
+  <div class="hoverlist">
+    <div class="row" data-img="img/gm01.jpg"><small>01</small><b>Cinnamon beignets</b><span>With bourbon syrup to dip</span></div>
+    <div class="row" data-img="img/gm05.jpg"><small>02</small><b>Bourbon pecan pancakes</b><span>A breakfast regular</span></div>
+    <div class="row"><small>03</small><b>Smothered chicken</b><span>A dinner favorite</span></div>
+    <div class="row"><small>04</small><b>Gumbo</b><span>Named often in reviews</span></div>
+    <div class="row"><small>05</small><b>Loaded nachos</b><span>A must-have, one guest says</span></div>
+    <div class="row" data-img="img/gm07.jpg"><small>06</small><b>Bourbon banana pudding</b><span>Whipped cream on top</span></div>
+    <div class="row" data-img="img/gm09.jpg"><small>07</small><b>Dessert of the day</b><span>Piled high, never shy</span></div>
+  </div>
+  <p class="fine">Dishes as named by guests on Google</p>
+</section>
+
+<section class="patio">
+  <img src="img/gm08.jpg" alt="The covered patio at Southern Harmony Cafe">
+  <div class="in" data-reveal>
+    <p class="kick" style="color:var(--butter)">Outdoor seating</p>
+    <h2>Take the <em>porch table</em></h2>
+    <p>A covered deck under wooden beams with plenty of tables for a meal in the open air. Friendly staff, good prices and tasty quality food, as one guest puts it.</p>
+  </div>
+</section>
+
+<section class="talk hs" id="talk">
+  <div class="hs-sticky">
+    <div class="hs-track">
+      <div class="tally"><b>4.8</b><div class="s">★★★★★</div><span>1,157 reviews on Google</span></div>
+      <article class="quote"><p>&ldquo;Fantastic cinnamon beignets and bourbon pecan pancakes! The fries are really delicious, too.&rdquo;</p><small>Vermont McDade &middot; Google</small></article>
+      <article class="quote"><p>&ldquo;The owners and staff have (literally) become family... the atmosphere is warm, peaceful, and inviting.&rdquo;</p><small>Jamie Sit &middot; Google</small></article>
+      <article class="quote"><p>&ldquo;What a fantastic little Cajun style restaurant with tons of choices that will make you smile!&rdquo;</p><small>Jeffrey Drew &middot; Google</small></article>
+      <article class="quote"><p>&ldquo;Nice little place, friendly staff, good prices, tasty quality food.&rdquo;</p><small>Google review</small></article>
+      <article class="quote"><p>&ldquo;Small family restaurant... well worth it.&rdquo;</p><small>Google review</small></article>
+    </div>
+  </div>
+</section>
+
+<section class="drop" id="visit">
+  <img src="img/gm04.jpg" alt="Southern Harmony Cafe storefront">
+  <div class="panel">
+    <p class="kick">Come on in</p>
+    <h2>34508 Cortez Blvd, <em>Ridge Manor</em></h2>
+    <dl>
+      <div><dt>Where</dt><dd>Ridge Manor, Florida 33523</dd></div>
+      <div><dt>Phone</dt><dd>(352) 608-4355</dd></div>
+      <div><dt>Hours</dt><dd>See their Facebook page</dd></div>
+    </dl>
+    <div class="acts"><a class="btn" href="tel:+13526084355">Call</a><a class="btn" href="https://www.google.com/maps/search/Southern+Harmony+Cafe+34508+Cortez+Blvd+Ridge+Manor+FL">Directions</a></div>
+  </div>
+</section>
+
+<footer>Southern Harmony Cafe · Ridge Manor, Florida</footer>
+<script src="../fx/fx.js"></script>
+</body>
+</html>
