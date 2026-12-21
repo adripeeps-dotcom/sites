@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="en">
+<head><meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Four Doors Down Cafe · Broadway, Marton</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;1,9..144,300;1,9..144,400&family=Figtree:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../fx/fx.css">
+<style>
+:root{--char:#24262a;--slate:#34373d;--cream:#f4efe5;--paper:#fbf8f2;--flag:#b4553a;--butter:#cfa955;--leaf:#667655;--ink:#1d1f22}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:'Figtree',sans-serif;font-weight:300;line-height:1.7}
+a{color:inherit;text-decoration:none}
+.fr{font-family:'Fraunces',serif}
+/* nav: left wordmark, right links, flag-orange dot */
+.nv{position:fixed;z-index:60;top:0;left:0;right:0;display:flex;justify-content:space-between;align-items:center;padding:22px 4.5vw;color:var(--cream);transition:background .4s,border-color .4s;border-bottom:1px solid transparent}
+.nv.solid{background:rgba(36,38,42,.95);border-bottom-color:rgba(207,169,85,.3);backdrop-filter:blur(8px)}
+.nv .w{font-family:'Fraunces',serif;font-size:22px;font-weight:300;letter-spacing:.01em}
+.nv .w i{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--flag);margin-left:8px;vertical-align:3px}
+.nv .ls{display:flex;gap:30px;font-size:12px;letter-spacing:.26em;text-transform:uppercase;font-weight:400}
+/* hero */
+.hero{position:relative;height:100vh;min-height:640px;color:var(--cream);overflow:hidden;display:flex;align-items:flex-end}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(24,25,28,.86) 0%,rgba(24,25,28,.35) 60%,rgba(24,25,28,.2) 100%),linear-gradient(0deg,rgba(24,25,28,.6),transparent 40%)}
+.hero .in{position:relative;z-index:3;padding:0 4.5vw 11vh;max-width:1100px}
+.hero .eye{font-size:12px;letter-spacing:.4em;text-transform:uppercase;color:var(--butter);font-weight:400}
+.hero h1{font-family:'Fraunces',serif;font-weight:300;font-size:min(10.5vw,158px);line-height:.92;margin:18px 0 20px;letter-spacing:-.025em}
+.hero .sub{font-family:'Fraunces',serif;font-style:italic;font-weight:300;font-size:25px;max-width:560px;color:#e7dfd0;margin:0 0 30px}
+.btn{display:inline-block;padding:12px 26px;border:1px solid rgba(244,239,229,.7);font-size:12px;letter-spacing:.26em;text-transform:uppercase;font-weight:400;border-radius:2px;margin:0 8px 8px 0;transition:all .3s}
+.btn:hover,.btn.on{background:var(--cream);color:var(--char)}
+.arch{position:absolute;z-index:3;right:6vw;bottom:11vh;width:190px;height:290px;border:1px solid rgba(244,239,229,.55);border-radius:95px 95px 2px 2px;display:flex;flex-direction:column;align-items:center;justify-content:center;background:rgba(24,25,28,.35);backdrop-filter:blur(5px);-webkit-backdrop-filter:blur(5px);animation:bob 7s ease-in-out infinite}
+.arch b{font-family:'Fraunces',serif;font-weight:300;font-size:64px;line-height:1}
+.arch .s{color:var(--butter);letter-spacing:.3em;font-size:12px;margin-top:6px}
+.arch span.t{font-size:10px;letter-spacing:.24em;text-transform:uppercase;margin-top:8px;text-align:center;line-height:1.5}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+/* ticker */
+.marq{background:var(--char);color:#d8d2c5;padding:14px 0;border-top:1px solid rgba(207,169,85,.45);border-bottom:1px solid rgba(207,169,85,.45)}
+.marq span{font-size:13px;letter-spacing:.3em;text-transform:uppercase;font-weight:300;padding-right:26px}
+.marq em{font-style:normal;color:var(--flag);font-size:9px;padding-right:26px;vertical-align:2px}
+.marq>div{animation-duration:48s}
+/* secret */
+.secret{display:grid;grid-template-columns:.9fr 1.1fr;gap:7vw;align-items:center;padding:140px 7vw;background:var(--cream)}
+.secret .door{aspect-ratio:3/4;border-radius:999px 999px 3px 3px;overflow:hidden;border:1px solid rgba(36,38,42,.25);max-width:520px;box-shadow:0 30px 60px rgba(36,38,42,.15)}
+.secret .door img{width:100%;height:100%;object-fit:cover;transition:transform 1.6s}
+.secret .door:hover img{transform:scale(1.06)}
+.secret .k{font-size:12px;letter-spacing:.4em;text-transform:uppercase;color:var(--flag);font-weight:500}
+.secret h2{font-family:'Fraunces',serif;font-weight:300;font-size:clamp(38px,4.6vw,70px);line-height:1.08;margin:22px 0 26px;color:var(--char)}
+.secret h2 em{color:var(--flag)}
+.secret p{max-width:520px;color:#58544c;margin:0 0 14px}
+.secret cite{display:block;margin-top:26px;font-style:normal;font-size:11px;letter-spacing:.26em;text-transform:uppercase;color:#76705f;border-top:1px solid rgba(36,38,42,.2);padding-top:12px;max-width:520px}
+/* plates collage */
+.col{position:relative;height:1280px;margin:100px 3vw 30px}
+.col figure{position:absolute;margin:0;overflow:hidden;border-radius:2px;box-shadow:0 30px 60px rgba(36,38,42,.16)}
+.col figure img{width:100%;height:100%;object-fit:cover;display:block}
+.col figcaption{position:absolute;left:0;right:0;bottom:0;padding:34px 16px 12px;background:linear-gradient(transparent,rgba(24,25,28,.72));color:var(--cream);font-size:11px;letter-spacing:.28em;text-transform:uppercase;font-weight:400}
+.col .w{position:absolute;font-family:'Fraunces',serif;font-weight:300;font-style:italic;font-size:176px;line-height:.9;color:var(--char);z-index:2;pointer-events:none;letter-spacing:-.03em}
+.col .w.f{color:var(--flag);font-style:normal}
+/* thursday strip */
+.thu{background:var(--leaf);color:#f1eee2;padding:70px 7vw;display:flex;gap:6vw;align-items:center;justify-content:space-between}
+.thu h3{font-family:'Fraunces',serif;font-weight:300;font-size:clamp(30px,3.6vw,54px);margin:0;line-height:1.1;max-width:640px}
+.thu h3 em{color:var(--butter)}
+.thu p{margin:0;max-width:380px;font-size:15px;color:#dfe3d2;border-left:1px solid rgba(244,239,229,.4);padding-left:26px}
+/* menu */
+.menu{padding:130px 7vw;background:var(--paper)}
+.menu .hd{display:flex;justify-content:space-between;align-items:end;gap:5vw;margin-bottom:56px;border-bottom:1px solid rgba(36,38,42,.25);padding-bottom:26px}
+.menu .k{font-size:12px;letter-spacing:.4em;text-transform:uppercase;color:var(--flag);font-weight:500}
+.menu h2{font-family:'Fraunces',serif;font-weight:300;font-size:clamp(40px,5.2vw,80px);line-height:1;margin:10px 0 0}
+.menu .hd p{margin:0;max-width:340px;color:#6a655a;font-size:15px}
+.menu .cols{display:grid;grid-template-columns:1fr 1fr;gap:0 6vw}
+.menu .it{padding:20px 0;border-bottom:1px solid rgba(36,38,42,.15);transition:padding .4s,color .3s}
+.menu .it:hover{padding-left:14px;color:var(--flag)}
+.menu .it h3{font-family:'Fraunces',serif;font-weight:400;font-size:clamp(24px,2.4vw,34px);margin:0;line-height:1.15}
+.menu .it small{display:block;font-size:13.5px;color:#6a655a;letter-spacing:.02em;margin-top:2px}
+.menu .it .g{display:inline-block;font-size:10px;letter-spacing:.2em;text-transform:uppercase;border:1px solid var(--leaf);color:var(--leaf);padding:1px 8px;border-radius:99px;margin-left:10px;vertical-align:3px}
+.menu .note{margin:28px 0 0;font-size:14px;color:#6a655a}
+/* reviews */
+.talk{background:var(--char);color:var(--cream)}
+.talk .intro{flex:0 0 420px;display:flex;flex-direction:column;justify-content:center}
+.talk .intro h2{font-family:'Fraunces',serif;font-weight:300;font-size:62px;line-height:1;margin:0 0 18px}
+.talk .intro p{margin:0;color:#bdb7a9}
+.talk .sc{margin-top:26px;border-top:1px solid rgba(244,239,229,.25);padding-top:14px;display:flex;align-items:baseline;gap:14px}
+.talk .sc b{font-family:'Fraunces',serif;font-weight:300;font-size:64px;color:var(--butter)}
+.talk .sc span{font-size:12px;letter-spacing:.22em;text-transform:uppercase}
+.rv{flex:0 0 400px;min-height:420px;background:var(--slate);border:1px solid rgba(244,239,229,.14);border-radius:3px;padding:38px 34px;display:flex;flex-direction:column;justify-content:space-between;box-shadow:0 16px 36px rgba(0,0,0,.2)}
+.rv.l{background:var(--cream);color:var(--char);border-color:transparent}
+.rv.p{padding:0;overflow:hidden}.rv.p img{width:100%;height:100%;object-fit:cover}
+.rv .q{font-family:'Fraunces',serif;font-size:26px;line-height:1.3;font-weight:300}
+.rv .st{color:var(--butter);letter-spacing:.3em;font-size:13px}
+.rv.l .st{color:var(--flag)}
+.rv cite{font-style:normal;font-size:11px;letter-spacing:.26em;text-transform:uppercase;border-top:1px solid currentColor;padding-top:12px;opacity:.75}
+/* visit */
+.visit{position:relative;padding:150px 6vw;color:var(--cream);overflow:hidden}
+.visit .bgp{position:absolute;inset:-10% 0;background:url(img/gm06.jpg) center/cover}
+.visit:before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(270deg,rgba(24,25,28,.9),rgba(24,25,28,.45))}
+.visit .glass{position:relative;z-index:2;max-width:1000px;margin:0 0 0 auto;display:grid;grid-template-columns:1.1fr 1fr;border:1px solid rgba(244,239,229,.3);background:rgba(24,25,28,.55);border-radius:3px}
+.visit .glass>div{padding:50px 46px}
+.visit .glass>div+div{border-left:1px solid rgba(244,239,229,.25)}
+.visit .k{font-size:12px;letter-spacing:.36em;text-transform:uppercase;color:var(--butter)}
+.visit h2{font-family:'Fraunces',serif;font-weight:300;font-size:54px;line-height:1;margin:12px 0 22px}
+.visit p{margin:0 0 8px;font-size:17px}
+.visit table{width:100%;border-collapse:collapse;font-size:15px}
+.visit td{padding:10px 0;border-bottom:1px solid rgba(244,239,229,.16)}
+.visit td+td{text-align:right}
+.visit .open{display:inline-block;margin-top:14px;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--butter)}
+.visit .go{margin-top:26px}
+footer{background:var(--ink);color:#aaa496;text-align:center;padding:38px 20px 90px;font-size:12px;letter-spacing:.24em;text-transform:uppercase}
+@media (max-width:820px){
+  .nv{padding:14px 18px}.nv .ls a:not(.tel){display:none}.nv .w{font-size:19px}
+  .hero{min-height:620px;height:100svh}.hero .in{padding:0 22px 12vh}.hero h1{font-size:17vw}.hero .sub{font-size:20px}
+  .btn{margin:4px 6px 4px 0;padding:11px 18px}
+  .arch{width:104px;height:158px;right:16px;top:80px;bottom:auto;border-radius:52px 52px 2px 2px}
+  .arch b{font-size:34px}.arch .s{font-size:9px}.arch span.t{font-size:7px}
+  .secret{grid-template-columns:1fr;padding:80px 22px;gap:40px}
+  .col{margin:40px 18px}
+  .col figure{height:300px!important}
+  .thu{flex-direction:column;align-items:flex-start;padding:60px 22px;gap:24px}
+  .thu p{border-left:0;padding-left:0}
+  .menu{padding:80px 22px}.menu .hd{flex-direction:column;align-items:flex-start;gap:14px}
+  .menu .cols{grid-template-columns:1fr}
+  .talk .intro h2{font-size:42px}
+  .rv{min-height:300px;padding:28px 24px}.rv .q{font-size:21px}
+  .visit{padding:80px 16px}.visit .glass{grid-template-columns:1fr}.visit .glass>div{padding:34px 24px}
+  .visit .glass>div+div{border-left:0;border-top:1px solid rgba(244,239,229,.25)}.visit h2{font-size:40px}
+}
+</style>
+</head>
+<body data-book="book.html" data-pvlabel="A preview made for Four Doors Down Cafe">
+
+<div class="nv">
+  <div class="w">Four Doors Down<i></i></div>
+  <div class="ls"><a href="#menu">Menu</a><a href="#talk">Reviews</a><a href="#visit">Visit</a><a class="tel" href="tel:+6563274270">Call</a></div>
+</div>
+
+<header class="hero">
+  <div class="kb">
+    <img src="img/gm00.jpg" alt="The arched doorway and coffee flag of Four Doors Down Cafe on Broadway">
+    <img src="img/gm06.jpg" alt="Inside Four Doors Down Cafe with the counter and timber floor">
+    <img src="img/gm01.jpg" alt="Eggs benedict with bacon and spinach">
+    <img src="img/gm08.jpg" alt="The back dining room with tables and timber panelling">
+  </div>
+  <div class="in">
+    <div class="eye">267 Broadway · Marton</div>
+    <h1 class="split">Four Doors Down</h1>
+    <p class="sub">Eggs benedict, French toast and waffles on Marton's main street.</p>
+    <a class="btn on" href="#menu">See the menu</a><a class="btn" href="tel:+6563274270">06 327 4270</a>
+  </div>
+  <div class="arch"><b>4.6</b><div class="s">★★★★★</div><span class="t">267 Google<br>reviews</span></div>
+</header>
+
+<div class="marq"><div>
+  <span>Eggs benedict</span><em>●</em><span>French toast</span><em>●</em><span>Waffles</span><em>●</em><span>Avo smash</span><em>●</em><span>Smoked salmon bagel</span><em>●</em><span>Loaded wedges</span><em>●</em><span>Cheese scones</span><em>●</em><span>Thursday cinnamon rolls</span><em>●</em>
+  <span>Eggs benedict</span><em>●</em><span>French toast</span><em>●</em><span>Waffles</span><em>●</em><span>Avo smash</span><em>●</em><span>Smoked salmon bagel</span><em>●</em><span>Loaded wedges</span><em>●</em><span>Cheese scones</span><em>●</em><span>Thursday cinnamon rolls</span><em>●</em>
+</div></div>
+
+<section class="secret">
+  <div class="door" data-reveal><img src="img/gm00.jpg" alt="The black-framed arched doorway at 267 Broadway"></div>
+  <div>
+    <div class="k" data-reveal>Monday to Friday, breakfast and lunch</div>
+    <h2 data-reveal>Step through the arched door and into <em>Marton's best kept secret.</em></h2>
+    <p data-reveal>A tall, bright room with a timber floor, a cabinet of bakes by the counter and a menu of cafe favourites, with plenty of gluten-free and dairy-free options marked.</p>
+    <cite data-reveal>“Marton's best kept secret is out, this is one great little Eatery!” · Andrew K., Google</cite>
+  </div>
+</section>
+
+<section class="col">
+  <figure style="left:1%;top:0;width:32%;height:540px" data-speed=".08"><img src="img/gm01.jpg" alt="Eggs benedict with bacon, mushroom and spinach"><figcaption>Eggs benedict</figcaption></figure>
+  <div class="w" style="left:25%;top:80px" data-speed="-.12">Benedict,</div>
+  <figure style="right:3%;top:50px;width:42%;height:450px" data-speed="-.05"><img src="img/gm02.jpg" alt="A table of brunch plates seen from above"><figcaption>The brunch table</figcaption></figure>
+  <div class="w f" style="left:36%;top:520px" data-speed=".1">waffles</div>
+  <figure style="left:9%;top:650px;width:31%;height:500px" data-speed="-.08"><img src="img/gm07.jpg" alt="Wrapped ciabatta sandwiches on a timber board"><figcaption>Wrapped to go</figcaption></figure>
+  <figure style="right:7%;top:620px;width:37%;height:470px" data-speed=".06"><img src="img/gm04.jpg" alt="Cabinet with carrot cake, cookies and fudge brownies"><figcaption>The cabinet</figcaption></figure>
+  <div class="w" style="left:45%;top:1100px" data-speed="-.06">and a flat table.</div>
+</section>
+
+<section class="thu">
+  <h3 data-reveal>On Thursdays there are <em>cinnamon rolls,</em> baked to perfection.</h3>
+  <p data-reveal>A regular says so in her Google review, alongside the eggs benedict and the French toast. The cabinet also holds scones, cakes and slices.</p>
+</section>
+
+<section class="menu hoverlist" id="menu">
+  <div class="hd">
+    <div><div class="k">Kitchen open 8 to 1:30</div><h2>From the menu</h2></div>
+    <p>Straight from their printed menu. Hover a line to see the plate.</p>
+  </div>
+  <div class="cols">
+    <div>
+      <div class="it" data-img="img/gm01.jpg"><h3>Eggs on toast <span class="g">GF / DF</span></h3><small>Poached, scrambled or fried eggs on ciabatta</small></div>
+      <div class="it" data-img="img/gm09.jpg"><h3>Avo smash <span class="g">GF / DF</span></h3><small>Poached eggs, avocado, ciabatta, bacon and balsamic glaze</small></div>
+      <div class="it" data-img="img/gm01.jpg"><h3>Eggs benedict <span class="g">GF</span></h3><small>Poached eggs on ciabatta with housemade hollandaise: mushroom, bacon or salmon</small></div>
+      <div class="it" data-img="img/gm02.jpg"><h3>French toast <span class="g">GF</span></h3><small>Bacon, grilled banana, maple syrup, berry coulis and whipped cream</small></div>
+      <div class="it" data-img="img/gm02.jpg"><h3>Waffles</h3><small>Bacon, grilled banana, maple syrup, berry coulis and whipped cream</small></div>
+      <div class="it" data-img="img/gm07.jpg"><h3>Gourmet toastie <span class="g">GF</span></h3><small>Triple C, Hawaiian or Smokey B and E</small></div>
+      <div class="it" data-img="img/gm07.jpg"><h3>Smoked salmon bagel <span class="g">GF</span></h3><small>Salmon, caper cream cheese, mesclun and red onion</small></div>
+    </div>
+    <div>
+      <div class="it" data-img="img/gm09.jpg"><h3>Chicken and bacon salad <span class="g">GF / DF</span></h3><small>Mesclun, carrot, red onion, cucumber, sweet chilli mayo and croutons</small></div>
+      <div class="it" data-img="img/gm09.jpg"><h3>Calamari salad</h3><small>Mesclun, carrot, lemon, vinaigrette, aioli and sweet chilli sauce</small></div>
+      <div class="it" data-img="img/gm03.jpg"><h3>Loaded wedges</h3><small>Seasoned wedges, bacon and cheese, sour cream and sweet chilli on the side</small></div>
+      <div class="it" data-img="img/gm03.jpg"><h3>BLT sandwich <span class="g">GF / DF</span></h3><small>Bacon, tomato, mesclun, aioli and rocket sauce on ciabatta, with fries</small></div>
+      <div class="it" data-img="img/gm03.jpg"><h3>BLC sandwich <span class="g">GF</span></h3><small>Bacon, chicken, cheese, mesclun, aioli and rocket sauce on ciabatta</small></div>
+      <div class="it" data-img="img/gm03.jpg"><h3>FDD beef burger</h3><small>Swiss cheese, onion, gherkin, tomato, mesclun and rocket sauce on a brioche bun, with fries</small></div>
+      <div class="it" data-img="img/gm04.jpg"><h3>Cabinet bakes</h3><small>Scones, carrot cake, cookies and more, by the counter</small></div>
+    </div>
+  </div>
+  <p class="note">GF = gluten-free option, DF = dairy-free option, as marked on their printed menu.</p>
+</section>
+
+<section class="talk hs" id="talk">
+  <div class="hs-sticky"><div class="hs-track">
+    <div class="intro">
+      <h2>What Marton says</h2>
+      <p>Real words from Google reviews.</p>
+      <div class="sc"><b>4.6</b><span>★ from 267 reviews</span></div>
+    </div>
+    <div class="rv"><div class="st">★★★★★</div><div class="q">“Hands down my favourite cafe! The eggs benedict &amp; french toast have never failed to impress me every time.”</div><cite>Tiana · Google</cite></div>
+    <div class="rv l"><div class="st">★★★★★</div><div class="q">“Marton's best kept secret is out, this is one great little Eatery!”</div><cite>Andrew K. · Google</cite></div>
+    <div class="rv p"><img src="img/gm03.jpg" alt="Toasted bacon sandwich with fries and tomato sauce"></div>
+    <div class="rv"><div class="st">★★★★★</div><div class="q">“The food was absolutely as good as it looks in the pictures, the coffee is pretty good too and the service outstanding.”</div><cite>Tracey H. · Google</cite></div>
+    <div class="rv l"><div class="st">★★★★★</div><div class="q">“There is also cinnamon rolls every Thursday which are baked to perfection.”</div><cite>Tiana · Google</cite></div>
+    <div class="rv"><div class="st">★★★★★</div><div class="q">“We always alter our course to check out again the wonderful experience of visiting Four Doors Down Cafe.”</div><cite>John S. · Google</cite></div>
+  </div></div>
+</section>
+
+<section class="visit" id="visit">
+  <div class="bgp" data-speed=".1"></div>
+  <div class="glass">
+    <div>
+      <div class="k">Come on in</div>
+      <h2>Marton</h2>
+      <p>267 Broadway<br>Marton 4710</p>
+      <p>06 327 4270</p>
+      <span class="open" id="openNow"></span>
+      <div class="go"><a class="btn on" href="tel:+6563274270">Call</a><a class="btn" href="https://maps.google.com/?q=Four+Doors+Down+Cafe+267+Broadway+Marton">Directions</a></div>
+    </div>
+    <div>
+      <div class="k">Hours</div>
+      <table>
+        <tr><td>Monday</td><td>7:30 AM – 2:30 PM</td></tr>
+        <tr><td>Tuesday</td><td>7:30 AM – 2:30 PM</td></tr>
+        <tr><td>Wednesday</td><td>7:30 AM – 2:30 PM</td></tr>
+        <tr><td>Thursday</td><td>7:30 AM – 2:30 PM</td></tr>
+        <tr><td>Friday</td><td>7:30 AM – 2:30 PM</td></tr>
+        <tr><td>Saturday</td><td>Closed</td></tr>
+        <tr><td>Sunday</td><td>Closed</td></tr>
+      </table>
+    </div>
+  </div>
+</section>
+
+<footer>Four Doors Down Cafe · 267 Broadway, Marton</footer>
+<script>
+(()=>{const b=document.querySelector(".nv");const f=()=>b&&b.classList.toggle("solid",scrollY>innerHeight*.6);addEventListener("scroll",f,{passive:true});f();
+try{const p=new Intl.DateTimeFormat("en-NZ",{timeZone:"Pacific/Auckland",weekday:"short",hour:"numeric",minute:"numeric",hour12:false}).formatToParts(new Date());const g=t=>p.find(x=>x.type===t).value;const d=g("weekday"),m=(+g("hour")%24)*60+ +g("minute");const wk=["Mon","Tue","Wed","Thu","Fri"].includes(d);document.getElementById("openNow").textContent=(wk&&m>=450&&m<870)?"Open now · until 2:30 PM":"Closed now · see hours";}catch(e){}})();
+</script>
+<script src="../fx/fx.js"></script>
+</body>
+</html>
