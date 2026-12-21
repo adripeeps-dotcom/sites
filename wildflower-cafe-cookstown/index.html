@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="en">
+<head><meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Wildflower Cafe · Garden World, Killycolp Road, Cookstown</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,900;1,9..144,300;1,9..144,400&family=Outfit:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../fx/fx.css">
+<style>
+:root{--sage:#46604f;--moss:#2f4337;--fern:#8da38f;--peach:#f0c9a8;--clay:#bd6c4b;--oat:#f5efe4;--ink:#25302a}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--oat);color:var(--ink);font-family:'Outfit',system-ui,sans-serif;font-weight:300;line-height:1.7;overflow-x:clip}
+img{display:block}
+.fr{font-family:'Fraunces',Georgia,serif}
+.tag{font-size:12px;letter-spacing:.34em;text-transform:uppercase;font-weight:400}
+.btn{display:inline-block;padding:12px 24px;border:1px solid currentColor;border-radius:2px;font-size:12px;font-weight:400;letter-spacing:.26em;text-transform:uppercase;color:inherit;text-decoration:none;transition:.3s}
+.btn:hover{background:var(--peach);border-color:var(--peach);color:var(--moss)}
+.nav{position:fixed;z-index:800;top:16px;left:22px;right:22px;display:flex;justify-content:space-between;align-items:center;padding:10px 12px 10px 22px;color:var(--oat);border:1px solid rgba(245,239,228,.25);border-radius:3px;background:rgba(47,67,55,.5);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.nav .wm{font-family:'Fraunces',serif;font-style:italic;font-weight:300;font-size:22px}
+.nav .lk{display:flex;gap:26px;font-size:11px;letter-spacing:.3em;text-transform:uppercase}
+.nav .lk a{color:inherit;text-decoration:none;opacity:.85}
+.nav .btn{padding:9px 16px;font-size:11px}
+
+/* hero */
+.hero{position:relative;min-height:100vh;background:var(--sage);color:var(--oat);overflow:hidden;display:flex;align-items:center;padding:120px 6vw 80px}
+.hero:before{content:"";position:absolute;width:700px;height:700px;left:calc(var(--cx,35vw) - 350px);top:calc(var(--cy,45vh) - 350px);border-radius:50%;background:radial-gradient(circle,rgba(240,201,168,.28),transparent 65%);pointer-events:none;transition:left .7s ease-out,top .7s ease-out}
+.hero .in{position:relative;z-index:3;max-width:760px}
+.hero .where{color:var(--peach);margin-bottom:18px}
+.hero h1{font-family:'Fraunces',serif;font-weight:900;font-size:min(15vw,230px);line-height:.88;letter-spacing:-.035em;--foodsize:820px}
+.hero .sub{font-family:'Fraunces',serif;font-style:italic;font-weight:300;font-size:23px;max-width:480px;margin:24px 0 30px;color:#f0e6d6}
+.hero .info{display:inline-flex;flex-wrap:wrap;gap:8px 28px;align-items:center;padding:18px 22px;border-radius:3px;font-size:14px}
+.hero .info small{display:block;font-size:10px;letter-spacing:.3em;text-transform:uppercase;color:var(--peach)}
+.disc{position:absolute;z-index:1;right:-14vw;top:50%;width:min(60vw,780px);aspect-ratio:1;margin-top:calc(min(60vw,780px) / -2);border-radius:50%;overflow:hidden;box-shadow:0 0 0 1px rgba(240,201,168,.55),0 0 0 18px rgba(240,201,168,.06),0 50px 110px -30px #000;animation:turn 80s linear infinite}
+.disc img{width:100%;height:100%;object-fit:cover;transform:scale(1.15)}
+@keyframes turn{to{transform:rotate(360deg)}}
+.stamp{position:absolute;z-index:4;right:calc(min(60vw,780px) - 14vw - 60px);top:14vh;width:140px;height:140px}
+.stamp svg{width:100%;height:100%;animation:turn 30s linear infinite reverse}
+.stamp text{font:400 10.5px 'Outfit',sans-serif;letter-spacing:.3em;fill:var(--oat);text-transform:uppercase}
+.stamp:before{content:"";position:absolute;inset:21px;border-radius:50%;background:var(--moss);border:1px solid rgba(240,201,168,.6)}
+.stamp b{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;font-family:'Fraunces',serif;font-weight:900;font-size:38px;line-height:1}
+.stamp b span{font:400 9px 'Outfit';letter-spacing:.3em;color:var(--peach);margin-top:4px}
+
+.marq{background:var(--moss);color:var(--oat);padding:14px 0;border-top:1px solid rgba(240,201,168,.45);border-bottom:1px solid rgba(240,201,168,.45)}
+.marq>div{animation-duration:46s}
+.marq span{font-size:13px;letter-spacing:.34em;text-transform:uppercase;padding:0 22px}
+.marq i{color:var(--peach);font-style:normal;font-size:9px}
+
+/* big words */
+.big{padding:140px 6vw 40px;text-align:center}
+.big h2{font-family:'Fraunces',serif;font-weight:900;font-size:min(10.5vw,168px);line-height:.9;letter-spacing:-.035em;color:var(--sage)}
+.big h2 em{font-weight:300;color:var(--clay)}
+.big p.l{max-width:520px;margin:26px auto 0;font-size:18px}
+.quote{max-width:820px;margin:70px auto 0;text-align:center;font-family:'Fraunces',serif;font-weight:300;font-style:italic;font-size:min(4.2vw,38px);line-height:1.25}
+.quote small{display:block;margin-top:14px;font:400 11px 'Outfit';font-style:normal;letter-spacing:.3em;text-transform:uppercase;color:var(--clay)}
+
+/* strip of plates */
+.strip{display:flex;gap:18px;padding:90px 6vw 120px;align-items:flex-end}
+.strip figure{position:relative;flex:1;overflow:hidden;border-radius:2px;transition:flex .8s cubic-bezier(.2,.8,.2,1)}
+.strip figure:hover{flex:2.2}
+.strip img{width:100%;height:100%;object-fit:cover}
+.strip figure:nth-child(1){height:520px}.strip figure:nth-child(2){height:420px}.strip figure:nth-child(3){height:580px}.strip figure:nth-child(4){height:460px}.strip figure:nth-child(5){height:540px}
+.strip figcaption{position:absolute;left:14px;bottom:12px;color:#fff;font-size:11px;letter-spacing:.28em;text-transform:uppercase;text-shadow:0 1px 8px rgba(0,0,0,.6)}
+
+/* menu */
+.menu{background:var(--moss);color:var(--oat);padding:130px 6vw}
+.menu .tag{color:var(--peach)}
+.menu h2{font-family:'Fraunces',serif;font-weight:900;font-size:min(8vw,120px);line-height:.92;letter-spacing:-.03em;margin:10px 0 54px}
+.menu h2 em{font-weight:300;color:var(--peach)}
+.mrow{display:grid;grid-template-columns:90px 1fr 1.1fr;gap:30px;align-items:center;padding:30px 0;border-top:1px solid rgba(245,239,228,.25)}
+.mrow:last-child{border-bottom:1px solid rgba(245,239,228,.25)}
+.mrow .n{font-family:'Fraunces',serif;font-style:italic;font-weight:300;font-size:34px;color:var(--peach)}
+.mrow h3{font-family:'Fraunces',serif;font-weight:500;font-size:34px;line-height:1.1;margin-bottom:6px}
+.mrow p{font-size:15px;opacity:.78;max-width:380px}
+.mrow figure{height:200px;overflow:hidden;border-radius:2px}
+.mrow figure img{width:100%;height:100%;object-fit:cover;transition:transform 1s}
+.mrow:hover figure img{transform:scale(1.07)}
+
+/* tea room */
+.room{position:relative;height:88vh;min-height:540px;overflow:hidden;color:var(--oat)}
+.room img{position:absolute;inset:0;width:100%;height:120%;object-fit:cover;filter:brightness(.5)}
+.room div{position:absolute;z-index:2;right:6vw;bottom:12vh;max-width:620px;text-align:right}
+.room h2{font-family:'Fraunces',serif;font-weight:300;font-style:italic;font-size:min(6vw,82px);line-height:1}
+.room p{margin-top:16px;font-size:18px}
+.room small{font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:var(--peach)}
+
+/* reviews */
+.voices{background:var(--oat)}
+.voices .intro{flex:0 0 420px}
+.intro b{font-family:'Fraunces',serif;font-weight:900;font-size:150px;line-height:1;color:var(--sage)}
+.intro span{display:block;font-size:12px;letter-spacing:.3em;text-transform:uppercase;margin-bottom:8px}
+.intro p{font-family:'Fraunces',serif;font-style:italic;font-weight:300;font-size:21px}
+.card{flex:0 0 400px;padding:34px 30px;background:#fff;border:1px solid rgba(37,48,42,.12);border-radius:3px;box-shadow:0 20px 40px -28px rgba(37,48,42,.4)}
+.card .st{color:var(--clay);letter-spacing:.2em;font-size:13px}
+.card p{font-family:'Fraunces',serif;font-weight:300;font-size:21px;line-height:1.4;margin:10px 0 18px}
+.card small{font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:#6c7a70}
+
+/* visit */
+.visit{background:var(--sage);color:var(--oat);padding:130px 6vw;display:grid;grid-template-columns:1fr 1fr;gap:6vw;align-items:center}
+.visit .tag{color:var(--peach)}
+.visit h2{font-family:'Fraunces',serif;font-weight:900;font-size:min(7vw,104px);line-height:.95;letter-spacing:-.03em;margin:12px 0 20px}
+.visit h2 em{font-weight:300;color:var(--peach)}
+.visit .panel{padding:36px 38px;border-radius:3px}
+.visit .adr{font-family:'Fraunces',serif;font-size:21px;line-height:1.35}
+.visit .st{font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--peach);margin:10px 0 14px}
+.visit table{border-collapse:collapse;width:100%;font-size:15px;margin-bottom:20px}
+.visit td{padding:8px 0;border-bottom:1px solid rgba(245,239,228,.22)}
+.visit td:last-child{text-align:right}
+.visit tr.now td{color:var(--peach)}
+.visit .nt{font-size:13px;opacity:.75;margin-bottom:18px}
+footer{background:var(--moss);color:var(--oat);padding:26px 6vw;font-size:12px;letter-spacing:.2em;text-transform:uppercase;text-align:center}
+
+@media(max-width:820px){
+ .nav{left:12px;right:12px;top:12px}.nav .wm{font-size:18px}
+ .hero{display:block;padding:118px 22px 60px;min-height:0}
+ .hero h1{font-size:19vw;--foodsize:520px}
+ .hero .sub{font-size:19px}
+ .disc{position:relative;right:auto;top:auto;margin:34px auto 0;width:78vw;max-width:340px}
+ .stamp{position:relative;right:auto;top:auto;margin:-56px 0 0 auto;width:108px;height:108px}
+ .stamp:before{inset:16px}.stamp b{font-size:27px}
+ .big{padding:80px 22px 20px}.big h2{font-size:16vw}
+ .quote{font-size:23px;margin-top:44px}
+ .strip{flex-direction:column;padding:50px 22px 70px;align-items:stretch}
+ .strip figure,.strip figure:hover{flex:none;height:76vw!important}
+ .menu{padding:70px 22px}.menu h2{font-size:13vw}
+ .mrow{grid-template-columns:1fr;gap:12px;padding:24px 0}
+ .mrow .n{font-size:26px}.mrow figure{height:56vw}
+ .room div{left:22px;right:22px;bottom:50px;text-align:left}.room h2{font-size:10vw}
+ .voices .intro{flex-basis:70vw}.intro b{font-size:100px}
+ .card{padding:26px 22px}
+ .visit{display:block;padding:70px 22px}.visit h2{font-size:14vw}
+ .visit .panel{padding:26px 20px;margin-top:20px}
+}
+</style>
+</head>
+<body data-book="book.html" data-pvlabel="A preview made for Wildflower Cafe">
+
+<nav class="nav">
+  <span class="wm">Wildflower</span>
+  <div class="lk"><a href="#menu">Menu</a><a href="#voices">Reviews</a><a href="#visit">Visit</a></div>
+  <a class="btn" href="tel:+442886440098">Call</a>
+</nav>
+
+<section class="hero" id="top">
+  <div class="in">
+    <p class="tag where">Garden World · Killycolp Road · Cookstown</p>
+    <h1 class="split foodtext" data-food="img/gm02.jpg">Wildflower</h1>
+    <p class="sub">Breakfast, brunch, coffee and cakes in Co. Tyrone.</p>
+    <div class="info glass">
+      <div><small>Open</small>Tuesday to Saturday, 8:30 am to 4 pm</div>
+      <div><small>Call</small>028 8644 0098</div>
+      <a class="btn" href="#menu">See the menu</a>
+    </div>
+  </div>
+  <div class="disc"><img src="img/gm06.jpg" alt="A plated brunch dish with tomato sauce and fresh herbs"></div>
+  <div class="stamp"><svg viewBox="0 0 140 140" aria-hidden="true"><defs><path id="ring" d="M70,70 m-56,0 a56,56 0 1,1 112,0 a56,56 0 1,1 -112,0"/></defs><text><textPath href="#ring">104 GOOGLE REVIEWS · COOKSTOWN ·</textPath></text></svg><b>4.8<span>STARS</span></b></div>
+</section>
+
+<div class="marq"><div>
+  <span>Breakfast</span><i>&#9670;</i><span>Brunch</span><i>&#9670;</i><span>Eggs benedict</span><i>&#9670;</i><span>Pancakes</span><i>&#9670;</i><span>Croissants</span><i>&#9670;</i><span>Scones</span><i>&#9670;</i><span>Coffee</span><i>&#9670;</i><span>Cakes</span><i>&#9670;</i>
+  <span>Breakfast</span><i>&#9670;</i><span>Brunch</span><i>&#9670;</i><span>Eggs benedict</span><i>&#9670;</i><span>Pancakes</span><i>&#9670;</i><span>Croissants</span><i>&#9670;</i><span>Scones</span><i>&#9670;</i><span>Coffee</span><i>&#9670;</i><span>Cakes</span><i>&#9670;</i>
+</div></div>
+
+<section class="big">
+  <h2 data-reveal>Come hungry. <em>Stay for the cake.</em></h2>
+  <p class="l" data-reveal>A cosy cafe in the Garden World complex, with a plate worth queuing for and a counter of bakes to follow.</p>
+  <div class="quote" data-reveal>“What an absolute wee gem. Everything was perfect from we were shown to a table until we left.”<small>Breda Breen · Google</small></div>
+</section>
+
+<section class="strip">
+  <figure data-reveal><img src="img/gm00.jpg" alt="A flat white with a slice of tray bake"><figcaption>Flat white</figcaption></figure>
+  <figure data-reveal><img src="img/gm01.jpg" alt="Scones in the display case"><figcaption>Scones</figcaption></figure>
+  <figure data-reveal><img src="img/gm05.jpg" alt="A sugar dusted croissant"><figcaption>Croissant</figcaption></figure>
+  <figure data-reveal><img src="img/gm07.jpg" alt="A lemon tart with edible flowers beside a cappuccino"><figcaption>Tart &amp; coffee</figcaption></figure>
+  <figure data-reveal><img src="img/gm09.jpg" alt="A croissant filled with cream and strawberries"><figcaption>Fresh cream</figcaption></figure>
+</section>
+
+<section class="menu" id="menu">
+  <p class="tag">On the table</p>
+  <h2 data-reveal>Plates, <em>pastries</em> &amp; pours</h2>
+  <div class="mrow" data-reveal><span class="n">i.</span><div><h3>Eggs benedict</h3><p>A reviewer called it the best eggs benny they have ever tasted.</p></div><figure><img src="img/gm02.jpg" alt="Eggs on a plate with sauce and a side of pancakes"></figure></div>
+  <div class="mrow" data-reveal><span class="n">ii.</span><div><h3>Pancakes &amp; brunch plates</h3><p>Pancakes, chicken and eggs, and a burger with chips.</p></div><figure><img src="img/gm04.jpg" alt="A burger with a crispy filling and chips" style="object-position:50% 35%"></figure></div>
+  <div class="mrow" data-reveal><span class="n">iii.</span><div><h3>Bakes &amp; croissants</h3><p>Scones, croissants and a tray of sweet things from the counter.</p></div><figure><img src="img/gm08.jpg" alt="A slice of loaf cake with coffee"></figure></div>
+  <div class="mrow" data-reveal><span class="n">iv.</span><div><h3>Coffee</h3><p>Lattes and cappuccinos, poured with a flourish.</p></div><figure><img src="img/gm00.jpg" alt="Latte art in a white cup"></figure></div>
+</section>
+
+<section class="room">
+  <img src="img/gm07.jpg" alt="Afternoon tart and cappuccino on the patio table" data-speed=".08">
+  <div><h2 data-reveal>Cosy inside, <br>sunny outside.</h2><p data-reveal>“The coziness in the place is lovely to be in with a good coffee and cake.”<br><small>Google review</small></p></div>
+</section>
+
+<section class="voices hs" id="voices">
+  <div class="hs-sticky">
+    <div class="hs-track">
+      <div class="intro"><span>Google reviews</span><b>4.8</b><p>104 reviews, and tables worth queuing for.</p></div>
+      <article class="card"><div class="st">★★★★★</div><p>“The best eggs benny iv ever tasted... service was A+ Cosy little setting”</p><small>Google review</small></article>
+      <article class="card"><div class="st">★★★★★</div><p>“It was great to see it busy on a Friday with people having to queue for tables.”</p><small>Google review</small></article>
+      <article class="card"><div class="st">★★★★★</div><p>“...made to feel very welcome...”</p><small>Stephen Boyd</small></article>
+      <article class="card"><div class="st">★★★★★</div><p>“...food was amazing as always and staff were ever so friendly.”</p><small>Darragh Mccluskey</small></article>
+      <article class="card"><div class="st">★★★★★</div><p>“Staff were amazing, so welcoming and friendly.”</p><small>Breda Breen</small></article>
+    </div>
+  </div>
+</section>
+
+<section class="visit" id="visit">
+  <div><p class="tag">Find us</p><h2>In <em>Garden World.</em></h2><p style="max-width:420px">On the Killycolp Road in Cookstown, County Tyrone.</p></div>
+  <div class="panel glass">
+    <p class="adr">Wildflower Cafe, Garden World Complex, 3a Killycolp Road, Cookstown BT80 9AD</p>
+    <p class="st" id="st">Tuesday to Saturday</p>
+    <table id="hrs">
+      <tr data-d="1"><td>Monday</td><td>Closed</td></tr>
+      <tr data-d="2"><td>Tuesday</td><td>8:30 am to 4 pm</td></tr>
+      <tr data-d="3"><td>Wednesday</td><td>8:30 am to 4 pm</td></tr>
+      <tr data-d="4"><td>Thursday</td><td>8:30 am to 4 pm</td></tr>
+      <tr data-d="5"><td>Friday</td><td>8:30 am to 4 pm</td></tr>
+      <tr data-d="6"><td>Saturday</td><td>8:30 am to 4 pm</td></tr>
+      <tr data-d="0"><td>Sunday</td><td>Closed</td></tr>
+    </table>
+    <p class="nt">Holiday hours may differ.</p>
+    <a class="btn" href="tel:+442886440098">Call 028 8644 0098</a>
+  </div>
+</section>
+<footer>Wildflower Cafe · Cookstown</footer>
+
+<script src="../fx/fx.js"></script>
+<script>
+(()=>{
+const hero=document.querySelector('.hero');
+addEventListener('mousemove',e=>{const r=hero.getBoundingClientRect();hero.style.setProperty('--cx',e.clientX+'px');hero.style.setProperty('--cy',(e.clientY-r.top)+'px')});
+const f=new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/London',weekday:'short',hour:'numeric',minute:'numeric',hour12:false}).formatToParts(new Date());
+const wd=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(f.find(x=>x.type==='weekday').value),h=+f.find(x=>x.type==='hour').value%24+(+f.find(x=>x.type==='minute').value)/60;
+document.querySelectorAll('#hrs tr').forEach(t=>{if(+t.dataset.d===wd)t.classList.add('now')});
+document.getElementById('st').textContent=(wd>=2&&wd<=6&&h>=8.5&&h<16)?'Open now · until 4 pm':'Closed now · Cookstown time';
+})();
+</script>
+</body>
+</html>
