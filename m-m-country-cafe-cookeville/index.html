@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="en">
+<head><meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>M &amp; M Country Cafe · Home cooking on East Hudgens Street, Cookeville</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&family=Libre+Caslon+Text:ital@0;1&family=Nunito+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../fx/fx.css">
+<style>
+:root{--slate:#27404e;--slate-d:#192b35;--powder:#a8c1cf;--mustard:#d4af55;--candy:#933a33;--paper:#f5efe1;--ink:#1f2a30}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--slate-d);color:var(--paper);font-family:'Nunito Sans',system-ui,sans-serif;font-weight:300;line-height:1.7;overflow-x:clip}
+img{display:block;max-width:100%}
+.cs{font-family:'Libre Caslon Display',Georgia,serif;font-weight:400;line-height:.98}
+.cs em{font-style:normal;color:var(--mustard)}
+.kick{font-size:11.5px;letter-spacing:.32em;text-transform:uppercase;font-weight:400;color:var(--mustard)}
+.go{display:inline-block;padding:11px 24px;border:1px solid currentColor;border-radius:2px;font-size:11.5px;font-weight:400;letter-spacing:.24em;text-transform:uppercase;color:inherit;text-decoration:none;transition:background .3s,color .3s}
+.go:hover{background:var(--mustard);border-color:var(--mustard);color:var(--slate-d)}
+
+.nav{position:fixed;z-index:800;top:14px;left:20px;right:20px;display:flex;align-items:center;justify-content:space-between;padding:9px 12px 9px 22px;border:1px solid rgba(245,239,225,.26);border-radius:2px;background:rgba(25,43,53,.6);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.nav b{font-family:'Libre Caslon Display',serif;font-weight:400;font-size:20px;letter-spacing:.02em}
+.nav b em{font-style:normal;color:var(--mustard)}
+.nav div{display:flex;gap:28px;font-size:11px;letter-spacing:.3em;text-transform:uppercase}
+.nav div a{color:inherit;text-decoration:none;opacity:.82}
+.nav .go{padding:8px 16px;font-size:10.5px}
+
+.front{position:relative;min-height:100vh;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:end}
+.front .txt{position:relative;z-index:2;padding:0 4vw 11vh 6vw;align-self:end}
+.front h1{font-size:clamp(58px,9vw,150px);margin:16px 0 18px;letter-spacing:-.01em}
+.front h1 span{display:block;font-size:.5em;color:var(--powder);letter-spacing:.02em;margin-top:4px}
+.front .lede{max-width:470px;font-size:clamp(17px,1.5vw,20px);color:#d7e1e8}
+.front .when{display:flex;flex-wrap:wrap;gap:8px 30px;margin-top:30px;font-size:11.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--powder)}
+.front .shots{position:relative;min-height:100vh;overflow:hidden}
+.front .shots img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;animation:swap 24s infinite}
+.front .shots img:nth-child(1){object-position:50% 55%}
+.front .shots img:nth-child(2){animation-delay:8s;object-position:50% 70%}
+.front .shots img:nth-child(3){animation-delay:16s;object-position:50% 50%}
+@keyframes swap{0%{opacity:0;transform:scale(1.03)}9%{opacity:1}32%{opacity:1}42%{opacity:0;transform:scale(1.1)}100%{opacity:0}}
+.front .shots:before{content:"";position:absolute;inset:0;z-index:2;background:linear-gradient(90deg,var(--slate-d),rgba(25,43,53,0) 34%)}
+.dot{position:absolute;z-index:4;right:6vw;top:15vh;width:124px;height:124px;border-radius:50%;background:rgba(147,58,51,.92);border:1px solid rgba(245,239,225,.5)}
+.dot svg{position:absolute;inset:0;animation:rot 34s linear infinite}
+.dot text{font-size:10px;letter-spacing:.2em;text-transform:uppercase;fill:var(--paper)}
+.dot b{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;font-family:'Libre Caslon Display',serif;font-weight:400;font-size:38px;line-height:1}
+.dot b small{font:400 9px 'Nunito Sans';letter-spacing:.3em;text-transform:uppercase;color:var(--mustard);margin-top:4px}
+@keyframes rot{to{transform:rotate(360deg)}}
+
+.strip{overflow:hidden;white-space:nowrap;padding:13px 0;border-top:1px solid rgba(168,193,207,.3);border-bottom:1px solid rgba(168,193,207,.3);background:var(--slate-d)}
+.strip div{display:inline-block;animation:slide 46s linear infinite;font-size:12.5px;letter-spacing:.32em;text-transform:uppercase;color:var(--powder)}
+.strip i{font-style:normal;margin:0 26px;color:var(--mustard)}
+@keyframes slide{to{transform:translateX(-50%)}}
+
+.mosaic{position:relative;background:var(--slate);padding:15vh 6vw;min-height:145vh;overflow:hidden}
+.mosaic .wd{position:absolute;left:-2vw;font-family:'Libre Caslon Display',serif;font-size:clamp(90px,16vw,260px);line-height:1;white-space:nowrap;color:transparent;-webkit-text-stroke:1px rgba(212,175,85,.36);z-index:1;pointer-events:none;will-change:transform}
+.mosaic .a{top:5%}.mosaic .b{top:50%;left:auto;right:-2vw}
+.mosaic .ph{position:absolute;z-index:2;border-radius:2px;overflow:hidden;box-shadow:0 22px 54px rgba(0,0,0,.38);will-change:transform}
+.mosaic .ph img{width:100%;height:100%;object-fit:cover}
+.ph1{left:7vw;top:11%;width:30vw;height:58vh}
+.ph2{right:8vw;top:24%;width:24vw;height:46vh}
+.ph3{left:36vw;top:58%;width:28vw;height:36vh}
+.mosaic .words{position:absolute;z-index:3;right:7vw;bottom:8%;max-width:350px}
+.mosaic .words h2{font-size:clamp(32px,3.2vw,50px);margin:10px 0 12px}
+.mosaic .words p{font-size:16px;color:#d2dde5}
+
+.board{background:var(--paper);color:var(--ink);padding:13vh 7vw;display:grid;grid-template-columns:.85fr 1.15fr;gap:7vw;align-items:start;position:relative}
+.board h2{font-size:clamp(46px,6vw,96px);color:var(--slate);margin:12px 0 20px}
+.board h2 em{color:var(--candy)}
+.board .kick{color:var(--candy)}
+.board .lead{max-width:400px;color:#4c5b64}
+.board .grp{margin-bottom:34px}
+.board h4{font-size:11.5px;letter-spacing:.32em;text-transform:uppercase;font-weight:400;color:var(--candy);padding-bottom:12px;border-bottom:1px solid rgba(31,42,48,.3)}
+.board li{list-style:none;display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:13px 0;border-bottom:1px solid rgba(31,42,48,.16);font-family:'Libre Caslon Display',serif;font-size:clamp(22px,2.1vw,31px);transition:padding .35s,color .35s}
+.board li small{font:400 11px 'Nunito Sans';letter-spacing:.2em;text-transform:uppercase;color:#76858e;text-align:right}
+.board li:hover{padding-left:16px;color:var(--candy)}
+.board .foot{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:#76858e}
+#pop{position:fixed;z-index:20;width:230px;height:290px;border-radius:2px;overflow:hidden;pointer-events:none;opacity:0;transform:translate(-50%,-50%) scale(.9);transition:opacity .25s,transform .25s;box-shadow:0 24px 60px rgba(0,0,0,.4);border:1px solid rgba(255,255,255,.5)}
+#pop img{width:100%;height:100%;object-fit:cover}
+#pop.on{opacity:1;transform:translate(-50%,-50%) scale(1)}
+
+.nana{background:var(--candy);padding:14vh 6vw;display:grid;grid-template-columns:1fr 1fr;gap:6vw;align-items:center}
+.nana q{quotes:none;font-family:'Libre Caslon Display',serif;font-size:clamp(34px,4.4vw,70px);line-height:1.08}
+.nana cite{display:block;margin-top:22px;font-style:normal;font-size:11.5px;letter-spacing:.3em;text-transform:uppercase;color:var(--mustard)}
+.nana .pic{height:60vh;border-radius:2px;overflow:hidden;border:1px solid rgba(245,239,225,.35);box-shadow:0 30px 70px rgba(0,0,0,.4)}
+.nana .pic img{width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+
+.talk{background:var(--slate-d);padding:11vh 0 11vh 7vw}
+.talk .top{display:flex;align-items:flex-end;gap:5vw;margin-bottom:40px;flex-wrap:wrap;padding-right:6vw}
+.talk .big{font-family:'Libre Caslon Display',serif;font-size:clamp(110px,14vw,210px);line-height:.8}
+.talk .top p{font-size:12px;letter-spacing:.3em;text-transform:uppercase}
+.lane{display:flex;gap:20px;overflow-x:auto;padding:0 7vw 18px 0;scroll-snap-type:x proximity;scrollbar-width:none;cursor:grab}
+.lane::-webkit-scrollbar{display:none}
+.lane.grab{cursor:grabbing;scroll-snap-type:none}
+.lane article{flex:0 0 min(80vw,380px);scroll-snap-align:start;background:rgba(39,64,78,.7);border:1px solid rgba(168,193,207,.28);border-radius:3px;padding:32px 28px;display:flex;flex-direction:column;justify-content:space-between;gap:24px}
+.lane q{quotes:none;font-family:'Libre Caslon Text',serif;font-style:italic;font-size:21px;line-height:1.42}
+.lane small{font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--mustard)}
+
+.where{position:relative;min-height:100vh;display:flex;align-items:center;justify-content:flex-end;padding:12vh 6vw;overflow:hidden}
+.where>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 60%}
+.where:before{content:"";position:absolute;inset:0;background:rgba(18,28,36,.46);z-index:1}
+.pane{position:relative;z-index:2;max-width:500px;padding:40px 38px;background:rgba(25,43,53,.62);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border:1px solid rgba(168,193,207,.34);border-radius:3px}
+.pane h2{font-size:clamp(38px,4.4vw,66px);margin:12px 0 6px}
+.pane .ad{color:var(--powder)}
+.pane table{width:100%;border-collapse:collapse;margin:20px 0 24px;font-size:15px}
+.pane td{padding:8px 0;border-bottom:1px solid rgba(168,193,207,.28)}
+.pane td:last-child{text-align:right}
+.pane .r{display:flex;gap:12px;flex-wrap:wrap}
+.pane .fine{margin-top:26px;font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:rgba(245,239,225,.55)}
+
+@media (max-width:820px){
+ .nav{left:10px;right:10px;top:10px;padding:8px 10px 8px 14px}.nav div{display:none}.nav b{font-size:17px}
+ .front{display:flex;flex-direction:column-reverse;min-height:0}
+ .front .shots{min-height:62vh}.front .shots:before{background:linear-gradient(0deg,var(--slate-d),rgba(25,43,53,0) 40%)}
+ .front .txt{padding:6px 22px 54px;margin-top:-60px}
+ .front h1{font-size:15vw}
+ .dot{right:16px;top:auto;bottom:calc(100% - 62vh + 8px);width:100px;height:100px}.dot b{font-size:30px}
+ .mosaic{min-height:0;padding:60px 22px;display:flex;flex-direction:column;gap:18px}
+ .mosaic .wd{position:static;font-size:19vw;transform:none!important}.mosaic .b{text-align:right}
+ .mosaic .ph{position:relative;left:auto;right:auto;top:auto;width:100%;height:300px;transform:none!important}
+ .mosaic .words{position:static;max-width:none}
+ .board{display:block;padding:70px 22px}.board .grp{margin-top:30px}
+ .nana{display:block;padding:70px 22px}.nana .pic{height:300px;margin-top:34px}
+ .talk{padding:70px 0 70px 22px}
+ .where{display:block;padding:0;min-height:0}.where>img{position:relative;height:300px}.where:before{display:none}.pane{max-width:none;border-radius:0;padding:34px 22px;background:var(--slate-d);backdrop-filter:none;-webkit-backdrop-filter:none;border:0}
+}
+</style>
+</head>
+<body data-book="book.html" data-pvlabel="A preview made for M &amp; M Country Cafe">
+
+<header class="nav">
+  <b>M &amp; M <em>Country Cafe</em></b>
+  <div><a href="#menu">Menu</a><a href="#talk">Reviews</a><a href="#visit">Visit</a></div>
+  <a class="go" href="tel:+19316511361">Call</a>
+</header>
+
+<section class="front">
+  <div class="txt">
+    <p class="kick">618 E Hudgens St · Cookeville, Tennessee</p>
+    <h1 class="cs">M &amp; M <em>Country</em> Cafe<span>homemade, handwritten, hot</span></h1>
+    <p class="lede">Home-cooked breakfast and lunch from a little white house on Hudgens Street, with a daily meat and sides special.</p>
+    <div class="when"><span>Mon to Fri · 6 am to 2 pm</span><span>Sat &amp; Sun · closed</span></div>
+    <p style="margin-top:28px"><a class="go" href="#menu">See the menu</a></p>
+  </div>
+  <div class="shots">
+    <img src="img/gm03.jpg" alt="The white cafe house with a flag and flower beds on East Hudgens Street">
+    <img src="img/gm07.jpg" alt="Inside M &amp; M Country Cafe with the flag, counter and kitchen window">
+    <img src="img/gm09.jpg" alt="Biscuits with fried chicken and sausage gravy">
+  </div>
+  <div class="dot">
+    <svg viewBox="0 0 128 128" aria-hidden="true"><defs><path id="o" d="M64,64 m-50,0 a50,50 0 1,1 100,0 a50,50 0 1,1 -100,0"/></defs><text><textPath href="#o">252 Google reviews · Cookeville ·</textPath></text></svg>
+    <b>4.6<small>Stars</small></b>
+  </div>
+</section>
+
+<div class="strip"><div>
+  <i>&bull;</i>Country Boy breakfast<i>&bull;</i>Biscuits &amp; gravy<i>&bull;</i>Chicken &amp; dressing<i>&bull;</i>Meatloaf<i>&bull;</i>Salmon patties<i>&bull;</i>Squash casserole<i>&bull;</i>Daily meat and 2 or 3<i>&bull;</i>Country Boy breakfast<i>&bull;</i>Biscuits &amp; gravy<i>&bull;</i>Chicken &amp; dressing<i>&bull;</i>Meatloaf<i>&bull;</i>Salmon patties<i>&bull;</i>Squash casserole<i>&bull;</i>Daily meat and 2 or 3
+</div></div>
+
+<section class="mosaic" id="story">
+  <div class="wd a" data-par="-.12">home cooked</div>
+  <div class="ph ph1" data-par=".08"><img src="img/gm05.jpg" alt="An omelet with a biscuit and a bowl of gravy"></div>
+  <div class="ph ph2" data-par="-.06"><img src="img/gm04.jpg" alt="Shelf of M&amp;M collectibles and a jukebox on the wall"></div>
+  <div class="ph ph3" data-par=".1"><img src="img/gm02.jpg" alt="Bacon, scrambled eggs and pancakes on a vinyl table"></div>
+  <div class="wd b" data-par=".14">mom n pop</div>
+  <div class="words" data-reveal>
+    <p class="kick">Come on in</p>
+    <h2 class="cs">A cafe full of <em>little treasures</em></h2>
+    <p>A handwritten menu, a menu board of sides, and walls of M&amp;M characters to look at while the biscuits come out.</p>
+  </div>
+</section>
+
+<section class="board" id="menu">
+  <div data-reveal>
+    <p class="kick">What guests order</p>
+    <h2 class="cs">Meat and <em>two or three</em></h2>
+    <p class="lead">Breakfast, lunch and a daily special, drawn from the dishes in their photos and the ones reviewers name most. Hover a dish.</p>
+    <p class="foot" style="margin-top:22px">Ask at the counter for today's menu board</p>
+  </div>
+  <div data-reveal>
+    <div class="grp"><h4>Breakfast</h4><ul>
+      <li data-img="img/gm06.jpg">Country Boy breakfast<small>Eggs, sausage, taters</small></li>
+      <li data-img="img/gm09.jpg">Biscuits &amp; gravy<small>Chicken biscuit, too</small></li>
+      <li data-img="img/gm05.jpg">Omelet with biscuit<small>And a bowl of gravy</small></li>
+      <li data-img="img/gm02.jpg">Pancakes, bacon &amp; eggs<small>Plate</small></li>
+    </ul></div>
+    <div class="grp"><h4>Lunch</h4><ul>
+      <li>Chicken &amp; dressing<small>Mashed potatoes, green beans</small></li>
+      <li>Fried chicken<small>Squash casserole, cabbage</small></li>
+      <li>Meatloaf<small>Plate</small></li>
+      <li>Salmon patties<small>Plate</small></li>
+    </ul></div>
+  </div>
+</section>
+<div id="pop"><img src="img/gm06.jpg" alt=""></div>
+
+<section class="nana">
+  <div data-reveal>
+    <q>&ldquo;It really does feel like you've walked into Grandma's house for eats!&rdquo;</q>
+    <cite>Keynamae Vincent · Google review</cite>
+  </div>
+  <div class="pic" data-reveal><img src="img/gm00.jpg" alt="The dining room with the menu board and wood floors"></div>
+</section>
+
+<section class="talk" id="talk">
+  <div class="top" data-reveal><div class="big">4.6</div><div><p>&#9733;&#9733;&#9733;&#9733;&#9733;</p><p>252 reviews on Google</p></div></div>
+  <div class="lane" id="lane">
+    <article><q>&ldquo;Places like this are almost non existent anymore! Amazing home cooked food from a handwritten menu and menu board...&rdquo;</q><small>Sara Butler · Google</small></article>
+    <article><q>&ldquo;Y'all are sleeping on this one! This place has some of the best food my bf and I have EVER had!&rdquo;</q><small>Charity Cruz · Google</small></article>
+    <article><q>&ldquo;Great small cafe with awesome home-cooked meals.&rdquo;</q><small>Michael DeSimone · Google</small></article>
+    <article><q>&ldquo;We also tried the salmon patties and the meatloaf, and both were excellent.&rdquo;</q><small>Korey Alfred · Google</small></article>
+    <article><q>&ldquo;Delicious, homemade, good eats at an affordable price!&rdquo;</q><small>Charity Cruz · Google</small></article>
+  </div>
+</section>
+
+<section class="where" id="visit">
+  <img src="img/gm03.jpg" alt="M &amp; M Country Cafe, a white house on East Hudgens Street">
+  <div class="pane" data-reveal>
+    <p class="kick">Find us</p>
+    <h2 class="cs">E Hudgens St, <em>Cookeville</em></h2>
+    <p class="ad">618 E Hudgens St, Cookeville, TN 38501</p>
+    <table>
+      <tr><td>Monday to Friday</td><td>6 am to 2 pm</td></tr>
+      <tr><td>Saturday</td><td>Closed</td></tr>
+      <tr><td>Sunday</td><td>Closed</td></tr>
+    </table>
+    <div class="r"><a class="go" href="tel:+19316511361">(931) 651-1361</a><a class="go" href="https://www.google.com/maps/search/M+%26+M+Country+Cafe+618+E+Hudgens+St+Cookeville+TN">Directions</a></div>
+    <p class="fine">M &amp; M Country Cafe · Cookeville, TN</p>
+  </div>
+</section>
+
+<script src="../fx/fx.js"></script>
+<script>
+(() => {
+  const mob = () => matchMedia('(max-width:820px)').matches;
+  const P = [...document.querySelectorAll('[data-par]')];
+  function par() {
+    if (mob()) return;
+    const s = document.getElementById('story').getBoundingClientRect();
+    const d = (innerHeight / 2 - (s.top + s.height / 2));
+    P.forEach(e => e.style.transform = `translateY(${(d * parseFloat(e.dataset.par)).toFixed(1)}px)`);
+  }
+  addEventListener('scroll', par, { passive: true }); addEventListener('load', par); par();
+  const f = document.getElementById('pop'), fi = f.querySelector('img');
+  document.querySelectorAll('.board li[data-img]').forEach(li => {
+    li.addEventListener('mouseenter', () => { fi.src = li.dataset.img; f.classList.add('on'); });
+    li.addEventListener('mouseleave', () => f.classList.remove('on'));
+    li.addEventListener('mousemove', e => { f.style.left = (e.clientX + 170) + 'px'; f.style.top = e.clientY + 'px'; });
+  });
+  const t = document.getElementById('lane'); let d = false, sx = 0, sl = 0;
+  t.addEventListener('pointerdown', e => { if (e.pointerType !== 'mouse') return; d = true; sx = e.clientX; sl = t.scrollLeft; t.classList.add('grab'); });
+  addEventListener('pointerup', () => { d = false; t.classList.remove('grab'); });
+  addEventListener('pointermove', e => { if (d) t.scrollLeft = sl - (e.clientX - sx); });
+})();
+</script>
+</body>
+</html>
