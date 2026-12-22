@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="en">
+<head><meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cowboy Cafe · Home cooking on Cookeville Highway, Tennessee</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,900;1,400;1,600&family=Karla:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../fx/fx.css">
+<style>
+:root{--barn:#6b2a25;--barn-d:#3d1815;--hide:#c8a06a;--bone:#f3ebdc;--sand:#e4d6bd;--iron:#25282a;--fence:#8c8a7c;--text:#2e2622}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bone);color:var(--text);font-family:'Karla',system-ui,sans-serif;font-weight:300;line-height:1.7;overflow-x:clip}
+img{display:block}
+.pf{font-family:'Playfair Display',Georgia,serif}
+.lab{font-size:11px;letter-spacing:.34em;text-transform:uppercase;font-weight:400}
+.cta{display:inline-block;padding:11px 22px;border:1px solid currentColor;border-radius:1px;font-size:11px;font-weight:400;letter-spacing:.28em;text-transform:uppercase;color:inherit;text-decoration:none;transition:background .35s,color .35s,border-color .35s}
+.cta:hover{background:var(--hide);border-color:var(--hide);color:var(--barn-d)}
+
+.bar{position:fixed;z-index:800;top:14px;left:20px;right:20px;display:flex;align-items:center;justify-content:space-between;padding:9px 12px 9px 22px;border:1px solid rgba(243,235,220,.24);border-radius:2px;background:rgba(37,40,42,.66);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);color:var(--bone)}
+.bar .logo{font-family:'Playfair Display',serif;font-weight:600;font-size:18px;letter-spacing:.02em}
+.bar .logo em{font-weight:400;color:var(--hide)}
+.bar .nv{display:flex;gap:30px;font-size:11px;letter-spacing:.3em;text-transform:uppercase}
+.bar .nv a{color:inherit;text-decoration:none;opacity:.8}
+.bar .cta{padding:8px 16px;font-size:10.5px}
+
+.top{position:relative;min-height:100vh;background:var(--barn);color:var(--sand);overflow:hidden;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;padding:130px 6vw 96px}
+.top:before{content:"";position:absolute;width:680px;height:680px;left:calc(var(--cx,30vw) - 340px);top:calc(var(--cy,40vh) - 340px);border-radius:50%;background:radial-gradient(circle,rgba(200,160,106,.3),rgba(200,160,106,0) 65%);pointer-events:none;transition:left .6s ease-out,top .6s ease-out}
+.top:after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,rgba(243,235,220,.04) 0 1px,transparent 1px 58px);pointer-events:none}
+.top .l{position:relative;z-index:3}
+.top .loc{color:#e2c7a4;margin-bottom:24px}
+.top h1{font-family:'Playfair Display',serif;font-weight:900;font-size:min(15vw,230px);line-height:.86;letter-spacing:-.03em;--foodsize:680px}
+.top .sub{display:block;font-family:'Playfair Display',serif;font-style:italic;font-weight:400;font-size:min(5.6vw,82px);line-height:1;margin:10px 0 0 .06em;color:var(--hide)}
+.top .tag{font-family:'Playfair Display',serif;font-style:italic;font-weight:400;font-size:21px;max-width:470px;margin:28px 0 30px;color:#ecd6bb}
+.top .info{display:inline-grid;grid-template-columns:auto auto;gap:6px 26px;padding:22px 26px;border-radius:2px;font-size:14px;align-items:center}
+.top .info small{font-size:10.5px;letter-spacing:.3em;text-transform:uppercase;color:var(--hide)}
+.top .info .cta{grid-column:1/-1;text-align:center;margin-top:12px}
+.plate{position:absolute;right:-14vw;top:50%;width:min(55vw,720px);aspect-ratio:1;margin-top:calc(min(55vw,720px) / -2);border-radius:50%;overflow:hidden;box-shadow:0 0 0 1px rgba(200,160,106,.65),0 0 0 16px rgba(243,235,220,.05),0 0 0 17px rgba(200,160,106,.28);animation:spin 100s linear infinite}
+.plate img{width:100%;height:100%;object-fit:cover;transform:scale(1.15)}
+.stamp{position:absolute;z-index:4;right:calc(min(55vw,720px) - 14vw - 62px);bottom:9vh;width:150px;height:150px}
+.stamp svg{width:100%;height:100%;animation:spin 32s linear infinite reverse}
+.stamp text{font:400 10.5px 'Karla',sans-serif;letter-spacing:.28em;fill:var(--sand);text-transform:uppercase}
+.stamp b{position:absolute;inset:0;z-index:2;display:flex;flex-direction:column;align-items:center;justify-content:center;font-family:'Playfair Display',serif;font-weight:900;font-size:38px;line-height:1;color:var(--bone)}
+.stamp b span{font:400 9.5px 'Karla';letter-spacing:.3em;color:var(--hide);margin-top:6px}
+.stamp:before{content:"";position:absolute;inset:23px;border-radius:50%;background:var(--barn-d);border:1px solid rgba(200,160,106,.6)}
+
+.rail{background:var(--iron);color:var(--sand);padding:14px 0;border-top:1px solid rgba(200,160,106,.45);border-bottom:1px solid rgba(200,160,106,.45)}
+.rail>div{animation-duration:60s}
+.rail span{font-size:13px;letter-spacing:.34em;text-transform:uppercase;padding:0 22px}
+.rail i{color:var(--hide);font-style:normal;font-size:8px}
+
+.hello{padding:140px 6vw 100px;display:grid;grid-template-columns:1.2fr 1fr;gap:6vw;align-items:end}
+.hello h2{font-family:'Playfair Display',serif;font-weight:900;font-size:min(9vw,138px);line-height:.92;letter-spacing:-.03em;color:var(--barn-d)}
+.hello h2 em{display:block;font-weight:400;font-style:italic;color:var(--barn)}
+.hello blockquote{border-left:1px solid var(--fence);padding:4px 0 4px 30px}
+.hello blockquote p{font-family:'Playfair Display',serif;font-style:italic;font-weight:400;font-size:28px;line-height:1.32;color:var(--iron)}
+.hello cite{display:block;margin-top:18px;font-style:normal;font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:var(--barn)}
+.hello .txt{grid-column:1/-1;max-width:700px;font-size:19px;color:#54483f}
+
+.tater{position:relative;padding:140px 6vw;background:var(--iron);color:var(--sand);overflow:hidden}
+.tater .duo{display:grid;grid-template-columns:1.05fr .95fr;gap:7vw;align-items:center}
+.tater .ph{aspect-ratio:4/5;max-height:680px;overflow:hidden;border-radius:2px;border:1px solid rgba(200,160,106,.35);box-shadow:0 34px 80px rgba(0,0,0,.5);transform:rotate(-1.8deg)}
+.tater .ph img{width:100%;height:100%;object-fit:cover}
+.tater h3{font-family:'Playfair Display',serif;font-weight:900;font-size:min(8vw,122px);line-height:.9;letter-spacing:-.03em;color:var(--bone)}
+.tater h3 em{display:block;font-weight:400;font-style:italic;color:var(--hide)}
+.tater p{margin-top:26px;max-width:460px;font-size:18px;color:#cfc4b0}
+.tater .chips{margin-top:28px;display:flex;gap:12px;flex-wrap:wrap}
+.tater .chips span{border:1px solid rgba(200,160,106,.5);padding:8px 14px;font-size:11px;letter-spacing:.24em;text-transform:uppercase;border-radius:1px}
+
+.board{padding:130px 6vw;background:var(--sand);display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:80px;gap:20px}
+.board figure{position:relative;overflow:hidden;border-radius:2px;border:1px solid rgba(61,24,21,.2);box-shadow:0 24px 56px rgba(61,24,21,.16)}
+.board figure img{width:100%;height:100%;object-fit:cover;transition:transform 1.5s}
+.board figure:hover img{transform:scale(1.07)}
+.board figcaption{position:absolute;left:0;right:0;bottom:0;padding:30px 16px 12px;background:linear-gradient(transparent,rgba(37,40,42,.78));color:var(--bone);font-size:11px;letter-spacing:.24em;text-transform:uppercase}
+.b1{grid-column:2/6;grid-row:1/6}.b2{grid-column:6/10;grid-row:2/7}.b3{grid-column:10/13;grid-row:1/5}.b4{grid-column:1/5;grid-row:7/11}.b5{grid-column:5/9;grid-row:8/12}
+.board .say{grid-column:9/13;grid-row:7/11;align-self:center;font-family:'Playfair Display',serif;font-style:italic;font-weight:400;font-size:23px;line-height:1.32;color:var(--barn-d)}
+.board .say small{display:block;margin-top:12px;font:400 11px 'Karla';letter-spacing:.28em;text-transform:uppercase;color:var(--barn);font-style:normal}
+.board .words{grid-column:9/13;grid-row:11/13;align-self:end;text-align:right;font-family:'Playfair Display',serif;font-weight:900;font-size:min(6.6vw,100px);line-height:.88;letter-spacing:-.03em;color:var(--barn-d)}
+
+.fare{position:relative;background:var(--barn-d);color:var(--sand);padding:130px 6vw 110px}
+.fare .hd{display:grid;grid-template-columns:1fr 1fr;gap:6vw;align-items:end;margin-bottom:60px}
+.fare h2{font-family:'Playfair Display',serif;font-weight:900;font-size:min(8vw,118px);line-height:.92;letter-spacing:-.03em}
+.fare h2 i{display:block;font-weight:400;color:var(--hide)}
+.fare .hd p{font-size:17px;color:#dcc8ae;max-width:440px}
+.fare .cols{display:grid;grid-template-columns:repeat(3,1fr);gap:48px}
+.fare h4{font-size:11px;letter-spacing:.36em;text-transform:uppercase;font-weight:400;color:var(--hide);padding-bottom:14px;border-bottom:1px solid rgba(200,160,106,.4);margin-bottom:6px}
+.fare .row{padding:16px 0;border-bottom:1px solid rgba(243,235,220,.12);transition:padding .35s,color .3s}
+.fare .row:hover{padding-left:14px;color:#fff}
+.fare .row b{display:block;font-family:'Playfair Display',serif;font-weight:600;font-size:22px}
+.fare .row span{font-size:14px;color:#c9b69d}
+.fare .note{margin-top:44px;font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:#b39d84}
+
+.folks{background:var(--bone)}
+.folks .hs-sticky{align-items:center}
+.folks .hs-track{align-items:stretch}
+.folks .score{flex:0 0 360px;display:flex;flex-direction:column;justify-content:center;color:var(--barn-d)}
+.folks .score b{font-family:'Playfair Display',serif;font-weight:900;font-size:180px;line-height:.9;letter-spacing:-.04em;color:var(--barn)}
+.folks .score .st{color:var(--fence);letter-spacing:.3em;font-size:22px}
+.folks .score span{font-size:11px;letter-spacing:.3em;text-transform:uppercase;margin-top:12px}
+.folks .quote{flex:0 0 410px;background:#fffcf4;border:1px solid rgba(61,24,21,.16);border-radius:3px;padding:44px 36px;box-shadow:0 22px 50px rgba(61,24,21,.09);display:flex;flex-direction:column;justify-content:space-between}
+.folks .quote:nth-child(even){background:var(--sand)}
+.folks .quote p{font-family:'Playfair Display',serif;font-style:italic;font-weight:400;font-size:25px;line-height:1.34;color:var(--iron)}
+.folks .quote small{margin-top:28px;font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:var(--barn)}
+
+.drop{position:relative;min-height:100vh;display:flex;align-items:center;justify-content:flex-end;padding:100px 6vw}
+.drop>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.drop:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(37,40,42,.05),rgba(37,40,42,.7));z-index:1}
+.drop .card{position:relative;z-index:2;max-width:510px;padding:40px;border-radius:2px;color:var(--bone);background:rgba(37,40,42,.55)}
+.drop h2{font-family:'Playfair Display',serif;font-weight:900;font-size:52px;line-height:1;margin:10px 0 14px}
+.drop h2 i{font-weight:400;color:var(--hide)}
+.drop table{width:100%;margin:20px 0;border-collapse:collapse;font-size:15px}
+.drop td{padding:8px 0;border-bottom:1px solid rgba(243,235,220,.2)}
+.drop td:last-child{text-align:right}
+.drop .acts{display:flex;gap:12px;flex-wrap:wrap}
+footer{background:var(--iron);color:#a09784;text-align:center;padding:34px;font-size:12px;letter-spacing:.3em;text-transform:uppercase}
+
+@media (max-width:820px){
+ .bar{left:10px;right:10px;top:10px;padding:8px 10px 8px 14px}.bar .nv{display:none}.bar .logo{font-size:16px}
+ .top{display:block;padding:100px 22px 70px;min-height:0}
+ .top h1{font-size:21vw}.top .sub{font-size:10vw}.top .tag{font-size:19px}
+ .plate{position:relative;right:auto;top:auto;margin:40px auto 0;width:80vw;max-width:420px}
+ .stamp{position:absolute;right:14px;bottom:20px;width:110px;height:110px}.stamp b{font-size:27px}
+ .hello{display:block;padding:80px 22px}.hello h2{font-size:16vw}.hello blockquote{margin-top:34px}.hello blockquote p{font-size:23px}.hello .txt{margin-top:26px;font-size:17px}
+ .tater{padding:80px 22px}.tater .duo{display:block}.tater .ph{max-height:440px;margin-bottom:40px}.tater h3{font-size:16vw}
+ .board{display:flex;flex-direction:column;gap:16px;padding:70px 22px}.board figure{height:240px}.board .say{font-size:20px}.board .words{font-size:14vw;text-align:left}
+ .fare{padding:80px 22px}.fare .hd{display:block}.fare h2{font-size:15vw}.fare .hd p{margin-top:20px}.fare .cols{display:block}.fare .cols section{margin-top:34px}
+ .folks .score{flex:0 0 70vw}.folks .score b{font-size:120px}.folks .quote{flex:0 0 82vw;padding:30px 24px}.folks .quote p{font-size:21px}
+ .drop{display:block;padding:0}.drop>img{position:relative;height:300px}.drop:before{display:none}.drop .card{max-width:none;border-radius:0;padding:34px 22px;background:var(--iron)}.drop h2{font-size:38px}
+}
+</style>
+</head>
+<body data-book="book.html" data-pvlabel="A preview made for Cowboy Cafe">
+
+<header class="bar">
+  <span class="logo">Cowboy <em>Cafe</em></span>
+  <nav class="nv"><a href="#fare">Menu</a><a href="#folks">Reviews</a><a href="#visit">Visit</a></nav>
+  <a class="cta" href="tel:+19314982168">Call</a>
+</header>
+
+<section class="top">
+  <div class="l">
+    <p class="lab loc">3880 Cookeville Hwy · Cookeville, Tennessee</p>
+    <h1 class="split foodtext" data-food="img/gm02.jpg">Cowboy</h1>
+    <span class="sub">Cafe</span>
+    <p class="tag">Hometown country cooking, from burgers and loaded potatoes to plates with all the fixings.</p>
+    <div class="info glass">
+      <small>Monday to Friday</small><span>11 am to 8 pm</span>
+      <small>Saturday</small><span>8 am to 8 pm</span>
+      <small>Sunday</small><span>10 am to 4 pm</span>
+      <a class="cta" href="#fare">See the menu</a>
+    </div>
+  </div>
+  <div class="plate"><img src="img/gm07.jpg" alt="Chicken fried steak plate with cornbread, mashed potatoes and green beans at Cowboy Cafe"></div>
+  <div class="stamp">
+    <svg viewBox="0 0 150 150" aria-hidden="true"><defs><path id="rg" d="M75,75 m-62,0 a62,62 0 1,1 124,0 a62,62 0 1,1 -124,0"/></defs><text><textPath href="#rg">139 Google reviews · Cookeville ·</textPath></text></svg>
+    <b>4.5<span>Stars</span></b>
+  </div>
+</section>
+
+<div class="rail marq"><div>
+  <span>Big E's loaded potato</span><i>●</i><span>Cowboy Killer burger</span><i>●</i><span>Loaded waffle fries</span><i>●</i><span>Country fried steak</span><i>●</i><span>Catfish</span><i>●</i><span>Homemade banana pudding</span><i>●</i><span>Breakfast on Saturday</span><i>●</i>
+  <span>Big E's loaded potato</span><i>●</i><span>Cowboy Killer burger</span><i>●</i><span>Loaded waffle fries</span><i>●</i><span>Country fried steak</span><i>●</i><span>Catfish</span><i>●</i><span>Homemade banana pudding</span><i>●</i><span>Breakfast on Saturday</span><i>●</i>
+</div></div>
+
+<section class="hello">
+  <h2 data-reveal>Come hungry,<em>leave full</em></h2>
+  <blockquote data-reveal>
+    <p>“From the food to the service then onto the atmosphere is AMAZING!!”</p>
+    <cite>Erica Shea · Google review</cite>
+  </blockquote>
+  <p class="txt" data-reveal>A red barn-style building with a front porch bench on the Cookeville Highway. Folks come for the burgers, the loaded potatoes and the plates, and the owners are known to stop by the table to say hello.</p>
+</section>
+
+<section class="tater">
+  <div class="duo">
+    <div class="ph" data-reveal><img src="img/gm04.jpg" alt="A loaded potato topped with pulled meat and slaw at Cowboy Cafe"></div>
+    <div>
+      <h3 data-reveal>Piled high,<em>no apologies.</em></h3>
+      <p data-reveal>Big E's loaded potato is the one people write home about. Pulled meat, slaw and all the toppings, and it is big enough that a half is a meal.</p>
+      <div class="chips" data-reveal><span>Loaded potato</span><span>Loaded waffle fries</span><span>House BBQ sauce</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="board">
+  <figure class="b1 tilt" data-reveal><img src="img/gm03.jpg" alt="The front of Cowboy Cafe with its red sign and porch bench"><figcaption>The front porch</figcaption></figure>
+  <figure class="b2 tilt" data-reveal><img src="img/gm02.jpg" alt="Double cheeseburger with crinkle-cut fries"><figcaption>Cheeseburger &amp; fries</figcaption></figure>
+  <figure class="b3 tilt" data-reveal><img src="img/gm05.jpg" alt="Fried chicken with broccoli and ranch"><figcaption>Fried chicken</figcaption></figure>
+  <figure class="b4 tilt" data-reveal><img src="img/gm09.jpg" alt="Country fried steak with gravy, mashed potatoes and greens"><figcaption>Steak, gravy &amp; greens</figcaption></figure>
+  <figure class="b5 tilt" data-reveal><img src="img/gm01.jpg" alt="Grilled steak with toast and potato salad"><figcaption>Steak plate</figcaption></figure>
+  <p class="say" data-reveal>“The banana pudding tasted homemade, and delicious.”<small>Madison Hoover · Google</small></p>
+  <div class="words" data-speed=".08">Burgers,<br>plates,<br>pudding.</div>
+</section>
+
+<section class="fare hoverlist" id="fare">
+  <div class="hd">
+    <h2>Plates for<i>every appetite</i></h2>
+    <p>A taste of the menu, drawn from the dishes in their photos and the ones reviewers name most.</p>
+  </div>
+  <div class="cols">
+    <section>
+      <h4>Burgers &amp; loaded</h4>
+      <div class="row" data-img="img/gm02.jpg"><b>Cheeseburger &amp; crinkle fries</b><span>Melted cheese on a toasted bun</span></div>
+      <div class="row"><b>Cowboy Killer burger</b><span>A favorite name in the reviews</span></div>
+      <div class="row" data-img="img/gm04.jpg"><b>Big E's loaded potato</b><span>Pulled meat, slaw and toppings</span></div>
+      <div class="row" data-img="img/gm06.jpg"><b>Loaded waffle fries</b><span>Cooked perfectly, per reviewers</span></div>
+    </section>
+    <section>
+      <h4>Home-cooked plates</h4>
+      <div class="row" data-img="img/gm09.jpg"><b>Country fried steak</b><span>Gravy, mashed potatoes and greens</span></div>
+      <div class="row" data-img="img/gm05.jpg"><b>Fried chicken</b><span>With broccoli and ranch</span></div>
+      <div class="row" data-img="img/gm01.jpg"><b>Steak plate</b><span>Toast and potato salad</span></div>
+      <div class="row"><b>Catfish</b><span>Reviewers order it often</span></div>
+    </section>
+    <section>
+      <h4>Sweets &amp; sips</h4>
+      <div class="row"><b>Banana pudding</b><span>"Tasted homemade, and delicious"</span></div>
+      <div class="row" data-img="img/gm08.jpg"><b>Coca-Cola</b><span>Ice cold, in a classic glass</span></div>
+      <div class="row"><b>Breakfast</b><span>Saturday from 8 am, Sunday from 10 am</span></div>
+    </section>
+  </div>
+  <p class="note">Ask at the counter for today's full menu</p>
+</section>
+
+<section class="folks hs" id="folks">
+  <div class="hs-sticky">
+    <div class="hs-track">
+      <div class="score"><b>4.5</b><div class="st">★★★★★</div><span>139 reviews on Google</span></div>
+      <article class="quote"><p>“This loaded tater is a MUST!!”</p><small>Erica Shea · Google</small></article>
+      <article class="quote"><p>“This place probably has the best BBQ sauce I've tasted.”</p><small>Jessica Brooks · Google</small></article>
+      <article class="quote"><p>“Amazing food! All of our burgers came out amazing.”</p><small>Madison Hoover · Google</small></article>
+      <article class="quote"><p>“5/5 every time we've been here.”</p><small>Kiley Bohannon · Google</small></article>
+      <article class="quote"><p>“We felt so invited in, we will absolutely be back!”</p><small>Madison Hoover · Google</small></article>
+    </div>
+  </div>
+</section>
+
+<section class="drop" id="visit">
+  <img src="img/gm03.jpg" alt="Cowboy Cafe building on Cookeville Highway">
+  <div class="card">
+    <p class="lab">Pull up a chair</p>
+    <h2>Cookeville Hwy, <i>Tennessee</i></h2>
+    <p>3880 Cookeville Hwy, Cookeville, TN 38506</p>
+    <table>
+      <tr><td>Monday to Friday</td><td>11 am to 8 pm</td></tr>
+      <tr><td>Saturday</td><td>8 am to 8 pm</td></tr>
+      <tr><td>Sunday</td><td>10 am to 4 pm</td></tr>
+    </table>
+    <div class="acts"><a class="cta" href="tel:+19314982168">(931) 498-2168</a><a class="cta" href="https://www.google.com/maps/place/Cowboy+Cafe/@36.2718441,-85.3888862,17z">Directions</a></div>
+  </div>
+</section>
+
+<footer>Cowboy Cafe · Cookeville, Tennessee</footer>
+<script src="../fx/fx.js"></script>
+</body>
+</html>
