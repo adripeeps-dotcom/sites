@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="en">
+<head><meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Wind Farm Cafe · Vogel Street, Woodville</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@0,500;0,800;1,500&family=Manrope:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../fx/fx.css">
+<style>
+:root{--brick:#8a2b25;--deep:#5a1a17;--char:#25201f;--timber:#c68a46;--cream:#f5ecdc;--paper:#fbf6ec;--steel:#5f7480;--ink:#2a211f}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font-family:'Manrope',system-ui,sans-serif;font-weight:300;line-height:1.7;overflow-x:clip}
+img{display:block;max-width:100%}
+.sm{font-size:12px;letter-spacing:.34em;text-transform:uppercase;font-weight:400}
+.hl{display:inline-block;padding:12px 24px;border:1px solid currentColor;border-radius:2px;font-size:12px;font-weight:400;letter-spacing:.26em;text-transform:uppercase;color:inherit;text-decoration:none;transition:.3s}
+.hl:hover{background:var(--timber);border-color:var(--timber);color:var(--char)}
+
+.head{position:fixed;z-index:800;top:18px;left:24px;right:24px;display:flex;align-items:center;justify-content:space-between;padding:10px 12px 10px 22px;border:1px solid rgba(245,236,220,.28);border-radius:3px;background:rgba(37,32,31,.55);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);color:var(--cream)}
+.head .lg{font-family:'Bodoni Moda',serif;font-weight:800;font-size:19px;letter-spacing:.01em}
+.head .lg i{font-weight:500;color:var(--timber)}
+.head nav{display:flex;gap:26px;font-size:11px;letter-spacing:.3em;text-transform:uppercase}
+.head nav a{color:inherit;text-decoration:none;opacity:.85}
+.head .hl{padding:9px 16px;font-size:11px}
+
+/* hero */
+.hero{position:relative;min-height:100vh;background:var(--brick);color:var(--cream);overflow:hidden;display:grid;grid-template-columns:1.25fr .75fr;align-items:center;padding:130px 6vw 90px}
+.hero:before{content:"";position:absolute;width:620px;height:620px;left:calc(var(--cx,30vw) - 310px);top:calc(var(--cy,40vh) - 310px);border-radius:50%;background:radial-gradient(circle,rgba(198,138,70,.3),rgba(198,138,70,0) 66%);pointer-events:none;transition:left .5s ease-out,top .5s ease-out}
+.hero .w{position:relative;z-index:3}
+.hero .sm{color:#e9c9a0;display:block;margin-bottom:22px}
+.hero h1{font-family:'Bodoni Moda',serif;font-weight:800;font-size:min(14vw,230px);line-height:.86;letter-spacing:-.03em;--foodsize:760px}
+.hero .sub{display:block;font-family:'Bodoni Moda',serif;font-style:italic;font-weight:500;font-size:min(5vw,70px);color:var(--timber);margin:8px 0 0 .15em;line-height:1}
+.hero .tg{font-family:'Bodoni Moda',serif;font-style:italic;font-size:22px;max-width:480px;margin:26px 0 28px;color:#f0dcc0}
+.hero .card{display:inline-grid;grid-template-columns:auto auto;gap:6px 26px;padding:20px 24px;border-radius:3px;font-size:14px}
+.hero .card small{font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:var(--timber)}
+.hero .card .hl{grid-column:1/-1;text-align:center;margin-top:10px}
+.pie{position:absolute;right:-15vw;top:50%;width:min(56vw,720px);aspect-ratio:1;margin-top:calc(min(56vw,720px) / -2);border-radius:50%;overflow:hidden;box-shadow:0 0 0 1px rgba(233,201,160,.55),0 0 0 20px rgba(245,236,220,.06),0 0 0 21px rgba(233,201,160,.28),0 50px 110px rgba(0,0,0,.45);animation:turn 100s linear infinite;z-index:1}
+.pie img{width:100%;height:100%;object-fit:cover;transform:scale(1.18)}
+.seal{position:absolute;z-index:4;right:calc(min(56vw,720px) - 15vw - 70px);bottom:9vh;width:150px;height:150px}
+.seal svg{width:100%;height:100%;animation:turn 26s linear infinite}
+.seal text{font:500 10.5px 'Manrope',sans-serif;letter-spacing:.3em;fill:var(--cream);text-transform:uppercase}
+.seal b{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;font-family:'Bodoni Moda',serif;font-weight:800;font-size:40px;line-height:1}
+.seal b span{font:400 10px 'Manrope';letter-spacing:.3em;color:var(--timber);margin-top:5px}
+.seal:before{content:"";position:absolute;inset:22px;border-radius:50%;background:var(--deep);border:1px solid rgba(233,201,160,.6)}
+@keyframes turn{to{transform:rotate(360deg)}}
+
+.band{background:var(--char);color:var(--cream);padding:14px 0;border-top:1px solid rgba(198,138,70,.5);border-bottom:1px solid rgba(198,138,70,.5)}
+.band>div{animation-duration:50s}
+.band span{font-size:13px;letter-spacing:.32em;text-transform:uppercase;padding:0 22px}
+.band i{color:var(--timber);font-style:normal;font-size:9px}
+
+/* statement */
+.say{padding:150px 6vw 110px;display:grid;grid-template-columns:1.2fr 1fr;gap:6vw;align-items:end}
+.say h2{font-family:'Bodoni Moda',serif;font-weight:800;font-size:min(8.2vw,128px);line-height:.94;letter-spacing:-.025em;color:var(--brick)}
+.say h2 em{display:block;font-weight:500;color:var(--steel)}
+.say blockquote{border-left:1px solid var(--brick);padding:6px 0 6px 30px}
+.say blockquote p{font-family:'Bodoni Moda',serif;font-style:italic;font-weight:500;font-size:29px;line-height:1.3}
+.say cite{display:block;margin-top:16px;font-style:normal;font-size:12px;letter-spacing:.3em;text-transform:uppercase;color:#7a6a5e}
+
+/* collage */
+.coll{position:relative;height:1480px;margin:20px 0 60px}
+.coll figure{position:absolute;overflow:hidden;border-radius:2px;box-shadow:0 28px 56px -32px rgba(37,32,31,.7)}
+.coll img{width:100%;height:100%;object-fit:cover}
+.coll figcaption{position:absolute;left:14px;bottom:12px;color:#fff;font-size:11px;letter-spacing:.28em;text-transform:uppercase;text-shadow:0 1px 8px rgba(0,0,0,.7)}
+.coll .gw{position:absolute;z-index:0;font-family:'Bodoni Moda',serif;font-style:italic;font-weight:500;white-space:nowrap;line-height:1;font-size:min(16vw,250px);color:rgba(95,116,128,.2)}
+.gw.x{left:34vw;top:320px}.gw.y{left:5vw;top:900px}
+.c1{left:6vw;top:0;width:26vw;height:480px}
+.c2{left:38vw;top:60px;width:26vw;height:340px}
+.c3{right:6vw;top:20px;width:22vw;height:560px}
+.c4{left:14vw;top:540px;width:30vw;height:400px}
+.c5{left:50vw;top:520px;width:20vw;height:500px}
+.c6{right:5vw;top:700px;width:22vw;height:520px}
+.c7{left:9vw;top:1010px;width:26vw;height:400px}
+.c8{left:40vw;top:1060px;width:28vw;height:340px}
+
+/* menu */
+.carte{background:var(--char);color:var(--cream);padding:130px 6vw 110px}
+.carte .sm{color:var(--timber)}
+.carte h2{font-family:'Bodoni Moda',serif;font-weight:800;font-size:min(8vw,118px);line-height:.95;margin:10px 0 46px}
+.carte h2 em{font-weight:500;color:var(--timber)}
+.grp{display:grid;grid-template-columns:1fr 1fr;column-gap:6vw}
+.grp h3{grid-column:1/-1;font:400 12px 'Manrope';letter-spacing:.34em;text-transform:uppercase;color:var(--timber);margin:34px 0 4px}
+.dish{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:20px 0;border-top:1px solid rgba(245,236,220,.22);transition:padding .35s,color .35s}
+.dish:hover{padding-left:14px;color:var(--timber)}
+.dish b{font-family:'Bodoni Moda',serif;font-weight:500;font-size:clamp(24px,2.7vw,38px);line-height:1.1}
+.dish span{font-size:12px;letter-spacing:.2em;text-transform:uppercase;opacity:.65;text-align:right}
+
+/* reviews */
+.voices{background:var(--cream)}
+.tot{flex:0 0 420px}
+.tot b{font-family:'Bodoni Moda',serif;font-weight:800;font-size:170px;line-height:.95;color:var(--brick)}
+.tot span{display:block;font-size:12px;letter-spacing:.3em;text-transform:uppercase;margin-bottom:8px}
+.tot p{font-family:'Bodoni Moda',serif;font-style:italic;font-size:22px}
+.rv{flex:0 0 410px;padding:34px 30px;background:var(--paper);border:1px solid rgba(42,33,31,.14);border-radius:3px;box-shadow:0 20px 40px -28px rgba(42,33,31,.5)}
+.rv .s{color:var(--timber);letter-spacing:.2em;font-size:13px}
+.rv p{font-family:'Bodoni Moda',serif;font-size:21px;line-height:1.4;margin:12px 0 18px}
+.rv small{font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:#7a6a5e}
+
+/* visit */
+.stop{position:relative;background:var(--steel);color:var(--cream);padding:130px 6vw;display:grid;grid-template-columns:1fr 1fr;gap:6vw;align-items:center}
+.stop .sm{color:#f0d9b8}
+.stop h2{font-family:'Bodoni Moda',serif;font-weight:800;font-size:min(7.6vw,112px);line-height:.94;margin:12px 0 20px}
+.stop h2 em{font-weight:500;color:#f0d9b8}
+.stop .panel{padding:36px 38px;border-radius:3px}
+.stop .ad{font-family:'Bodoni Moda',serif;font-size:27px;line-height:1.25}
+.stop .op{font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:#f0d9b8;margin:12px 0 14px}
+.stop .nt{font-size:14px;opacity:.85;margin:6px 0 22px}
+.foot{background:var(--char);color:var(--cream);padding:26px 6vw;font-size:12px;letter-spacing:.2em;text-transform:uppercase;text-align:center}
+
+@media(max-width:820px){
+ .head{top:10px;left:10px;right:10px;padding:8px 8px 8px 16px}.head nav a:not(.hl){display:none}.head .lg{font-size:16px}
+ .hero{display:flex;flex-direction:column;padding:100px 22px 60px;align-items:stretch}
+ .hero h1{font-size:21vw}.hero .sub{font-size:8vw}.hero .tg{font-size:18px}
+ .pie{position:relative;right:auto;top:auto;margin:36px 0 0 auto;width:78vw;max-width:340px}
+ .seal{position:relative;right:auto;bottom:auto;margin:-70px 0 0 0;width:118px;height:118px}.seal b{font-size:30px}
+ .say{display:block;padding:80px 22px 20px}.say h2{font-size:15vw;margin-bottom:24px}
+ .coll{height:auto;display:flex;flex-direction:column;gap:18px;padding:30px 22px}
+ .coll figure{position:relative;left:auto!important;right:auto!important;top:auto!important;width:100%!important;height:78vw!important}
+ .coll .gw{position:relative;left:auto!important;top:auto!important;font-size:17vw}
+ .carte{padding:70px 22px}.carte h2{font-size:14vw}.grp{display:block}.dish{padding:16px 0}
+ .tot{flex-basis:70vw}.tot b{font-size:110px}.rv{padding:26px 22px}
+ .stop{display:block;padding:70px 22px}.stop h2{font-size:15vw}.stop .panel{padding:26px 20px;margin-top:22px}
+}
+</style>
+</head>
+<body data-book="book.html" data-pvlabel="A preview made for Wind Farm Cafe">
+
+<header class="head">
+  <span class="lg">Wind Farm <i>Cafe</i></span>
+  <nav><a href="#carte">Menu</a><a href="#voices">Reviews</a><a class="hl" href="tel:+6463765566">Call</a></nav>
+</header>
+
+<section class="hero">
+  <div class="w">
+    <span class="sm">71 Vogel Street &middot; Woodville</span>
+    <h1 class="split foodtext" data-food="img/gm07.jpg">Windfarm</h1>
+    <span class="sub">Cafe, on Vogel Street</span>
+    <p class="tg">Homemade pies, all day breakfast and good coffee, with seating out in the sun.</p>
+    <div class="card glass"><small>Rating</small><span>4.3 on Google</span><small>Phone</small><span>06 376 5566</span><a class="hl" href="#carte">See the menu</a></div>
+  </div>
+  <div class="pie"><img src="img/gm09.jpg" alt="A golden homemade pie on a white plate"></div>
+  <div class="seal">
+    <svg viewBox="0 0 150 150" aria-hidden="true"><defs><path id="rg" d="M75,75 m-62,0 a62,62 0 1,1 124,0 a62,62 0 1,1 -124,0"/></defs><text><textPath href="#rg">594 Google reviews &middot; Woodville &middot; pies &middot;</textPath></text></svg>
+    <b>4.3<span>Stars</span></b>
+  </div>
+</section>
+
+<div class="band"><div>
+  <span>Handmade pies</span><i>&#9670;</i><span>Eggs benedict</span><i>&#9670;</i><span>Kiwi breakfast</span><i>&#9670;</i><span>Chicken burger</span><i>&#9670;</i><span>Coffee</span><i>&#9670;</i><span>Takeaways</span><i>&#9670;</i><span>Outdoor seating</span><i>&#9670;</i>
+  <span>Handmade pies</span><i>&#9670;</i><span>Eggs benedict</span><i>&#9670;</i><span>Kiwi breakfast</span><i>&#9670;</i><span>Chicken burger</span><i>&#9670;</i><span>Coffee</span><i>&#9670;</i><span>Takeaways</span><i>&#9670;</i><span>Outdoor seating</span><i>&#9670;</i>
+</div></div>
+
+<section class="say">
+  <h2 data-reveal>A good pitstop <em>in Woodville.</em></h2>
+  <div data-reveal>
+    <p style="max-width:430px;font-size:18px">A red-walled counter with a case of pies and sausage rolls, a big cooked breakfast, and a sunny covered area out the back.</p>
+    <blockquote style="margin-top:26px"><p>&ldquo;Very friendly staff and very good coffee and food. I really enjoyed the handmade pie.&rdquo;</p><cite>Hermione Le &middot; Google</cite></blockquote>
+  </div>
+</section>
+
+<section class="coll">
+  <div class="gw x" data-speed=".05">Pies</div>
+  <figure class="c1 tilt" data-reveal data-speed=".05"><img src="img/gm02.jpg" alt="The Wind Farm Cafe shopfront on Vogel Street" style="object-position:50% 40%"><figcaption>Vogel Street</figcaption></figure>
+  <figure class="c2 tilt" data-reveal data-speed=".1"><img src="img/gm01.jpg" alt="Bacon, hash browns, poached eggs and toast"><figcaption>Cooked breakfast</figcaption></figure>
+  <figure class="c3 tilt" data-reveal data-speed=".03"><img src="img/gm06.jpg" alt="A frothy chocolate dusted coffee in a brown cup"><figcaption>Coffee</figcaption></figure>
+  <figure class="c4 tilt" data-reveal data-speed=".08"><img src="img/gm07.jpg" alt="The pie and sausage roll case"><figcaption>From the case</figcaption></figure>
+  <figure class="c5 tilt" data-reveal data-speed=".06"><img src="img/gm05.jpg" alt="A pancake with cream and syrup"><figcaption>Something sweet</figcaption></figure>
+  <div class="gw y" data-speed=".1">All day</div>
+  <figure class="c6 tilt" data-reveal data-speed=".05"><img src="img/gm08.jpg" alt="Eggs benedict with hollandaise" style="object-position:50% 30%"><figcaption>Eggs benedict</figcaption></figure>
+  <figure class="c7 tilt" data-reveal data-speed=".07"><img src="img/gm00.jpg" alt="The red counter and menu boards inside"><figcaption>The counter</figcaption></figure>
+  <figure class="c8 tilt" data-reveal data-speed=".09"><img src="img/gm04.jpg" alt="Timber tables in the sunny covered area"><figcaption>Out in the sun</figcaption></figure>
+</section>
+
+<section class="carte" id="carte">
+  <p class="sm">La carte</p>
+  <h2 data-reveal>Pies, brekkie <em>&amp; coffee</em></h2>
+  <div class="grp hoverlist">
+    <h3>From the case</h3>
+    <div class="dish" data-img="img/gm09.jpg"><b>Handmade pies</b><span>Made on the premises</span></div>
+    <div class="dish" data-img="img/gm07.jpg"><b>Pastries &amp; savouries</b><span>In the case</span></div>
+    <h3>Breakfast, all day</h3>
+    <div class="dish" data-img="img/gm08.jpg"><b>Eggs benedict</b><span>Named by guests</span></div>
+    <div class="dish" data-img="img/gm01.jpg"><b>Kiwi breakfast</b><span>Named by guests</span></div>
+    <div class="dish" data-img="img/gm05.jpg"><b>Something sweet</b><span>With cream</span></div>
+    <div class="dish" data-img="img/gm03.jpg"><b>Chicken burger</b><span>A generous serving</span></div>
+    <h3>To drink</h3>
+    <div class="dish" data-img="img/gm06.jpg"><b>Coffee</b><span>Hot drinks and more</span></div>
+    <div class="dish" data-img="img/gm04.jpg"><b>Takeaways</b><span>For the road</span></div>
+  </div>
+</section>
+
+<section class="voices hs" id="voices">
+  <div class="hs-sticky">
+    <div class="hs-track">
+      <div class="tot"><span>Google reviews</span><b>4.3</b><p>594 reviews, and the pies come up most.</p></div>
+      <article class="rv"><div class="s">★★★★★</div><p>&ldquo;Very friendly staff and very good coffee and food. I really enjoyed the handmade pie.&rdquo;</p><small>Hermione Le</small></article>
+      <article class="rv"><div class="s">★★★★★</div><p>&ldquo;Pies are made on premises and popular.&rdquo;</p><small>Lorraine Clarke</small></article>
+      <article class="rv"><div class="s">★★★★★</div><p>&ldquo;Staff are friendly and efficient...On a nice day there is ample seating outside.&rdquo;</p><small>Lorraine Clarke</small></article>
+      <article class="rv"><div class="s">★★★★★</div><p>&ldquo;Food are all well prepared and nicely presented. A good Pitstop for a nice all day breakkie.&rdquo;</p><small>Jonathan Lam</small></article>
+    </div>
+  </div>
+</section>
+
+<section class="stop" id="visit">
+  <div><p class="sm">Stop in</p><h2>Pull in <em>on Vogel Street.</em></h2><p style="max-width:420px">A pitstop in Woodville, with seating inside and out.</p></div>
+  <div class="panel glass">
+    <p class="ad">71 Vogel Street, Woodville 4920</p>
+    <p class="op" id="openNow">Opens at 6:30 am</p>
+    <p class="nt">Hours can change over the holidays, so call before you set out.</p>
+    <a class="hl" href="tel:+6463765566">Call 06 376 5566</a>
+  </div>
+</section>
+<footer class="foot">Wind Farm Cafe &middot; Woodville</footer>
+
+<script src="../fx/fx.js"></script>
+</body>
+</html>
