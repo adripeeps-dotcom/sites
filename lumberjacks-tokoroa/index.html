@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="en">
+<head><meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lumberjacks Coffee &amp; Eatery · Bridge Street, Tokoroa</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Albert+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../fx/fx.css">
+<style>
+:root{--night:#161d29;--slate:#222c3c;--oak:#b8875a;--oakhi:#d6ac7f;--chili:#a3412f;--rice:#f2ece1;--paper:#faf6ee;--soot:#11161f;--mist:#c9c2b4}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--night);color:var(--paper);font:300 17px/1.72 'Albert Sans',system-ui,sans-serif;overflow-x:clip}
+img{display:block;max-width:100%}
+.serif{font-family:'Gowun Batang',Georgia,serif}
+.kick{display:inline-block;font-size:11.5px;font-weight:400;letter-spacing:.34em;text-transform:uppercase;color:var(--oakhi)}
+.kick:before{content:"";display:inline-block;width:28px;height:1px;background:currentColor;vertical-align:middle;margin-right:12px;opacity:.7}
+.btnline{display:inline-block;padding:11px 26px;border:1px solid currentColor;border-radius:1px;font-size:11.5px;font-weight:500;letter-spacing:.28em;text-transform:uppercase;color:inherit;text-decoration:none;transition:background .3s,color .3s}
+.btnline:hover{background:var(--oak);color:var(--soot);border-color:var(--oak)}
+
+.pane{position:sticky;top:0;min-height:100vh;overflow:hidden;transform-origin:50% 12%;will-change:transform}
+.pane .veil{position:absolute;inset:0;background:var(--soot);opacity:calc(var(--sink,0)*.55);pointer-events:none;z-index:20}
+
+/* 1 : sign on Bridge Street */
+.lj-open{display:flex;align-items:stretch;background:var(--night)}
+.lj-open .shot{position:absolute;inset:0 0 0 38%}
+.lj-open .shot img{width:100%;height:100%;object-fit:cover;filter:saturate(.92) contrast(1.02);animation:slowpan 30s ease-in-out infinite alternate}
+.lj-open .shot:before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,var(--night) 0%,rgba(22,29,41,.55) 28%,rgba(22,29,41,0) 60%)}
+@keyframes slowpan{from{transform:scale(1.04)}to{transform:scale(1.13) translate(2%,-1.5%)}}
+.lj-open .words{position:relative;z-index:3;align-self:center;padding:14vh 0 16vh 7vw;max-width:720px}
+.lj-open h1{font-family:'Gowun Batang',serif;font-weight:700;font-size:clamp(58px,8.4vw,138px);line-height:.92;letter-spacing:-.01em;margin:24px 0 8px}
+.lj-open h1 small{display:block;font-size:.3em;font-weight:400;letter-spacing:.18em;text-transform:uppercase;color:var(--mist);margin-top:18px}
+.lj-open .lede{max-width:440px;margin:24px 0 34px;color:#ddd5c6}
+.seal{position:absolute;z-index:4;right:6vw;top:10vh;width:150px;height:150px}
+.seal svg{width:100%;height:100%;animation:turn 26s linear infinite}
+.seal text{font:400 10.5px 'Albert Sans';letter-spacing:3.4px;text-transform:uppercase;fill:var(--paper)}
+.seal .mid{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.seal .mid b{font-family:'Gowun Batang';font-size:42px;line-height:1;font-weight:700}
+.seal .mid i{font-style:normal;font-size:10px;letter-spacing:.3em;color:var(--oakhi);margin-top:4px}
+@keyframes turn{to{transform:rotate(360deg)}}
+.ticker{position:absolute;z-index:5;left:0;right:0;bottom:0;border-top:1px solid rgba(250,246,238,.18);background:rgba(17,22,31,.72);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);overflow:hidden;white-space:nowrap}
+.ticker div{display:inline-block;padding:14px 0;animation:roll 38s linear infinite}
+.ticker span{font-size:12.5px;font-weight:300;letter-spacing:.3em;text-transform:uppercase;color:#e5dccb;padding:0 26px}
+.ticker span:after{content:"·";margin-left:52px;color:var(--oak)}
+@keyframes roll{to{transform:translateX(-50%)}}
+
+/* 2 : the kitchen */
+.lj-story{background:var(--rice);color:var(--soot);display:grid;grid-template-columns:.95fr 1.05fr;gap:5vw;align-items:center;padding:12vh 7vw}
+.lj-story .kick{color:var(--chili)}
+.lj-story h2{font-family:'Gowun Batang',serif;font-weight:400;font-size:clamp(44px,5.6vw,92px);line-height:1.02;margin:18px 0 26px;color:var(--night)}
+.lj-story h2 em{font-style:normal;color:var(--chili)}
+.lj-story p{max-width:500px;color:#3b4150}
+.lj-story blockquote{margin-top:34px;padding:24px 28px;background:var(--paper);border:1px solid rgba(22,29,41,.14);border-radius:3px;box-shadow:0 18px 40px rgba(22,29,41,.08);font-family:'Gowun Batang';font-size:clamp(20px,1.8vw,26px);line-height:1.4;max-width:520px}
+.lj-story blockquote cite{display:block;margin-top:14px;font:400 11px 'Albert Sans';font-style:normal;letter-spacing:.28em;text-transform:uppercase;color:#7b7466}
+.trio{position:relative;height:76vh;min-height:540px}
+.trio figure{position:absolute;overflow:hidden;border-radius:3px;box-shadow:0 30px 60px rgba(22,29,41,.22)}
+.trio img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s}
+.trio figure:hover img{transform:scale(1.06)}
+.trio .t1{left:6%;top:0;width:56%;height:62%}
+.trio .t2{right:0;top:20%;width:40%;height:46%;outline:1px solid rgba(22,29,41,.2);outline-offset:8px}
+.trio .t3{left:22%;bottom:0;width:46%;height:34%}
+.trio figcaption{position:absolute;left:12px;bottom:10px;font-size:10.5px;letter-spacing:.26em;text-transform:uppercase;color:var(--paper);text-shadow:0 1px 8px rgba(0,0,0,.6)}
+
+/* 3 : the counter list */
+.lj-menu{background:var(--slate);padding:11vh 7vw;display:grid;grid-template-columns:.8fr 1.2fr;gap:6vw;align-items:center}
+.lj-menu h2{font-family:'Gowun Batang',serif;font-weight:400;font-size:clamp(46px,5.8vw,96px);line-height:1;margin:18px 0 22px}
+.lj-menu h2 em{font-style:normal;color:var(--oakhi)}
+.lj-menu .aside{color:var(--mist);max-width:360px}
+.lj-menu .aside small{display:block;margin-top:26px;font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:rgba(201,194,180,.6)}
+.dishes{list-style:none;position:relative;counter-reset:d}
+.dishes li{counter-increment:d;display:grid;grid-template-columns:54px 1fr auto;align-items:baseline;gap:14px;padding:19px 0;border-bottom:1px solid rgba(250,246,238,.16);cursor:default;transition:color .3s,padding .3s}
+.dishes li:first-child{border-top:1px solid rgba(250,246,238,.16)}
+.dishes li:before{content:counter(d,decimal-leading-zero);font-size:11px;letter-spacing:.2em;color:var(--oak)}
+.dishes li b{font-family:'Gowun Batang';font-weight:400;font-size:clamp(24px,2.5vw,36px);line-height:1.1}
+.dishes li span{font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:rgba(242,236,225,.55);text-align:right}
+.dishes li:hover{color:var(--oakhi);padding-left:10px}
+.dishes .float{position:absolute;width:250px;height:250px;object-fit:cover;border-radius:50%;border:1px solid rgba(250,246,238,.4);pointer-events:none;opacity:0;transform:translate(-50%,-115%) scale(.85);transition:opacity .3s,transform .4s;z-index:6;box-shadow:0 24px 50px rgba(0,0,0,.4)}
+.dishes .float.on{opacity:1;transform:translate(-50%,-115%) scale(1)}
+
+/* 4 : the pass (drag) */
+.lj-pass{background:var(--soot);display:flex;flex-direction:column;justify-content:center;padding:10vh 0}
+.lj-pass header{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;padding:0 7vw;margin-bottom:36px}
+.lj-pass h2{font-family:'Gowun Batang',serif;font-weight:400;font-size:clamp(42px,5vw,82px);line-height:1;margin-top:14px}
+.lj-pass h2 em{font-style:normal;color:var(--chili)}
+.lj-pass header p{font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:var(--mist)}
+.strip{display:flex;gap:18px;overflow-x:auto;padding:0 7vw 14px;cursor:grab;scrollbar-width:none;scroll-snap-type:x proximity}
+.strip::-webkit-scrollbar{display:none}
+.strip.hold{cursor:grabbing;scroll-snap-type:none}
+.strip div{flex:0 0 min(26vw,360px);height:60vh;min-height:360px;position:relative;overflow:hidden;border-radius:3px;scroll-snap-align:start;border:1px solid rgba(250,246,238,.12)}
+.strip div.wide{flex-basis:min(42vw,600px)}
+.strip img{width:100%;height:100%;object-fit:cover;pointer-events:none}
+.strip p{position:absolute;inset:auto 0 0 0;padding:40px 16px 13px;font-size:10.5px;letter-spacing:.28em;text-transform:uppercase;background:linear-gradient(transparent,rgba(17,22,31,.88))}
+
+/* 5 : guest notes */
+.lj-notes{background:var(--paper);color:var(--soot);padding:11vh 7vw;display:flex;flex-direction:column;justify-content:center}
+.lj-notes .top{display:flex;align-items:center;gap:30px;margin-bottom:46px;flex-wrap:wrap}
+.lj-notes .score{font-family:'Gowun Batang';font-weight:700;font-size:clamp(80px,10vw,150px);line-height:.85;color:var(--night)}
+.lj-notes .top div span{display:block;font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:#6e6759}
+.lj-notes .stars{color:var(--chili);letter-spacing:.24em;font-size:19px}
+.board{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.board article{background:#fff;border:1px solid rgba(22,29,41,.12);border-radius:2px;padding:28px 26px 24px;box-shadow:0 14px 34px rgba(22,29,41,.08);transform:rotate(var(--r,0deg));transition:transform .4s,box-shadow .4s}
+.board article:nth-child(1){--r:-1.6deg}.board article:nth-child(2){--r:1.2deg}.board article:nth-child(3){--r:-.6deg}.board article:nth-child(4){--r:.9deg}.board article:nth-child(5){--r:-1.1deg}.board article:nth-child(6){--r:1.5deg}
+.board article:hover{transform:rotate(0) translateY(-6px);box-shadow:0 22px 44px rgba(22,29,41,.14)}
+.board p{font-family:'Gowun Batang';font-size:19px;line-height:1.5}
+.board cite{display:block;margin-top:16px;font:400 10.5px 'Albert Sans';font-style:normal;letter-spacing:.26em;text-transform:uppercase;color:var(--chili)}
+
+/* 6 : visit */
+.lj-visit{background:var(--night);display:grid;grid-template-columns:1fr 1fr;min-height:100vh}
+.lj-visit .pic{position:relative;overflow:hidden}
+.lj-visit .pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.lj-visit .card{padding:12vh 7vw;display:flex;flex-direction:column;justify-content:center}
+.lj-visit h2{font-family:'Gowun Batang',serif;font-weight:400;font-size:clamp(42px,4.8vw,78px);line-height:1.04;margin:16px 0 26px}
+.lj-visit h2 em{font-style:normal;color:var(--oakhi)}
+.hrs{list-style:none;margin:6px 0 24px;max-width:430px}
+.hrs li{display:flex;justify-content:space-between;gap:20px;padding:11px 0;border-bottom:1px solid rgba(250,246,238,.14);font-size:15px}
+.hrs li b{font-weight:400;color:var(--mist)}
+.lj-visit .addr{font-size:19px;margin-bottom:4px}
+.lj-visit .tel{color:var(--mist);margin-bottom:6px}
+.lj-visit .note{font-size:13px;color:rgba(201,194,180,.7);margin:6px 0 30px;max-width:420px}
+.lj-visit .sign{margin-top:46px;font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:rgba(201,194,180,.55)}
+
+@media (max-width:820px){
+  body{font-size:16px}
+  .pane{position:relative;min-height:auto;transform:none!important}
+  .pane .veil{display:none}
+  .lj-open{min-height:100svh;flex-direction:column}
+  .lj-open .shot{inset:0}
+  .lj-open .shot:before{background:linear-gradient(180deg,rgba(22,29,41,.25) 0%,rgba(22,29,41,.55) 45%,var(--night) 92%)}
+  .lj-open .words{align-self:flex-end;margin-top:auto;padding:0 22px 92px}
+  .lj-open h1{font-size:clamp(48px,14vw,72px)}
+  .seal{width:104px;height:104px;right:18px;top:18px}
+  .seal .mid b{font-size:30px}
+  .seal text{font-size:9.5px}
+  .lj-story,.lj-menu{grid-template-columns:1fr;padding:70px 22px;gap:40px}
+  .trio{height:118vw;min-height:0}
+  .lj-pass{padding:70px 0}
+  .lj-pass header{flex-direction:column;align-items:flex-start;padding:0 22px;gap:10px}
+  .strip{padding:0 22px 12px}
+  .strip div,.strip div.wide{flex-basis:76vw;height:96vw;min-height:0}
+  .dishes li{grid-template-columns:38px 1fr;row-gap:2px}
+  .dishes li span{grid-column:2;text-align:left}
+  .dishes .float{display:none}
+  .lj-notes{padding:70px 22px}
+  .board{grid-template-columns:1fr;gap:18px}
+  .lj-visit{grid-template-columns:1fr;min-height:0}
+  .lj-visit .pic{height:70vw}
+  .lj-visit .card{padding:56px 22px 110px}
+}
+</style>
+</head>
+<body data-book="book.html" data-pvlabel="A preview made for Lumberjacks Coffee &amp; Eatery">
+
+<section class="pane lj-open">
+  <div class="shot"><img src="img/gm03.jpg" alt="Golden Korean fried chicken on a blue rimmed plate"></div>
+  <div class="words">
+    <span class="kick">Coffee &amp; Eatery · Tokoroa</span>
+    <h1 class="split">Lumberjacks<small>Korean kitchen on Bridge Street</small></h1>
+    <p class="lede">Crispy K chicken, bibimbap, bulgogi and katsu, cooked to order behind a timber counter in the middle of town.</p>
+    <a class="btnline" href="#counter">See the counter</a>
+  </div>
+  <div class="seal">
+    <svg viewBox="0 0 150 150"><defs><path id="ring" d="M75,75 m-58,0 a58,58 0 1,1 116,0 a58,58 0 1,1 -116,0"/></defs><circle cx="75" cy="75" r="72" fill="rgba(17,22,31,.55)" stroke="rgba(214,172,127,.6)" stroke-width="1"/><text><textPath href="#ring">136 Google reviews · Bridge Street · Tokoroa ·</textPath></text></svg>
+    <div class="mid"><b>4.8</b><i>★★★★★</i></div>
+  </div>
+  <div class="ticker"><div>
+    <span>Korean fried chicken</span><span>Bibimbap</span><span>Bulgogi on rice</span><span>Chicken katsu</span><span>Kimchi chicken</span><span>Udon &amp; dumplings</span><span>Chicken nibbles</span><span>Coffee</span>
+    <span>Korean fried chicken</span><span>Bibimbap</span><span>Bulgogi on rice</span><span>Chicken katsu</span><span>Kimchi chicken</span><span>Udon &amp; dumplings</span><span>Chicken nibbles</span><span>Coffee</span>
+  </div></div>
+  <div class="veil"></div>
+</section>
+
+<section class="pane lj-story">
+  <div class="trio">
+    <figure class="t1"><img src="img/gm02.jpg" alt="Bibimbap with vegetables, mince and red sauce"><figcaption>Bibimbap</figcaption></figure>
+    <figure class="t2"><img src="img/gm09.jpg" alt="The Lumberjacks timber counter and coffee board"><figcaption>The counter</figcaption></figure>
+    <figure class="t3"><img src="img/gm05.jpg" alt="Bulgogi beef on rice with cabbage"><figcaption>Bulgogi</figcaption></figure>
+  </div>
+  <div data-reveal>
+    <span class="kick">The kitchen</span>
+    <h2>Seoul comfort, <em>small town</em> heart</h2>
+    <p>A roomy dining room with big tables, a coffee board on the counter and a menu of Korean favourites. Road trippers stop in on the way through and keep coming back.</p>
+    <blockquote>&ldquo;Surprised to find a very good Korean restaurant in a relatively small town.&rdquo;<cite>Charred Lamb · Google review</cite></blockquote>
+  </div>
+  <div class="veil"></div>
+</section>
+
+<section class="pane lj-menu" id="counter">
+  <div class="aside" data-reveal>
+    <span class="kick">From the counter</span>
+    <h2>Crisp, saucy, <em>made to order</em></h2>
+    <p>Hover a dish to see it. The sauce on the chicken comes on the side, so you can have it just how you like it.</p>
+    <small>Dishes named by guests and seen in their photos · ask at the counter for today&rsquo;s full menu</small>
+  </div>
+  <ul class="dishes hoverlist" data-reveal>
+    <li data-img="img/gm03.jpg"><b>Korean fried chicken</b><span>Juicy &amp; crispy</span></li>
+    <li data-img="img/gm01.jpg"><b>Kimchi chicken</b><span>House favourite</span></li>
+    <li data-img="img/gm02.jpg"><b>Bibimbap</b><span>Fresh vegetables</span></li>
+    <li data-img="img/gm05.jpg"><b>Bulgogi on rice</b><span>Sliced BBQ beef</span></li>
+    <li data-img="img/gm06.jpg"><b>Chicken katsu</b><span>On rice</span></li>
+    <li data-img="img/gm07.jpg"><b>Stir-fry udon &amp; dumplings</b><span>Noodles</span></li>
+    <li data-img="img/gm08.jpg"><b>Chicken nibbles &amp; chips</b><span>Crispy</span></li>
+  </ul>
+  <div class="veil"></div>
+</section>
+
+<section class="pane lj-pass">
+  <header data-reveal>
+    <div><span class="kick">Off the pass</span><h2>Bowls, plates, <em>a little heat</em></h2></div>
+    <p>Drag to look around</p>
+  </header>
+  <div class="strip" id="strip">
+    <div class="wide"><img src="img/gm04.jpg" alt="Spicy chicken bowl with cabbage"><p>Spicy chicken bowl</p></div>
+    <div><img src="img/gm06.jpg" alt="Chicken katsu with sauce and mayo"><p>Chicken katsu</p></div>
+    <div><img src="img/gm01.jpg" alt="Kimchi chicken on a white plate"><p>Kimchi chicken</p></div>
+    <div class="wide"><img src="img/gm07.jpg" alt="Soup, noodles and fried chicken on the table"><p>A table for two</p></div>
+    <div><img src="img/gm00.jpg" alt="The Lumberjacks shopfront on Bridge Street"><p>43 Bridge Street</p></div>
+    <div><img src="img/gm08.jpg" alt="Chicken nibbles with chips and slaw"><p>Nibbles &amp; chips</p></div>
+  </div>
+  <div class="veil"></div>
+</section>
+
+<section class="pane lj-notes">
+  <div class="top" data-reveal>
+    <div class="score">4.8</div>
+    <div><div class="stars">★★★★★</div><span>136 reviews on Google</span></div>
+  </div>
+  <div class="board">
+    <article data-reveal><p>&ldquo;Absolutely must do when driving through town. Lovely staff and amazing food.&rdquo;</p><cite>Ben Akers</cite></article>
+    <article data-reveal><p>&ldquo;Chicken Katsu here is awesome, as are the Bibimbap. Delicious kimchi on Rice too.&rdquo;</p><cite>won joung</cite></article>
+    <article data-reveal><p>&ldquo;K chicken is crispy and yummy. Taste of heaven&rdquo;</p><cite>hoil lee</cite></article>
+    <article data-reveal><p>&ldquo;The inside is spacious, nice vibe, with some big tables, good for a group of people travelling...&rdquo;</p><cite>Charred Lamb</cite></article>
+    <article data-reveal><p>&ldquo;Best thing is sauce of the chicken is put separately in case you find out you dont like the sauce...&rdquo;</p><cite>Bowie Vu</cite></article>
+    <article data-reveal><p>&ldquo;They also have the most tasty Crispy Chicken Nibbles I've ever tried!&rdquo;</p><cite>won joung</cite></article>
+  </div>
+  <div class="veil"></div>
+</section>
+
+<section class="pane lj-visit" id="visit">
+  <div class="pic"><img src="img/gm00.jpg" alt="Lumberjacks Coffee and Eatery shopfront"></div>
+  <div class="card" data-reveal>
+    <span class="kick">Come in</span>
+    <h2>Find us on <em>Bridge Street</em></h2>
+    <p class="addr">43 Bridge Street, Tokoroa 3420</p>
+    <p class="tel">07 886 6888</p>
+    <ul class="hrs">
+      <li><b>Tuesday to Friday</b><span>10 am to 3 pm · 4 to 7:30 pm</span></li>
+      <li><b>Sunday</b><span>Closed</span></li>
+    </ul>
+    <p class="note">Hours shift over the holidays, so check the listing before you set out.</p>
+    <a class="btnline" href="https://www.google.com/maps/search/Lumberjacks+Coffee+Eatery+43+Bridge+Street+Tokoroa">Directions</a>
+    <p class="sign">Lumberjacks Coffee &amp; Eatery · Tokoroa</p>
+  </div>
+</section>
+
+<script src="../fx/fx.js"></script>
+<script>
+(() => {
+  const small = () => matchMedia('(max-width:820px)').matches;
+  const panes = [...document.querySelectorAll('.pane')];
+  const fit = () => panes.forEach(p => p.style.top = small() ? '' : Math.min(0, innerHeight - p.offsetHeight) + 'px');
+  const step = () => {
+    if (small()) return;
+    for (let i = 0; i < panes.length - 1; i++) {
+      const top = panes[i + 1].getBoundingClientRect().top;
+      const s = Math.max(0, Math.min(1, (innerHeight - top) / innerHeight));
+      panes[i].style.setProperty('--sink', s.toFixed(3));
+      panes[i].style.transform = 'scale(' + (1 - s * .06).toFixed(4) + ')';
+    }
+  };
+  fit(); step();
+  addEventListener('resize', () => { fit(); step(); });
+  addEventListener('load', () => { fit(); step(); });
+  addEventListener('scroll', step, { passive: true });
+  const st = document.getElementById('strip'); let down = false, x0 = 0, s0 = 0;
+  st.addEventListener('pointerdown', e => { if (e.pointerType !== 'mouse') return; down = true; x0 = e.clientX; s0 = st.scrollLeft; st.classList.add('hold'); });
+  addEventListener('pointerup', () => { down = false; st.classList.remove('hold'); });
+  addEventListener('pointermove', e => { if (down) st.scrollLeft = s0 - (e.clientX - x0); });
+})();
+</script>
+</body>
+</html>
