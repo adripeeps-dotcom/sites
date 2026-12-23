@@ -1,0 +1,305 @@
+<!doctype html>
+<html lang="en">
+<head><meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Shire Cafe · in the old hall, Napier Street, St Arnaud</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Display:ital,wght@0,400;0,700;0,900;1,300;1,400&family=Plus+Jakarta+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../fx/fx.css">
+<style>
+:root{--hall:#344a3d;--hall-d:#25352c;--sage:#a9bba4;--brick:#8a3f2f;--brick-l:#b8664f;--oat:#f2ece0;--paper:#faf7f0;--timber:#8d6a4a;--soot:#1c221e;--gild:#c9a867}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--soot);font-family:'Plus Jakarta Sans',system-ui,sans-serif;font-weight:300;line-height:1.75;overflow-x:clip}
+img{display:block;max-width:100%}
+.serif{font-family:'Noto Serif Display',Georgia,serif}
+.kick{font-size:11.5px;letter-spacing:.34em;text-transform:uppercase;font-weight:400}
+.btn{display:inline-block;padding:12px 26px;border:1px solid currentColor;border-radius:2px;font-size:11.5px;letter-spacing:.28em;text-transform:uppercase;font-weight:500;color:inherit;text-decoration:none;transition:background .35s,color .35s,border-color .35s}
+.btn:hover{background:var(--gild);border-color:var(--gild);color:var(--hall-d)}
+
+/* top bar */
+.bar{position:fixed;top:0;left:0;right:0;z-index:60;display:flex;align-items:center;justify-content:space-between;padding:18px 4.5vw;color:var(--oat);mix-blend-mode:normal;transition:background .4s,padding .4s}
+.bar.solid{background:rgba(37,53,44,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);padding:12px 4.5vw;border-bottom:1px solid rgba(201,168,103,.25)}
+.bar .mk{font-family:'Noto Serif Display',serif;font-style:italic;font-size:22px;letter-spacing:.01em}
+.bar ul{display:flex;gap:34px;list-style:none}
+.bar a{color:inherit;text-decoration:none;font-size:11.5px;letter-spacing:.28em;text-transform:uppercase;font-weight:400}
+
+/* hero: the hall-green ground */
+.hero{position:relative;min-height:100vh;background:var(--hall);color:var(--oat);overflow:hidden;display:grid;grid-template-columns:1.15fr .85fr;align-items:center;padding:120px 0 90px 6vw}
+.hero:before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 20% 110%,rgba(138,63,47,.28),transparent 55%),repeating-linear-gradient(90deg,rgba(255,255,255,.025) 0 1px,transparent 1px 120px);pointer-events:none}
+.halo{position:absolute;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,rgba(201,168,103,.32),rgba(201,168,103,0) 65%);left:0;top:0;transform:translate(-50%,-50%);pointer-events:none;z-index:1;transition:opacity .4s;filter:blur(10px)}
+.hero .copy{position:relative;z-index:3}
+.hero .kick{color:var(--gild);display:block;margin-bottom:18px}
+.hero h1{font-family:'Noto Serif Display',serif;font-weight:900;font-size:clamp(84px,13.5vw,236px);line-height:.84;letter-spacing:-.035em;--foodsize:480px}
+.hero h1 small{display:block;font-size:.3em;font-weight:400;font-style:italic;letter-spacing:0;color:var(--sage);margin-bottom:.1em}
+.hero .sub{font-family:'Noto Serif Display',serif;font-style:italic;font-weight:300;font-size:clamp(21px,2vw,29px);line-height:1.35;max-width:520px;margin:24px 0 30px;color:#e7e0cf}
+.plate{position:absolute;z-index:2;right:-15vw;top:50%;width:min(62vw,820px);aspect-ratio:1;margin-top:calc(min(62vw,820px)/-2);border-radius:50%;overflow:hidden;box-shadow:0 40px 90px rgba(10,16,12,.55),0 0 0 1px rgba(201,168,103,.35),0 0 0 22px rgba(242,236,224,.05);animation:turn 70s linear infinite}
+.plate img{width:100%;height:100%;object-fit:cover;transform:scale(1.25)}
+@keyframes turn{to{transform:rotate(360deg)}}
+.seal{position:absolute;z-index:4;right:41%;top:62%;width:150px;height:150px}
+.seal svg{width:100%;height:100%;animation:spin 22s linear infinite}
+.seal text{font:400 10.5px 'Plus Jakarta Sans';letter-spacing:.32em;fill:var(--oat);text-transform:uppercase}
+.seal .core{position:absolute;inset:30px;border-radius:50%;background:var(--brick);border:1px solid rgba(242,236,224,.5);display:flex;flex-direction:column;align-items:center;justify-content:center;color:var(--oat)}
+.seal .core b{font-family:'Noto Serif Display',serif;font-size:38px;font-weight:700;line-height:1}
+.seal .core span{font-size:9px;letter-spacing:.22em;text-transform:uppercase;margin-top:4px}
+.card{position:relative;z-index:4;margin-top:34px;width:max-content;display:flex;gap:34px;padding:16px 26px;border-radius:3px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#ece5d3}
+.card b{display:block;font-weight:500;color:var(--gild);font-size:10px;letter-spacing:.3em;margin-bottom:2px}
+
+/* hairline ticker */
+.marq{background:var(--oat);color:var(--hall);border-top:1px solid rgba(52,74,61,.3);border-bottom:1px solid rgba(52,74,61,.3);padding:14px 0}
+.marq span{font-size:13px;letter-spacing:.32em;text-transform:uppercase;font-weight:300;padding:0 26px}
+.marq i{font-style:normal;color:var(--brick-l)}
+
+/* statement */
+.state{padding:15vh 7vw 12vh;display:grid;grid-template-columns:1.25fr 1fr;gap:6vw;align-items:end}
+.state h2{font-family:'Noto Serif Display',serif;font-weight:900;font-size:clamp(58px,8.4vw,150px);line-height:.9;letter-spacing:-.03em;color:var(--hall)}
+.state h2 em{font-weight:300;font-style:italic;color:var(--brick)}
+.state blockquote{font-family:'Noto Serif Display',serif;font-style:italic;font-weight:300;font-size:clamp(24px,2.3vw,34px);line-height:1.3;border-top:1px solid var(--timber);padding-top:26px}
+.state cite{display:block;margin-top:16px;font:400 11px 'Plus Jakarta Sans';letter-spacing:.3em;text-transform:uppercase;font-style:normal;color:var(--timber)}
+.state p.lede{grid-column:1/-1;max-width:640px;font-size:17px;color:#46504a}
+
+/* collage of the hall */
+.hallgrid{position:relative;display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:9vw;gap:16px;padding:0 6vw 14vh}
+.hallgrid figure{position:relative;overflow:hidden;border-radius:3px;box-shadow:0 18px 50px rgba(28,34,30,.16)}
+.hallgrid img{width:100%;height:100%;object-fit:cover;transition:transform 1.4s cubic-bezier(.2,.8,.2,1)}
+.hallgrid figure:hover img{transform:scale(1.06)}
+.hallgrid figcaption{position:absolute;left:14px;bottom:12px;font-size:10.5px;letter-spacing:.28em;text-transform:uppercase;color:#fff;text-shadow:0 1px 8px rgba(0,0,0,.6)}
+.g1{grid-column:1/7;grid-row:span 4}.g2{grid-column:7/13;grid-row:span 3}.g3{grid-column:7/10;grid-row:span 3}.g4{grid-column:10/13;grid-row:span 3}.g5{grid-column:2/7;grid-row:span 2}
+.bigword{position:absolute;z-index:3;left:5vw;top:42%;font-family:'Noto Serif Display',serif;font-weight:900;font-size:clamp(70px,11vw,200px);line-height:1;color:transparent;-webkit-text-stroke:1px var(--paper);pointer-events:none;letter-spacing:-.03em}
+
+/* the counter (menu) */
+.counter{background:var(--hall-d);color:var(--oat);padding:14vh 7vw}
+.counter .head{display:flex;justify-content:space-between;align-items:end;gap:5vw;margin-bottom:60px;flex-wrap:wrap}
+.counter h2{font-family:'Noto Serif Display',serif;font-weight:900;font-size:clamp(56px,7.6vw,132px);line-height:.9;letter-spacing:-.03em}
+.counter h2 em{font-weight:300;font-style:italic;color:var(--gild)}
+.counter .head p{max-width:400px;color:#cfd6cb}
+.groups{display:grid;grid-template-columns:repeat(4,1fr);gap:3.4vw}
+.grp h3{font-size:11.5px;letter-spacing:.34em;text-transform:uppercase;font-weight:400;color:var(--gild);padding-bottom:14px;border-bottom:1px solid rgba(201,168,103,.45);margin-bottom:6px}
+.grp ul{list-style:none}
+.grp li{padding:15px 0;border-bottom:1px solid rgba(242,236,224,.12);transition:padding .35s,color .35s}
+.grp li:hover{padding-left:10px;color:var(--gild)}
+.grp li b{display:block;font-family:'Noto Serif Display',serif;font-weight:400;font-size:clamp(21px,1.7vw,27px);line-height:1.15}
+.grp li span{font-size:12.5px;color:#b5beb1}
+.counter .note{margin-top:40px;font-size:11.5px;letter-spacing:.24em;text-transform:uppercase;color:rgba(242,236,224,.5)}
+
+/* winter warmth */
+.warm{display:grid;grid-template-columns:1fr 1fr;min-height:92vh;background:var(--oat)}
+.warm .pic{position:relative;overflow:hidden}
+.warm .pic img{position:absolute;inset:-8% 0;width:100%;height:116%;object-fit:cover}
+.warm .txt{padding:13vh 6vw;display:flex;flex-direction:column;justify-content:center}
+.warm h2{font-family:'Noto Serif Display',serif;font-weight:900;font-size:clamp(48px,5.6vw,96px);line-height:.92;letter-spacing:-.025em;color:var(--brick);margin:14px 0 26px}
+.warm h2 em{font-weight:300;font-style:italic;color:var(--hall)}
+.warm .kick{color:var(--timber)}
+.warm p{max-width:470px;color:#4a514c}
+.warm .tags{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
+.warm .tags span{border:1px solid rgba(52,74,61,.4);border-radius:2px;padding:7px 14px;font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--hall)}
+
+/* reviews */
+.voices{padding:14vh 0 12vh;background:var(--paper)}
+.voices .top{display:flex;align-items:end;justify-content:space-between;gap:4vw;padding:0 7vw;margin-bottom:46px;flex-wrap:wrap}
+.voices h2{font-family:'Noto Serif Display',serif;font-weight:900;font-size:clamp(50px,6.4vw,112px);line-height:.9;letter-spacing:-.03em;color:var(--hall)}
+.voices h2 em{font-weight:300;font-style:italic;color:var(--brick)}
+.score{display:flex;align-items:center;gap:18px}
+.score b{font-family:'Noto Serif Display',serif;font-size:84px;font-weight:700;line-height:.9;color:var(--brick)}
+.score span{font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:#5d655f;line-height:1.7}
+.rail{display:flex;gap:22px;overflow-x:auto;padding:6px 7vw 20px;scroll-snap-type:x mandatory;scrollbar-width:none}
+.rail::-webkit-scrollbar{display:none}
+.rv{flex:0 0 min(400px,80vw);scroll-snap-align:start;background:#fff;border:1px solid rgba(52,74,61,.16);border-radius:3px;padding:32px 30px;box-shadow:0 14px 38px rgba(28,34,30,.07);display:flex;flex-direction:column;justify-content:space-between;transition:transform .4s}
+.rv:hover{transform:translateY(-6px)}
+.rv .st{color:var(--gild);letter-spacing:.2em;font-size:13px}
+.rv p{font-family:'Noto Serif Display',serif;font-weight:300;font-size:21px;line-height:1.4;margin:16px 0 22px}
+.rv small{font-size:11px;letter-spacing:.26em;text-transform:uppercase;color:var(--timber)}
+
+/* visit */
+.visit{position:relative;min-height:90vh;display:flex;align-items:center;padding:12vh 7vw;color:var(--oat);overflow:hidden}
+.visit .bg{position:absolute;inset:0}
+.visit .bg img{width:100%;height:100%;object-fit:cover}
+.visit .bg:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(28,38,32,.92),rgba(28,38,32,.55) 60%,rgba(28,38,32,.3))}
+.panel{position:relative;z-index:2;max-width:560px;padding:46px 44px;border-radius:4px}
+.panel h2{font-family:'Noto Serif Display',serif;font-weight:900;font-size:clamp(46px,5vw,84px);line-height:.92;letter-spacing:-.025em;margin:12px 0 26px}
+.panel h2 em{font-weight:300;font-style:italic;color:var(--gild)}
+.panel .kick{color:var(--gild)}
+.panel dl{display:grid;grid-template-columns:auto 1fr;gap:12px 28px;font-size:15px;margin-bottom:32px}
+.panel dt{font-size:10.5px;letter-spacing:.3em;text-transform:uppercase;color:var(--gild);padding-top:4px}
+.panel .btns{display:flex;gap:14px;flex-wrap:wrap}
+.foot{background:var(--soot);color:#9aa39c;text-align:center;padding:40px 20px 100px;font-size:11.5px;letter-spacing:.22em;text-transform:uppercase}
+.foot .serif{display:block;font-size:30px;letter-spacing:0;text-transform:none;font-style:italic;color:var(--oat);margin-bottom:10px}
+
+/* phones */
+@media (max-width:820px){
+  .bar ul{display:none}
+  .hero{grid-template-columns:1fr;padding:110px 7vw 40px;min-height:auto;align-content:start}
+  .hero h1{font-size:25vw;--foodsize:520px}
+  .hero .sub{font-size:20px}
+  .plate{position:relative;right:auto;top:auto;width:84vw;margin:34px auto 0}
+  .seal{position:relative;right:auto;bottom:auto;width:118px;height:118px;margin:-64px 0 0 0}
+  .seal .core{inset:24px}.seal .core b{font-size:30px}
+  .card{flex-direction:column;gap:12px;margin-top:40px;width:auto}
+  .state{grid-template-columns:1fr;padding:11vh 7vw 8vh;gap:34px}
+  .state h2{font-size:17vw}
+  .hallgrid{grid-template-columns:1fr 1fr;grid-auto-rows:42vw;gap:10px;padding:0 5vw 10vh}
+  .g1,.g2{grid-column:1/-1;grid-row:span 1}.g3,.g4{grid-column:span 1;grid-row:span 1}.g5{grid-column:1/-1;grid-row:span 1}
+  .bigword{position:relative;left:auto;top:auto;grid-column:1/-1;-webkit-text-stroke:1px var(--hall);font-size:19vw;order:-1}
+  .counter{padding:10vh 7vw}
+  .counter h2{font-size:16vw}
+  .groups{grid-template-columns:1fr;gap:38px}
+  .warm{grid-template-columns:1fr}
+  .warm .pic{height:70vw}
+  .warm .txt{padding:9vh 7vw}
+  .voices .top{padding:0 7vw}
+  .score b{font-size:64px}
+  .visit{padding:10vh 5vw;min-height:auto}
+  .panel{padding:32px 24px}
+  .panel dl{grid-template-columns:1fr;gap:4px}
+  .panel dd{margin-bottom:12px}
+  .halo{display:none}
+}
+</style>
+</head>
+<body data-book="book.html" data-pvlabel="A preview made for The Shire Cafe">
+
+<header class="bar" id="bar">
+  <span class="mk">The Shire Cafe</span>
+  <ul><li><a href="#counter">The counter</a></li><li><a href="#hall">The hall</a></li><li><a href="#voices">Reviews</a></li><li><a href="#visit">Visit</a></li></ul>
+</header>
+
+<section class="hero" id="hero">
+  <div class="halo" id="halo"></div>
+  <div class="copy">
+    <span class="kick">8 Napier Street · St Arnaud, Victoria</span>
+    <h1><small>welcome to</small><span class="split foodtext" data-food="img/gm07.jpg">The Shire</span></h1>
+    <p class="sub">Big breakfasts, good coffee and a cabinet full of grab and go, served in the gorgeous old hall on Napier Street.</p>
+    <a class="btn" href="#counter" data-cursor="menu">See the counter</a>
+  <div class="card glass">
+      <div><b>Mon to Thu</b>6 AM to 3 PM</div>
+      <div><b>Sunday</b>8 AM to 2 PM</div>
+      <div><b>Call</b>0461 411 631</div>
+    </div>
+  </div>
+  <div class="plate" aria-hidden="true"><img src="img/gm07.jpg" alt=""></div>
+  <div class="seal">
+    <svg viewBox="0 0 150 150" aria-hidden="true"><defs><path id="ring" d="M75,75 m-60,0 a60,60 0 1,1 120,0 a60,60 0 1,1 -120,0"/></defs><text><textPath href="#ring">208 reviews · St Arnaud · Napier St ·</textPath></text></svg>
+    <div class="core"><b>4.5</b><span>★ Google</span></div>
+  </div>
+</section>
+
+<div class="marq"><div>
+  <span>Big breakfast</span><span><i>✦</i></span><span>Eggs benedict</span><span><i>✦</i></span><span>Thick pancakes</span><span><i>✦</i></span><span>Carrot cake</span><span><i>✦</i></span><span>Lemon tart</span><span><i>✦</i></span><span>Hot chocolate</span><span><i>✦</i></span><span>Grab and go</span><span><i>✦</i></span><span>Gluten free options</span><span><i>✦</i></span>
+  <span>Big breakfast</span><span><i>✦</i></span><span>Eggs benedict</span><span><i>✦</i></span><span>Thick pancakes</span><span><i>✦</i></span><span>Carrot cake</span><span><i>✦</i></span><span>Lemon tart</span><span><i>✦</i></span><span>Hot chocolate</span><span><i>✦</i></span><span>Grab and go</span><span><i>✦</i></span><span>Gluten free options</span><span><i>✦</i></span>
+</div></div>
+
+<section class="state">
+  <h2 data-reveal>Breakfast in <em>the old hall.</em></h2>
+  <blockquote data-reveal>“Nice Cafe in the old Hall love the styling and the set out, staff were very friendly...”<cite>Shane Ellis · Google review</cite></blockquote>
+  <p class="lede" data-reveal>Red brick and arched windows out front, timber ceilings and booths inside. Locals come in for the eggs and a coffee; travellers passing through St Arnaud stop for a pastry and a hot drink for the road.</p>
+</section>
+
+<section class="hallgrid" id="hall">
+  <span class="bigword" data-speed=".12">Napier St</span>
+  <figure class="g1" data-reveal><img src="img/gm03.jpg" alt="The Shire Cafe in the red brick hall on Napier Street"><figcaption>The hall, Napier St</figcaption></figure>
+  <figure class="g2" data-reveal><img src="img/gm05.jpg" alt="Timber ceiling and dining room"><figcaption>Timber ceilings</figcaption></figure>
+  <figure class="g3" data-reveal><img src="img/gm01.jpg" alt="Pancakes with berries and ice cream"><figcaption>Pancakes</figcaption></figure>
+  <figure class="g4" data-reveal><img src="img/gm09.jpg" alt="A pot of tea in a floral cup"><figcaption>A proper pot of tea</figcaption></figure>
+  <figure class="g5" data-reveal><img src="img/gm00.jpg" alt="The counter and cabinet"><figcaption>The counter</figcaption></figure>
+</section>
+
+<section class="counter" id="counter">
+  <div class="head">
+    <h2 data-reveal>The <em>counter.</em></h2>
+    <p data-reveal>What guests keep writing about, from the first coffee of the morning to the last slice in the cabinet.</p>
+  </div>
+  <div class="groups hoverlist">
+    <div class="grp" data-reveal>
+      <h3>Breakfast</h3>
+      <ul>
+        <li data-img="img/gm07.jpg"><b>The big breakfast</b><span>Eggs, bacon, hash browns, beans, mushrooms</span></li>
+        <li data-img="img/gm02.jpg"><b>Eggs your way</b><span>Soft centred, on toast</span></li>
+        <li data-img="img/gm04.jpg"><b>Eggs benedict</b><span>A breakfast favourite</span></li>
+        <li data-img="img/gm01.jpg"><b>Pancakes</b><span>Thick and fluffy, with berries</span></li>
+      </ul>
+    </div>
+    <div class="grp" data-reveal>
+      <h3>Lunch</h3>
+      <ul>
+        <li data-img="img/gm08.jpg"><b>Schnitzel &amp; chips</b><span>With salad and a jug of gravy</span></li>
+        <li data-img="img/gm06.jpg"><b>Grab and go</b><span>Rolls, wraps and sandwiches</span></li>
+        <li data-img="img/gm00.jpg"><b>Gluten free</b><span>Options in the cabinet</span></li>
+      </ul>
+    </div>
+    <div class="grp" data-reveal>
+      <h3>From the cabinet</h3>
+      <ul>
+        <li data-img="img/gm06.jpg"><b>Carrot cake</b><span>A favourite with travellers</span></li>
+        <li data-img="img/gm00.jpg"><b>Lemon tart</b><span>Guests mention it by name</span></li>
+        <li data-img="img/gm06.jpg"><b>Slices &amp; treats</b><span>Sweet and savoury</span></li>
+      </ul>
+    </div>
+    <div class="grp" data-reveal>
+      <h3>To drink</h3>
+      <ul>
+        <li data-img="img/gm02.jpg"><b>Hot chocolate</b><span>Dusted, in a big mug</span></li>
+        <li data-img="img/gm00.jpg"><b>Coffee</b><span>From 6 AM, Monday to Thursday</span></li>
+        <li data-img="img/gm09.jpg"><b>Pot of tea</b><span>Served in floral china</span></li>
+      </ul>
+    </div>
+  </div>
+  <p class="note">Menu shown from guest photos and reviews · ask at the counter for today's cabinet</p>
+</section>
+
+<section class="warm">
+  <div class="pic"><img src="img/gm05.jpg" alt="Inside the hall" data-speed=".08"></div>
+  <div class="txt">
+    <span class="kick" data-reveal>Booths, high ceilings, a warm room</span>
+    <h2 data-reveal>Nice n warm <em>in the middle of winter.</em></h2>
+    <p data-reveal>“Gorgeous old building, nice n warm for the middle of winter.” That is how Jo-Anne put it. Pull into a booth, take your time, or grab something from the cabinet and get back on the road.</p>
+    <div class="tags" data-reveal><span>Women-owned</span><span>LGBTQ+ friendly</span><span>Gluten free options</span><span>Takeaway</span></div>
+  </div>
+</section>
+
+<section class="voices" id="voices">
+  <div class="top">
+    <h2 data-reveal>What guests <em>say.</em></h2>
+    <div class="score" data-reveal><b>4.5</b><span>★★★★★<br>208 Google reviews</span></div>
+  </div>
+  <div class="rail">
+    <div class="rv"><span class="st">★★★★★</span><p>“Great breakfast and good coffee... with lovely booths to sit in. Building is amazing.”</p><small>Poppy</small></div>
+    <div class="rv"><span class="st">★★★★★</span><p>“Had the big breakfast and couldn’t fault anything on the plate the Mushrooms were the stand out for me, cooked perfectly.”</p><small>Shane Ellis</small></div>
+    <div class="rv"><span class="st">★★★★★</span><p>“Beautiful old building well maintained... Young lady made me a perfect hot coffee, excellent. Delicious carrot cake.”</p><small>Simonstylites</small></div>
+    <div class="rv"><span class="st">★★★★★</span><p>“Lovely place and enjoyed the breakfast eggs soft centred. Good coffee.”</p><small>Julie Gates</small></div>
+    <div class="rv"><span class="st">★★★★★</span><p>“If you’re local you already know. If you’re travelling through do not miss the opportunity to stop here.”</p><small>Simonstylites</small></div>
+  </div>
+</section>
+
+<section class="visit" id="visit">
+  <div class="bg"><img src="img/gm03.jpg" alt=""></div>
+  <div class="panel glass" data-reveal>
+    <span class="kick">Come in</span>
+    <h2>Find us in <em>the hall.</em></h2>
+    <dl>
+      <dt>Where</dt><dd>8 Napier St, St Arnaud VIC 3478</dd>
+      <dt>Mon to Thu</dt><dd>6 AM to 3 PM</dd>
+      <dt>Sunday</dt><dd>8 AM to 2 PM</dd>
+      <dt>Call</dt><dd>+61 461 411 631</dd>
+    </dl>
+    <div class="btns"><a class="btn" href="#">Get directions</a><a class="btn" href="#">Call the cafe</a></div>
+  </div>
+</section>
+
+<footer class="foot"><span class="serif">The Shire Cafe</span>8 Napier Street · St Arnaud · Victoria</footer>
+
+<script src="../fx/fx.js"></script>
+<script>
+(function(){
+  var bar=document.getElementById('bar');
+  addEventListener('scroll',function(){bar.classList.toggle('solid',scrollY>60)},{passive:true});
+  var h=document.getElementById('hero'),g=document.getElementById('halo');
+  if(matchMedia('(pointer:fine)').matches){
+    h.addEventListener('mousemove',function(e){var r=h.getBoundingClientRect();g.style.left=(e.clientX-r.left)+'px';g.style.top=(e.clientY-r.top)+'px';
+      document.querySelectorAll('.ft').forEach(function(n){n.style.setProperty('--mx',(e.clientX/innerWidth).toFixed(3));n.style.setProperty('--my',(e.clientY/innerHeight).toFixed(3));});});
+  }
+})();
+</script>
+</body>
+</html>
