@@ -1,0 +1,305 @@
+<!doctype html>
+<html lang="en">
+<head><meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Green Cafe · Green, Kansas</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,900;1,9..144,300;1,9..144,500&family=Albert+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../fx/fx.css">
+<style>
+:root{--pine:#25402f;--pine2:#1b3123;--moss:#5d7a5a;--sage:#c9d3bf;--oat:#f3eee2;--tan:#c8ad86;--wheat:#d9b96a;--ink:#1f241f;--rule:rgba(37,64,47,.22)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--oat);color:var(--ink);font:300 17px/1.65 'Albert Sans',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+img{display:block}
+.serif{font-family:'Fraunces',Georgia,serif}
+.kick{font:500 11.5px/1 'Albert Sans',sans-serif;letter-spacing:.32em;text-transform:uppercase}
+
+/* top bar */
+.bar{position:fixed;top:18px;left:28px;right:28px;z-index:60;display:flex;align-items:center;justify-content:space-between;padding:12px 14px 12px 22px;border:1px solid rgba(243,238,226,.28);border-radius:3px;background:rgba(27,49,35,.42);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);color:var(--oat)}
+.bar .mk{font:italic 500 21px/1 'Fraunces',serif;letter-spacing:.01em}
+.bar .mk em{font-style:normal;font-weight:400;font-size:11px;letter-spacing:.3em;text-transform:uppercase;margin-left:10px;opacity:.75}
+.bar ul{display:flex;gap:30px;list-style:none}
+.bar ul a{color:inherit;text-decoration:none;font:400 11.5px/1 'Albert Sans';letter-spacing:.24em;text-transform:uppercase;opacity:.85}
+.bar .call{color:var(--oat);text-decoration:none;border:1px solid rgba(243,238,226,.55);padding:11px 18px;font:500 11px/1 'Albert Sans';letter-spacing:.22em;text-transform:uppercase;border-radius:2px}
+
+/* hero (paella: solid signature color) */
+.hero{position:relative;min-height:100vh;background:radial-gradient(120% 90% at 20% 10%,#2e4d38 0%,var(--pine) 45%,var(--pine2) 100%);color:var(--oat);overflow:hidden;display:flex;align-items:center;padding:130px 6vw 90px}
+.glow{position:absolute;left:var(--cx,60%);top:var(--cy,40%);width:620px;height:620px;margin:-310px 0 0 -310px;border-radius:50%;background:radial-gradient(circle,rgba(217,185,106,.30),rgba(217,185,106,0) 65%);pointer-events:none;transition:left .6s ease-out,top .6s ease-out;filter:blur(10px)}
+.plate{position:absolute;right:-12vw;top:50%;width:min(66vh,48vw);aspect-ratio:1;margin-top:calc(min(66vh,48vw) / -2);border-radius:50%;overflow:hidden;border:1px solid rgba(243,238,226,.35);box-shadow:0 40px 90px rgba(0,0,0,.35);animation:spin 70s linear infinite}
+.plate img{width:100%;height:100%;object-fit:cover;transform:scale(1.25)}
+.plate::after{content:"";position:absolute;inset:14px;border-radius:50%;border:1px solid rgba(243,238,226,.4)}
+.hero-in{position:relative;z-index:3;max-width:760px}
+.hero .kick{color:var(--wheat)}
+.hero h1{font:900 clamp(84px,14.5vw,232px)/.86 'Fraunces',serif;letter-spacing:-.035em;margin:22px 0 18px;--foodsize:820px}
+.hero .sub{font:italic 300 clamp(21px,2.1vw,29px)/1.35 'Fraunces',serif;max-width:560px;color:#e6e2d3}
+.seal{position:absolute;z-index:4;left:52vw;top:15vh;width:132px;height:132px}
+.seal svg{width:100%;height:100%;animation:spin 22s linear infinite}
+.seal b{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;font:900 34px/1 'Fraunces',serif;color:var(--wheat)}
+.seal b small{font:400 9.5px/1.2 'Albert Sans';letter-spacing:.22em;color:var(--oat);margin-top:5px}
+.card{margin-top:40px;display:grid;grid-template-columns:repeat(3,auto);gap:0;max-width:640px;border-radius:3px}
+.card div{padding:18px 22px;border-right:1px solid rgba(255,255,255,.16)}
+.card div:last-child{border-right:0}
+.card span{display:block;font:500 10.5px/1 'Albert Sans';letter-spacing:.26em;text-transform:uppercase;color:var(--wheat);margin-bottom:8px}
+.card p{font-size:15px;line-height:1.45;color:#ebe7d9}
+
+/* thin ticker */
+.tick{border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);padding:14px 0;background:var(--oat);color:var(--pine)}
+.tick div span{font:400 13px/1 'Albert Sans';letter-spacing:.3em;text-transform:uppercase;padding:0 26px}
+.tick div i{font-style:normal;color:var(--tan)}
+
+/* two-tone headline + quote */
+.say{padding:150px 6vw 120px;display:grid;grid-template-columns:1.25fr 1fr;gap:6vw;align-items:end}
+.say h2{font:900 clamp(56px,7.4vw,124px)/.92 'Fraunces',serif;letter-spacing:-.03em;color:var(--pine)}
+.say h2 .lt{font-weight:300;font-style:italic;color:var(--moss)}
+.say blockquote{border-left:1px solid var(--tan);padding:6px 0 6px 30px}
+.say blockquote p{font:italic 300 clamp(22px,2vw,30px)/1.4 'Fraunces',serif;color:var(--ink)}
+.say blockquote cite{display:block;margin-top:18px;font:500 11px/1 'Albert Sans';letter-spacing:.28em;text-transform:uppercase;font-style:normal;color:var(--moss)}
+
+/* collage */
+.collage{position:relative;height:118vh;margin:0 4vw;}
+.collage figure{position:absolute;overflow:hidden;border-radius:3px;box-shadow:0 18px 50px rgba(31,36,31,.16);border:1px solid var(--rule)}
+.collage figure img{width:100%;height:100%;object-fit:cover}
+.collage .c1{left:0;top:4%;width:36%;height:52%}
+.collage .c2{left:40%;top:0;width:24%;height:70%}
+.collage .c3{right:0;top:12%;width:32%;height:44%}
+.collage .c4{left:12%;top:62%;width:30%;height:34%}
+.collage .c5{right:6%;top:62%;width:38%;height:34%}
+.collage .word{position:absolute;font:900 clamp(70px,11vw,190px)/1 'Fraunces',serif;color:transparent;-webkit-text-stroke:1px var(--pine);letter-spacing:-.03em;pointer-events:none;z-index:2;white-space:nowrap}
+.collage .w1{left:-1%;top:50%}
+.collage .w2{right:2%;top:-3%;font-style:italic;font-weight:300}
+
+/* carta */
+.carta{background:var(--pine2);color:var(--oat);padding:140px 6vw 130px;margin-top:80px}
+.carta header{display:flex;justify-content:space-between;align-items:end;border-bottom:1px solid rgba(243,238,226,.2);padding-bottom:28px;margin-bottom:10px;gap:30px}
+.carta h2{font:900 clamp(54px,7vw,112px)/.9 'Fraunces',serif;letter-spacing:-.03em}
+.carta h2 em{font-weight:300;color:var(--wheat)}
+.carta header p{max-width:360px;font-size:15px;color:#cfd4c6}
+.groups{display:grid;grid-template-columns:repeat(3,1fr);gap:0}
+.grp{padding:40px 34px 10px 0;border-right:1px solid rgba(243,238,226,.14)}
+.grp+.grp{padding-left:34px}
+.grp:last-child{border-right:0}
+.grp h3{font:italic 400 28px/1.1 'Fraunces',serif;color:var(--wheat);margin-bottom:20px}
+.grp li{list-style:none;display:flex;justify-content:space-between;gap:16px;padding:15px 0;border-bottom:1px solid rgba(243,238,226,.12);font-size:17px;transition:padding .35s,color .35s}
+.grp li:hover{padding-left:10px;color:var(--wheat)}
+.grp li small{font:400 11px/1.6 'Albert Sans';letter-spacing:.18em;text-transform:uppercase;color:#9fae99;white-space:nowrap}
+.carta .note{margin-top:46px;font:italic 300 19px/1.5 'Fraunces',serif;color:#cfd4c6}
+
+/* atmosphere */
+.town{display:grid;grid-template-columns:1fr 1fr;min-height:92vh}
+.town .pic{position:relative;overflow:hidden}
+.town .pic img{position:absolute;inset:-8% 0;width:100%;height:116%;object-fit:cover}
+.town .txt{padding:120px 6vw;display:flex;flex-direction:column;justify-content:center;background:var(--sage)}
+.town h2{font:900 clamp(48px,5.6vw,92px)/.95 'Fraunces',serif;letter-spacing:-.03em;color:var(--pine);margin:20px 0 28px}
+.town h2 i{font-weight:300}
+.town p{max-width:470px;color:#2f3a30}
+.town .duo{display:flex;gap:16px;margin-top:40px}
+.town .duo img{width:46%;aspect-ratio:4/5;object-fit:cover;border-radius:3px;border:1px solid var(--rule)}
+
+/* reviews sideways */
+.revs{background:var(--oat)}
+.revs .hs-track{align-items:stretch}
+.revs .intro{flex:0 0 420px;display:flex;flex-direction:column;justify-content:center}
+.revs .score{font:900 150px/.9 'Fraunces',serif;color:var(--pine);letter-spacing:-.04em}
+.revs .score sup{font-size:40px;color:var(--tan)}
+.revs .intro p{font-size:15px;color:#4a544a;margin-top:12px}
+.rv{flex:0 0 440px;background:#fbf8f0;border:1px solid var(--rule);border-radius:3px;padding:44px 40px;display:flex;flex-direction:column;justify-content:space-between;box-shadow:0 12px 34px rgba(31,36,31,.07);min-height:340px}
+.rv .st{color:var(--tan);letter-spacing:.25em;font-size:13px}
+.rv p{font:italic 300 23px/1.45 'Fraunces',serif;margin:18px 0 26px}
+.rv b{font:500 11px/1 'Albert Sans';letter-spacing:.26em;text-transform:uppercase;color:var(--moss)}
+
+/* visit */
+.visit{position:relative;min-height:96vh;display:flex;align-items:center;justify-content:flex-end;padding:120px 6vw;overflow:hidden;color:var(--oat)}
+.visit>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:brightness(.62) saturate(.85)}
+.visit .panel{position:relative;width:min(520px,100%);padding:50px 46px;border-radius:3px;background:rgba(27,49,35,.5)}
+.visit h2{font:900 clamp(46px,5vw,78px)/.95 'Fraunces',serif;letter-spacing:-.03em;margin:16px 0 30px}
+.visit dl{display:grid;grid-template-columns:110px 1fr;row-gap:16px;font-size:16px}
+.visit dt{font:500 10.5px/1.9 'Albert Sans';letter-spacing:.26em;text-transform:uppercase;color:var(--wheat)}
+.visit .btns{display:flex;gap:12px;margin-top:34px;flex-wrap:wrap}
+.btn{display:inline-block;padding:14px 22px;border:1px solid rgba(243,238,226,.6);color:var(--oat);text-decoration:none;font:500 11px/1 'Albert Sans';letter-spacing:.24em;text-transform:uppercase;border-radius:2px;transition:background .3s,color .3s}
+.btn:hover,.btn.on{background:var(--oat);color:var(--pine2)}
+footer{background:var(--pine2);color:#a8b3a2;text-align:center;padding:34px 20px 90px;font-size:13px;letter-spacing:.06em}
+
+/* ---------- phones ---------- */
+@media (max-width:820px){
+  body{font-size:16px}
+  .bar{padding:10px 10px 10px 16px}
+  .bar .mk em{display:none}
+  .bar ul{display:none}
+  .hero{flex-direction:column;align-items:flex-start;padding:120px 22px 70px;min-height:auto}
+  .hero h1{font-size:23vw;--foodsize:520px}
+  .plate{position:relative;right:auto;top:auto;margin:30px auto 0;width:78vw;align-self:center}
+  .bar .mk{white-space:nowrap;font-size:19px}
+  .bar .call{white-space:nowrap;font-size:10px;padding:10px 12px;letter-spacing:.14em}
+  .seal{position:relative;left:auto;top:auto;align-self:flex-end;margin:26px 4px -40px 0;width:96px;height:96px}
+  .seal b{font-size:25px}
+  .card{grid-template-columns:1fr;width:100%}
+  .card div{border-right:0;border-bottom:1px solid rgba(255,255,255,.16)}
+  .card div:last-child{border-bottom:0}
+  .glow{display:none}
+  .say{grid-template-columns:1fr;padding:90px 22px 70px;gap:40px}
+  .say h2{font-size:15vw}
+  .collage{height:auto;margin:0;padding:10px 20px;display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .collage figure{position:relative;inset:auto!important;width:auto!important;height:46vw!important}
+  .collage .c2{grid-row:span 2;height:auto!important}
+  .collage .word{display:none}
+  .carta{padding:90px 22px 80px;margin-top:50px}
+  .carta header{flex-direction:column;align-items:flex-start}
+  .carta h2{font-size:15vw}
+  .groups{grid-template-columns:1fr}
+  .grp,.grp+.grp{padding:30px 0 0;border-right:0}
+  .town{grid-template-columns:1fr}
+  .town .pic{height:70vw}
+  .town .txt{padding:70px 22px}
+  .town h2{font-size:12vw}
+  .revs .intro{flex-basis:70vw!important}
+  .revs .score{font-size:92px}
+  .rv{padding:30px 24px;min-height:0}
+  .rv p{font-size:19px}
+  .visit{padding:80px 16px;min-height:auto}
+  .visit .panel{padding:34px 24px}
+  .visit dl{grid-template-columns:1fr;row-gap:4px}
+  .visit dd{margin-bottom:12px}
+}
+</style>
+</head>
+<body data-book="book.html" data-pvlabel="A preview made for Green Cafe">
+
+<header class="bar">
+  <div class="mk">Green Cafe <em>Green, Kansas</em></div>
+  <ul><li><a href="#carta">Menu</a></li><li><a href="#town">The Cafe</a></li><li><a href="#reviews">Reviews</a></li><li><a href="#visit">Visit</a></li></ul>
+  <a class="call" href="tel:+17859443483">Call (785) 944-3483</a>
+</header>
+
+<section class="hero">
+  <div class="glow"></div>
+  <div class="hero-in">
+    <div class="kick">705 Dixon Ave &middot; Green, Kansas</div>
+    <h1 class="split foodtext" data-food="img/gm01.jpg">Green Cafe</h1>
+    <p class="sub">A country style meal, a cup of coffee and the news about town. Run by the community, loved by the community.</p>
+    <div class="card glass">
+      <div><span>Open</span><p>Every day<br>6:30 AM to 1:30 PM</p></div>
+      <div><span>Serving</span><p>Breakfast, lunch<br>and a daily special</p></div>
+      <div><span>Call</span><p>(785) 944-3483</p></div>
+    </div>
+  </div>
+  <div class="seal">
+    <svg viewBox="0 0 120 120" aria-hidden="true"><defs><path id="gc" d="M60,60 m-47,0 a47,47 0 1,1 94,0 a47,47 0 1,1 -94,0"/></defs><circle cx="60" cy="60" r="58" fill="none" stroke="rgba(243,238,226,.45)" stroke-width="1"/><text font-family="Albert Sans" font-size="9.4" letter-spacing="3.1" fill="#f3eee2"><textPath href="#gc">HOME COOKED &#183; 62 REVIEWS &#183; GREEN KS &#183;</textPath></text></svg>
+    <b>4.6<small>&#9733; GOOGLE</small></b>
+  </div>
+  <div class="plate"><img src="img/gm09.jpg" alt="A basket of golden fried mushrooms at Green Cafe"></div>
+</section>
+
+<div class="tick marq"><div>
+  <span>Sausage gravy</span><span><i>&#10022;</i></span><span>Crispy hash browns</span><span><i>&#10022;</i></span><span>Pancakes</span><span><i>&#10022;</i></span><span>Fried mushrooms</span><span><i>&#10022;</i></span><span>Cheeseburgers</span><span><i>&#10022;</i></span><span>Ribs</span><span><i>&#10022;</i></span><span>Pie</span><span><i>&#10022;</i></span><span>Ice cream</span><span><i>&#10022;</i></span>
+  <span>Sausage gravy</span><span><i>&#10022;</i></span><span>Crispy hash browns</span><span><i>&#10022;</i></span><span>Pancakes</span><span><i>&#10022;</i></span><span>Fried mushrooms</span><span><i>&#10022;</i></span><span>Cheeseburgers</span><span><i>&#10022;</i></span><span>Ribs</span><span><i>&#10022;</i></span><span>Pie</span><span><i>&#10022;</i></span><span>Ice cream</span><span><i>&#10022;</i></span>
+</div></div>
+
+<section class="say">
+  <h2 data-reveal>Step back <span class="lt">into time</span> on Dixon Ave.</h2>
+  <blockquote data-reveal>
+    <p>&ldquo;This is a small town restaurant with great home cooked food... This diner is a treasure.&rdquo;</p>
+    <cite>Cynthia W. &middot; Google review</cite>
+  </blockquote>
+</section>
+
+<section class="collage">
+  <span class="word w1" data-speed=".12">home cooked</span>
+  <span class="word w2" data-speed="-.1">Green</span>
+  <figure class="c1" data-speed=".05"><img src="img/gm01.jpg" alt="Double cheeseburger and curly fries"></figure>
+  <figure class="c2" data-speed="-.08"><img src="img/gm03.jpg" alt="The Green Cafe sign on its post"></figure>
+  <figure class="c3" data-speed=".1"><img src="img/gm08.jpg" alt="Cheeseburger with chips, tomato and pickle"></figure>
+  <figure class="c4" data-speed="-.04"><img src="img/gm04.jpg" alt="Ice cream and fried mushrooms"></figure>
+  <figure class="c5" data-speed=".07"><img src="img/gm02.jpg" alt="The tan and green Green Cafe building"></figure>
+</section>
+
+<section class="carta" id="carta">
+  <header>
+    <h2>The <em>carta</em></h2>
+    <p>The plates our neighbors keep coming back for, straight from their own reviews. Ask about today's special.</p>
+  </header>
+  <div class="groups">
+    <div class="grp" data-reveal>
+      <h3>Mornings</h3>
+      <ul>
+        <li>Two egg omelet <small>with sausage</small></li>
+        <li>Sausage gravy <small>on top</small></li>
+        <li>Hash browns <small>crispy</small></li>
+        <li>Pancakes</li>
+        <li>Bacon</li>
+      </ul>
+    </div>
+    <div class="grp" data-reveal>
+      <h3>Lunch counter</h3>
+      <ul>
+        <li>Cheeseburgers</li>
+        <li>Fried mushrooms</li>
+        <li>Iced tea</li>
+        <li>Ice cream</li>
+        <li>Pie</li>
+      </ul>
+    </div>
+    <div class="grp" data-reveal>
+      <h3>Specials</h3>
+      <ul>
+        <li>Ribs</li>
+        <li>Baked potato</li>
+        <li>Baked beans</li>
+        <li>Dinner roll</li>
+        <li>Choice of desserts</li>
+      </ul>
+    </div>
+  </div>
+  <p class="note">&ldquo;Amazing home cooked food, special everyday and very well priced.&rdquo; &nbsp;&middot;&nbsp; Google review</p>
+</section>
+
+<section class="town" id="town">
+  <div class="pic"><img src="img/gm07.jpg" alt="The Green Cafe sign with the GREEN water tower behind it" data-speed=".06"></div>
+  <div class="txt">
+    <div class="kick" style="color:var(--moss)">The cafe</div>
+    <h2>Under the <i>water tower</i>.</h2>
+    <p>A restaurant run and loved by the community. Pull up a chair by the window, pour the coffee and stay a while: the kind of room where people still sit around and talk over a meal and catch up on all the news about town.</p>
+    <div class="duo">
+      <img src="img/gm00.jpg" alt="The bright dining room with tables and chairs">
+      <img src="img/gm05.jpg" alt="Fried mushrooms and a burger at the table">
+    </div>
+  </div>
+</section>
+
+<section class="revs hs" id="reviews">
+  <div class="hs-sticky">
+    <div class="hs-track">
+      <div class="intro">
+        <div class="kick" style="color:var(--moss)">What Green says</div>
+        <div class="score">4.6<sup>&#9733;</sup></div>
+        <p>62 reviews on Google</p>
+      </div>
+      <article class="rv"><div class="st">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p>&ldquo;The 2 egg omelet was awsome, had sausage in every single bite... asked for crispy hash browns that didn't disappoint. Pancake was very good.&rdquo;</p><b>Michael C.</b></article>
+      <article class="rv"><div class="st">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p>&ldquo;We had Fried mushrooms, tea, cheeseburgers, and ice cream. All were generous portions and yummy!&rdquo;</p><b>Cynthia W.</b></article>
+      <article class="rv"><div class="st">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p>&ldquo;Great meal last night. The ribs were delicious. Bake potato, baked beans and dinner roll also delicious.&rdquo;</p><b>Kathy S.</b></article>
+      <article class="rv"><div class="st">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p>&ldquo;Food and service were excellent!&rdquo;</p><b>Sarah T.</b></article>
+      <article class="rv"><div class="st">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p>&ldquo;Great food, friendly folks to drink coffee with service with a smile!&rdquo;</p><b>Google review</b></article>
+    </div>
+  </div>
+</section>
+
+<section class="visit" id="visit">
+  <img src="img/gm02.jpg" alt="Green Cafe from the road">
+  <div class="panel glass">
+    <div class="kick" style="color:var(--wheat)">Come on in</div>
+    <h2>Visit Green Cafe</h2>
+    <dl>
+      <dt>Address</dt><dd>705 Dixon Ave<br>Green, KS 67447</dd>
+      <dt>Hours</dt><dd>Every day, 6:30 AM to 1:30 PM<br><small style="opacity:.75">Holiday hours may differ</small></dd>
+      <dt>Phone</dt><dd>(785) 944-3483</dd>
+    </dl>
+    <div class="btns"><a class="btn on" href="tel:+17859443483">Call the cafe</a><a class="btn" href="https://maps.google.com/?q=Green+Cafe+705+Dixon+Ave+Green+KS">Directions</a></div>
+  </div>
+</section>
+
+<footer>Green Cafe &middot; 705 Dixon Ave, Green, Kansas &middot; Home cooking, every day</footer>
+
+<script src="../fx/fx.js"></script>
+</body>
+</html>
