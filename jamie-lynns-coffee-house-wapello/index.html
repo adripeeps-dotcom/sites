@@ -17,7 +17,7 @@ img{display:block;max-width:100%}
 .loader em{font:italic 400 34px 'Libre Bodoni',serif}
 .loader small{font-size:11px;letter-spacing:.34em;text-transform:uppercase;color:var(--tin)}
 /* top bar */
-.bar{position:fixed;top:0;left:0;right:0;z-index:40;display:flex;justify-content:space-between;align-items:center;padding:18px 44px;color:var(--steam);mix-blend-mode:difference}
+.bar{position:absolute;top:0;left:0;right:0;z-index:40;display:flex;justify-content:space-between;align-items:center;padding:18px 44px;color:var(--steam);mix-blend-mode:difference}
 .bar b{font:600 15px 'Libre Bodoni',serif;letter-spacing:.06em}
 .bar nav{display:flex;gap:28px;font-size:11px;letter-spacing:.26em;text-transform:uppercase;font-weight:400}
 /* hero */
@@ -121,7 +121,7 @@ footer.base{background:var(--ink);color:var(--tin);text-align:center;padding:34p
  .revs .hs-sticky{position:relative;height:auto;padding:80px 0}
  .revs .hs-track{flex-direction:column;padding:0 22px;gap:18px}
  .revs .lab{padding:0 22px}.revs .lab b{font-size:64px}
- .rcard{flex:auto;padding:30px 26px}
+ .rcard{flex:none;padding:30px 26px}
  .vpanel{grid-template-columns:1fr;padding:34px 24px;gap:30px}
  .visit{padding:90px 18px}
 }
