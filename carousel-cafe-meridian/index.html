@@ -1,0 +1,308 @@
+<!doctype html>
+<html lang="en">
+<head><meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Carousel Cafe · Coffee, bagels and breakfast bowls in downtown Meridian</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Prata&family=Work+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../fx/fx.css">
+<style>
+:root{--onyx:#18181a;--coal:#232326;--cream:#f2ebdf;--linen:#e6dccb;--brass:#b99a62;--rose:#b98f86;--steel:#4b5866;--txt:#cfc7ba}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--onyx);color:var(--cream);font-family:'Work Sans',system-ui,sans-serif;font-weight:300;line-height:1.72;overflow-x:clip}
+img{display:block;max-width:100%}
+.pr{font-family:'Prata',Georgia,serif;font-weight:400;line-height:1.02;letter-spacing:-.005em}
+.pr i{font-style:normal;color:var(--brass)}
+.eyebrow{font-size:11px;letter-spacing:.34em;text-transform:uppercase;font-weight:400;color:var(--brass)}
+.btn{display:inline-block;padding:11px 24px;border:1px solid currentColor;border-radius:2px;font-size:11px;font-weight:500;letter-spacing:.26em;text-transform:uppercase;color:inherit;text-decoration:none;transition:background .35s,color .35s,border-color .35s}
+.btn:hover{background:var(--brass);border-color:var(--brass);color:var(--onyx)}
+
+.topbar{position:fixed;z-index:800;top:16px;left:22px;right:22px;display:flex;align-items:center;justify-content:space-between;padding:9px 11px 9px 22px;border:1px solid rgba(242,235,223,.22);border-radius:2px;background:rgba(24,24,26,.55);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.topbar .mark{display:flex;align-items:center;gap:12px;font-family:'Prata',serif;font-size:19px;letter-spacing:.04em}
+.topbar .mark svg{width:24px;height:24px}
+.topbar .links{display:flex;gap:30px;font-size:10.5px;letter-spacing:.32em;text-transform:uppercase}
+.topbar .links a{color:inherit;text-decoration:none;opacity:.8}
+.topbar .btn{padding:8px 16px;font-size:10px}
+
+.opening{position:relative;min-height:100vh;overflow:hidden;display:flex;align-items:flex-end}
+.opening .reel{position:absolute;inset:0}
+.opening .reel img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;animation:fade 27s infinite}
+.opening .reel img:nth-child(1){object-position:50% 60%}
+.opening .reel img:nth-child(2){animation-delay:9s;object-position:50% 35%}
+.opening .reel img:nth-child(3){animation-delay:18s;object-position:50% 50%}
+@keyframes fade{0%{opacity:0;transform:scale(1.04)}8%{opacity:1}33%{opacity:1}41%{opacity:0;transform:scale(1.12)}100%{opacity:0}}
+.opening:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(24,24,26,.78) 0%,rgba(24,24,26,.35) 55%,rgba(24,24,26,.1) 100%),linear-gradient(180deg,rgba(24,24,26,.3) 0%,rgba(24,24,26,0) 40%,rgba(24,24,26,.8) 100%)}
+.opening .copy{position:relative;z-index:2;padding:0 6vw 12vh;max-width:880px}
+.opening h1{font-size:clamp(54px,8.4vw,138px);margin:18px 0 20px}
+.opening .sub{max-width:520px;font-size:clamp(16px,1.45vw,19px);color:#e2dace}
+.opening .meta{display:flex;flex-wrap:wrap;gap:8px 34px;margin-top:30px;font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--linen)}
+.opening .acts{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}
+.seal{position:absolute;z-index:3;right:6vw;bottom:13vh;width:136px;height:136px;border-radius:50%;border:1px solid rgba(185,154,98,.7);background:rgba(24,24,26,.5);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.seal svg{position:absolute;inset:0;animation:spin 30s linear infinite}
+.seal text{font-size:9.6px;letter-spacing:.24em;text-transform:uppercase;fill:var(--linen)}
+.seal b{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;font-family:'Prata',serif;font-weight:400;font-size:40px;line-height:1;color:var(--brass)}
+.seal b small{font:400 9px 'Work Sans';letter-spacing:.32em;text-transform:uppercase;color:var(--linen);margin-top:6px}
+
+.ticker{overflow:hidden;white-space:nowrap;padding:14px 0;border-top:1px solid rgba(185,154,98,.35);border-bottom:1px solid rgba(185,154,98,.35);background:var(--onyx)}
+.ticker div{display:inline-block;animation:tick 50s linear infinite;font-size:12.5px;letter-spacing:.34em;text-transform:uppercase;color:var(--linen)}
+.ticker span{color:var(--brass);margin:0 24px}
+@keyframes tick{to{transform:translateX(-50%)}}
+
+.round{position:relative;background:var(--coal);padding:16vh 6vw;min-height:150vh;overflow:hidden}
+.round .big{position:absolute;font-family:'Prata',serif;font-size:clamp(96px,17vw,280px);line-height:1;white-space:nowrap;color:transparent;-webkit-text-stroke:1px rgba(185,154,98,.34);z-index:1;pointer-events:none;will-change:transform}
+.round .b1{top:4%;left:-3vw}.round .b2{top:52%;right:-3vw}
+.round figure{position:absolute;z-index:2;border-radius:2px;overflow:hidden;box-shadow:0 26px 60px rgba(0,0,0,.45);will-change:transform}
+.round figure img{width:100%;height:100%;object-fit:cover}
+.f1{left:6vw;top:13%;width:27vw;height:66vh}
+.f2{right:7vw;top:20%;width:30vw;height:44vh}
+.f3{left:38vw;top:60%;width:26vw;height:34vh}
+.round .note{position:absolute;z-index:3;left:6vw;bottom:7%;max-width:360px}
+.round .note h2{font-size:clamp(32px,3.3vw,52px);margin:12px 0 14px}
+.round .note p{font-size:16px;color:var(--txt)}
+
+.ride{background:var(--cream);color:var(--onyx);padding:14vh 6vw 16vh;display:grid;grid-template-columns:.9fr 1.1fr;gap:5vw;align-items:center;overflow:hidden}
+.ride .eyebrow{color:#8a6f42}
+.ride h2{font-size:clamp(40px,5vw,80px);margin:12px 0 18px}
+.ride h2 i{color:#8a6f42}
+.ride p{max-width:420px;color:#55504a}
+.stage{position:relative;height:440px;perspective:1300px}
+.wheel{position:absolute;left:50%;top:50%;width:210px;height:270px;margin:-135px 0 0 -105px;transform-style:preserve-3d;animation:turn 36s linear infinite}
+.stage:hover .wheel{animation-play-state:paused}
+.wheel img{position:absolute;inset:0;width:210px;height:270px;object-fit:cover;border-radius:2px;border:1px solid rgba(24,24,26,.15);box-shadow:0 18px 40px rgba(24,24,26,.25);backface-visibility:hidden}
+.wheel img:nth-child(1){transform:rotateY(0deg) translateZ(330px)}
+.wheel img:nth-child(2){transform:rotateY(60deg) translateZ(330px)}
+.wheel img:nth-child(3){transform:rotateY(120deg) translateZ(330px)}
+.wheel img:nth-child(4){transform:rotateY(180deg) translateZ(330px)}
+.wheel img:nth-child(5){transform:rotateY(240deg) translateZ(330px)}
+.wheel img:nth-child(6){transform:rotateY(300deg) translateZ(330px)}
+@keyframes turn{to{transform:rotateY(-360deg)}}
+.stage .pole{position:absolute;left:50%;top:0;bottom:0;width:1px;background:linear-gradient(180deg,transparent,rgba(138,111,66,.6),transparent)}
+
+.counter{background:var(--onyx);padding:14vh 7vw;display:grid;grid-template-columns:.8fr 1.2fr;gap:7vw;align-items:start}
+.counter h2{font-size:clamp(44px,5.6vw,92px);margin:12px 0 20px}
+.counter .lead{max-width:380px;color:var(--txt)}
+.counter .small{margin-top:24px;font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:#8c857a}
+.counter h4{font-size:11px;letter-spacing:.34em;text-transform:uppercase;font-weight:400;color:var(--brass);padding-bottom:12px;border-bottom:1px solid rgba(242,235,223,.25)}
+.counter .grp{margin-bottom:36px}
+.counter li{list-style:none;display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:14px 0;border-bottom:1px solid rgba(242,235,223,.12);font-family:'Prata',serif;font-size:clamp(21px,2vw,29px);transition:padding .35s,color .35s}
+.counter li small{font:300 12px 'Work Sans';letter-spacing:.16em;text-transform:uppercase;color:#9d968a;text-align:right}
+.counter li:hover{padding-left:16px;color:var(--brass)}
+#peek{position:fixed;z-index:20;width:240px;height:300px;border-radius:2px;overflow:hidden;pointer-events:none;opacity:0;transform:translate(-50%,-50%) scale(.9) rotate(-3deg);transition:opacity .25s,transform .3s;box-shadow:0 24px 60px rgba(0,0,0,.5);border:1px solid rgba(242,235,223,.4)}
+#peek img{width:100%;height:100%;object-fit:cover}
+#peek.on{opacity:1;transform:translate(-50%,-50%) scale(1) rotate(-3deg)}
+
+.voice{background:var(--rose);color:var(--onyx);padding:15vh 6vw;display:grid;grid-template-columns:1.1fr .9fr;gap:6vw;align-items:center}
+.voice q{quotes:none;font-family:'Prata',serif;font-size:clamp(32px,4.2vw,66px);line-height:1.1;display:block}
+.voice cite{display:block;margin-top:24px;font-style:normal;font-size:11px;letter-spacing:.32em;text-transform:uppercase;color:#3b2f2c}
+.voice .pic{height:62vh;border-radius:2px;overflow:hidden;border:1px solid rgba(24,24,26,.2);box-shadow:0 30px 70px rgba(24,24,26,.3)}
+.voice .pic img{width:100%;height:100%;object-fit:cover;object-position:50% 45%}
+
+.said{background:var(--coal);padding:12vh 0 12vh 7vw}
+.said .head{display:flex;align-items:flex-end;gap:5vw;margin-bottom:42px;flex-wrap:wrap;padding-right:6vw}
+.said .num{font-family:'Prata',serif;font-size:clamp(110px,14vw,210px);line-height:.8;color:var(--brass)}
+.said .head p{font-size:11.5px;letter-spacing:.3em;text-transform:uppercase}
+.rail{display:flex;gap:20px;overflow-x:auto;padding:0 7vw 18px 0;scroll-snap-type:x proximity;scrollbar-width:none;cursor:grab}
+.rail::-webkit-scrollbar{display:none}
+.rail.hold{cursor:grabbing;scroll-snap-type:none}
+.rail article{flex:0 0 min(80vw,390px);scroll-snap-align:start;background:rgba(24,24,26,.6);border:1px solid rgba(185,154,98,.3);border-radius:3px;padding:32px 28px;display:flex;flex-direction:column;justify-content:space-between;gap:26px;box-shadow:0 10px 30px rgba(0,0,0,.18)}
+.rail q{quotes:none;font-family:'Prata',serif;font-size:20px;line-height:1.45}
+.rail small{font-size:10.5px;letter-spacing:.26em;text-transform:uppercase;color:var(--brass)}
+
+.find{position:relative;min-height:100vh;display:flex;align-items:center;padding:12vh 6vw;overflow:hidden}
+.find>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 55%}
+.find:before{content:"";position:absolute;inset:0;background:rgba(16,16,18,.42);z-index:1}
+.panel{position:relative;z-index:2;max-width:500px;padding:42px 38px;background:rgba(24,24,26,.6);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid rgba(242,235,223,.26);border-radius:3px}
+.panel h2{font-size:clamp(38px,4.4vw,64px);margin:12px 0 8px}
+.panel .ad{color:var(--linen)}
+.panel table{width:100%;border-collapse:collapse;margin:22px 0 26px;font-size:15px}
+.panel td{padding:8px 0;border-bottom:1px solid rgba(242,235,223,.2)}
+.panel td:last-child{text-align:right}
+.panel .row{display:flex;gap:12px;flex-wrap:wrap}
+.panel .fine{margin-top:26px;font-size:10.5px;letter-spacing:.28em;text-transform:uppercase;color:rgba(242,235,223,.55)}
+
+@media (max-width:820px){
+ .topbar{left:10px;right:10px;top:10px;padding:8px 9px 8px 14px}.topbar .links{display:none}.topbar .mark{font-size:16px}
+ .opening{min-height:100vh;min-height:100svh}
+ .opening:after{background:linear-gradient(180deg,rgba(24,24,26,.45) 0%,rgba(24,24,26,.55) 45%,rgba(24,24,26,.92) 100%)}
+ .opening .copy{padding:0 22px 120px}
+ .opening h1{font-size:16vw}
+ .seal{right:18px;bottom:auto;top:84px;width:100px;height:100px}.seal b{font-size:30px}
+ .round{min-height:0;padding:64px 22px;display:flex;flex-direction:column;gap:18px}
+ .round .big{position:static;font-size:19vw;transform:none!important}.round .b2{text-align:right}
+ .round figure{position:relative;left:auto;right:auto;top:auto;width:100%;height:300px;transform:none!important}
+ .round .note{position:static;max-width:none}
+ .ride{display:block;padding:70px 22px 80px}
+ .stage{height:340px;margin-top:20px}
+ .wheel{width:150px;height:200px;margin:-100px 0 0 -75px}
+ .wheel img{width:150px;height:200px}
+ .wheel img:nth-child(1){transform:rotateY(0deg) translateZ(200px)}
+ .wheel img:nth-child(2){transform:rotateY(60deg) translateZ(200px)}
+ .wheel img:nth-child(3){transform:rotateY(120deg) translateZ(200px)}
+ .wheel img:nth-child(4){transform:rotateY(180deg) translateZ(200px)}
+ .wheel img:nth-child(5){transform:rotateY(240deg) translateZ(200px)}
+ .wheel img:nth-child(6){transform:rotateY(300deg) translateZ(200px)}
+ .counter{display:block;padding:70px 22px}.counter .grp:first-child{margin-top:34px}
+ .voice{display:block;padding:70px 22px}.voice .pic{height:300px;margin-top:34px}
+ .said{padding:70px 0 70px 22px}
+ .find{display:block;padding:0;min-height:0}.find>img{position:relative;height:300px}.find:before{display:none}
+ .panel{max-width:none;border-radius:0;padding:34px 22px 110px;background:var(--onyx);backdrop-filter:none;-webkit-backdrop-filter:none;border:0}
+}
+</style>
+</head>
+<body data-book="book.html" data-pvlabel="A preview made for Carousel Cafe">
+
+<header class="topbar">
+  <span class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="#b99a62" stroke-width="1"><circle cx="12" cy="12" r="10.5"/><path d="M12 1.5v21M4 6.5l16 11M20 6.5l-16 11"/></svg>Carousel Cafe</span>
+  <nav class="links"><a href="#menu">Menu</a><a href="#said">Reviews</a><a href="#find">Visit</a></nav>
+  <a class="btn" href="tel:+17692194448">Call</a>
+</header>
+
+<section class="opening">
+  <div class="reel">
+    <img src="img/gm08.jpg" alt="Carousel Cafe's round-roofed white corner building on 23rd Avenue">
+    <img src="img/gm01.jpg" alt="The dining room with the carousel horse logo in the front window">
+    <img src="img/gm02.jpg" alt="A bacon, egg and cheese bagel on a black plate">
+  </div>
+  <div class="copy">
+    <p class="eyebrow">900 23rd Ave · Downtown Meridian, Mississippi</p>
+    <h1 class="pr">Carousel <i>Cafe</i></h1>
+    <p class="sub">Family owned and operated in the heart of downtown Meridian. Coffee with homemade syrups, bagels, breakfast bowls and gelato.</p>
+    <div class="meta"><span>Wed to Fri · 7 am to 2 pm</span><span>Sat &amp; Sun · 8 am to 2 pm</span></div>
+    <div class="acts"><a class="btn" href="#menu">See the menu</a><a class="btn" href="#find">Find us</a></div>
+  </div>
+  <div class="seal">
+    <svg viewBox="0 0 136 136" aria-hidden="true"><defs><path id="ring" d="M68,68 m-53,0 a53,53 0 1,1 106,0 a53,53 0 1,1 -106,0"/></defs><text><textPath href="#ring">Google reviews · downtown Meridian · round again ·</textPath></text></svg>
+    <b>5.0<small>Stars</small></b>
+  </div>
+</section>
+
+<div class="ticker"><div>
+  Maple pecan latte<span>&#10022;</span>Breakfast bowls<span>&#10022;</span>Bagels<span>&#10022;</span>Avocado toast<span>&#10022;</span>Spicy turkey sandwich<span>&#10022;</span>Gelato<span>&#10022;</span>Candy cane cold foam<span>&#10022;</span>Swiss cake rolls<span>&#10022;</span>Maple pecan latte<span>&#10022;</span>Breakfast bowls<span>&#10022;</span>Bagels<span>&#10022;</span>Avocado toast<span>&#10022;</span>Spicy turkey sandwich<span>&#10022;</span>Gelato<span>&#10022;</span>Candy cane cold foam<span>&#10022;</span>Swiss cake rolls<span>&#10022;</span>
+</div></div>
+
+<section class="round" id="story">
+  <div class="big b1" data-par="-.12">round again</div>
+  <figure class="f1" data-par=".08"><img src="img/gm06.jpg" alt="A breakfast bowl with cheese grits and sausage"></figure>
+  <figure class="f2" data-par="-.06"><img src="img/gm03.jpg" alt="Three lattes with foam art on a wood table"></figure>
+  <figure class="f3" data-par=".1"><img src="img/gm07.jpg" alt="The coffee counter and pastry case"></figure>
+  <div class="big b2" data-par=".14">downtown</div>
+  <div class="note" data-reveal>
+    <p class="eyebrow">A block from Jean's</p>
+    <h2 class="pr">Coffee with a <i>twist</i></h2>
+    <p>Homemade syrups, a 20 oz size, seasonal lattes and gelato, plus a reading area tucked away for a slow morning.</p>
+  </div>
+</section>
+
+<section class="ride">
+  <div data-reveal>
+    <p class="eyebrow">Take a spin</p>
+    <h2 class="pr">Round and round the <i>counter</i></h2>
+    <p>Bagels stacked with bacon and egg, cheese grits bowls, foam-topped lattes and mac and cheese on the side. Hover to stop the ride.</p>
+  </div>
+  <div class="stage" aria-hidden="true">
+    <div class="pole"></div>
+    <div class="wheel">
+      <img src="img/gm02.jpg" alt="">
+      <img src="img/gm05.jpg" alt="">
+      <img src="img/gm03.jpg" alt="">
+      <img src="img/gm09.jpg" alt="">
+      <img src="img/gm04.jpg" alt="">
+      <img src="img/gm00.jpg" alt="">
+    </div>
+  </div>
+</section>
+
+<section class="counter" id="menu">
+  <div data-reveal>
+    <p class="eyebrow">At the counter</p>
+    <h2 class="pr">Sip, <i>stay</i> a while</h2>
+    <p class="lead">Breakfast, lunch and coffee, drawn from the plates in their photos and the dishes guests mention most. Hover a dish.</p>
+    <p class="small">Ask about the seasonal drinks and today's cake roll</p>
+  </div>
+  <div data-reveal>
+    <div class="grp"><h4>Breakfast</h4><ul>
+      <li data-img="img/gm05.jpg">Breakfast bowl<small>Grits, egg, biscuit</small></li>
+      <li data-img="img/gm02.jpg">Bacon, egg &amp; cheese bagel<small>On a fresh bagel</small></li>
+      <li data-img="img/gm06.jpg">Cheese grits bowl<small>With sausage</small></li>
+      <li>Avocado toast<small>Add the egg</small></li>
+    </ul></div>
+    <div class="grp"><h4>Lunch</h4><ul>
+      <li data-img="img/gm09.jpg">Bagel sandwich<small>With mac and cheese</small></li>
+      <li>Spicy turkey sandwich<small>Lunch favorite</small></li>
+      <li>Veggie sandwich<small>With potato salad</small></li>
+    </ul></div>
+    <div class="grp"><h4>Coffee &amp; sweets</h4><ul>
+      <li data-img="img/gm03.jpg">Maple pecan latte<small>Seasonal · 20 oz</small></li>
+      <li>Iced candy cane coffee<small>Peppermint cold foam</small></li>
+      <li>Gelato<small>At the coffee bar</small></li>
+      <li>Vanilla swiss roll<small>Vanilla custard filling</small></li>
+    </ul></div>
+  </div>
+</section>
+<div id="peek"><img src="img/gm05.jpg" alt=""></div>
+
+<section class="voice">
+  <div data-reveal>
+    <q>&ldquo;Great little atmosphere to grab a quick breakfast in the heart of downtown Meridian.&rdquo;</q>
+    <cite>Robert McCharen · Google review</cite>
+  </div>
+  <div class="pic" data-reveal><img src="img/gm00.jpg" alt="The bright dining room with wood tables and the pastry case"></div>
+</section>
+
+<section class="said" id="said">
+  <div class="head" data-reveal><div class="num">5.0</div><div><p>&#9733;&#9733;&#9733;&#9733;&#9733;</p><p>21 reviews on Google</p></div></div>
+  <div class="rail" id="rail">
+    <article><q>&ldquo;The breakfast bowl...yummy!! They made a special low-sugar coffee for me that was delicious!!&rdquo;</q><small>Carol Moseley · Google</small></article>
+    <article><q>&ldquo;Delicious Maple Pecan (seasonal) latte. I love that they have a 20oz size!&rdquo;</q><small>Kristin · Google</small></article>
+    <article><q>&ldquo;I had an iced Candy Cane Coffee with Peppermint Cold Foam and it was awesome!! Worth checking out.&rdquo;</q><small>Stephen Boyd · Google</small></article>
+    <article><q>&ldquo;Great little cafe with healthy options and bagels sorely needed in downtown!&rdquo;</q><small>Emily Gregor · Google</small></article>
+    <article><q>&ldquo;Had an iced coffee and avocado toast. Be sure to add the egg!&rdquo;</q><small>Robert McCharen · Google</small></article>
+    <article><q>&ldquo;Very sweet staff and super cute vibe with fairly spacious reading area tucked away.&rdquo;</q><small>Kristin · Google</small></article>
+  </div>
+</section>
+
+<section class="find" id="find">
+  <img src="img/gm08.jpg" alt="Carousel Cafe on the corner of 23rd Avenue in downtown Meridian">
+  <div class="panel" data-reveal>
+    <p class="eyebrow">Come round</p>
+    <h2 class="pr">23rd Avenue, <i>Meridian</i></h2>
+    <p class="ad">900 23rd Ave, Meridian, MS 39301</p>
+    <table>
+      <tr><td>Wednesday to Friday</td><td>7 am to 2 pm</td></tr>
+      <tr><td>Saturday &amp; Sunday</td><td>8 am to 2 pm</td></tr>
+      <tr><td>Monday &amp; Tuesday</td><td>Closed</td></tr>
+    </table>
+    <div class="row"><a class="btn" href="tel:+17692194448">(769) 219-4448</a><a class="btn" href="https://www.google.com/maps/search/Carousel+Cafe+900+23rd+Ave+Meridian+MS">Directions</a></div>
+    <p class="fine">Carousel Cafe · Meridian, MS</p>
+  </div>
+</section>
+
+<script src="../fx/fx.js"></script>
+<script>
+(() => {
+  const narrow = () => matchMedia('(max-width:820px)').matches;
+  const items = [...document.querySelectorAll('[data-par]')];
+  function drift() {
+    if (narrow()) return;
+    const r = document.getElementById('story').getBoundingClientRect();
+    const off = innerHeight / 2 - (r.top + r.height / 2);
+    items.forEach(el => el.style.transform = `translateY(${(off * parseFloat(el.dataset.par)).toFixed(1)}px)`);
+  }
+  addEventListener('scroll', drift, { passive: true }); addEventListener('load', drift); drift();
+  const pk = document.getElementById('peek'), pi = pk.querySelector('img');
+  document.querySelectorAll('.counter li[data-img]').forEach(li => {
+    li.addEventListener('mouseenter', () => { pi.src = li.dataset.img; pk.classList.add('on'); });
+    li.addEventListener('mouseleave', () => pk.classList.remove('on'));
+    li.addEventListener('mousemove', e => { pk.style.left = (e.clientX + 180) + 'px'; pk.style.top = e.clientY + 'px'; });
+  });
+  const rl = document.getElementById('rail'); let down = false, x0 = 0, s0 = 0;
+  rl.addEventListener('pointerdown', e => { if (e.pointerType !== 'mouse') return; down = true; x0 = e.clientX; s0 = rl.scrollLeft; rl.classList.add('hold'); });
+  addEventListener('pointerup', () => { down = false; rl.classList.remove('hold'); });
+  addEventListener('pointermove', e => { if (down) rl.scrollLeft = s0 - (e.clientX - x0); });
+})();
+</script>
+</body>
+</html>
