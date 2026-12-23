@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="en"><head><meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Friends Bistro · Westport, Co. Mayo</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,600;0,9..144,900;1,9..144,300;1,9..144,500&family=Instrument+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../fx/fx.css">
+<style>
+:root{--claret:#5c1a20;--wine:#7a2a2e;--linen:#f3ece1;--oat:#e6dccb;--ink:#1e1716;--sage:#7d8064;--brass:#b99566;--hair:rgba(243,236,225,.22)}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--linen);color:var(--ink);font:300 17px/1.7 "Instrument Sans",system-ui,sans-serif}
+img{display:block;width:100%;height:100%;object-fit:cover}
+.serif{font-family:Fraunces,Georgia,serif}
+.tag{font:400 12px/1 "Instrument Sans",sans-serif;letter-spacing:.24em;text-transform:uppercase}
+
+.loader{background:var(--claret);color:var(--linen);flex-direction:column;gap:18px}
+.loader .nm{font:900 clamp(54px,9vw,120px)/1 Fraunces,serif;letter-spacing:-.02em}
+.loader .tag{color:var(--brass)}
+
+.topbar{position:fixed;z-index:50;left:28px;right:28px;top:22px;display:flex;align-items:center;justify-content:space-between;padding:12px 14px 12px 24px;border:1px solid var(--hair);border-radius:3px;color:var(--linen);background:rgba(60,16,20,.35);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.topbar .mk{font:600 21px/1 Fraunces,serif;letter-spacing:.01em}
+.topbar .mk i{font-weight:300;color:var(--brass)}
+.topbar .lk{display:flex;gap:30px}
+.topbar .lk a,.topbar .rsv{color:inherit;text-decoration:none}
+.topbar .rsv{border:1px solid rgba(243,236,225,.55);padding:11px 18px;border-radius:2px}
+
+/* HERO */
+.open{position:relative;min-height:100vh;background:radial-gradient(120% 90% at 20% 10%,#6c2228 0%,var(--claret) 55%,#45131a 100%);color:var(--linen);overflow:hidden;padding:170px 6vw 90px}
+.glow{position:absolute;width:520px;height:520px;border-radius:50%;left:var(--cx,30%);top:var(--cy,40%);translate:-50% -50%;background:radial-gradient(circle,rgba(185,149,102,.38),rgba(185,149,102,0) 65%);pointer-events:none;transition:left .5s ease-out,top .5s ease-out;filter:blur(8px)}
+.open .kick{color:var(--brass);position:relative;z-index:3}
+.open h1{position:relative;z-index:3;font:900 clamp(110px,17.5vw,290px)/.84 Fraunces,serif;letter-spacing:-.035em;margin:26px 0 0 -6px;--foodsize:1100px}
+.open .after{position:relative;z-index:3;font:italic 300 clamp(34px,4.4vw,64px)/1.05 Fraunces,serif;margin-top:6px;color:var(--oat)}
+.open .after b{font-weight:500;color:var(--brass)}
+.disc{position:absolute;right:-13vw;top:50%;width:min(60vw,780px);aspect-ratio:1;translate:0 -50%;border-radius:50%;overflow:hidden;z-index:1;box-shadow:0 30px 80px rgba(0,0,0,.35);animation:spin 70s linear infinite;border:1px solid rgba(243,236,225,.25)}
+.note{position:relative;z-index:3;max-width:430px;margin-top:46px;padding:26px 28px;border:1px solid var(--hair);border-radius:3px;background:rgba(40,10,14,.38);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);font-size:16px}
+.note .tag{display:block;color:var(--brass);margin-bottom:10px}
+.medal{position:absolute;z-index:4;right:39vw;bottom:70px;width:170px;height:170px}
+.medal svg{width:100%;height:100%;animation:spin 22s linear infinite}
+.medal .ctr{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;color:var(--linen)}
+.medal .ctr b{font:600 40px/1 Fraunces,serif}
+.medal .ctr span{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--brass);margin-top:4px}
+
+/* hairline ribbon */
+.marq{line-height:1;font-size:13px;background:var(--linen);border-top:1px solid rgba(30,23,22,.18);border-bottom:1px solid rgba(30,23,22,.18);padding:14px 0}
+.marq span{font:400 13px/1 "Instrument Sans",sans-serif;letter-spacing:.26em;text-transform:uppercase;color:var(--wine);padding:0 26px}
+.marq i{color:var(--brass);font-style:normal}
+
+/* two-tone + pull quote */
+.warm{padding:150px 6vw 120px;display:grid;grid-template-columns:1.15fr .85fr;gap:6vw;align-items:end}
+.warm h2{font:900 clamp(64px,9vw,150px)/.9 Fraunces,serif;letter-spacing:-.03em;color:var(--claret)}
+.warm h2 em{display:block;font-weight:300;font-style:italic;color:var(--sage)}
+.warm blockquote{font:italic 300 clamp(24px,2.2vw,32px)/1.35 Fraunces,serif;border-left:1px solid var(--brass);padding-left:28px}
+.warm cite{display:block;margin-top:18px;font:400 12px/1 "Instrument Sans";letter-spacing:.22em;text-transform:uppercase;font-style:normal;color:var(--wine)}
+
+/* collage */
+.col{position:relative;height:1350px;margin:0 4vw}
+.col figure{position:absolute;overflow:hidden;border-radius:3px;translate:0 var(--py,0);box-shadow:0 18px 50px rgba(30,23,22,.16)}
+.col .w{position:absolute;font:900 clamp(80px,10vw,170px)/1 Fraunces,serif;letter-spacing:-.03em;color:var(--claret);z-index:2;mix-blend-mode:multiply}
+.col .w.lt{font-weight:300;font-style:italic;color:var(--sage)}
+
+/* carte */
+.carte{background:var(--ink);color:var(--linen);padding:130px 6vw}
+.carte .hd{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1px solid var(--hair);padding-bottom:26px;margin-bottom:20px}
+.carte h2{font:900 clamp(60px,8vw,120px)/1 Fraunces,serif;letter-spacing:-.02em}
+.carte h2 i{font-weight:300;color:var(--brass)}
+.carte .tag{color:var(--brass)}
+.course{display:grid;grid-template-columns:240px 1fr;gap:30px;padding:30px 0;border-bottom:1px solid var(--hair)}
+.course .nm{font:italic 300 30px/1.1 Fraunces,serif;color:var(--brass)}
+.plate-row{display:flex;justify-content:space-between;align-items:baseline;padding:14px 0;border-bottom:1px dashed rgba(243,236,225,.12);transition:padding .35s,color .35s}
+.plate-row:last-child{border-bottom:0}
+.plate-row:hover{padding-left:16px;color:var(--brass)}
+.plate-row .d{font:600 clamp(24px,2.4vw,34px)/1.1 Fraunces,serif}
+.plate-row .tag{color:rgba(243,236,225,.55);font-size:11px}
+.hoverlist{position:relative}
+.float{width:300px;height:380px;object-fit:cover;border-radius:3px;box-shadow:0 20px 60px rgba(0,0,0,.5)}
+
+/* room */
+.room{position:relative;min-height:105vh;overflow:hidden;display:flex;align-items:flex-end;padding:0 6vw 90px}
+.room>img{position:absolute;inset:-8% 0;height:116%;translate:0 var(--py,0);filter:saturate(.9)}
+.room::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(30,23,22,0) 40%,rgba(30,23,22,.65))}
+.room .pane{position:relative;z-index:2;max-width:560px;padding:40px 42px;border:1px solid var(--hair);border-radius:3px;background:rgba(92,26,32,.5);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);color:var(--linen)}
+.room h2{font:900 clamp(44px,5vw,76px)/1 Fraunces,serif;letter-spacing:-.02em;margin-bottom:16px}
+.room h2 i{font-weight:300}
+
+/* reviews */
+.voices{background:var(--oat)}
+.voices .hs-track{align-items:stretch}
+.voices .intro{flex:0 0 520px;display:flex;flex-direction:column;justify-content:center}
+.voices .intro h2{font:900 clamp(64px,7vw,110px)/.92 Fraunces,serif;color:var(--claret);letter-spacing:-.03em}
+.voices .intro h2 i{font-weight:300;color:var(--sage)}
+.voices .intro .tag{margin-top:24px;color:var(--wine)}
+.vq{flex:0 0 440px;height:62vh;min-height:380px;background:var(--linen);border:1px solid rgba(30,23,22,.14);border-radius:3px;padding:44px 38px;display:flex;flex-direction:column;justify-content:space-between;box-shadow:0 14px 40px rgba(30,23,22,.08)}
+.vq p{font:italic 300 26px/1.35 Fraunces,serif}
+.vq .tag{color:var(--wine);font-size:11px}
+.vq .st{color:var(--brass);letter-spacing:.2em}
+.vp{flex:0 0 360px;height:62vh;min-height:380px;border-radius:3px;overflow:hidden}
+.score{flex:0 0 420px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;color:var(--claret)}
+.score b{font:900 160px/1 Fraunces,serif;letter-spacing:-.04em}
+.score .tag{color:var(--wine)}
+
+/* visit */
+.find{display:grid;grid-template-columns:1.1fr .9fr;min-height:92vh;background:var(--claret);color:var(--linen)}
+.find .t{padding:120px 6vw}
+.find h2{font:900 clamp(60px,7vw,116px)/.92 Fraunces,serif;letter-spacing:-.03em}
+.find h2 i{display:block;font-weight:300;color:var(--brass)}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;margin:56px 0 50px;padding-top:30px;border-top:1px solid var(--hair)}
+.grid3 .tag{color:var(--brass);display:block;margin-bottom:12px;font-size:11px}
+.grid3 p{font-size:16px}
+.cta{display:inline-flex;gap:14px;align-items:center;color:var(--linen);text-decoration:none;border:1px solid rgba(243,236,225,.6);padding:15px 26px;border-radius:2px}
+.find .ph{overflow:hidden}
+.find .ph img{height:115%;translate:0 var(--py,0)}
+.foot{background:var(--ink);color:var(--oat);padding:46px 6vw;display:flex;justify-content:space-between;align-items:center;gap:20px}
+.foot .mk{font:600 26px/1 Fraunces,serif}
+.foot .tag{font-size:11px;color:rgba(230,220,203,.6)}
+
+@media (max-width:820px){
+  body{font-size:16px}
+  .topbar{left:12px;right:12px;top:12px;padding:10px 10px 10px 16px}
+  .topbar .mk{font-size:18px}
+  .topbar .lk{display:none}
+  .topbar .rsv{padding:9px 12px;font-size:10.5px}
+  .open{display:flex;flex-direction:column}
+  .open .kick{padding-right:120px;line-height:1.6}
+  .disc{order:5}
+  .note{order:4}
+  .open{padding:130px 22px 70px;min-height:auto}
+  .open h1{font-size:27vw;margin-left:-2px;--foodsize:640px}
+  .disc{position:relative;right:auto;top:auto;translate:none;width:86vw;margin:40px auto 0}
+  .medal{right:18px;bottom:auto;top:110px;width:112px;height:112px}
+  .medal .ctr b{font-size:28px}
+  .note{max-width:none;margin-top:30px}
+  .glow{display:none}
+  .warm{grid-template-columns:1fr;padding:90px 22px 70px;gap:40px}
+  .warm h2{font-size:17vw}
+  .carte{padding:90px 22px}
+  .carte .hd{flex-direction:column;gap:10px}
+  .course{grid-template-columns:1fr;gap:6px}
+  .plate-row{flex-direction:column;gap:4px}
+  .room{min-height:90vh;padding:0 16px 40px}
+  .room .pane{padding:28px 24px}
+  .voices .intro{flex-basis:76vw!important}
+  .vq,.vp{height:auto;min-height:340px}
+  .vp{height:340px}
+  .score b{font-size:110px}
+  .find{grid-template-columns:1fr}
+  .find .t{padding:90px 22px 60px}
+  .grid3{grid-template-columns:1fr;gap:22px}
+  .find .ph{height:70vw}
+  .foot{flex-direction:column;text-align:center}
+}
+</style></head>
+<body data-book="book.html" data-pvlabel="A preview made for Friends Bistro">
+
+<div class="loader"><div class="nm split">Friends Bistro</div><div class="tag">Bridge Street · Westport</div></div>
+
+<header class="topbar"><div class="mk">Friends <i>Bistro</i></div><nav class="lk tag"><a href="#carte">The menu</a><a href="#room">The room</a><a href="#voices">Reviews</a><a href="#find">Visit</a></nav><a class="rsv tag" href="#find" data-cursor="BOOK">Book a table</a></header>
+
+<section class="open">
+  <div class="glow"></div>
+  <div class="disc"><img src="img/gm05.jpg" alt="Prawns at Friends Bistro"></div>
+  <p class="kick tag">Mediterranean kitchen · 1 Bridge Street · Westport, Co. Mayo</p>
+  <h1 class="split foodtext" data-food="img/gm08.jpg" data-cursor="MOVE">Friends</h1>
+  <div class="after">a bistro for <b>evenings</b> in Westport.</div>
+  <p class="note" data-reveal><span class="tag">Dinner from 4 PM</span>An intimate little dining room on Bridge Street, with plates of seafood, pasta and gnocchi, specials walked through at your table, and a glass of something French to go with them.</p>
+  <div class="medal"><svg viewBox="0 0 200 200"><defs><path id="ring" d="M100,100 m-80,0 a80,80 0 1,1 160,0 a80,80 0 1,1 -160,0"/></defs><text fill="#b99566" font-family="Instrument Sans" font-size="12.5" letter-spacing="5.4"><textPath href="#ring">FRIENDS BISTRO · WESTPORT · GOOGLE REVIEWS · </textPath></text></svg><div class="ctr"><b>4.8</b><span>453 reviews</span></div></div>
+</section>
+
+<div class="marq"><div>
+<span>Seafood</span><i>·</i><span>Gnocchi</span><i>·</i><span>Prawns</span><i>·</i><span>Pasta</span><i>·</i><span>Chef's specials</span><i>·</i><span>French rosé</span><i>·</i><span>Desserts</span><i>·</i>
+<span>Seafood</span><i>·</i><span>Gnocchi</span><i>·</i><span>Prawns</span><i>·</i><span>Pasta</span><i>·</i><span>Chef's specials</span><i>·</i><span>French rosé</span><i>·</i><span>Desserts</span><i>·</i>
+</div></div>
+
+<section class="warm">
+  <h2><span class="split">Food, wine</span><em class="split">&amp; friends.</em></h2>
+  <blockquote data-reveal>"The food at Friends Bistro in Westport is outstanding. Beautifully presented, packed with flavour and clearly prepared by people who take real pride in what they do."<cite>John Ennis · Google review</cite></blockquote>
+</section>
+
+<section class="col">
+  <div class="w split" style="left:2vw;top:30px">Plated</div>
+  <figure data-speed=".18" style="left:52vw;top:0;width:32vw;height:520px"><img src="img/gm03.jpg" alt=""></figure>
+  <figure data-speed="-.1" style="left:6vw;top:230px;width:30vw;height:400px"><img src="img/gm02.jpg" alt=""></figure>
+  <div class="w lt split" style="left:30vw;top:560px">with care,</div>
+  <figure data-speed=".22" style="left:56vw;top:700px;width:26vw;height:430px"><img src="img/gm01.jpg" alt=""></figure>
+  <figure data-speed="-.16" style="left:14vw;top:820px;width:34vw;height:330px"><img src="img/gm09.jpg" alt=""></figure>
+  <div class="w split" style="left:4vw;top:1180px">every night.</div>
+</section>
+
+<section class="carte" id="carte">
+  <div class="hd"><h2 class="split">The <i>menu</i></h2><span class="tag">hover a dish · ask George about tonight's specials</span></div>
+  <div class="hoverlist">
+    <div class="course"><div class="nm">From the sea</div><div>
+      <div class="plate-row" data-img="img/gm05.jpg" data-cursor="YES"><span class="d">Prawns</span><span class="tag">a guest favourite</span></div>
+      <div class="plate-row" data-img="img/gm08.jpg" data-cursor="YES"><span class="d">Seafood pasta</span><span class="tag">prawns &amp; mussels</span></div>
+    </div></div>
+    <div class="course"><div class="nm">The kitchen</div><div>
+      <div class="plate-row" data-img="img/gm03.jpg" data-cursor="YES"><span class="d">Gnocchi</span><span class="tag">"the best I've ever had"</span></div>
+      <div class="plate-row" data-img="img/gm01.jpg" data-cursor="YES"><span class="d">Meat plates</span><span class="tag">beautifully presented</span></div>
+      <div class="plate-row" data-img="img/gm02.jpg" data-cursor="YES"><span class="d">Chicken &amp; rice</span><span class="tag">full of colour</span></div>
+      <div class="plate-row" data-img="img/gm06.jpg" data-cursor="YES"><span class="d">Burger &amp; chips</span><span class="tag">with a side salad</span></div>
+    </div></div>
+    <div class="course"><div class="nm">To finish</div><div>
+      <div class="plate-row" data-img="img/gm04.jpg" data-cursor="YES"><span class="d">Desserts</span><span class="tag">"the real masterpiece"</span></div>
+      <div class="plate-row" data-img="img/gm00.jpg" data-cursor="YES"><span class="d">French rosé &amp; wine</span><span class="tag">recommended at the table</span></div>
+    </div></div>
+  </div>
+</section>
+
+<section class="room" id="room">
+  <img src="img/gm00.jpg" alt="Friends Bistro on Bridge Street" data-speed=".12">
+  <div class="pane" data-reveal><span class="tag" style="color:var(--brass)">Downstairs on Bridge Street</span><h2 style="margin-top:14px">Small room, <i>warm welcome.</i></h2><p>"The restaurant has a lovely intimate feel, and once it filled up it had such a warm, cosy atmosphere." George, Victor and the team look after every table like old friends.</p></div>
+</section>
+
+<section class="hs voices" id="voices"><div class="hs-sticky"><div class="hs-track">
+  <div class="intro"><h2><span class="split">Friends</span><i class="split">say.</i></h2><span class="tag">keep scrolling →</span></div>
+  <div class="vq"><span class="st">★★★★★</span><p>"An absolute gem in the West of Ireland!"</p><span class="tag">John Ennis · Google</span></div>
+  <div class="vp"><img src="img/gm05.jpg" alt=""></div>
+  <div class="vq"><span class="st">★★★★★</span><p>"Very friendly staff and the best gnocchi I've ever had!"</p><span class="tag">Lauren Carroll · Google</span></div>
+  <div class="vq"><span class="st">★★★★★</span><p>"Every bite is a delight, but the real masterpiece is the dessert..."</p><span class="tag">Cin Ek · Google</span></div>
+  <div class="vp"><img src="img/gm08.jpg" alt=""></div>
+  <div class="vq"><span class="st">★★★★★</span><p>"Friends Bistro was one of the highlights of our trip to Westport..."</p><span class="tag">Aoife Moran · Google</span></div>
+  <div class="vq"><span class="st">★★★★★</span><p>"Small, quaint restaurant with delicious meals with quality ingredients."</p><span class="tag">Google review</span></div>
+  <div class="score"><b>4.8</b><span class="tag">453 Google reviews</span></div>
+</div></div></section>
+
+<section class="find" id="find">
+  <div class="t">
+    <h2><span class="split">See you</span><i class="split">on Bridge St.</i></h2>
+    <div class="grid3">
+      <div><span class="tag">Dinner</span><p>Sun – Fri 4 – 9 PM<br>Saturday 5 – 9 PM</p></div>
+      <div><span class="tag">Find us</span><p>1 Bridge Street<br>Westport, Co. Mayo<br>F28 T256</p></div>
+      <div><span class="tag">Bookings</span><p>+353 98 56788</p></div>
+    </div>
+    <a class="cta tag" href="tel:+3539856788" data-cursor="CALL">Book a table <span>→</span></a>
+  </div>
+  <div class="ph"><img src="img/gm04.jpg" alt="Friends Bistro shopfront" data-speed=".1"></div>
+</section>
+<footer class="foot"><div class="mk">Friends Bistro</div><span class="tag">Mediterranean kitchen · Westport, County Mayo</span></footer>
+<script src="../fx/fx.js"></script>
+</body></html>
