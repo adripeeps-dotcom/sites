@@ -27,7 +27,7 @@ a{color:inherit}
 .bar{position:fixed;top:16px;left:50%;transform:translateX(-50%);width:min(1180px,calc(100% - 36px));z-index:700;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:9px 10px 9px 20px;color:var(--milk);background:rgba(79,24,32,.5);border:1px solid rgba(246,239,227,.25);border-radius:40px;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
 .bar .nm{font-family:'Noto Serif Display',serif;font-weight:900;font-size:18px;letter-spacing:.01em}
 .bar .nm em{font-weight:400;font-style:italic;color:var(--lime)}
-.bar ul{list-style:none;display:flex;gap:24px;font-size:11px;letter-spacing:.3em;text-transform:uppercase}
+.bar ul{list-style:none;display:flex;align-items:center;gap:24px;font-size:11px;letter-spacing:.3em;text-transform:uppercase}
 .bar ul a{text-decoration:none;opacity:.82}
 .bar .btn{padding:8px 16px;border-radius:30px;font-size:10.5px}
 
@@ -38,7 +38,7 @@ a{color:inherit}
 .open .copy{position:relative;z-index:4;max-width:62vw}
 .open .kick{color:#e8cfbd;display:flex;align-items:center;gap:14px;margin-bottom:22px}
 .open .kick:before{content:"";width:44px;height:1px;background:#e8cfbd}
-.open h1{font-family:'Noto Serif Display',serif;font-weight:900;font-size:min(13vw,210px);line-height:.84;letter-spacing:-.035em;--foodsize:820px}
+.open h1{font-family:'Noto Serif Display',serif;font-weight:900;font-size:min(11.5vw,188px);line-height:.84;letter-spacing:-.035em;--foodsize:820px}
 .open .tag{font-family:'Noto Serif Display',serif;font-style:italic;font-weight:400;font-size:min(4.2vw,56px);line-height:1.05;color:var(--lime);margin:12px 0 0 .1em}
 .open .lede{max-width:470px;margin:26px 0 30px;font-size:17.5px;color:#f0e2d6}
 .open .info{display:inline-flex;flex-wrap:wrap;align-items:center;gap:22px 30px;padding:18px 22px 18px 26px;border-radius:3px}
@@ -136,12 +136,12 @@ a{color:inherit}
   .bar ul li:not(:last-child){display:none}
   .open{padding:120px 6vw 330px;min-height:auto;display:block}
   .open .copy{max-width:none}
-  .open h1{font-size:min(19vw,120px);--foodsize:520px}
+  .open h1{font-size:min(19vw,120px);--foodsize:300px}
   .open .tag{font-size:30px}
   .open .lede{font-size:16px}
   .open .info{padding:16px 18px}
   .plate{top:auto;bottom:-90px;right:-24vw;width:86vw;transform:none;padding:10px}
-  .stamp{right:auto;left:6vw;bottom:60px;width:124px;height:124px}
+  .stamp{right:auto;left:6vw;bottom:150px;width:124px;height:124px}
   .stamp .core{inset:19px}.stamp .core b{font-size:32px}
   .duo{grid-template-columns:1fr;gap:34px;padding:90px 6vw 70px}
   .duo h2{font-size:15vw}
@@ -149,7 +149,7 @@ a{color:inherit}
   .board{height:auto;display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:0 4vw;margin-bottom:50px}
   .board .word{display:none}
   .board .ph{position:relative;left:auto;right:auto;top:auto;width:auto;height:220px}
-  .board .p1,.board .p7{grid-column:1/-1;height:250px}
+  .board .p1,.board .p8{grid-column:1/-1;height:250px}
   .menu{padding:90px 6vw}
   .menu h2{font-size:14vw}
   .cols{grid-template-columns:1fr;gap:34px}
@@ -216,7 +216,7 @@ a{color:inherit}
   <div class="word w2" data-speed=".1">Brekkie</div>
   <figure class="ph p6 tilt" data-reveal data-speed=".05"><img src="img/gm09.jpg" alt="A big breakfast with bacon and poached eggs" style="object-position:50% 40%"><span>Bacon &amp; eggs</span></figure>
   <figure class="ph p7 tilt" data-reveal data-speed=".08"><img src="img/gm06.jpg" alt="Locals at tables inside the lime green dining room"><span>The locals</span></figure>
-  <figure class="ph p8 tilt" data-reveal data-speed=".09"><img src="img/gm08.jpg" alt="The Rhubarb Cafe sign on a white brick wall"><span>The sign</span></figure>
+  <figure class="ph p8 tilt" data-reveal data-speed=".09"><img src="img/gm08.jpg" alt="The Rhubarb Cafe sign on a white brick wall" style="object-position:0 50%"><span>The sign</span></figure>
 </section>
 
 <section class="menu" id="menu">
@@ -245,7 +245,7 @@ a{color:inherit}
 </section>
 
 <section class="yard" id="yard">
-  <img src="img/gm05.jpg" alt="The shaded backyard with timber picnic tables">
+  <img src="img/gm05.jpg" alt="The shaded backyard with timber picnic tables" style="object-position:50% 80%">
   <div class="txt" data-reveal>
     <p class="kick">Out the back</p>
     <h2>A backyard <i>with lots of shade.</i></h2>
