@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="en">
+<head><meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Chit Chat &amp; Chew Cafe · Breakfast and lunch on the square in Searcy</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,900;1,9..144,400&family=Plus+Jakarta+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../fx/fx.css">
+<style>
+:root{--brick:#7a2723;--brick-d:#5a1b18;--navy:#1d2740;--navy-l:#2b3756;--cream:#f4ede1;--honey:#cf9f45;--chrome:#c9ccd2;--ink:#231d1a;--soft:#e5d9c6}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--cream);color:var(--ink);font-family:'Plus Jakarta Sans',system-ui,sans-serif;font-weight:300;line-height:1.7;overflow-x:clip}
+img{display:block;max-width:100%}
+.fr{font-family:'Fraunces',Georgia,serif;font-weight:900;line-height:.92;letter-spacing:-.02em}
+.it{font-family:'Fraunces',Georgia,serif;font-style:italic;font-weight:400}
+.lbl{font-size:11px;letter-spacing:.34em;text-transform:uppercase;font-weight:500}
+.cta{display:inline-block;padding:11px 24px;border:1px solid currentColor;border-radius:2px;font-size:11px;font-weight:500;letter-spacing:.24em;text-transform:uppercase;color:inherit;text-decoration:none;transition:background .3s,color .3s,border-color .3s}
+.cta:hover{background:var(--honey);border-color:var(--honey);color:var(--navy)}
+
+.hdr{position:fixed;z-index:800;top:16px;left:22px;right:22px;display:flex;align-items:center;justify-content:space-between;padding:9px 11px 9px 20px;border:1px solid rgba(244,237,225,.25);border-radius:2px;background:rgba(29,39,64,.5);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);color:var(--cream)}
+.hdr .wm{font-family:'Fraunces',serif;font-weight:900;font-size:19px;letter-spacing:-.01em}
+.hdr .wm i{font-weight:400;color:var(--honey)}
+.hdr .links{display:flex;gap:28px;font-size:10.5px;letter-spacing:.3em;text-transform:uppercase}
+.hdr .links a{color:inherit;text-decoration:none;opacity:.82}
+.hdr .cta{padding:8px 15px;font-size:10px}
+
+.hero{position:relative;min-height:100vh;background:var(--brick);color:var(--cream);overflow:hidden;display:flex;align-items:center;padding:150px 6vw 100px}
+.hero .glow{position:absolute;width:560px;height:560px;border-radius:50%;background:radial-gradient(circle,rgba(207,159,69,.4),rgba(207,159,69,0) 65%);left:0;top:0;transform:translate(-50%,-50%);pointer-events:none;z-index:1;transition:transform .2s linear}
+.hero .left{position:relative;z-index:3;max-width:760px}
+.hero .lbl{color:var(--soft)}
+.hero h1{font-size:clamp(84px,13.5vw,230px);margin:18px 0 0;--foodsize:900px}
+.hero .sub2{display:block;font-size:clamp(32px,4vw,62px);margin:-6px 0 24px;color:var(--soft)}
+.hero .card{max-width:440px;padding:22px 24px;border-radius:3px;background:rgba(244,237,225,.08);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid rgba(244,237,225,.24)}
+.hero .card p{font-size:16px;color:#f1e6d6}
+.hero .card .rows{display:flex;flex-wrap:wrap;gap:6px 24px;margin:16px 0 18px;font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--soft)}
+.disc{position:absolute;z-index:2;right:-7vw;top:50%;width:min(50vw,660px);aspect-ratio:1;margin-top:calc(min(50vw,660px) / -2);border-radius:50%;overflow:hidden;box-shadow:0 40px 100px rgba(0,0,0,.45);border:1px solid rgba(244,237,225,.3);animation:spin 70s linear infinite}
+.disc img{width:100%;height:100%;object-fit:cover;object-position:50% 44%;transform:scale(1.12)}
+.badge{position:absolute;z-index:4;right:36vw;bottom:12vh;width:132px;height:132px;border-radius:50%;background:var(--navy);border:1px solid rgba(207,159,69,.6);color:var(--cream)}
+.badge svg{position:absolute;inset:0;animation:spin 26s linear infinite reverse}
+.badge text{font-size:10.5px;letter-spacing:.3em;text-transform:uppercase;fill:var(--honey)}
+.badge b{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;font-family:'Fraunces',serif;font-weight:900;font-size:40px;line-height:1}
+.badge b small{font:400 8.5px 'Plus Jakarta Sans';letter-spacing:.3em;text-transform:uppercase;margin-top:6px;color:var(--soft)}
+
+.band{background:var(--navy);color:var(--chrome);padding:14px 0;border-top:1px solid rgba(207,159,69,.4);border-bottom:1px solid rgba(207,159,69,.4)}
+.band div>span{font-size:12.5px;letter-spacing:.34em;text-transform:uppercase;padding-right:24px}
+.band em{font-style:normal;color:var(--honey);padding-right:24px}
+
+.claim{padding:16vh 6vw 12vh;display:grid;grid-template-columns:1.2fr .8fr;gap:6vw;align-items:end}
+.claim h2{font-size:clamp(60px,8.6vw,150px);color:var(--navy)}
+.claim h2 span{display:block;color:var(--brick)}
+.claim blockquote{border-left:1px solid rgba(35,29,26,.3);padding-left:28px}
+.claim blockquote p{font-family:'Fraunces',serif;font-style:italic;font-size:clamp(22px,2vw,30px);line-height:1.35;color:var(--ink)}
+.claim blockquote cite{display:block;margin-top:16px;font-style:normal;font-size:10.5px;letter-spacing:.28em;text-transform:uppercase;color:var(--brick)}
+
+.collage{position:relative;height:118vh;margin:0 6vw 10vh}
+.collage figure{position:absolute;overflow:hidden;border-radius:3px;box-shadow:0 22px 50px rgba(35,29,26,.22);border:1px solid rgba(35,29,26,.1)}
+.collage figure img{width:100%;height:100%;object-fit:cover;transition:transform 1s}
+.collage figure:hover img{transform:scale(1.05)}
+.collage figcaption{position:absolute;left:12px;bottom:12px;padding:6px 12px;background:rgba(244,237,225,.9);font-size:10.5px;letter-spacing:.22em;text-transform:uppercase;border-radius:2px}
+.k1{left:0;top:0;width:36%;height:62%}
+.k2{left:40%;top:8%;width:28%;height:44%}
+.k3{right:0;top:0;width:28%;height:70%}
+.k4{left:10%;top:66%;width:34%;height:34%}
+.k5{left:48%;top:56%;width:22%;height:44%}
+.collage .word{position:absolute;right:0;bottom:2%;width:28%;font-family:'Fraunces',serif;font-weight:900;font-size:clamp(40px,4.6vw,76px);line-height:.95;color:var(--navy)}
+.collage .word i{font-weight:400;color:var(--brick)}
+
+.carta{background:var(--navy);color:var(--cream);padding:15vh 7vw}
+.carta .top{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;flex-wrap:wrap;margin-bottom:56px}
+.carta h2{font-size:clamp(56px,8vw,132px)}
+.carta h2 i{font-weight:400;color:var(--honey)}
+.carta .top p{max-width:360px;color:#cbd0da}
+.carta .groups{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4vw}
+.carta h3{font-family:'Fraunces',serif;font-style:italic;font-weight:400;font-size:28px;color:var(--honey);padding-bottom:12px;border-bottom:1px solid rgba(244,237,225,.25);margin-bottom:6px}
+.carta .d{padding:15px 0;border-bottom:1px solid rgba(244,237,225,.12);transition:padding .3s}
+.carta .d:hover{padding-left:10px}
+.carta .d b{display:block;font-family:'Fraunces',serif;font-weight:900;font-size:22px;letter-spacing:-.005em}
+.carta .d span{font-size:14px;color:#b9bfcc}
+.carta .note{margin-top:40px;font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:#9aa2b3}
+
+.square{position:relative;display:grid;grid-template-columns:1fr 1fr;min-height:100vh;background:var(--brick-d);color:var(--cream)}
+.square .ph{position:relative;overflow:hidden}
+.square .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.square .tx{padding:14vh 6vw;display:flex;flex-direction:column;justify-content:center}
+.square h2{font-size:clamp(48px,6vw,100px);margin:14px 0 22px}
+.square h2 i{font-weight:400;color:var(--honey)}
+.square p{max-width:440px;color:#ecdccc;font-size:17px}
+.square .award{margin-top:34px;display:flex;align-items:center;gap:18px;padding-top:22px;border-top:1px solid rgba(244,237,225,.25)}
+.square .award img{width:120px;height:80px;object-fit:cover;border-radius:2px;border:1px solid rgba(244,237,225,.3)}
+.square .award span{font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--soft)}
+
+.voices{padding:14vh 0 14vh 7vw;background:var(--cream)}
+.voices .top{display:flex;align-items:flex-end;gap:4vw;margin-bottom:44px;padding-right:7vw;flex-wrap:wrap}
+.voices .sc{font-family:'Fraunces',serif;font-weight:900;font-size:clamp(110px,14vw,220px);line-height:.8;color:var(--brick)}
+.voices .top p{font-size:11.5px;letter-spacing:.3em;text-transform:uppercase;color:var(--navy)}
+.slider{display:flex;gap:22px;overflow-x:auto;padding:0 7vw 20px 0;scrollbar-width:none;cursor:grab;scroll-snap-type:x proximity}
+.slider::-webkit-scrollbar{display:none}
+.slider.pull{cursor:grabbing;scroll-snap-type:none}
+.slider article{flex:0 0 min(80vw,400px);scroll-snap-align:start;background:#fffaf2;border:1px solid rgba(35,29,26,.14);border-radius:3px;padding:32px 28px;display:flex;flex-direction:column;justify-content:space-between;gap:24px;box-shadow:0 12px 30px rgba(35,29,26,.08)}
+.slider q{quotes:none;font-family:'Fraunces',serif;font-size:20px;line-height:1.45}
+.slider small{font-size:10.5px;letter-spacing:.24em;text-transform:uppercase;color:var(--brick)}
+
+.visit{background:var(--navy);color:var(--cream);display:grid;grid-template-columns:.95fr 1.05fr;min-height:100vh}
+.visit .bx{padding:15vh 6vw 12vh;display:flex;flex-direction:column;justify-content:center}
+.visit .lbl{color:var(--honey)}
+.visit h2{font-size:clamp(46px,5.4vw,88px);margin:14px 0 10px}
+.visit h2 i{font-weight:400;color:var(--honey)}
+.visit .ad{color:#cbd0da}
+.visit table{width:100%;max-width:460px;border-collapse:collapse;margin:26px 0 30px;font-size:15px}
+.visit td{padding:9px 0;border-bottom:1px solid rgba(244,237,225,.18)}
+.visit td:last-child{text-align:right}
+.visit .row{display:flex;gap:12px;flex-wrap:wrap}
+.visit .fine{margin-top:30px;font-size:10.5px;letter-spacing:.28em;text-transform:uppercase;color:rgba(244,237,225,.5)}
+.visit .ph{position:relative}
+.visit .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+
+@media (max-width:820px){
+ .hdr{left:10px;right:10px;top:10px;padding:8px 9px 8px 14px}.hdr .links{display:none}.hdr .wm{font-size:16px}
+ .hero{display:block;min-height:0;padding:100px 22px 70px}
+ .hero h1{font-size:23vw}
+ .hero .glow{display:none}
+ .disc{position:relative;right:auto;top:auto;width:84vw;margin:30px auto 0;margin-top:30px}
+ .badge{right:22px;bottom:auto;top:auto;position:absolute;margin-top:-80px;width:100px;height:100px}.badge b{font-size:30px}
+ .claim{display:block;padding:70px 22px}.claim blockquote{margin-top:34px}
+ .collage{height:auto;margin:0 22px 60px;display:flex;flex-direction:column;gap:14px}
+ .collage figure{position:relative;left:auto;right:auto;top:auto;width:100%;height:280px}
+ .collage .word{position:static;width:auto;margin-top:10px}
+ .carta{padding:70px 22px}.carta .groups{display:block}.carta h3{margin-top:30px}
+ .square{display:block;min-height:0}.square .ph{height:320px}.square .tx{padding:60px 22px}
+ .voices{padding:70px 0 70px 22px}
+ .visit{display:block;min-height:0}.visit .bx{padding:60px 22px 110px}.visit .ph{height:320px}
+}
+</style>
+</head>
+<body data-book="book.html" data-pvlabel="A preview made for Chit Chat &amp; Chew Cafe">
+
+<header class="hdr">
+  <span class="wm">Chit Chat <i>&amp; Chew</i></span>
+  <nav class="links"><a href="#carta">Menu</a><a href="#voices">Reviews</a><a href="#visit">Visit</a></nav>
+  <a class="cta" href="tel:+15012034045">Call</a>
+</header>
+
+<section class="hero" id="hero">
+  <div class="glow" id="glow"></div>
+  <div class="left">
+    <p class="lbl">110 W Race Ave · On the square in Searcy, Arkansas</p>
+    <h1 class="fr split foodtext" data-food="img/gm04.jpg">Chit Chat</h1>
+    <span class="sub2 it">&amp; Chew Cafe</span>
+    <div class="card">
+      <p>Breakfast and lunch with a 1950s diner feel, homemade chocolate gravy and the full menu served all day.</p>
+      <div class="rows"><span>Mon to Fri · 6:30 am to 2 pm</span><span>Sat · 7:30 am to 1 pm</span></div>
+      <a class="cta" href="#carta">See the menu</a>
+    </div>
+  </div>
+  <div class="disc"><img src="img/gm07.jpg" alt="A plate of biscuits with a bowl of homemade chocolate gravy"></div>
+  <div class="badge">
+    <svg viewBox="0 0 132 132" aria-hidden="true"><defs><path id="bd" d="M66,66 m-52,0 a52,52 0 1,1 104,0 a52,52 0 1,1 -104,0"/></defs><text><textPath href="#bd">Readers' Choice · Best Breakfast ·</textPath></text></svg>
+    <b>4.6<small>Google</small></b>
+  </div>
+</section>
+
+<div class="band marq"><div>
+  <span>Biscuits &amp; chocolate gravy</span><em>&#9679;</em><span>Churro waffle</span><em>&#9679;</em><span>Pancake tacos</span><em>&#9679;</em><span>Chicken fried steak toaster</span><em>&#9679;</em><span>Banana split funnel cake</span><em>&#9679;</em><span>The pancake challenge</span><em>&#9679;</em>
+  <span>Biscuits &amp; chocolate gravy</span><em>&#9679;</em><span>Churro waffle</span><em>&#9679;</em><span>Pancake tacos</span><em>&#9679;</em><span>Chicken fried steak toaster</span><em>&#9679;</em><span>Banana split funnel cake</span><em>&#9679;</em><span>The pancake challenge</span><em>&#9679;</em>
+</div></div>
+
+<section class="claim">
+  <h2 class="fr" data-reveal>Pull up<span>a booth.</span></h2>
+  <blockquote data-reveal>
+    <p>&ldquo;Classic breakfast everyone loves with a touch of southern charm of homemade chocolate gravy!!&rdquo;</p>
+    <cite>J.R. Crabtree · Google review</cite>
+  </blockquote>
+</section>
+
+<section class="collage">
+  <figure class="k1" data-reveal><img src="img/gm08.jpg" alt="Biscuits with white and chocolate gravy, hash browns and bacon"><figcaption>Two gravies</figcaption></figure>
+  <figure class="k2" data-reveal><img src="img/gm03.jpg" alt="Cheeseburger with crinkle fries"><figcaption>Burger &amp; fries</figcaption></figure>
+  <figure class="k3" data-reveal><img src="img/gm01.jpg" alt="A server pouring gravy over a breakfast plate"><figcaption>Gravy on top</figcaption></figure>
+  <figure class="k4" data-reveal><img src="img/gm04.jpg" alt="Burger with sweet potato fries"><figcaption>Sweet potato fries</figcaption></figure>
+  <figure class="k5" data-reveal><img src="img/gm07.jpg" alt="A bowl of chocolate gravy with biscuits"><figcaption>Chocolate gravy</figcaption></figure>
+  <p class="word" data-reveal>Chit, chat <i>&amp;</i> chew.</p>
+</section>
+
+<section class="carta" id="carta">
+  <div class="top" data-reveal>
+    <h2 class="fr">The <i>carta</i></h2>
+    <p>Full menu all day, drawn from the plates in their photos and the dishes reviewers rave about.</p>
+  </div>
+  <div class="groups">
+    <div data-reveal>
+      <h3>Griddle</h3>
+      <div class="d"><b>Churro waffle</b><span>&ldquo;A must try&rdquo;</span></div>
+      <div class="d"><b>Pancake tacos</b><span>A hit with the kids</span></div>
+      <div class="d"><b>The pancake challenge</b><span>One giant pancake, on the clock</span></div>
+      <div class="d"><b>French toast</b><span>Dusted with powdered sugar</span></div>
+    </div>
+    <div data-reveal>
+      <h3>Biscuits &amp; plates</h3>
+      <div class="d"><b>Biscuits &amp; chocolate gravy</b><span>Homemade, the house favorite</span></div>
+      <div class="d"><b>Biscuits &amp; white gravy</b><span>With hash browns and bacon</span></div>
+      <div class="d"><b>Chicken fried steak toaster</b><span>With hash browns, huge</span></div>
+      <div class="d"><b>Omelets</b><span>Eggs exactly as ordered</span></div>
+    </div>
+    <div data-reveal>
+      <h3>Lunch &amp; sweets</h3>
+      <div class="d"><b>Cheeseburger</b><span>Crinkle fries or sweet potato fries</span></div>
+      <div class="d"><b>Banana split funnel cake</b><span>&ldquo;Well worth&rdquo; it, says a regular</span></div>
+      <div class="d"><b>Bacon</b><span>&ldquo;Cooked to perfection&rdquo;</span></div>
+    </div>
+  </div>
+  <p class="note">Ask your server about today's specials</p>
+</section>
+
+<section class="square">
+  <div class="ph"><img src="img/gm00.jpg" alt="The blue storefront with its red awning and honeycomb mural on Race Avenue"></div>
+  <div class="tx" data-reveal>
+    <p class="lbl" style="color:var(--honey)">Old town square</p>
+    <h2 class="fr">Honey for <i>the soul</i></h2>
+    <p>A blue storefront under a red awning, a honeycomb mural on the side wall, and inside, red booths, flags and that 1950s diner look with old school, friendly service.</p>
+    <div class="award"><img src="img/gm05.jpg" alt="Readers' Choice 2020 Best Breakfast certificate from The Daily Citizen"><span>Readers' Choice 2020<br>Best Breakfast · The Daily Citizen</span></div>
+  </div>
+</section>
+
+<section class="voices" id="voices">
+  <div class="top" data-reveal><div class="sc">4.6</div><div><p>&#9733;&#9733;&#9733;&#9733;&#9733;</p><p>630 reviews on Google</p></div></div>
+  <div class="slider" id="slider">
+    <article><q>&ldquo;WOW! This place is hands down one of my favorites in this entire area.&rdquo;</q><small>J.R. Crabtree · Google</small></article>
+    <article><q>&ldquo;The music, atmosphere, food, and service is always awesome.&rdquo;</q><small>Google review</small></article>
+    <article><q>&ldquo;Churro waffle is a must try bacon cooked to perfection, eggs exactly as ordered.&rdquo;</q><small>Google review</small></article>
+    <article><q>&ldquo;I ordered the chicken fried steak toaster with hashbrowns. It was huge, could barely finish it.&rdquo;</q><small>Hayden Ponder · Google</small></article>
+    <article><q>&ldquo;We got the banana split funnel cake, and let me just say, it is well worth the $12!&rdquo;</q><small>Misty Bennett · Google</small></article>
+    <article><q>&ldquo;The best thing was the biscuit and chocolate gravy.&rdquo;</q><small>Daniel Furr · Google</small></article>
+  </div>
+</section>
+
+<section class="visit" id="visit">
+  <div class="bx" data-reveal>
+    <p class="lbl">Find the red awning</p>
+    <h2 class="fr">Race Avenue, <i>Searcy</i></h2>
+    <p class="ad">110 W Race Ave, Searcy, AR 72143</p>
+    <table>
+      <tr><td>Monday to Friday</td><td>6:30 am to 2 pm</td></tr>
+      <tr><td>Saturday</td><td>7:30 am to 1 pm</td></tr>
+      <tr><td>Sunday</td><td>Closed</td></tr>
+    </table>
+    <div class="row"><a class="cta" href="tel:+15012034045">(501) 203-4045</a><a class="cta" href="https://www.google.com/maps/search/Chit+Chat+%26+Chew+Cafe+110+W+Race+Ave+Searcy+AR">Directions</a></div>
+    <p class="fine">Chit Chat &amp; Chew Cafe · Searcy, AR</p>
+  </div>
+  <div class="ph"><img src="img/gm09.jpg" alt="The dining room with red chairs, flags and patriotic signs"></div>
+</section>
+
+<script src="../fx/fx.js"></script>
+<script>
+(() => {
+  const h = document.getElementById('hero'), g = document.getElementById('glow'), t = h.querySelector('h1');
+  h.addEventListener('mousemove', e => {
+    const r = h.getBoundingClientRect();
+    g.style.transform = `translate(${e.clientX - r.left - 280}px,${e.clientY - r.top - 280}px)`;
+    t.style.setProperty('--mx', ((e.clientX - r.left) / r.width).toFixed(3));
+    t.style.setProperty('--my', ((e.clientY - r.top) / r.height).toFixed(3));
+  });
+  const s = document.getElementById('slider'); let p = false, x = 0, l = 0;
+  s.addEventListener('pointerdown', e => { if (e.pointerType !== 'mouse') return; p = true; x = e.clientX; l = s.scrollLeft; s.classList.add('pull'); });
+  addEventListener('pointerup', () => { p = false; s.classList.remove('pull'); });
+  addEventListener('pointermove', e => { if (p) s.scrollLeft = l - (e.clientX - x); });
+})();
+</script>
+</body>
+</html>
