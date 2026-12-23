@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="en"><head><meta name="robots" content="noindex,nofollow"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Lion's Den Cafe &middot; Fishertown, Pennsylvania</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Bodoni:ital,wght@0,400;0,500;0,700;1,400&family=Public+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../fx/fx.css">
+<style>
+:root{--mane:#b08743;--honey:#d6b77d;--char:#232325;--soot:#161617;--siding:#78838c;--mist:#dfe3e4;--oat:#f3eee5;--paper:#fbf8f2;--ink:#202022}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--soot);color:var(--ink);font:300 17px/1.7 'Public Sans',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+img{display:block}
+a{color:inherit;text-decoration:none}
+.bd{font-family:'Libre Bodoni',Georgia,serif}
+.tag{font:400 11px/1.3 'Public Sans';letter-spacing:.32em;text-transform:uppercase}
+.loader{background:var(--soot);color:var(--oat);flex-direction:column;gap:12px}
+.loader .bd{font-size:48px;font-style:italic}
+.hdr{position:fixed;top:0;left:0;right:0;z-index:70;display:flex;align-items:center;justify-content:space-between;padding:20px 4vw;color:var(--oat);background:linear-gradient(180deg,rgba(22,22,23,.6),rgba(22,22,23,0))}
+.hdr .nm{font:italic 400 23px 'Libre Bodoni',serif}
+.hdr .links{display:flex;gap:30px}
+.hdr .links a{font:400 11px 'Public Sans';letter-spacing:.3em;text-transform:uppercase;opacity:.82}
+.hdr .call{padding:9px 18px;border:1px solid rgba(243,238,229,.55);border-radius:2px;font:400 11px 'Public Sans';letter-spacing:.26em;text-transform:uppercase}
+/* stacking panels */
+.pn{position:sticky;top:0;min-height:100vh;overflow:hidden;transform-origin:50% 0;will-change:transform}
+.pn:after{content:"";position:absolute;inset:0;background:#000;opacity:calc(var(--k,0)*.55);pointer-events:none;z-index:20}
+/* 1 hero */
+.p-hero{background:var(--char);color:var(--oat);display:grid;grid-template-columns:1fr 1fr}
+.p-hero .ph{position:relative;overflow:hidden}
+.p-hero .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.85);animation:breathe 16s ease-in-out infinite alternate}
+@keyframes breathe{to{transform:scale(1.07)}}
+.p-hero .side{padding:22vh 5vw 10vh;display:flex;flex-direction:column;justify-content:flex-end}
+.p-hero .tag{color:var(--honey)}
+.p-hero h1{font:400 min(8.6vw,140px)/.92 'Libre Bodoni',serif;letter-spacing:-.02em;margin:20px 0 22px}
+.p-hero h1 i{display:block;color:var(--mane);font-size:.6em}
+.p-hero p{max-width:440px;color:#cfc9be}
+.p-hero .row{display:flex;gap:16px;margin-top:30px;flex-wrap:wrap}
+.btn{padding:11px 20px;border:1px solid rgba(243,238,229,.6);border-radius:2px;font:400 11px 'Public Sans';letter-spacing:.26em;text-transform:uppercase}
+.btn.fill{background:var(--mane);border-color:var(--mane);color:var(--soot)}
+.medal{position:absolute;right:calc(50% - 70px);top:16vh;z-index:5;width:140px;height:140px;border-radius:50%;background:var(--oat);color:var(--char);display:grid;place-items:center;border:1px solid var(--mane)}
+.medal svg{position:absolute;inset:6px;width:calc(100% - 12px);height:calc(100% - 12px);animation:spin 26s linear infinite}
+.medal text{font:400 9px 'Public Sans';letter-spacing:.3em;fill:var(--char)}
+.medal b{font:500 36px/1 'Libre Bodoni',serif}
+/* ticker */
+.ribbon{position:relative;z-index:2;background:var(--soot);color:var(--honey);padding:14px 0;border-top:1px solid rgba(214,183,125,.3);border-bottom:1px solid rgba(214,183,125,.3);font:300 13px 'Public Sans';letter-spacing:.3em;text-transform:uppercase}
+.ribbon span{padding:0 20px}
+/* 2 story */
+.p-story{background:var(--oat);display:grid;grid-template-columns:1.05fr 1fr;align-items:center;gap:5vw;padding:14vh 6vw}
+.p-story .tag{color:var(--mane)}
+.p-story h2{font:400 min(6.2vw,100px)/.95 'Libre Bodoni',serif;margin:18px 0 24px;letter-spacing:-.015em}
+.p-story h2 i{color:var(--mane)}
+.p-story p{max-width:480px}
+.p-story p+p{margin-top:14px;font-size:15px;color:#5d5d60}
+.duo{position:relative;height:72vh}
+.duo img{position:absolute;object-fit:cover;border-radius:2px;box-shadow:0 30px 60px -30px rgba(0,0,0,.45)}
+.duo .a{left:0;top:0;width:62%;height:78%}
+.duo .b{right:0;bottom:0;width:52%;height:62%;border:8px solid var(--oat)}
+/* 3 menu */
+.p-menu{background:var(--char);color:var(--oat);padding:14vh 6vw 10vh}
+.p-menu .hd{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;margin-bottom:7vh}
+.p-menu h2{font:400 min(7vw,116px)/.92 'Libre Bodoni',serif}
+.p-menu h2 i{color:var(--honey)}
+.p-menu .hd p{max-width:360px;color:#aaa59c;font-size:15px}
+.boards{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.chalk{border:1px solid rgba(243,238,229,.2);border-radius:3px;padding:28px 26px;background:rgba(243,238,229,.03);transition:border-color .3s,transform .4s}
+.chalk:hover{border-color:var(--honey);transform:translateY(-6px)}
+.chalk h3{font:italic 400 28px 'Libre Bodoni',serif;color:var(--honey);margin-bottom:12px}
+.chalk ul{list-style:none}
+.chalk li{padding:11px 0;border-bottom:1px solid rgba(243,238,229,.12);display:flex;justify-content:space-between;gap:14px;font-size:15px}
+.chalk li:last-child{border-bottom:0}
+.chalk li em{font-style:normal;color:#9d978c;font-size:13px;text-align:right}
+/* 4 reel */
+.p-reel{background:var(--mist);padding:14vh 0 10vh;display:flex;flex-direction:column;justify-content:center}
+.p-reel .hd{padding:0 6vw;display:flex;justify-content:space-between;align-items:end;margin-bottom:5vh}
+.p-reel h2{font:400 min(6vw,96px)/.95 'Libre Bodoni',serif}
+.p-reel h2 i{color:var(--siding)}
+.p-reel .tag{color:var(--siding)}
+#reel{display:flex;gap:18px;overflow-x:auto;padding:0 6vw 18px;scrollbar-width:none;cursor:grab}
+#reel::-webkit-scrollbar{display:none}
+#reel.held{cursor:grabbing}
+#reel figure{flex:0 0 auto;width:min(360px,72vw);height:50vh;position:relative}
+#reel figure:nth-child(even){margin-top:6vh}
+#reel img{width:100%;height:100%;object-fit:cover;border-radius:2px;pointer-events:none}
+#reel figcaption{position:absolute;left:12px;bottom:12px;background:rgba(251,248,242,.94);padding:5px 11px;font:400 10px 'Public Sans';letter-spacing:.26em;text-transform:uppercase}
+/* 5 notes */
+.p-notes{background:var(--paper);padding:14vh 6vw}
+.p-notes .tag{color:var(--mane)}
+.p-notes h2{font:400 min(6.4vw,104px)/.95 'Libre Bodoni',serif;margin:16px 0 7vh}
+.p-notes h2 i{color:var(--mane)}
+.wall{display:grid;grid-template-columns:repeat(3,1fr);gap:30px}
+.note{padding:30px 28px;background:#fff;border:1px solid rgba(32,32,34,.1);border-radius:3px;box-shadow:0 20px 40px -28px rgba(0,0,0,.35);transition:transform .4s}
+.note:nth-child(3n+1){rotate:-1.6deg}.note:nth-child(3n+2){rotate:1.1deg}.note:nth-child(3n){rotate:-.6deg}
+.note:hover{transform:translateY(-6px) rotate(1deg)}
+.note .st{color:var(--mane);letter-spacing:.24em;font-size:12px}
+.note p{font:400 21px/1.36 'Libre Bodoni',serif;margin:12px 0 16px}
+.note small{font:400 10.5px 'Public Sans';letter-spacing:.28em;text-transform:uppercase;color:#77777a}
+.note.score{background:var(--char);color:var(--oat);display:flex;flex-direction:column;justify-content:center}
+.note.score b{font:400 96px/.9 'Libre Bodoni',serif;color:var(--honey)}
+/* 6 visit */
+.p-visit{background:var(--soot);color:var(--oat);display:grid;grid-template-columns:1fr 1fr}
+.p-visit .ph{position:relative;overflow:hidden}
+.p-visit .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:brightness(.8)}
+.p-visit .in{padding:16vh 5vw 12vh;display:flex;flex-direction:column;justify-content:center}
+.p-visit .tag{color:var(--honey)}
+.p-visit h2{font:400 min(6vw,96px)/.95 'Libre Bodoni',serif;margin:14px 0 28px}
+.p-visit h2 i{color:var(--honey)}
+.p-visit address{font-style:normal;margin-bottom:24px}
+.p-visit address b{display:block;font:400 10px 'Public Sans';letter-spacing:.3em;text-transform:uppercase;color:var(--honey);margin:16px 0 5px}
+#hrs{list-style:none;max-width:440px}
+#hrs li{display:flex;justify-content:space-between;padding:7px 0;border-bottom:1px solid rgba(243,238,229,.16);font-size:15px}
+#hrs li.now{color:var(--honey)}
+#state{margin-top:14px;font:400 11px 'Public Sans';letter-spacing:.3em;text-transform:uppercase;color:var(--honey)}
+.end{position:relative;z-index:30;background:var(--soot);color:#a7a29a;padding:30px 4vw 90px;display:flex;justify-content:space-between;border-top:1px solid rgba(243,238,229,.12);font:400 11px 'Public Sans';letter-spacing:.28em;text-transform:uppercase}
+@media(max-width:820px){
+ .pn{position:relative;min-height:0}
+ .pn:after{display:none}
+ .hdr{background:rgba(22,22,23,.9);padding:14px 18px;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+ .hdr .links{display:none}
+ .hdr .nm{font-size:19px}
+ .p-hero{grid-template-columns:1fr}
+ .p-hero .ph{height:92vw;margin-top:60px}
+ .p-hero .side{padding:44px 22px 60px}
+ .p-hero h1{font-size:15vw}
+ .medal{right:18px;top:calc(60px + 92vw - 70px);width:110px;height:110px}
+ .medal b{font-size:28px}
+ .p-story{grid-template-columns:1fr;padding:70px 22px}
+ .p-story h2{font-size:12vw}
+ .duo{height:110vw}
+ .p-menu{padding:70px 22px}
+ .p-menu h2{font-size:13vw}
+ .boards{grid-template-columns:1fr}
+ .p-reel{padding:70px 0}
+ .p-reel .hd{padding:0 22px;display:block}
+ .p-reel h2{font-size:11vw}
+ #reel{padding:0 22px 14px}
+ #reel figure{height:90vw}
+ #reel figure:nth-child(even){margin-top:0}
+ .p-notes{padding:70px 22px}
+ .p-notes h2{font-size:12vw}
+ .wall{grid-template-columns:1fr;gap:20px}
+ .note{rotate:0deg!important}
+ .p-visit{grid-template-columns:1fr}
+ .p-visit .ph{height:80vw}
+ .p-visit .in{padding:50px 22px 60px}
+ .p-visit h2{font-size:12vw}
+ .end{flex-direction:column;gap:8px}
+}
+</style></head>
+<body data-book="book.html" data-pvlabel="A preview made for The Lion's Den Cafe">
+<div class="loader"><div class="bd">The Lion's Den</div><div class="tag">Cafe &middot; Fishertown PA</div></div>
+
+<header class="hdr"><a class="nm" href="#top">The Lion's Den</a>
+ <nav class="links"><a href="#menu">Menu</a><a href="#photos">Photos</a><a href="#notes">Reviews</a><a href="#visit">Visit</a></nav>
+ <a class="call" href="tel:+18148399996">Call</a></header>
+
+<section class="pn p-hero" id="top">
+ <div class="ph"><img src="img/gm05.jpg" alt="Wooden chairs and the chalkboard wall inside The Lion's Den Cafe"></div>
+ <div class="side">
+  <span class="tag">Breakfast &middot; lunch &middot; specialty coffee</span>
+  <h1 class="split">The Lion's Den <i>Cafe</i></h1>
+  <p>A quaint, soothing little cafe on Quaker Valley Road in Fishertown, with biscuits and sausage gravy, crisp-edged pancakes and a coffee bar.</p>
+  <div class="row"><a class="btn fill" href="#menu">See the menu</a><a class="btn" href="#visit">Hours &amp; visit</a></div>
+ </div>
+ <div class="medal"><svg viewBox="0 0 140 140"><defs><path id="mc" d="M70,70 m-54,0 a54,54 0 1,1 108,0 a54,54 0 1,1 -108,0"/></defs><text><textPath href="#mc">133 GOOGLE REVIEWS &middot; FISHERTOWN &middot;</textPath></text></svg><b>4.7</b></div>
+</section>
+
+<div class="ribbon marq"><div>
+ <span>Biscuits &amp; sausage gravy</span><span>&#10022;</span><span>Pancakes</span><span>&#10022;</span><span>Scrapple</span><span>&#10022;</span><span>Maple pancake sandwich</span><span>&#10022;</span><span>Ham club</span><span>&#10022;</span><span>Wraps</span><span>&#10022;</span><span>Frozen hot chocolate</span><span>&#10022;</span><span>Strawberry lemonade</span><span>&#10022;</span>
+ <span>Biscuits &amp; sausage gravy</span><span>&#10022;</span><span>Pancakes</span><span>&#10022;</span><span>Scrapple</span><span>&#10022;</span><span>Maple pancake sandwich</span><span>&#10022;</span><span>Ham club</span><span>&#10022;</span><span>Wraps</span><span>&#10022;</span><span>Frozen hot chocolate</span><span>&#10022;</span><span>Strawberry lemonade</span><span>&#10022;</span>
+</div></div>
+
+<section class="pn p-story">
+ <div>
+  <span class="tag">Worth the drive</span>
+  <h2 class="split">Small sign, <i>big welcome.</i></h2>
+  <p>Look for the gray clapboard building and the door with the lion on it. Inside: wood floors, a coffee bar, the day's menu on the boards and staff who treat you like family.</p>
+  <p>Planning a bridal shower, baby shower or birthday party? The Den hosts those too.</p>
+ </div>
+ <div class="duo"><img class="a" src="img/gm00.jpg" alt="The Lions Den Coffee Bar entrance with its sign over the door"><img class="b" src="img/gm04.jpg" alt="Biscuits with sausage gravy, bacon and a mug of coffee"></div>
+</section>
+
+<section class="pn p-menu" id="menu">
+ <div class="hd"><h2 class="split">On the <i>boards</i></h2><p>Breakfast, lunch and the coffee bar. Daily specials go up on the wall boards each morning; eat in or take out.</p></div>
+ <div class="boards">
+  <div class="chalk"><h3>Breakfast</h3><ul>
+   <li>Biscuits &amp; sausage gravy<em>with bacon</em></li>
+   <li>Pancakes<em>crisp edges, fluffy middle</em></li>
+   <li>Maple pancake sandwich<em>a guest favorite</em></li>
+   <li>Scrapple<em>with a real crust</em></li>
+   <li>Home fries<em>on the side</em></li>
+  </ul></div>
+  <div class="chalk"><h3>Lunch</h3><ul>
+   <li>Ham club<em>with crisscut fries</em></li>
+   <li>Grilled chicken salad<em>with mandarin oranges</em></li>
+   <li>Gyro salad<em>fresh</em></li>
+   <li>Wraps<em>ask for today's</em></li>
+   <li>Daily specials<em>on the boards</em></li>
+  </ul></div>
+  <div class="chalk"><h3>Coffee bar</h3><ul>
+   <li>Specialty coffee<em>from the coffee bar</em></li>
+   <li>Frozen hot chocolate<em>don't skip it</em></li>
+   <li>Strawberry lemonade<em>with fresh fruit</em></li>
+   <li>Lion's Den merch<em>grab a shirt</em></li>
+  </ul></div>
+ </div>
+</section>
+
+<section class="pn p-reel" id="photos">
+ <div class="hd"><div><span class="tag">Drag to look around</span><h2 class="split">Inside <i>the Den</i></h2></div></div>
+ <div id="reel">
+  <figure><img src="img/gm06.jpg" alt="Club sandwich with crisscut fries and a pickle"><figcaption>Club &amp; crisscut fries</figcaption></figure>
+  <figure><img src="img/gm01.jpg" alt="A party spread of sandwiches and sides on the counter"><figcaption>Party spread</figcaption></figure>
+  <figure><img src="img/gm02.jpg" alt="Grilled chicken salad with a breadstick"><figcaption>Grilled chicken salad</figcaption></figure>
+  <figure><img src="img/gm03.jpg" alt="The Lion's Den Cafe sign on the building"><figcaption>Out front</figcaption></figure>
+  <figure><img src="img/gm08.jpg" alt="Sliders with chips and an apple"><figcaption>Lunch basket</figcaption></figure>
+  <figure><img src="img/gm07.jpg" alt="The Lion's Den Cafe menu cover with the lion logo"><figcaption>The menu</figcaption></figure>
+ </div>
+</section>
+
+<section class="pn p-notes" id="notes">
+ <span class="tag">Guest notes</span>
+ <h2 class="split">Treated like <i>family.</i></h2>
+ <div class="wall">
+  <div class="note score"><b>4.7</b><small style="color:#cfc9be">133 reviews on Google</small></div>
+  <div class="note"><div class="st">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p>"Pancakes have crisp edges, fluffy middle, and scrapple has a wonderful crust &amp; is packed with flavor!"</p><small>NC 33</small></div>
+  <div class="note"><div class="st">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p>"The atmosphere is friendly and warm and the staff treats you like family!"</p><small>Google review</small></div>
+  <div class="note"><div class="st">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p>"Have the Maple pancake sandwich. It's worth every penny!"</p><small>NC 33</small></div>
+  <div class="note"><div class="st">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p>"Clean with a fresh modern cafe look."</p><small>tm TM</small></div>
+  <div class="note"><div class="st">&#9733;&#9733;&#9733;&#9733;</div><p>"I recommend breakfast, any of their wraps, and definitely the frozen hot chocolate."</p><small>Brittney Dodd</small></div>
+ </div>
+</section>
+
+<section class="pn p-visit" id="visit">
+ <div class="ph"><img src="img/gm03.jpg" alt="The Lion's Den Cafe building"></div>
+ <div class="in">
+  <span class="tag">Visit &middot; Bedford County</span>
+  <h2>Come into <i>the Den</i></h2>
+  <address>2262 Quaker Valley Rd<br>Fishertown, PA 15539
+   <b>Phone</b><a href="tel:+18148399996">(814) 839-9996</a>
+   <b>Good to know</b>Dine in or take out. Showers and parties by arrangement.</address>
+  <ul id="hrs"></ul><div id="state"></div>
+ </div>
+</section>
+<footer class="end"><span>The Lion's Den Cafe, LLC</span><span>Fishertown &middot; Pennsylvania</span></footer>
+
+<script src="../fx/fx.js"></script>
+<script>
+(()=>{
+ const mob=()=>matchMedia('(max-width:820px)').matches,S=[...document.querySelectorAll('.pn')];
+ const fit=()=>S.forEach(s=>s.style.top=mob()?'':Math.min(0,innerHeight-s.offsetHeight)+'px');
+ const run=()=>{if(mob())return;S.forEach((s,i)=>{const nx=S[i+1];if(!nx)return;const k=Math.min(1,Math.max(0,1-nx.getBoundingClientRect().top/innerHeight));s.style.setProperty('--k',k.toFixed(3));s.style.transform='scale('+(1-k*.06).toFixed(4)+') translateY('+(k*-2).toFixed(2)+'vh)';});};
+ fit();run();addEventListener('resize',()=>{fit();run()});addEventListener('load',()=>{fit();run()});addEventListener('scroll',run,{passive:true});
+ const r=document.getElementById('reel');let on=false,x0=0,s0=0;
+ r.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse')return;on=true;x0=e.clientX;s0=r.scrollLeft;r.classList.add('held')});
+ addEventListener('pointerup',()=>{on=false;r.classList.remove('held')});
+ addEventListener('pointermove',e=>{if(on)r.scrollLeft=s0-(e.clientX-x0)});
+ const N=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'],H={1:[7,14,'7 AM - 2 PM'],2:[7,14,'7 AM - 2 PM'],3:[7,14,'7 AM - 2 PM'],4:[7,14,'7 AM - 2 PM'],5:[7,14,'7 AM - 2 PM'],6:[7,13,'7 AM - 1 PM']};
+ const t=new Date(new Date().toLocaleString('en-US',{timeZone:'America/New_York'})),d=t.getDay(),h=t.getHours()+t.getMinutes()/60,ul=document.getElementById('hrs');
+ for(let i=1;i<=7;i++){const k=i%7,li=document.createElement('li');li.innerHTML='<span>'+N[k]+'</span><span>'+(H[k]?H[k][2]:'Closed')+'</span>';if(k===d)li.className='now';ul.appendChild(li);}
+ const c=H[d];document.getElementById('state').textContent=!c?'Closed today':(h>=c[0]&&h<c[1]?'Open now':(h<c[0]?'Opens 7 AM today':'Closed for today'));
+})();
+</script>
+</body></html>
