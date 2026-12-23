@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="en">
+<head><meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>B Street Bakery &amp; Deli · Historic downtown Russellville</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Petrona:ital,wght@0,300;0,500;1,300;1,500&family=Red+Hat+Text:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../fx/fx.css">
+<style>
+:root{--jet:#1c1d20;--slate:#2a2c31;--icing:#f7f1e8;--blush:#e8d3cc;--teal:#3e7472;--teal-l:#8fb7b3;--gingham:#9a3d3c;--sugar:#b9a27a;--gray:#8b8780}
+*{box-sizing:border-box;margin:0;padding:0}
+
+body{background:var(--jet);color:var(--icing);font-family:'Red Hat Text',system-ui,sans-serif;font-weight:300;line-height:1.72;overflow-x:clip}
+img{display:block;max-width:100%}
+.pt{font-family:'Petrona',Georgia,serif;font-weight:300;line-height:1;letter-spacing:-.015em}
+.pt i{font-style:italic;font-weight:300;color:var(--teal-l)}
+.over{font-size:11px;letter-spacing:.34em;text-transform:uppercase;font-weight:500;color:var(--teal-l)}
+.ln{display:inline-block;padding:11px 24px;border:1px solid currentColor;border-radius:2px;font-size:11px;font-weight:500;letter-spacing:.24em;text-transform:uppercase;color:inherit;text-decoration:none;transition:background .3s,color .3s,border-color .3s}
+.ln:hover{background:var(--icing);border-color:var(--icing);color:var(--jet)}
+
+.navb{position:fixed;z-index:800;top:16px;left:22px;right:22px;display:flex;align-items:center;justify-content:space-between;padding:9px 11px 9px 20px;border:1px solid rgba(247,241,232,.22);border-radius:2px;background:rgba(28,29,32,.55);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.navb .lg{font-family:'Petrona',serif;font-weight:500;font-size:19px;letter-spacing:.01em}
+.navb .lg i{font-style:italic;font-weight:300;color:var(--teal-l)}
+.navb .links{display:flex;gap:28px;font-size:10.5px;letter-spacing:.3em;text-transform:uppercase}
+.navb .links a{color:inherit;text-decoration:none;opacity:.8}
+.navb .ln{padding:8px 15px;font-size:10px}
+
+.lead-in{position:relative;min-height:100vh;display:grid;grid-template-columns:1.05fr .95fr;align-items:stretch}
+.lead-in .words{position:relative;z-index:2;padding:22vh 5vw 12vh 6vw;display:flex;flex-direction:column;justify-content:flex-end}
+.lead-in h1{font-size:clamp(58px,7.6vw,128px);margin:18px 0 22px}
+.lead-in h1 span{display:block;font-size:.42em;font-style:italic;color:var(--blush);margin-top:10px;letter-spacing:0}
+.lead-in .say{max-width:470px;font-size:clamp(16px,1.4vw,19px);color:#ddd6cc}
+.lead-in .hrs{display:flex;flex-wrap:wrap;gap:8px 30px;margin:28px 0 30px;font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--blush)}
+.lead-in .kb{position:relative;min-height:100vh}
+.lead-in .kb:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--jet),rgba(28,29,32,0) 30%);z-index:2}
+.gingham{position:absolute;left:0;right:0;bottom:0;height:8px;z-index:3;background:repeating-linear-gradient(90deg,rgba(154,61,60,.75) 0 14px,transparent 14px 28px),repeating-linear-gradient(0deg,rgba(154,61,60,.4) 0 4px,transparent 4px 8px)}
+.medal{position:absolute;z-index:4;left:47%;top:20vh;width:128px;height:128px;border-radius:50%;background:var(--icing);color:var(--jet);border:1px solid rgba(28,29,32,.2);box-shadow:0 18px 40px rgba(0,0,0,.35)}
+.medal svg{position:absolute;inset:0;animation:spin 28s linear infinite}
+.medal text{font-size:9.6px;letter-spacing:.26em;text-transform:uppercase;fill:var(--gingham)}
+.medal b{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;font-family:'Petrona',serif;font-weight:500;font-size:40px;line-height:1}
+.medal b small{font:500 8.5px 'Red Hat Text';letter-spacing:.3em;text-transform:uppercase;margin-top:6px;color:var(--teal)}
+
+.thin{overflow:hidden;white-space:nowrap;padding:14px 0;border-top:1px solid rgba(143,183,179,.35);border-bottom:1px solid rgba(143,183,179,.35);background:var(--slate)}
+.thin div{display:inline-block;animation:thinrun 48s linear infinite;font-size:12.5px;letter-spacing:.34em;text-transform:uppercase;color:#d8d2c8}
+.thin b{font-weight:400;color:var(--blush);margin:0 22px}
+@keyframes thinrun{to{transform:translateX(-50%)}}
+
+.shop{position:relative;padding:16vh 6vw;min-height:150vh;overflow:hidden;background:var(--jet)}
+.shop .huge{position:absolute;font-family:'Petrona',serif;font-style:italic;font-weight:300;font-size:clamp(100px,17vw,290px);line-height:1;white-space:nowrap;color:transparent;-webkit-text-stroke:1px rgba(232,211,204,.3);z-index:1;pointer-events:none}
+.shop .h1{top:3%;left:-2vw}.shop .h2{top:55%;right:-2vw}
+.shop figure{position:absolute;z-index:2;border-radius:2px;overflow:hidden;box-shadow:0 26px 60px rgba(0,0,0,.45);border:1px solid rgba(247,241,232,.08)}
+.shop figure img{width:100%;height:100%;object-fit:cover}
+.p1{left:5vw;top:12%;width:30vw;height:44vh}
+.p2{right:6vw;top:16%;width:25vw;height:62vh}
+.p3{left:30vw;top:56%;width:30vw;height:38vh}
+.shop .story{position:absolute;z-index:3;left:6vw;bottom:8%;max-width:330px}
+.shop .story h2{font-size:clamp(32px,3.4vw,54px);margin:12px 0 14px}
+.shop .story p{font-size:16px;color:#cfc8bd}
+
+.case{background:var(--icing);color:var(--jet)}
+.case .hs-track{align-items:stretch;gap:28px;padding:0 6vw}
+.case .intro{flex:0 0 380px;display:flex;flex-direction:column;justify-content:center}
+.case .intro .over{color:var(--teal)}
+.case .intro h2{font-size:clamp(46px,5vw,80px);margin:12px 0 18px}
+.case .intro h2 i{color:var(--gingham)}
+.case .intro p{color:#5c5953}
+.case .item{flex:0 0 380px;display:flex;flex-direction:column}
+.case .item div{height:62vh;border-radius:2px;overflow:hidden;border:1px solid rgba(28,29,32,.12);box-shadow:0 18px 40px rgba(28,29,32,.12)}
+.case .item img{width:100%;height:100%;object-fit:cover;transition:transform .9s}
+.case .item:hover img{transform:scale(1.05)}
+.case .item h3{font-family:'Petrona',serif;font-weight:500;font-size:26px;margin-top:16px}
+.case .item p{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--gray)}
+
+.deli{background:var(--slate);padding:14vh 7vw;display:grid;grid-template-columns:.85fr 1.15fr;gap:6vw;align-items:start}
+.deli h2{font-size:clamp(46px,6vw,96px);margin:12px 0 20px}
+.deli .lede{max-width:380px;color:#cfc8bd}
+.deli .fn{margin-top:22px;font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--gray)}
+.deli h4{font-size:11px;letter-spacing:.34em;text-transform:uppercase;font-weight:500;color:var(--blush);padding-bottom:12px;border-bottom:1px solid rgba(247,241,232,.25)}
+.deli .grp{margin-bottom:34px}
+.deli li{list-style:none;display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:14px 0;border-bottom:1px solid rgba(247,241,232,.12);font-family:'Petrona',serif;font-weight:300;font-size:clamp(21px,2vw,30px);transition:padding .35s,color .35s}
+.deli li small{font:300 12px 'Red Hat Text';letter-spacing:.16em;text-transform:uppercase;color:#a29d94;text-align:right}
+.deli li:hover{padding-left:14px;color:var(--teal-l)}
+#fly{position:fixed;z-index:20;width:230px;height:290px;border-radius:2px;overflow:hidden;pointer-events:none;opacity:0;transform:translate(-50%,-50%) scale(.9) rotate(3deg);transition:opacity .25s,transform .3s;box-shadow:0 24px 60px rgba(0,0,0,.5);border:1px solid rgba(247,241,232,.4)}
+#fly img{width:100%;height:100%;object-fit:cover}
+#fly.on{opacity:1;transform:translate(-50%,-50%) scale(1) rotate(3deg)}
+
+.quote{background:var(--teal);padding:15vh 6vw;display:grid;grid-template-columns:1.1fr .9fr;gap:6vw;align-items:center}
+.quote q{quotes:none;font-family:'Petrona',serif;font-style:italic;font-weight:300;font-size:clamp(32px,4.2vw,68px);line-height:1.1;display:block}
+.quote cite{display:block;margin-top:22px;font-style:normal;font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:var(--blush)}
+.quote .pic{height:60vh;border-radius:2px;overflow:hidden;border:1px solid rgba(247,241,232,.3);box-shadow:0 30px 70px rgba(0,0,0,.3)}
+.quote .pic img{width:100%;height:100%;object-fit:cover}
+
+.kind{background:var(--jet);padding:12vh 0 12vh 7vw}
+.kind .top{display:flex;align-items:flex-end;gap:5vw;margin-bottom:42px;flex-wrap:wrap;padding-right:6vw}
+.kind .n{font-family:'Petrona',serif;font-weight:300;font-size:clamp(110px,14vw,210px);line-height:.8;color:var(--blush)}
+.kind .top p{font-size:11.5px;letter-spacing:.3em;text-transform:uppercase}
+.belt{display:flex;gap:20px;overflow-x:auto;padding:0 7vw 18px 0;scroll-snap-type:x proximity;scrollbar-width:none;cursor:grab}
+.belt::-webkit-scrollbar{display:none}
+.belt.drag-on{cursor:grabbing;scroll-snap-type:none}
+.belt article{flex:0 0 min(80vw,390px);scroll-snap-align:start;background:var(--slate);border:1px solid rgba(143,183,179,.25);border-radius:3px;padding:32px 28px;display:flex;flex-direction:column;justify-content:space-between;gap:24px;box-shadow:0 10px 30px rgba(0,0,0,.2)}
+.belt q{quotes:none;font-family:'Petrona',serif;font-weight:300;font-size:21px;line-height:1.42}
+.belt small{font-size:10.5px;letter-spacing:.26em;text-transform:uppercase;color:var(--teal-l)}
+
+.stop{position:relative;min-height:100vh;display:flex;align-items:center;justify-content:flex-end;padding:12vh 6vw;overflow:hidden}
+.stop>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:blur(1px)}
+.stop:before{content:"";position:absolute;inset:0;background:rgba(20,21,24,.45);z-index:1}
+.glassbox{position:relative;z-index:2;max-width:500px;padding:42px 38px;background:rgba(28,29,32,.6);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid rgba(247,241,232,.26);border-radius:3px}
+.glassbox h2{font-size:clamp(38px,4.4vw,66px);margin:12px 0 8px}
+.glassbox .ad{color:var(--blush)}
+.glassbox table{width:100%;border-collapse:collapse;margin:22px 0 26px;font-size:15px}
+.glassbox td{padding:8px 0;border-bottom:1px solid rgba(247,241,232,.2)}
+.glassbox td:last-child{text-align:right}
+.glassbox .row{display:flex;gap:12px;flex-wrap:wrap}
+.glassbox .fine{margin-top:26px;font-size:10.5px;letter-spacing:.28em;text-transform:uppercase;color:rgba(247,241,232,.5)}
+
+@media (max-width:820px){
+ .navb{left:10px;right:10px;top:10px;padding:8px 9px 8px 14px}.navb .links{display:none}.navb .lg{font-size:16px}
+ .lead-in{display:flex;flex-direction:column;min-height:0}
+ .lead-in .kb{order:-1;min-height:0;height:58vh;flex:0 0 auto}
+ .lead-in .kb:after{background:linear-gradient(0deg,var(--jet),rgba(28,29,32,0) 45%)}
+ .lead-in .words{padding:0 22px 60px;margin-top:-60px}
+ .lead-in h1{font-size:15vw}
+ .medal{left:auto;right:18px;top:80px;width:98px;height:98px}.medal b{font-size:30px}
+ .shop{min-height:0;padding:64px 22px;display:flex;flex-direction:column;gap:18px}
+ .shop .huge{position:static;font-size:19vw}.shop .h2{text-align:right}
+ .shop figure{position:relative;left:auto;right:auto;top:auto;width:100%;height:300px}
+ .shop .story{position:static;max-width:none}
+ .case .intro{flex-basis:78vw!important}
+ .case .item div{height:340px}
+ .deli{display:block;padding:70px 22px}.deli .grp:first-child{margin-top:34px}
+ .quote{display:block;padding:70px 22px}.quote .pic{height:300px;margin-top:34px}
+ .kind{padding:70px 0 70px 22px}
+ .stop{display:block;padding:0;min-height:0}.stop>img{position:relative;height:300px;filter:none}.stop:before{display:none}
+ .glassbox{max-width:none;border-radius:0;padding:34px 22px 110px;background:var(--jet);backdrop-filter:none;-webkit-backdrop-filter:none;border:0}
+}
+</style>
+</head>
+<body data-book="book.html" data-pvlabel="A preview made for B Street Bakery &amp; Deli">
+
+<header class="navb">
+  <span class="lg">B Street <i>Bakery &amp; Deli</i></span>
+  <nav class="links"><a href="#deli">Menu</a><a href="#kind">Reviews</a><a href="#stop">Visit</a></nav>
+  <a class="ln" href="tel:+14793240414">Call</a>
+</header>
+
+<section class="lead-in">
+  <div class="words">
+    <p class="over">311 W B St · Historic downtown Russellville</p>
+    <h1 class="pt">B Street<span>Bakery &amp; Deli</span></h1>
+    <p class="say">Pastries and coffee in the morning, paninis and sandwiches at lunch, and cakes made to order for every big day.</p>
+    <div class="hrs"><span>Wed to Fri · 8 am to 2 pm</span><span>Sat · 9 am to 2 pm</span></div>
+    <p><a class="ln" href="#deli">See the menu</a></p>
+  </div>
+  <div class="kb">
+    <img src="img/gm04.jpg" alt="Iced cinnamon and cream cheese danishes on red gingham paper">
+    <img src="img/gm07.jpg" alt="Strawberry, chocolate and cookies and cream cheesecakes in a row">
+    <img src="img/gm01.jpg" alt="A white two-tier cake with piped lace and fresh white roses">
+  </div>
+  <div class="medal">
+    <svg viewBox="0 0 128 128" aria-hidden="true"><defs><path id="md" d="M64,64 m-50,0 a50,50 0 1,1 100,0 a50,50 0 1,1 -100,0"/></defs><text><textPath href="#md">Baked in Russellville · 127 Google reviews ·</textPath></text></svg>
+    <b>4.5<small>Stars</small></b>
+  </div>
+  <div class="gingham"></div>
+</section>
+
+<div class="thin"><div>
+  Paninis<b>&#9670;</b>Cannoli<b>&#9670;</b>Rolled ice cream<b>&#9670;</b>Macarons<b>&#9670;</b>Breakfast croissants<b>&#9670;</b>Charcuterie boards<b>&#9670;</b>Custom cakes<b>&#9670;</b>Paninis<b>&#9670;</b>Cannoli<b>&#9670;</b>Rolled ice cream<b>&#9670;</b>Macarons<b>&#9670;</b>Breakfast croissants<b>&#9670;</b>Charcuterie boards<b>&#9670;</b>Custom cakes<b>&#9670;</b>
+</div></div>
+
+<section class="shop" id="shop">
+  <div class="huge h1" data-speed=".12">sweet things</div>
+  <figure class="p1" data-speed="-.06"><img src="img/gm02.jpg" alt="Inside B Street with the pressed tin ceiling, chalkboard menus and pastry cases"></figure>
+  <figure class="p2" data-speed=".08"><img src="img/gm06.jpg" alt="A dessert table of cupcake towers and cakes"></figure>
+  <figure class="p3" data-speed="-.1"><img src="img/gm03.jpg" alt="Charcuterie boards with cheese, fruit and crackers"></figure>
+  <div class="huge h2" data-speed="-.1">on B Street</div>
+  <div class="story" data-reveal>
+    <p class="over">Historic downtown</p>
+    <h2 class="pt">A cute little shop <i>with big cakes</i></h2>
+    <p>Pressed tin overhead, chalkboard menus, pastry cases up front and teal chairs out on the sidewalk.</p>
+  </div>
+</section>
+
+<section class="case hs">
+  <div class="hs-sticky">
+    <div class="hs-track">
+      <div class="intro">
+        <p class="over">From the case</p>
+        <h2 class="pt">Down the <i>pastry case</i></h2>
+        <p>Scroll along the counter: danishes, cheesecakes, cupcakes and the cakes people order for weddings and birthdays.</p>
+      </div>
+      <div class="item"><div><img src="img/gm04.jpg" alt="Cinnamon and cream cheese danishes"></div><h3>Danishes</h3><p>Iced, on gingham</p></div>
+      <div class="item"><div><img src="img/gm07.jpg" alt="Mini cheesecakes with strawberry and chocolate toppings"></div><h3>Cheesecakes</h3><p>Strawberry, chocolate, cookies &amp; cream</p></div>
+      <div class="item"><div><img src="img/gm01.jpg" alt="Two-tier wedding cake with white roses"></div><h3>Wedding cakes</h3><p>Made to order</p></div>
+      <div class="item"><div><img src="img/gm08.jpg" alt="Blue starry birthday cake with teddy bears and a moon"></div><h3>Celebration cakes</h3><p>Decorated your way</p></div>
+      <div class="item"><div><img src="img/gm09.jpg" alt="Birthday cake with a forest of fondant pine trees"></div><h3>Birthday cakes</h3><p>Blue, green and outdoorsy</p></div>
+      <div class="item"><div><img src="img/gm05.jpg" alt="Panini with a side of pasta salad"></div><h3>Panini &amp; pasta salad</h3><p>The lunch plate</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="deli" id="deli">
+  <div data-reveal>
+    <p class="over">Bakery &amp; deli</p>
+    <h2 class="pt">Lunch, <i>then</i> a treat</h2>
+    <p class="lede">A taste of what guests order, drawn from their photos and reviews. Hover a dish.</p>
+    <p class="fn">Cakes, cupcakes and party boards by order</p>
+  </div>
+  <div data-reveal>
+    <div class="grp"><h4>Deli</h4><ul>
+      <li data-img="img/gm05.jpg">Paninis<small>With pasta salad</small></li>
+      <li>Turkey, bacon &amp; avocado<small>Cheese and mustard</small></li>
+      <li>Breakfast croissant<small>Mornings</small></li>
+    </ul></div>
+    <div class="grp"><h4>Sweets</h4><ul>
+      <li data-img="img/gm07.jpg">Cheesecakes<small>Strawberry or chocolate</small></li>
+      <li data-img="img/gm04.jpg">Danishes &amp; pastries<small>With coffee</small></li>
+      <li>Cannoli<small>A regular favorite</small></li>
+      <li>Macarons<small>Little and colorful</small></li>
+      <li>Rolled ice cream<small>Guests mention it often</small></li>
+    </ul></div>
+    <div class="grp"><h4>Order ahead</h4><ul>
+      <li data-img="img/gm01.jpg">Wedding &amp; birthday cakes<small>Custom designs</small></li>
+      <li data-img="img/gm03.jpg">Charcuterie boards<small>For parties</small></li>
+      <li data-img="img/gm06.jpg">Cupcakes &amp; cookies<small>Dessert tables</small></li>
+    </ul></div>
+  </div>
+</section>
+<div id="fly"><img src="img/gm05.jpg" alt=""></div>
+
+<section class="quote">
+  <div data-reveal>
+    <q>&ldquo;Cute cute cute! With the most amazing pastries and coffee!&rdquo;</q>
+    <cite>Stacey Freeman Hart · Google review</cite>
+  </div>
+  <div class="pic" data-reveal><img src="img/gm07.jpg" alt="A row of cheesecakes"></div>
+</section>
+
+<section class="kind" id="kind">
+  <div class="top" data-reveal><div class="n">4.5</div><div><p>&#9733;&#9733;&#9733;&#9733;&#9733;</p><p>127 reviews on Google</p></div></div>
+  <div class="belt" id="belt">
+    <article><q>&ldquo;Located in Historic downtown you will love the atmosphere and menu options.&rdquo;</q><small>Google review</small></article>
+    <article><q>&ldquo;The charcuterie boards were delicious and works of art.&rdquo;</q><small>Karen Burge · Google</small></article>
+    <article><q>&ldquo;They went over and beyond to decorate the cake according to my description...&rdquo;</q><small>Erin West · Google</small></article>
+    <article><q>&ldquo;Ordered my wedding cake here and they gave me a coffee and pastry while I waited, it was extremely delicious!&rdquo;</q><small>Jennifer Glass · Google</small></article>
+    <article><q>&ldquo;Did an amazing job on the cakes I ordered. They were beautiful and everybody loved them!!!&rdquo;</q><small>Kelli Duvall · Google</small></article>
+    <article><q>&ldquo;Breakfast croissant was great too!&rdquo;</q><small>Stacey Freeman Hart · Google</small></article>
+  </div>
+</section>
+
+<section class="stop" id="stop">
+  <img src="img/gm00.jpg" alt="The black storefront of B Street Bakery with teal chairs and gingham tables on the sidewalk">
+  <div class="glassbox" data-reveal>
+    <p class="over">Stop in</p>
+    <h2 class="pt">West B Street, <i>Russellville</i></h2>
+    <p class="ad">311 W B St, Russellville, AR 72801</p>
+    <table>
+      <tr><td>Wednesday to Friday</td><td>8 am to 2 pm</td></tr>
+      <tr><td>Saturday</td><td>9 am to 2 pm</td></tr>
+      <tr><td>Sunday to Tuesday</td><td>Closed</td></tr>
+    </table>
+    <div class="row"><a class="ln" href="tel:+14793240414">(479) 324-0414</a><a class="ln" href="https://www.google.com/maps/search/B+Street+Bakery+and+Deli+311+W+B+St+Russellville+AR">Directions</a></div>
+    <p class="fine">B Street Bakery &amp; Deli · Russellville, AR</p>
+  </div>
+</section>
+
+<script src="../fx/fx.js"></script>
+<script>
+(() => {
+  const fl = document.getElementById('fly'), fi = fl.querySelector('img');
+  document.querySelectorAll('.deli li[data-img]').forEach(li => {
+    li.addEventListener('mouseenter', () => { fi.src = li.dataset.img; fl.classList.add('on'); });
+    li.addEventListener('mouseleave', () => fl.classList.remove('on'));
+    li.addEventListener('mousemove', e => { fl.style.left = (e.clientX + 170) + 'px'; fl.style.top = e.clientY + 'px'; });
+  });
+  const bt = document.getElementById('belt'); let g = false, sx = 0, sl = 0;
+  bt.addEventListener('pointerdown', e => { if (e.pointerType !== 'mouse') return; g = true; sx = e.clientX; sl = bt.scrollLeft; bt.classList.add('drag-on'); });
+  addEventListener('pointerup', () => { g = false; bt.classList.remove('drag-on'); });
+  addEventListener('pointermove', e => { if (g) bt.scrollLeft = sl - (e.clientX - sx); });
+})();
+</script>
+</body>
+</html>
