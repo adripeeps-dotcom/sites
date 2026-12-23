@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="en">
+<head><meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jamie Lynn's Coffee House · Wapello, Iowa</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Bodoni:ital,wght@0,400;0,600;0,700;1,400&family=Albert+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../fx/fx.css">
+<style>
+:root{--ink:#1d1f22;--slate:#2c3036;--tin:#8c949c;--steam:#efe9e1;--paper:#f7f3ee;--rose:#b7787a;--rust:#a4573a;--oak:#9a7550;--line:rgba(29,31,34,.14)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{overflow-x:clip;scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font:300 17px/1.7 'Albert Sans',system-ui,sans-serif;overflow-x:clip}
+img{display:block;max-width:100%}
+.loader{background:var(--ink);color:var(--steam);flex-direction:column;gap:14px}
+.loader em{font:italic 400 34px 'Libre Bodoni',serif}
+.loader small{font-size:11px;letter-spacing:.34em;text-transform:uppercase;color:var(--tin)}
+/* top bar */
+.bar{position:fixed;top:0;left:0;right:0;z-index:40;display:flex;justify-content:space-between;align-items:center;padding:18px 44px;color:var(--steam);mix-blend-mode:difference}
+.bar b{font:600 15px 'Libre Bodoni',serif;letter-spacing:.06em}
+.bar nav{display:flex;gap:28px;font-size:11px;letter-spacing:.26em;text-transform:uppercase;font-weight:400}
+/* hero */
+.hero{position:relative;height:100vh;min-height:640px;color:var(--steam);overflow:hidden;background:var(--ink)}
+.hero .kb img{object-position:50% 42%;filter:brightness(.62) saturate(.85)}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(29,31,34,.25) 0%,rgba(29,31,34,.05) 40%,rgba(29,31,34,.82) 100%)}
+.hero-in{position:absolute;left:44px;right:44px;bottom:64px;z-index:2;display:grid;grid-template-columns:1fr auto;align-items:end;gap:40px}
+.kick{font-size:11px;letter-spacing:.34em;text-transform:uppercase;color:#d9c9bd;margin-bottom:18px;font-weight:400}
+.hero h1{font:400 clamp(54px,9vw,150px)/.92 'Libre Bodoni',serif;letter-spacing:-.02em}
+.hero h1 i{font-style:italic;color:#e7c4bf}
+.hero p.lede{max-width:520px;margin-top:22px;color:#e6ded6;font-size:18px}
+.cupseal{width:150px;height:150px;position:relative}
+.cupseal svg{width:100%;height:100%;animation:spin 22s linear infinite}
+.cupseal span{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;font:400 34px/1 'Libre Bodoni',serif}
+.cupseal span small{font:400 9px 'Albert Sans';letter-spacing:.3em;margin-top:6px;color:#d9c9bd}
+.btns{display:flex;gap:12px;margin-top:30px;flex-wrap:wrap}
+.btn{display:inline-block;padding:12px 24px;border:1px solid currentColor;font-size:11px;font-weight:500;letter-spacing:.24em;text-transform:uppercase;color:inherit;text-decoration:none;border-radius:2px;transition:background .3s,color .3s}
+.btn.solid{background:var(--steam);color:var(--ink);border-color:var(--steam)}
+.btn:hover{background:var(--rose);border-color:var(--rose);color:#fff}
+/* ticker */
+.tick{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:14px 0;background:var(--steam)}
+.tick div span{font-size:13px;letter-spacing:.3em;text-transform:uppercase;font-weight:300;padding:0 26px;color:var(--slate)}
+.tick div span::after{content:"";display:inline-block;width:5px;height:5px;border-radius:50%;background:var(--rose);margin-left:52px;vertical-align:middle}
+/* intro */
+.intro{padding:150px 44px 120px;display:grid;grid-template-columns:5fr 4fr;gap:80px;max-width:1320px;margin:0 auto;align-items:center}
+.eyebrow{font-size:11px;letter-spacing:.32em;text-transform:uppercase;color:var(--rust);font-weight:500;margin-bottom:22px}
+.intro h2{font:400 clamp(38px,4.6vw,70px)/1.05 'Libre Bodoni',serif;letter-spacing:-.01em}
+.intro h2 i{color:var(--rose)}
+.intro p{margin-top:26px;max-width:560px;color:#44474c}
+.intro figure{position:relative;aspect-ratio:3/4;border-radius:3px;overflow:hidden;box-shadow:0 30px 70px rgba(29,31,34,.18)}
+.intro figure img{width:100%;height:100%;object-fit:cover;object-position:50% 55%}
+.intro figcaption{position:absolute;left:16px;bottom:16px;background:rgba(247,243,238,.92);padding:8px 14px;font-size:11px;letter-spacing:.22em;text-transform:uppercase;border:1px solid var(--line)}
+/* collage with giant words */
+.collage{position:relative;height:190vh;background:var(--ink);color:var(--steam);overflow:hidden}
+.collage .word{position:absolute;font:400 clamp(90px,15vw,250px)/1 'Libre Bodoni',serif;white-space:nowrap;color:transparent;-webkit-text-stroke:1px rgba(239,233,225,.35);z-index:1}
+.collage .word.f{color:var(--steam);-webkit-text-stroke:0;opacity:.95;z-index:3;font-style:italic}
+.collage .ph{position:absolute;border-radius:3px;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.5);z-index:2;border:1px solid rgba(239,233,225,.12)}
+.collage .ph img{width:100%;height:100%;object-fit:cover}
+.collage .ph i{position:absolute;left:12px;bottom:10px;font:400 10px 'Albert Sans';letter-spacing:.24em;text-transform:uppercase;color:#fff;font-style:normal;text-shadow:0 1px 8px rgba(0,0,0,.6)}
+/* menu */
+.menu{padding:140px 44px;max-width:1320px;margin:0 auto}
+.menu-head{display:flex;justify-content:space-between;align-items:end;gap:40px;margin-bottom:56px;border-bottom:1px solid var(--line);padding-bottom:30px}
+.menu-head h2{font:400 clamp(44px,6vw,92px)/1 'Libre Bodoni',serif}
+.menu-head p{max-width:380px;color:#55585d;font-size:15px}
+.cols{display:grid;grid-template-columns:repeat(3,1fr);gap:56px}
+.cols h3{font-size:11px;letter-spacing:.32em;text-transform:uppercase;color:var(--rust);font-weight:500;margin-bottom:10px}
+.cols .hrs{font-size:13px;color:var(--tin);margin-bottom:22px}
+.hoverlist ul{list-style:none}
+.hoverlist li{padding:16px 0;border-top:1px solid var(--line);transition:padding .35s,color .35s}
+.hoverlist li:last-child{border-bottom:1px solid var(--line)}
+.hoverlist li:hover{padding-left:14px;color:var(--rust)}
+.hoverlist li strong{display:block;font:400 22px/1.25 'Libre Bodoni',serif}
+.hoverlist li small{display:block;font-size:14px;color:#6a6d72;margin-top:3px}
+.note{margin-top:46px;font-size:14px;color:#6a6d72;text-align:center;letter-spacing:.04em}
+/* casserole feature */
+.feature{display:grid;grid-template-columns:1fr 1fr;min-height:90vh;background:var(--steam)}
+.feature .pic{position:relative;overflow:hidden}
+.feature .pic img{position:absolute;inset:-8% 0;width:100%;height:116%;object-fit:cover}
+.feature .txt{padding:110px 70px;display:flex;flex-direction:column;justify-content:center}
+.feature blockquote{font:italic 400 clamp(30px,3.2vw,48px)/1.22 'Libre Bodoni',serif;color:var(--slate)}
+.feature cite{display:block;margin-top:26px;font:400 12px 'Albert Sans';letter-spacing:.26em;text-transform:uppercase;color:var(--rust);font-style:normal}
+.feature p{margin-top:26px;color:#4b4e53;max-width:460px}
+/* reviews */
+.revs{background:var(--paper)}
+.revs .hs-sticky{flex-direction:column;align-items:flex-start;justify-content:center;gap:40px}
+.revs .lab{padding:0 64px;display:flex;align-items:baseline;gap:24px}
+.revs .lab b{font:400 96px/1 'Libre Bodoni',serif}
+.revs .lab span{font-size:12px;letter-spacing:.3em;text-transform:uppercase;color:#5d6065}
+.rcard{flex:0 0 440px;background:#fff;border:1px solid var(--line);border-radius:3px;padding:40px 38px;box-shadow:0 14px 40px rgba(29,31,34,.07)}
+.rcard .st{color:var(--rose);letter-spacing:.3em;font-size:13px}
+.rcard q{display:block;margin:18px 0 26px;font:400 22px/1.45 'Libre Bodoni',serif;quotes:none}
+.rcard em{font-style:normal;font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:#6a6d72}
+/* visit */
+.visit{position:relative;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:120px 44px;color:var(--steam);overflow:hidden}
+.visit>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 60%;filter:brightness(.45) saturate(.8)}
+.vpanel{position:relative;z-index:2;max-width:880px;width:100%;padding:60px;border-radius:4px;display:grid;grid-template-columns:1fr 1fr;gap:50px}
+.vpanel h2{font:400 clamp(40px,5vw,70px)/1 'Libre Bodoni',serif;grid-column:1/-1}
+.vpanel h4{font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:#e7c4bf;font-weight:500;margin-bottom:12px}
+.vpanel table{border-collapse:collapse;width:100%;font-size:15px}
+.vpanel td{padding:7px 0;border-bottom:1px solid rgba(239,233,225,.16)}
+.vpanel td+td{text-align:right}
+.vpanel address{font-style:normal;line-height:1.9}
+footer.base{background:var(--ink);color:var(--tin);text-align:center;padding:34px 20px;font-size:12px;letter-spacing:.2em;text-transform:uppercase}
+@media (max-width:820px){
+ .bar{padding:14px 20px}.bar nav{display:none}
+ .hero{height:100svh;min-height:600px}
+ .hero-in{left:22px;right:22px;bottom:96px;grid-template-columns:1fr;gap:24px}
+ .cupseal{width:104px;height:104px;position:absolute;right:0;top:-130px}
+ .cupseal span{font-size:24px}
+ .hero p.lede{font-size:16px}
+ .intro{grid-template-columns:1fr;padding:90px 22px 70px;gap:44px}
+ .collage{height:auto;padding:80px 0 60px;display:flex;flex-direction:column;align-items:center;gap:22px}
+ .collage .word{position:relative;left:auto!important;top:auto!important;font-size:64px;translate:none!important}
+ .collage .ph{position:relative;left:auto!important;top:auto!important;right:auto!important;width:84vw!important;height:110vw!important;translate:none!important}
+ .menu{padding:90px 22px}
+ .menu-head{flex-direction:column;align-items:flex-start;gap:16px}
+ .cols{grid-template-columns:1fr;gap:44px}
+ .feature{grid-template-columns:1fr}
+ .feature .pic{height:80vw}
+ .feature .txt{padding:60px 22px}
+ .revs .hs-sticky{position:relative;height:auto;padding:80px 0}
+ .revs .hs-track{flex-direction:column;padding:0 22px;gap:18px}
+ .revs .lab{padding:0 22px}.revs .lab b{font-size:64px}
+ .rcard{flex:auto;padding:30px 26px}
+ .vpanel{grid-template-columns:1fr;padding:34px 24px;gap:30px}
+ .visit{padding:90px 18px}
+}
+</style>
+</head>
+<body data-book="book.html" data-pvlabel="A preview made for Jamie Lynn's Coffee House">
+<div class="loader"><em>Jamie Lynn's</em><small>Coffee House · Wapello</small></div>
+
+<header class="bar"><b>Jamie Lynn's</b><nav><a>Menu</a><a>Reviews</a><a>Visit</a></nav></header>
+
+<section class="hero">
+ <div class="kb"><img src="img/gm00.jpg" alt="The coffee bar and syrup wall"><img src="img/gm05.jpg" alt="Wood tables in the dining room"><img src="img/gm01.jpg" alt="The dining room"></div>
+ <div class="hero-in">
+  <div>
+   <div class="kick">Coffee House · Van Buren Street · Wapello, Iowa</div>
+   <h1 class="split">Jamie Lynn's</h1>
+   <h1 style="font-size:clamp(40px,6vw,96px)"><i>coffee house</i></h1>
+   <p class="lede">Specialty coffee and tea, breakfast, lunch and good times, poured and plated right here in Wapello.</p>
+   <div class="btns"><a class="btn solid">See the menu</a><a class="btn">Find us</a></div>
+  </div>
+  <div class="cupseal">
+   <svg viewBox="0 0 200 200"><defs><path id="c" d="M100,100 m-80,0 a80,80 0 1,1 160,0 a80,80 0 1,1 -160,0"/></defs><circle cx="100" cy="100" r="96" fill="none" stroke="rgba(239,233,225,.35)" stroke-width="1"/><text font-family="Albert Sans" font-size="12.5" letter-spacing="5" fill="#efe9e1"><textPath href="#c">GOOGLE REVIEWS · 34 GUESTS · WAPELLO IOWA · </textPath></text></svg>
+   <span>4.7<small>STARS</small></span>
+  </div>
+ </div>
+</section>
+
+<div class="tick marq"><div>
+ <span>Cold brew</span><span>Specialty lattes</span><span>Lotus energy drinks</span><span>Denver omelet</span><span>Texas toast French toast</span><span>Hand crafted sandwiches</span><span>Saturday breakfast casserole</span>
+ <span>Cold brew</span><span>Specialty lattes</span><span>Lotus energy drinks</span><span>Denver omelet</span><span>Texas toast French toast</span><span>Hand crafted sandwiches</span><span>Saturday breakfast casserole</span>
+</div></div>
+
+<section class="intro">
+ <div data-reveal>
+  <div class="eyebrow">Welcome in</div>
+  <h2>Charcoal walls, a wall of syrups, and a seat <i>saved for you.</i></h2>
+  <p>A small-town coffee house on Van Buren Street with a long counter, galvanized tin, black stools and big front windows. Stop in for a latte and stay for breakfast, or grab a hand crafted sandwich at lunch.</p>
+  <p>"Great food &amp; drinks in a fantastic small town atmosphere!" is how one regular put it on Google.</p>
+ </div>
+ <figure data-reveal><img src="img/gm02.jpg" alt="Plants, a coffee cabinet and signs by the front window"><figcaption>By the front window</figcaption></figure>
+</section>
+
+<section class="collage">
+ <div class="word" style="left:-2vw;top:8vh" data-speed=".25">sip</div>
+ <div class="ph" style="left:52vw;top:12vh;width:26vw;height:58vh" data-speed=".1"><img src="img/gm08.jpg" alt="Iced cold brew with the Jamie Lynn's logo"><i>Cold brew</i></div>
+ <div class="word f" style="left:12vw;top:52vh" data-speed="-.15">bite</div>
+ <div class="ph" style="left:6vw;top:78vh;width:38vw;height:46vh" data-speed=".18"><img src="img/gm07.jpg" alt="Breakfast casserole with gravy"><i>Breakfast casserole</i></div>
+ <div class="ph" style="left:62vw;top:92vh;width:28vw;height:62vh" data-speed="-.08"><img src="img/gm05.jpg" alt="Wood tables and wall art"><i>The dining room</i></div>
+ <div class="word" style="left:24vw;top:138vh" data-speed=".2">stay a while</div>
+</section>
+
+<section class="menu">
+ <div class="menu-head">
+  <h2 class="split">The menu</h2>
+  <p>Breakfast, lunch and the coffee bar, straight from the menus on the counter. Hover a dish to peek.</p>
+ </div>
+ <div class="cols hoverlist">
+  <div>
+   <h3>Breakfast</h3><div class="hrs">Weekdays 6:30 to 9:30</div>
+   <ul>
+    <li data-img="img/gm09.jpg"><strong>Denver omelet</strong><small>Two eggs and cheese, ham, green peppers, onions</small></li>
+    <li data-img="img/gm09.jpg"><strong>Meat Lovers omelet</strong><small>Ham, bacon and sausage</small></li>
+    <li data-img="img/gm09.jpg"><strong>Breakfast combo</strong><small>Two eggs, hashbrowns and sausage, bacon or ham</small></li>
+    <li data-img="img/gm09.jpg"><strong>French toast</strong><small>Thick slices of Texas toast</small></li>
+    <li data-img="img/gm07.jpg"><strong>Saturday breakfast casserole</strong><small>With gravy on top</small></li>
+   </ul>
+  </div>
+  <div>
+   <h3>Lunch</h3><div class="hrs">Weekdays 11:15 to 1:30</div>
+   <ul>
+    <li data-img="img/gm06.jpg"><strong>The Club</strong><small>Ham, turkey, bacon, lettuce, tomato, mayo</small></li>
+    <li data-img="img/gm06.jpg"><strong>Adult grilled cheese</strong><small>Bacon, tomato, melted cheese</small></li>
+    <li data-img="img/gm06.jpg"><strong>Hot ham and cheese</strong><small>On 12 grain, Texas toast, wheat or a wrap</small></li>
+    <li data-img="img/gm06.jpg"><strong>Grilled chicken sandwich</strong><small>Lettuce, tomato, mayo</small></li>
+    <li data-img="img/gm06.jpg"><strong>Veggie sandwich</strong><small>Green pepper, onion, mushroom, lettuce, tomato</small></li>
+   </ul>
+  </div>
+  <div>
+   <h3>The coffee bar</h3><div class="hrs">All day</div>
+   <ul>
+    <li data-img="img/gm08.jpg"><strong>Cold brew</strong><small>Over ice, any time of year</small></li>
+    <li data-img="img/gm04.jpg"><strong>Seasonal lattes</strong><small>Like the fall Sweater Weather: white chocolate, toasted marshmallow, brown sugar</small></li>
+    <li data-img="img/gm04.jpg"><strong>Lotus energy drinks</strong><small>Natural caffeine, mixed with fruit flavors</small></li>
+    <li data-img="img/gm00.jpg"><strong>Specialty tea</strong><small>Hot or iced, your way</small></li>
+    <li data-img="img/gm00.jpg"><strong>Bagged coffee</strong><small>Take a bag home from the shelf</small></li>
+   </ul>
+  </div>
+ </div>
+ <p class="note">Daily specials and soups posted on Facebook each week.</p>
+</section>
+
+<section class="feature">
+ <div class="pic"><img src="img/gm07.jpg" alt="Breakfast casserole with gravy" data-speed=".08"></div>
+ <div class="txt" data-reveal>
+  <div class="eyebrow">Saturday mornings</div>
+  <blockquote>"Their Saturday morning breakfast casserole, with gravy on top, is absolutely delicious!"</blockquote>
+  <cite>Gene Arnold · Google review</cite>
+  <p>Breakfast runs until 10:30 on Saturdays, so there is time to linger over a second cup.</p>
+ </div>
+</section>
+
+<section class="revs hs">
+ <div class="hs-sticky">
+  <div class="lab"><b>4.7</b><span>34 Google reviews</span></div>
+  <div class="hs-track">
+   <div class="rcard"><div class="st">★★★★★</div><q>Great food &amp; drinks in a fantastic small town atmosphere! Incredibly friendly staff that make you feel at home! My favorite coffee shop!</q><em>Tim Johnson</em></div>
+   <div class="rcard"><div class="st">★★★★★</div><q>I came in right before closing and they welcomed me like an old friend!</q><em>Laura Myers</em></div>
+   <div class="rcard"><div class="st">★★★★★</div><q>I didn't have any food but my cold brewed coffee was amazing!</q><em>Leiah Prall</em></div>
+   <div class="rcard"><div class="st">★★★★★</div><q>The staff there were so sweet and made wonderful drinks for my mom and I. They even helped to give us directions to a place in town.</q><em>Elena Chittum</em></div>
+   <div class="rcard"><div class="st">★★★★★</div><q>New, modern feel, with the down-home, small town atmosphere. Complete with Iowa charm.</q><em>Gene Arnold</em></div>
+  </div>
+ </div>
+</section>
+
+<section class="visit">
+ <img src="img/gm01.jpg" alt="Inside Jamie Lynn's">
+ <div class="vpanel glass" data-reveal>
+  <h2>Come on in.</h2>
+  <div>
+   <h4>Hours</h4>
+   <table>
+    <tr><td>Monday to Friday</td><td>6:30 AM to 2 PM</td></tr>
+    <tr><td>Saturday</td><td>7 AM to 12 PM</td></tr>
+    <tr><td>Sunday</td><td>Closed</td></tr>
+   </table>
+  </div>
+  <div>
+   <h4>Find us</h4>
+   <address>324 Van Buren St<br>Wapello, IA 52653<br>(319) 523-7000</address>
+   <div class="btns"><a class="btn solid">Directions</a><a class="btn">Call</a></div>
+  </div>
+ </div>
+</section>
+<footer class="base">Jamie Lynn's Coffee House · Wapello, Iowa</footer>
+
+<script src="../fx/fx.js"></script>
+</body>
+</html>
