@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="en"><head><meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Garden Cafe · Atholl Road, Pitlochry</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rufina:wght@400;700&family=Mulish:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../fx/fx.css">
+<style>
+:root{--moss:#4b5a3c;--fern:#6f7f58;--stone:#e2ddd2;--paper:#f6f3ec;--heather:#76658c;--bloom:#c58c94;--char:#262824;--hl:rgba(246,243,236,.24);--hd:rgba(38,40,36,.15)}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--char);color:var(--char);font:300 17px/1.7 Mulish,system-ui,sans-serif}
+img{display:block;width:100%;height:100%;object-fit:cover}
+.k{font:500 11.5px/1.3 Mulish,sans-serif;letter-spacing:.24em;text-transform:uppercase}
+.loader{background:var(--moss);color:var(--paper);flex-direction:column;gap:14px}
+.loader .lw{font:700 clamp(58px,9vw,124px)/1 Rufina,serif}
+.loader .k{color:var(--bloom)}
+
+.hdr{position:fixed;z-index:60;top:20px;left:24px;right:24px;display:flex;justify-content:space-between;align-items:center;padding:11px 12px 11px 22px;border:1px solid var(--hl);border-radius:3px;background:rgba(38,40,36,.45);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);color:var(--paper)}
+.hdr .lw{font:700 20px/1 Rufina,serif;letter-spacing:.04em}
+.hdr .lw span{font-weight:400;color:var(--bloom)}
+.hdr nav{display:flex;gap:28px}
+.hdr a{color:inherit;text-decoration:none}
+.hdr .vb{border:1px solid rgba(246,243,236,.5);padding:10px 16px;border-radius:2px}
+
+.panel{position:sticky;top:0;height:100vh;min-height:680px;overflow:hidden;transform-origin:50% 0;will-change:transform,filter}
+
+/* 1 split hero */
+.p1{background:var(--moss);color:var(--paper);display:grid;grid-template-columns:1.05fr .95fr}
+.p1 .pic{position:relative;overflow:hidden}
+.p1 .pic img{transform:scale(1.04)}
+.p1 .txt{display:flex;flex-direction:column;justify-content:center;padding:120px 6vw 60px 5vw}
+.p1 .k{color:var(--bloom)}
+.p1 h1{font:700 clamp(84px,10vw,168px)/.9 Rufina,serif;letter-spacing:-.01em;margin:18px 0 18px}
+.p1 h1>span{display:block}
+.p1 .lead{font:italic 300 clamp(21px,1.8vw,27px)/1.45 Mulish,sans-serif;color:var(--stone);max-width:460px}
+.bud{position:absolute;left:calc(52.5% - 80px);bottom:70px;z-index:3;width:160px;height:160px;border-radius:50%;background:var(--paper);color:var(--moss);display:flex;flex-direction:column;align-items:center;justify-content:center;border:1px solid var(--hd);box-shadow:0 16px 40px rgba(0,0,0,.25);animation:bob 4.5s ease-in-out infinite}
+.bud b{font:700 44px/1 Rufina,serif}
+.bud span{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--heather);margin-top:4px}
+@keyframes bob{0%,100%{translate:0 0;rotate:-4deg}50%{translate:0 -10px;rotate:4deg}}
+
+.marq{position:relative;z-index:5;background:var(--paper);border-top:1px solid var(--hd);border-bottom:1px solid var(--hd);padding:14px 0;line-height:1;font-size:13px}
+.marq span{font:400 13px/1 Mulish;letter-spacing:.26em;text-transform:uppercase;color:var(--moss);padding:0 24px}
+.marq i{color:var(--bloom);font-style:normal}
+
+/* 2 story */
+.p2{background:var(--paper);padding:15vh 6vw 0;display:grid;grid-template-columns:1fr 1fr;gap:5vw}
+.p2 h2{font:700 clamp(54px,6vw,98px)/.95 Rufina,serif;color:var(--moss)}
+.p2 h2 em{display:block;font-weight:400;font-style:italic;color:var(--heather)}
+.p2 p{margin-top:24px;font-size:18px;max-width:520px}
+.p2 .qt{margin-top:30px;padding:24px 26px;border:1px solid var(--hd);border-radius:3px;font:italic 300 21px/1.5 Mulish,sans-serif;max-width:520px;background:#fff}
+.p2 .qt .k{display:block;margin-top:12px;font-style:normal;color:var(--fern)}
+.p2 .stk{position:relative}
+.p2 .stk figure{position:absolute;overflow:hidden;border-radius:3px;box-shadow:0 22px 50px rgba(38,40,36,.2)}
+.p2 .stk .x{left:0;top:2vh;width:62%;height:56vh}
+.p2 .stk .y{right:0;top:22vh;width:46%;height:44vh;border:8px solid var(--paper)}
+
+/* 3 reel */
+.p3{background:var(--char);color:var(--paper);padding:15vh 0 0}
+.p3 .row{display:flex;justify-content:space-between;align-items:flex-end;padding:0 6vw 30px}
+.p3 h2{font:700 clamp(54px,6vw,96px)/1 Rufina,serif}
+.p3 h2 em{font-weight:400;color:var(--bloom)}
+.p3 .k{color:rgba(246,243,236,.6)}
+.strip{display:flex;gap:20px;overflow-x:auto;padding:0 6vw 30px;cursor:grab;user-select:none;scrollbar-width:none}
+.strip::-webkit-scrollbar{display:none}
+.strip.held{cursor:grabbing}
+.strip figure{flex:0 0 300px;height:56vh;border-radius:150px 150px 3px 3px;overflow:hidden;border:1px solid var(--hl);position:relative}
+.strip figure img{pointer-events:none}
+.strip figcaption{position:absolute;bottom:14px;left:14px;right:14px;text-align:center;padding:9px 10px;background:rgba(38,40,36,.55);backdrop-filter:blur(8px);border-radius:2px;font:400 11px/1.3 Mulish;letter-spacing:.2em;text-transform:uppercase}
+
+/* 4 menu */
+.p4{background:var(--stone);padding:14vh 6vw 0}
+.p4 .top{display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:34px}
+.p4 h2{font:700 clamp(54px,6vw,96px)/1 Rufina,serif;color:var(--moss)}
+.p4 h2 em{font-weight:400;font-style:italic;color:var(--heather)}
+.sheet{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.sheet .c{background:var(--paper);border:1px solid var(--hd);border-radius:3px;padding:28px 26px;box-shadow:0 12px 30px rgba(38,40,36,.08)}
+.sheet h3{font:400 italic 22px/1 Rufina,serif;color:var(--heather);padding-bottom:14px;border-bottom:1px solid var(--hd)}
+.ln{padding:13px 0;border-bottom:1px solid var(--hd);transition:padding .3s,color .3s}
+.ln:last-child{border-bottom:0}
+.ln:hover{padding-left:10px;color:var(--moss)}
+.ln b{display:block;font:700 20px/1.25 Rufina,serif}
+.ln span{font-size:13px;color:#6a6c63}
+.float{width:250px;height:320px;border-radius:3px;box-shadow:0 22px 50px rgba(38,40,36,.35)}
+
+/* 5 plant-label reviews */
+.p5{background:var(--fern);color:var(--paper);padding:14vh 6vw 0}
+.p5 h2{font:700 clamp(54px,6vw,96px)/1 Rufina,serif;text-align:center}
+.p5 h2 em{font-weight:400;font-style:italic;color:var(--paper);opacity:.8}
+.tags{display:flex;justify-content:center;gap:24px;margin-top:7vh}
+.tag{position:relative;flex:0 0 250px;background:var(--paper);color:var(--char);padding:56px 24px 28px;border-radius:125px 125px 3px 3px;border:1px solid rgba(255,255,255,.5);box-shadow:0 18px 40px rgba(0,0,0,.18);font:italic 300 18px/1.5 Mulish,sans-serif;text-align:center;transform-origin:50% 0;transition:rotate .5s cubic-bezier(.3,1.6,.5,1)}
+.tag::before{content:"";position:absolute;top:22px;left:50%;width:12px;height:12px;margin-left:-6px;border-radius:50%;border:1px solid var(--fern)}
+.tag:nth-child(odd){rotate:-2deg}.tag:nth-child(even){rotate:2deg;margin-top:34px}
+.tag:hover{rotate:0deg}
+.tag .k{display:block;margin-top:14px;font-style:normal;color:var(--heather);font-size:10.5px}
+.tag .s{display:block;font-style:normal;color:var(--bloom);letter-spacing:.24em;font-size:13px;margin-bottom:10px}
+
+/* 6 visit */
+.p6{background:var(--moss);color:var(--paper);display:grid;grid-template-columns:1fr 1fr}
+.p6 .t{padding:16vh 6vw 0}
+.p6 h2{font:700 clamp(58px,6.5vw,104px)/.95 Rufina,serif}
+.p6 h2 em{display:block;font-weight:400;font-style:italic;color:var(--bloom)}
+.dl{display:grid;grid-template-columns:1fr 1fr;gap:26px 34px;margin:46px 0 42px;padding-top:26px;border-top:1px solid var(--hl)}
+.dl .k{display:block;color:var(--bloom);margin-bottom:8px;font-size:10.5px}
+.cb{display:inline-flex;gap:12px;color:var(--paper);text-decoration:none;border:1px solid rgba(246,243,236,.55);padding:14px 24px;border-radius:2px}
+.p6 .im{overflow:hidden}
+.foot{position:relative;z-index:5;background:var(--char);color:rgba(246,243,236,.6);padding:40px 6vw;display:flex;justify-content:space-between;gap:20px}
+.foot .lw{font:700 22px/1 Rufina,serif;color:var(--paper)}
+
+@media (max-width:820px){
+  .hdr{left:12px;right:12px;top:12px;padding:9px 10px 9px 16px}
+  .hdr nav{display:none}
+  .hdr .lw{font-size:18px}
+  .hdr .vb{font-size:10.5px;padding:9px 12px}
+  .panel{position:relative;height:auto;min-height:0}
+  .p1{grid-template-columns:1fr}
+  .p1 .pic{height:92vw}
+  .p1 .txt{padding:50px 22px 70px}
+  .p1 h1{font-size:21vw}
+  .bud{left:auto;right:18px;top:calc(92vw - 60px);bottom:auto;width:110px;height:110px}
+  .bud b{font-size:30px}
+  .p2{grid-template-columns:1fr;padding:80px 22px 40px}
+  .p2 .stk{height:118vw}
+  .p2 .stk .x{top:0;height:84vw;width:70%}
+  .p2 .stk .y{top:44vw;height:66vw;width:56%}
+  .p3{padding:80px 0 50px}
+  .p3 .row{flex-direction:column;align-items:flex-start;gap:10px;padding:0 22px 22px}
+  .strip{padding:0 22px 10px}
+  .strip figure{flex-basis:66vw;height:100vw}
+  .p4{padding:80px 22px 60px}
+  .p4 .top{flex-direction:column;align-items:flex-start;gap:10px}
+  .sheet{grid-template-columns:1fr}
+  .p5{padding:80px 22px 70px}
+  .tags{flex-direction:column;align-items:center;gap:22px}
+  .tag{flex-basis:auto;width:84%;margin-top:0!important}
+  .p6{grid-template-columns:1fr}
+  .p6 .t{padding:80px 22px 50px}
+  .dl{grid-template-columns:1fr}
+  .p6 .im{height:80vw}
+  .foot{flex-direction:column;text-align:center}
+}
+</style></head>
+<body data-book="book.html" data-pvlabel="A preview made for Garden Cafe">
+
+<div class="loader"><div class="lw split">Garden Cafe</div><div class="k">Atholl Road · Pitlochry</div></div>
+
+<header class="hdr"><div class="lw">GARDEN <span>Cafe</span></div><nav class="k"><a href="#plates">Plates</a><a href="#menu">Menu</a><a href="#kind">Reviews</a><a href="#visit">Visit</a></nav><a class="vb k" href="#visit" data-cursor="HELLO">Visit</a></header>
+
+<section class="panel p1">
+  <div class="pic"><img src="img/gm00.jpg" alt="The Garden Cafe sign and flowers on Atholl Road"></div>
+  <div class="txt">
+    <span class="k">Breakfast · Lunch · Cakes · 43 Atholl Road</span>
+    <h1><span class="split">Garden</span><span class="split">Cafe</span></h1>
+    <p class="lead">A charming, slightly quirky cafe on Pitlochry's main street, with flowers at the door and table service inside.</p>
+  </div>
+  <div class="bud"><b>4.7</b><span>431 Google</span></div>
+</section>
+
+<div class="marq"><div>
+<span>Eggs Benedict</span><i>✿</i><span>Full breakfast</span><i>✿</i><span>French toast &amp; bacon</span><i>✿</i><span>Breakfast rolls</span><i>✿</i><span>Scampi &amp; chips</span><i>✿</i><span>Paninis</span><i>✿</i><span>Lemon tart</span><i>✿</i><span>Salted caramel tart</span><i>✿</i>
+<span>Eggs Benedict</span><i>✿</i><span>Full breakfast</span><i>✿</i><span>French toast &amp; bacon</span><i>✿</i><span>Breakfast rolls</span><i>✿</i><span>Scampi &amp; chips</span><i>✿</i><span>Paninis</span><i>✿</i><span>Lemon tart</span><i>✿</i><span>Salted caramel tart</span><i>✿</i>
+</div></div>
+
+<section class="panel p2">
+  <div>
+    <h2 class="split">Fresh, filling</h2><h2><em class="split">&amp; well made.</em></h2>
+    <p data-reveal>Up a few steps from Atholl Road you'll find an outdoor terrace, a warm room of timber and stone, and staff who take your order at the table. Dogs are as welcome as their people.</p>
+    <div class="qt" data-reveal>"The food was delicious, and the atmosphere was warm, friendly and genuinely welcoming."<span class="k">Julie Denholm · Google review</span></div>
+  </div>
+  <div class="stk"><figure class="x"><img src="img/gm08.jpg" alt="Inside Garden Cafe"></figure><figure class="y"><img src="img/gm02.jpg" alt="Eggs Benedict"></figure></div>
+</section>
+
+<section class="panel p3" id="plates">
+  <div class="row"><h2>From the <em>kitchen.</em></h2><span class="k">drag to browse →</span></div>
+  <div class="strip" id="strip">
+    <figure><img src="img/gm02.jpg" alt=""><figcaption>Eggs Benedict</figcaption></figure>
+    <figure><img src="img/gm05.jpg" alt=""><figcaption>The full breakfast</figcaption></figure>
+    <figure><img src="img/gm09.jpg" alt=""><figcaption>Panini &amp; salad</figcaption></figure>
+    <figure><img src="img/gm04.jpg" alt=""><figcaption>Soup &amp; scones</figcaption></figure>
+    <figure><img src="img/gm06.jpg" alt=""><figcaption>Hot chocolate</figcaption></figure>
+    <figure><img src="img/gm07.jpg" alt=""><figcaption>The counter</figcaption></figure>
+    <figure><img src="img/gm01.jpg" alt=""><figcaption>Sandwich &amp; chips</figcaption></figure>
+  </div>
+</section>
+
+<section class="panel p4" id="menu">
+  <div class="top"><h2 class="split">The <em>menu</em></h2><span class="k">hover a dish</span></div>
+  <div class="sheet hoverlist">
+    <div class="c"><h3>Breakfast</h3>
+      <div class="ln" data-img="img/gm02.jpg" data-cursor="YUM"><b>Eggs Benedict</b><span>with bacon or salmon, runny eggs</span></div>
+      <div class="ln" data-img="img/gm05.jpg" data-cursor="YUM"><b>Full breakfast</b><span>"delicious, fresh, and very filling"</span></div>
+      <div class="ln" data-cursor="YUM"><b>French toast</b><span>with bacon and maple syrup</span></div>
+      <div class="ln" data-cursor="YUM"><b>Breakfast rolls</b><span>black pudding a favourite</span></div>
+    </div>
+    <div class="c"><h3>Lunch</h3>
+      <div class="ln" data-img="img/gm09.jpg" data-cursor="YUM"><b>Sandwiches &amp; paninis</b><span>with a side salad</span></div>
+      <div class="ln" data-cursor="YUM"><b>Scampi &amp; chips</b><span>with tartare sauce</span></div>
+      <div class="ln" data-cursor="YUM"><b>Baked potatoes</b><span>plus a few specials</span></div>
+    </div>
+    <div class="c"><h3>Cakes &amp; cups</h3>
+      <div class="ln" data-img="img/gm07.jpg" data-cursor="YUM"><b>Lemon tart</b><span>"the real winner"</span></div>
+      <div class="ln" data-img="img/gm07.jpg" data-cursor="YUM"><b>Salted caramel tart</b><span>half and half, to share</span></div>
+      <div class="ln" data-img="img/gm04.jpg" data-cursor="YUM"><b>Cheese scones</b><span>from the counter</span></div>
+      <div class="ln" data-img="img/gm06.jpg" data-cursor="YUM"><b>Coffee &amp; hot chocolate</b><span>with marshmallows</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="panel p5" id="kind">
+  <h2 class="split">Kind <em>words.</em></h2>
+  <div class="tags">
+    <div class="tag"><span class="s">★★★★★</span>"Fantastic breakfast! ... presentation was up there too!"<span class="k">Joel Robson · Google</span></div>
+    <div class="tag"><span class="s">★★★★★</span>"A charming little café with a slightly quirky character that gives it real personality."<span class="k">Julie Denholm · Google</span></div>
+    <div class="tag"><span class="s">★★★★★</span>"Staff are extremely welcoming and friendly, a good menu to suit all tastes..."<span class="k">Ennie · Google</span></div>
+    <div class="tag"><span class="s">★★★★★</span>"The cakes are the real winner here..."<span class="k">Mike James · Google</span></div>
+  </div>
+</section>
+
+<section class="panel p6" id="visit">
+  <div class="t">
+    <h2 class="split">Come in</h2><h2><em class="split">from the road.</em></h2>
+    <div class="dl">
+      <div><span class="k">Open daily</span>9 AM – 3:30 PM</div>
+      <div><span class="k">Find us</span>43 Atholl Road<br>Pitlochry PH16 5BX</div>
+      <div><span class="k">Call</span>07904 278484</div>
+      <div><span class="k">Good to know</span>Dog friendly · table service</div>
+    </div>
+    <a class="cb k" href="tel:+447904278484" data-cursor="CALL">Call the cafe <span>→</span></a>
+  </div>
+  <div class="im"><img src="img/gm03.jpg" alt="Garden Cafe on Atholl Road"></div>
+</section>
+<footer class="foot"><div class="lw">Garden Cafe Pitlochry</div><span class="k">Atholl Road · Pitlochry · Perthshire</span></footer>
+
+<script src="../fx/fx.js"></script>
+<script>
+(()=>{
+const narrow=()=>matchMedia('(max-width:820px)').matches;
+const L=[...document.querySelectorAll('.panel')];
+function depth(){L.forEach((el,i)=>{const nx=L[i+1];
+  if(narrow()||!nx){el.style.transform='';el.style.filter='';return}
+  const k=Math.min(1,Math.max(0,1-nx.getBoundingClientRect().top/innerHeight));
+  el.style.transform=`scale(${(1-k*.06).toFixed(4)}) translateY(${(-k*24).toFixed(1)}px)`;el.style.filter=`brightness(${(1-k*.45).toFixed(3)}) saturate(${(1-k*.3).toFixed(3)})`;})}
+addEventListener('scroll',depth,{passive:true});addEventListener('resize',depth);depth();
+const st=document.getElementById('strip');let g=false,sx=0,sl=0;
+st.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse')return;g=true;sx=e.clientX;sl=st.scrollLeft;st.classList.add('held')});
+addEventListener('pointermove',e=>{if(!g)return;const dx=e.clientX-sx;st.scrollLeft=sl-dx;if(Math.abs(dx)>5)window.__dragged=true});
+addEventListener('pointerup',()=>{g=false;st.classList.remove('held')});
+})();
+</script>
+</body></html>
