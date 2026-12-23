@@ -1,0 +1,312 @@
+<!doctype html>
+<html lang="en"><head><meta name="robots" content="noindex,nofollow"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>White Spot Cafe &middot; Diner on West 4th Avenue, Anchorage</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gloock&family=Onest:wght@300;400;500&family=Petrona:ital,wght@1,300;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../fx/fx.css">
+<style>
+:root{--ink:#16202b;--ink2:#0e151d;--mustard:#c9a443;--mustard2:#e2c773;--cherry:#9b3535;--milk:#f5efe2;--oat:#e9dfca;--steel:#8d98a3;--line:rgba(245,239,226,.16)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--ink2);color:var(--milk);font:300 16.5px/1.72 'Onest',system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+.gl{font-family:'Gloock',Georgia,serif;font-weight:400}
+.it{font-family:'Petrona',Georgia,serif;font-style:italic;font-weight:300}
+.tag{font:400 11px/1.3 'Onest';letter-spacing:.32em;text-transform:uppercase;color:var(--mustard)}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:11px 22px;border:1px solid currentColor;border-radius:2px;font:400 11px/1 'Onest';letter-spacing:.24em;text-transform:uppercase;transition:background .35s,color .35s,border-color .35s}
+.btn:hover{background:var(--mustard);border-color:var(--mustard);color:var(--ink2)}
+
+/* sticky slide engine */
+.pane{position:sticky;top:0;min-height:100vh;overflow:hidden;transform-origin:50% 30%;will-change:transform}
+.pane .shade{position:absolute;inset:0;background:#05080c;opacity:calc(var(--k,0)*.55);pointer-events:none;z-index:20}
+
+/* top bar */
+.bar{position:fixed;top:18px;left:24px;right:24px;z-index:700;display:flex;justify-content:space-between;align-items:center;padding:11px 14px 11px 22px;border:1px solid var(--line);border-radius:3px;background:rgba(14,21,29,.62);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.bar .mk{font:400 19px/1 'Gloock';letter-spacing:.01em}
+.bar .mk i{font:italic 300 15px 'Petrona';color:var(--mustard2);margin-left:6px}
+.bar .links{display:flex;gap:28px;font:400 11px 'Onest';letter-spacing:.24em;text-transform:uppercase;color:#cfd5da}
+.bar .links a:hover{color:var(--mustard2)}
+.bar .call{padding:9px 16px;border:1px solid var(--mustard);color:var(--mustard2);font:400 11px 'Onest';letter-spacing:.2em;text-transform:uppercase;border-radius:2px}
+
+/* 1 the sign */
+.p1{display:grid;grid-template-columns:1.1fr .9fr;background:var(--ink)}
+.p1 .copy{padding:20vh 5vw 12vh 6vw;display:flex;flex-direction:column;justify-content:center;position:relative}
+.p1 .copy:before{content:"";position:absolute;left:6vw;right:5vw;top:15vh;height:1px;background:var(--line)}
+.p1 h1{font:400 min(13vw,196px)/.84 'Gloock',serif;letter-spacing:-.02em;margin:22px 0 4px;color:var(--milk)}
+.p1 h1 .ch:nth-child(-n+5){color:var(--milk)}
+.p1 .sub{font:italic 300 min(4.2vw,58px)/1 'Petrona',serif;color:var(--mustard2);margin-bottom:30px}
+.p1 p.lede{max-width:470px;color:#cdd3d8;margin-bottom:30px}
+.p1 .row{display:flex;gap:12px;flex-wrap:wrap}
+.p1 .facts{display:flex;gap:34px;margin-top:46px;padding-top:20px;border-top:1px solid var(--line);font:400 11px 'Onest';letter-spacing:.22em;text-transform:uppercase;color:var(--steel)}
+.p1 .facts b{display:block;font:400 26px/1.1 'Gloock';letter-spacing:0;color:var(--milk);text-transform:none;margin-bottom:4px}
+.p1 .shot{position:relative;border-left:1px solid var(--line)}
+.p1 .shot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:30% 40%;animation:slow 24s ease-in-out infinite alternate}
+@keyframes slow{to{transform:scale(1.07) translateY(-1.5%)}}
+.p1 .shot:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(22,32,43,.55),transparent 35%)}
+.seal{position:absolute;left:-66px;top:50%;width:132px;height:132px;margin-top:-66px;border-radius:50%;background:var(--ink2);border:1px solid var(--mustard);display:grid;place-items:center;z-index:4;text-align:center}
+.seal svg{position:absolute;inset:6px;animation:spin 30s linear infinite}
+.seal text{font:400 9px 'Onest';letter-spacing:.3em;fill:var(--mustard2);text-transform:uppercase}
+.seal b{font:400 40px/1 'Gloock';color:var(--milk)}
+.seal small{display:block;font-size:12px;color:var(--mustard);letter-spacing:.2em;margin-top:2px}
+
+/* ticker */
+.marq{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:14px 0;background:var(--ink2);position:relative;z-index:21}
+.marq span{font:300 13px 'Onest';letter-spacing:.3em;text-transform:uppercase;color:#d9dde1;padding:0 26px}
+.marq span:nth-child(even){color:var(--mustard)}
+
+/* 2 the famous sandwich */
+.p2{background:var(--milk);color:var(--ink);display:grid;grid-template-columns:1fr 1fr;gap:6vw;align-items:center;padding:13vh 7vw}
+.p2 .frame{position:relative;height:74vh;min-height:470px}
+.p2 .frame img{position:absolute;object-fit:cover;border-radius:2px}
+.p2 .frame .big{inset:0 14% 12% 0;width:86%;height:88%;box-shadow:0 30px 70px rgba(14,21,29,.22)}
+.p2 .frame .mini{right:0;bottom:0;width:42%;height:42%;border:1px solid var(--oat);outline:10px solid var(--milk);box-shadow:0 18px 50px rgba(14,21,29,.2)}
+.p2 .frame .lbl{position:absolute;left:18px;top:18px;background:rgba(245,239,226,.92);padding:8px 12px;font:400 10.5px 'Onest';letter-spacing:.26em;text-transform:uppercase;border:1px solid rgba(22,32,43,.15);border-radius:2px}
+.p2 h2{font:400 min(6.4vw,100px)/.95 'Gloock';margin:16px 0 24px;letter-spacing:-.01em}
+.p2 h2 em{font:italic 300 1em 'Petrona';color:var(--cherry)}
+.p2 .tag{color:var(--cherry)}
+.p2 p{max-width:480px;color:#3c4752}
+.p2 ul{list-style:none;margin:26px 0 30px;border-top:1px solid rgba(22,32,43,.14)}
+.p2 li{display:flex;justify-content:space-between;gap:20px;padding:12px 0;border-bottom:1px solid rgba(22,32,43,.14);font-size:15px}
+.p2 li span{color:#6a737c;font-size:13px}
+.p2 blockquote{border-left:1px solid var(--cherry);padding-left:22px;font:italic 300 clamp(20px,1.9vw,27px)/1.4 'Petrona';max-width:500px}
+.p2 cite{display:block;margin-top:10px;font:400 10.5px 'Onest';font-style:normal;letter-spacing:.26em;text-transform:uppercase;color:var(--cherry)}
+
+/* 3 the check */
+.p3{background:var(--ink);padding:14vh 7vw 10vh;display:flex;flex-direction:column;justify-content:center}
+.p3 .head{display:flex;justify-content:space-between;align-items:flex-end;gap:5vw;flex-wrap:wrap;margin-bottom:46px}
+.p3 h2{font:400 min(7.4vw,118px)/.9 'Gloock'}
+.p3 h2 em{font:italic 300 1em 'Petrona';color:var(--mustard2)}
+.p3 .head p{max-width:360px;color:#b9c1c8;font-size:15px}
+.check{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid var(--line);border-radius:3px;background:rgba(245,239,226,.025)}
+.check section{padding:30px 30px 26px;border-right:1px solid var(--line)}
+.check section:last-child{border-right:0}
+.check h3{font:400 11px 'Onest';letter-spacing:.3em;text-transform:uppercase;color:var(--mustard);padding-bottom:14px;margin-bottom:6px;border-bottom:1px dashed rgba(201,164,67,.4)}
+.check li{list-style:none;padding:13px 0;border-bottom:1px solid rgba(245,239,226,.08);font:400 21px/1.2 'Gloock';cursor:default;transition:color .3s,padding .3s}
+.check li:last-child{border-bottom:0}
+.check li small{display:block;margin-top:5px;font:300 13px/1.45 'Onest';color:#9ea8b1}
+.check li:hover{color:var(--mustard2);padding-left:8px}
+.p3 .foot{margin-top:22px;font:400 11px 'Onest';letter-spacing:.24em;text-transform:uppercase;color:var(--steel)}
+
+/* 4 reel */
+.p4{background:var(--oat);color:var(--ink);padding:13vh 0 10vh;display:flex;flex-direction:column;justify-content:center}
+.p4 .top{display:flex;justify-content:space-between;align-items:flex-end;padding:0 7vw;margin-bottom:34px;gap:30px;flex-wrap:wrap}
+.p4 h2{font:400 min(6vw,92px)/.95 'Gloock'}
+.p4 h2 em{font:italic 300 1em 'Petrona';color:var(--cherry)}
+.p4 .tag{color:var(--cherry)}
+.p4 .hint{font:400 11px 'Onest';letter-spacing:.24em;text-transform:uppercase;color:#5b6570}
+.strip{display:flex;gap:22px;overflow-x:auto;padding:0 7vw 16px;scrollbar-width:none;cursor:grab;user-select:none}
+.strip::-webkit-scrollbar{display:none}
+.strip.held{cursor:grabbing}
+.strip figure{flex:0 0 25vw;height:60vh;min-height:380px;position:relative;border-radius:2px;overflow:hidden;border:1px solid rgba(22,32,43,.12)}
+.strip figure.wide{flex-basis:38vw}
+.strip img{width:100%;height:100%;object-fit:cover;pointer-events:none;transition:transform 1.2s cubic-bezier(.2,.8,.2,1)}
+.strip figure:hover img{transform:scale(1.05)}
+.strip figcaption{position:absolute;left:14px;bottom:14px;background:rgba(245,239,226,.94);padding:7px 11px;font:400 10.5px 'Onest';letter-spacing:.22em;text-transform:uppercase;border-radius:2px}
+
+/* 5 regulars */
+.p5{background:var(--ink2);padding:13vh 7vw 11vh;display:flex;flex-direction:column;justify-content:center}
+.p5 .score{display:flex;align-items:flex-end;gap:30px;margin-bottom:50px;border-bottom:1px solid var(--line);padding-bottom:26px}
+.p5 .score .n{font:400 min(22vw,250px)/.78 'Gloock';color:var(--mustard2)}
+.p5 .score .st{color:var(--mustard);letter-spacing:.3em;font-size:17px}
+.p5 .score p{color:#b9c1c8;font-size:14px}
+.p5 .score h2{font:italic 300 min(4.4vw,62px)/1.05 'Petrona';margin-left:auto;max-width:520px;text-align:right}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.cards article{background:var(--milk);color:var(--ink);padding:26px 24px 22px;border-radius:3px;border:1px solid rgba(255,255,255,.4);box-shadow:0 16px 40px rgba(0,0,0,.28);transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+.cards article:nth-child(1){transform:rotate(-1.6deg)}.cards article:nth-child(2){transform:rotate(1.1deg) translateY(18px)}
+.cards article:nth-child(3){transform:rotate(-.8deg)}.cards article:nth-child(4){transform:rotate(1.7deg) translateY(12px)}
+.cards article:hover{transform:rotate(0) translateY(-6px)}
+.cards article:before{content:"";display:block;width:34px;height:1px;background:var(--cherry);margin-bottom:16px}
+.cards p{font:italic 300 19px/1.45 'Petrona'}
+.cards small{display:block;margin-top:16px;font:400 10.5px 'Onest';letter-spacing:.24em;text-transform:uppercase;color:#69737c}
+
+/* 6 visit */
+.p6{display:grid;grid-template-columns:1fr 1fr;background:var(--ink)}
+.p6 .pic{position:relative;min-height:100vh}
+.p6 .pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.p6 .pic .glass{position:absolute;left:28px;bottom:28px;right:28px;max-width:360px;padding:20px 22px;border-radius:3px;color:var(--milk);font-size:14px}
+.p6 .pic .glass b{font:400 22px/1.2 'Gloock';display:block;margin-bottom:4px}
+.p6 .info{padding:16vh 6vw 12vh;display:flex;flex-direction:column;justify-content:center}
+.p6 h2{font:400 min(5.6vw,88px)/.95 'Gloock';margin:16px 0 14px}
+.p6 h2 em{font:italic 300 1em 'Petrona';color:var(--mustard2)}
+.p6 .addr{color:#cfd5da;margin-bottom:26px}
+.p6 table{width:100%;max-width:460px;border-collapse:collapse;margin-bottom:12px;font-size:14.5px}
+.p6 td{padding:10px 0;border-bottom:1px solid var(--line)}
+.p6 td:last-child{text-align:right;color:#cfd5da}
+.p6 tr.today td{color:var(--mustard2)}
+.p6 .now{font:400 11px 'Onest';letter-spacing:.26em;text-transform:uppercase;color:var(--mustard);margin:10px 0 28px}
+.p6 .acts{display:flex;gap:12px;flex-wrap:wrap}
+.p6 .fine{margin-top:44px;font:400 10.5px 'Onest';letter-spacing:.28em;text-transform:uppercase;color:rgba(245,239,226,.38)}
+
+@media(max-width:820px){
+ .pane{position:relative;min-height:0;transform:none!important}
+ .pane .shade{display:none}
+ .bar{top:12px;left:12px;right:12px}
+ .bar .mk{font-size:17px}
+ .p1{grid-template-columns:1fr}
+ .p1 .shot{height:96vw;order:1;border-left:0}
+ .p1 .copy{order:2;padding:56px 22px 54px}
+ .p1 .copy:before{display:none}
+ .p1 h1{font-size:23vw}
+ .p1 .sub{font-size:10vw}
+ .p1 .facts{gap:22px;flex-wrap:wrap}
+ .seal{left:auto;right:18px;top:auto;bottom:-44px;margin-top:0;width:104px;height:104px}
+ .seal b{font-size:30px}
+ .p2{grid-template-columns:1fr;padding:70px 22px;gap:40px}
+ .p2 .frame{height:118vw;min-height:0}
+ .p2 h2{font-size:13vw}
+ .p3{padding:70px 22px}
+ .p3 h2{font-size:14vw}
+ .check{grid-template-columns:1fr}
+ .check section{border-right:0;border-bottom:1px solid var(--line);padding:24px 20px}
+ .check section:last-child{border-bottom:0}
+ .p4{padding:70px 0}
+ .p4 .top{padding:0 22px}
+ .p4 h2{font-size:12vw}
+ .strip{padding:0 22px 12px}
+ .strip figure,.strip figure.wide{flex-basis:78vw;height:100vw;min-height:0}
+ .p5{padding:70px 22px}
+ .p5 .score{flex-wrap:wrap;gap:16px}
+ .p5 .score .n{font-size:34vw}
+ .p5 .score h2{margin-left:0;text-align:left;font-size:8vw}
+ .cards{grid-template-columns:1fr;gap:18px}
+ .cards article:nth-child(n){transform:none}
+ .p6{grid-template-columns:1fr}
+ .p6 .pic{min-height:0;height:100vw}
+ .p6 .info{padding:56px 22px 90px}
+ .p6 h2{font-size:13vw}
+}
+</style></head>
+<body data-book="book.html" data-pvlabel="A preview made for White Spot Cafe">
+
+<header class="bar">
+ <span class="mk">White Spot<i>Cafe</i></span>
+ <nav class="links"><a href="#halibut">Halibut</a><a href="#check">Menu</a><a href="#regulars">Reviews</a><a href="#visit">Visit</a></nav>
+ <a class="call" href="tel:+19072793954">Call</a>
+</header>
+
+<section class="pane p1" id="top">
+ <div class="copy">
+  <span class="tag">109 West 4th Avenue &middot; Downtown Anchorage</span>
+  <h1 class="split">White Spot</h1>
+  <div class="sub">a diner, Alaska style</div>
+  <p class="lede">Breakfast and lunch at the counter downtown: the famous halibut sandwich with homemade tartar sauce, reindeer sausage and hash, and plates of eggs, potatoes and toast.</p>
+  <div class="row"><a class="btn" href="#check">See the menu</a><a class="btn" href="#visit">Hours &amp; directions</a></div>
+  <div class="facts"><span><b>4.6</b>Google rating</span><span><b>1,090</b>Reviews</span><span><b>7 AM</b>Mon to Sat</span></div>
+ </div>
+ <div class="shot"><img src="img/gm00.jpg" alt="The yellow White Spot Cafe sign over the storefront and patio tables on West 4th Avenue">
+  <div class="seal"><svg viewBox="0 0 120 120"><defs><path id="ring" d="M60,60 m-48,0 a48,48 0 1,1 96,0 a48,48 0 1,1 -96,0"/></defs><text><textPath href="#ring">Halibut &middot; reindeer &middot; breakfast &middot; lunch &middot;</textPath></text></svg><div><b>4.6</b><small>&#9733;&#9733;&#9733;&#9733;&#9733;</small></div></div>
+ </div>
+ <div class="shade"></div>
+</section>
+
+<div class="marq"><div><span>Halibut sandwich</span><span>Reindeer sausage</span><span>Reindeer hash</span><span>Reindeer chili</span><span>Homemade cole slaw</span><span>Fried halibut</span><span>Ham platter</span><span>The giant pancake</span><span>Halibut sandwich</span><span>Reindeer sausage</span><span>Reindeer hash</span><span>Reindeer chili</span><span>Homemade cole slaw</span><span>Fried halibut</span><span>Ham platter</span><span>The giant pancake</span></div></div>
+
+<section class="pane p2" id="halibut">
+ <div class="frame" data-reveal>
+  <img class="big" src="img/gm03.jpg" alt="A golden fried sandwich on a bun with a jar of creamy cole slaw">
+  <img class="mini tilt" src="img/gm05.jpg" alt="A basket of golden fried fish and fries">
+  <span class="lbl">The one everybody orders</span>
+ </div>
+ <div data-reveal>
+  <span class="tag">House famous</span>
+  <h2>The halibut <em>sandwich</em></h2>
+  <p>Ask any table. Reviewers name the halibut sandwich more than anything else on the menu, served with homemade tartar sauce and a side of homemade cole slaw.</p>
+  <ul><li>Halibut sandwich<span>homemade tartar sauce</span></li><li>Fried halibut<span>an Alaskan special</span></li><li>Homemade cole slaw<span>on the side</span></li></ul>
+  <blockquote>&ldquo;The halibut sandwich did not disappoint nor did their homemade cole slaw! Delish!&rdquo;<cite>Melody de Castro &middot; Google review</cite></blockquote>
+ </div>
+ <div class="shade"></div>
+</section>
+
+<section class="pane p3" id="check">
+ <div class="head" data-reveal><h2>On the <em>check</em></h2><p>Dishes named by guests in their reviews and shown in their photos. Ask about today's specials at the counter.</p></div>
+ <div class="check" data-reveal>
+  <section><h3>Breakfast</h3><ul>
+   <li>Reindeer hash<small>&ldquo;absolutely fantastic&rdquo; on a winter morning</small></li>
+   <li>Ham platter<small>Two eggs, toast and diced potatoes</small></li>
+   <li>Chicken fried steak<small>Country gravy, eggs and home fries</small></li>
+   <li>The giant pancake<small>Butter on top, bacon alongside</small></li>
+  </ul></section>
+  <section><h3>Alaskan specialties</h3><ul>
+   <li>Halibut sandwich<small>With homemade tartar sauce</small></li>
+   <li>Reindeer sausage<small>Farmed reindeer, as the servers explain</small></li>
+   <li>Reindeer chili</li>
+   <li>Fried halibut</li>
+  </ul></section>
+  <section><h3>Lunch counter</h3><ul>
+   <li>Halibut sandwich &amp; slaw<small>&ldquo;their famous local sandwich&rdquo;</small></li>
+   <li>Homemade cole slaw</li>
+   <li>Fish &amp; fries basket<small>Golden and crisp, in a paper-lined basket</small></li>
+   <li>Comfort-food classics<small>&ldquo;familiar comfort-food options&rdquo;</small></li>
+  </ul></section>
+ </div>
+ <p class="foot" data-reveal>Breakfast &amp; lunch &middot; 7 AM to 3 PM &middot; Monday to Saturday</p>
+ <div class="shade"></div>
+</section>
+
+<section class="pane p4">
+ <div class="top" data-reveal><div><span class="tag">Drag to look around</span><h2>Red-rimmed plates, <em>the counter</em></h2></div><span class="hint">West 4th Ave &middot; Anchorage</span></div>
+ <div class="strip" id="strip">
+  <figure class="wide"><img src="img/gm04.jpg" alt="The dining room with the long counter and stools"><figcaption>The dining room</figcaption></figure>
+  <figure><img src="img/gm02.jpg" alt="Bacon, eggs, diced potatoes and wheat toast on a red-rimmed plate"><figcaption>Bacon &amp; eggs</figcaption></figure>
+  <figure><img src="img/gm09.jpg" alt="A giant pancake topped with butter and eggs"><figcaption>The giant pancake</figcaption></figure>
+  <figure class="wide"><img src="img/gm07.jpg" alt="The cook at the flat top grill behind the counter"><figcaption>On the grill</figcaption></figure>
+  <figure><img src="img/gm01.jpg" alt="Chicken fried steak with country gravy, potatoes and toast"><figcaption>Chicken fried steak</figcaption></figure>
+  <figure class="wide"><img src="img/gm06.jpg" alt="The counter with black stools"><figcaption>Counter seats</figcaption></figure>
+  <figure><img src="img/gm08.jpg" alt="Eggs, gravy over potatoes and toast"><figcaption>Gravy &amp; potatoes</figcaption></figure>
+ </div>
+ <div class="shade"></div>
+</section>
+
+<section class="pane p5" id="regulars">
+ <div class="score" data-reveal><div class="n">4.6</div><div><div class="st">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p>1,090 reviews on Google</p></div><h2>&ldquo;A traditional diner feel that makes the experience comfortable.&rdquo;</h2></div>
+ <div class="cards">
+  <article data-reveal><p>&ldquo;Had the reindeer hash and it was absolutely fantastic.&rdquo;</p><small>Cameron Moore &middot; Google</small></article>
+  <article data-reveal><p>&ldquo;A must visit for their famous local sandwich which also comes with their homemade tartar sauce!&rdquo;</p><small>Melody de Castro &middot; Google</small></article>
+  <article data-reveal><p>&ldquo;I saw the world's largest pancake!!! ... servers are very warm and friendly.&rdquo;</p><small>Rico H &middot; Google</small></article>
+  <article data-reveal><p>&ldquo;Great place for a fantastic, relaxing breakfast ... service with smiles.&rdquo;</p><small>Reggie Hammond &middot; Google</small></article>
+ </div>
+ <div class="shade"></div>
+</section>
+
+<section class="pane p6" id="visit">
+ <div class="pic"><img src="img/gm06.jpg" alt="The White Spot Cafe counter">
+  <div class="glass"><b>Pull up a stool</b>Plenty of seating, and as one regular put it, you can usually get a table as soon as you arrive.</div></div>
+ <div class="info">
+  <span class="tag">Come in hungry</span>
+  <h2>Downtown on <em>4th Avenue</em></h2>
+  <p class="addr">109 W 4th Ave, Anchorage, AK 99501</p>
+  <table id="hrs">
+   <tr data-d="1"><td>Monday</td><td>7 AM - 3 PM</td></tr>
+   <tr data-d="2"><td>Tuesday</td><td>7 AM - 3 PM</td></tr>
+   <tr data-d="3"><td>Wednesday</td><td>7 AM - 3 PM</td></tr>
+   <tr data-d="4"><td>Thursday</td><td>7 AM - 3 PM</td></tr>
+   <tr data-d="5"><td>Friday</td><td>7 AM - 3 PM</td></tr>
+   <tr data-d="6"><td>Saturday</td><td>7 AM - 3 PM</td></tr>
+   <tr data-d="0"><td>Sunday</td><td>Closed</td></tr>
+  </table>
+  <p class="now" id="now"></p>
+  <div class="acts"><a class="btn" href="tel:+19072793954">(907) 279-3954</a><a class="btn" href="https://www.google.com/maps/search/White+Spot+Cafe+109+W+4th+Ave+Anchorage+AK">Directions</a></div>
+  <p class="fine">White Spot Cafe &middot; Anchorage, Alaska</p>
+ </div>
+</section>
+
+<script src="../fx/fx.js"></script>
+<script>
+(()=>{
+const small=()=>matchMedia('(max-width:820px)').matches;
+const panes=[...document.querySelectorAll('.pane')];
+const fit=()=>panes.forEach(p=>p.style.top=small()?'':Math.min(0,innerHeight-p.offsetHeight)+'px');
+function step(){if(small())return;panes.forEach((p,i)=>{const nx=panes[i+1];if(!nx)return;const k=Math.min(1,Math.max(0,1-nx.getBoundingClientRect().top/innerHeight));p.style.setProperty('--k',k.toFixed(3));p.style.transform='scale('+(1-k*.06).toFixed(4)+')'})}
+fit();step();addEventListener('resize',()=>{fit();step()});addEventListener('load',()=>{fit();step()});addEventListener('scroll',step,{passive:true});
+const s=document.getElementById('strip');let down=false,x0=0,l0=0;
+s.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse')return;down=true;x0=e.clientX;l0=s.scrollLeft;s.classList.add('held')});
+addEventListener('pointerup',()=>{down=false;s.classList.remove('held')});
+addEventListener('pointermove',e=>{if(down){s.scrollLeft=l0-(e.clientX-x0);if(Math.abs(e.clientX-x0)>4)window.__dragged=true}});
+const t=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Anchorage'}));
+const d=t.getDay(),m=t.getHours()*60+t.getMinutes();
+const row=document.querySelector('#hrs tr[data-d="'+d+'"]');if(row)row.classList.add('today');
+document.getElementById('now').textContent=d===0?'Closed Sundays':(m>=420&&m<900?'Open now in Anchorage':(m<420?'Opens at 7 AM today':'Closed for today, back at 7 AM'));
+})();
+</script>
+</body></html>
