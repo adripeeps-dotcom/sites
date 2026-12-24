@@ -1,0 +1,115 @@
+<!doctype html><html lang="en"><head><meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sweet Creek Diner &amp; Bakery · Route 66, Galena, Kansas</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,300;0,400;1,300;1,400&family=Figtree:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../fx/fx.css">
+<style>
+:root{--night:#1e2529;--stone:#8d8a82;--flour:#f4efe6;--butter:#e3c48a;--rust:#a4532f;--plum:#4a2a30}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--flour);color:var(--night);font:300 17px/1.8 Figtree,sans-serif}
+a{color:inherit;text-decoration:none}figure,img{display:block}img{object-fit:cover}
+h1,h2,h3,.cg{font-family:Cormorant,serif;font-weight:300;line-height:1.04}
+.lab{font-size:11.5px;letter-spacing:.26em;text-transform:uppercase;font-weight:400}
+
+.open{height:100vh;min-height:640px;position:relative;color:var(--flour);background:var(--night)}
+.open .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,26,30,.5),rgba(20,26,30,.12) 35%,rgba(20,26,30,.86))}
+.top{position:absolute;inset:34px 4vw auto;display:grid;grid-template-columns:1fr auto 1fr;z-index:4}
+.top ul{display:flex;gap:34px;justify-content:flex-end;list-style:none}.top li a{opacity:.8;transition:opacity .3s}.top li a:hover{opacity:1}
+.title{position:absolute;z-index:3;left:4vw;right:4vw;bottom:104px;display:flex;justify-content:space-between;align-items:flex-end;gap:50px}
+.title h1{font-size:clamp(90px,13.6vw,226px);letter-spacing:-.035em;line-height:.86}
+.title h1 em{display:block;padding-left:1.1em;color:var(--butter)}
+.title p{max-width:290px;padding-bottom:14px}
+
+.shieldmark{position:absolute;z-index:4;right:4vw;top:19vh;width:124px;text-align:center}
+.shieldmark svg{display:block;width:124px}
+.marq{background:var(--flour);border-bottom:1px solid rgba(30,37,41,.2);padding:14px 0;line-height:1.3}
+.marq u{text-decoration:none;font-size:13px;letter-spacing:.19em;text-transform:uppercase;padding:0 30px;color:var(--plum)}
+
+.bend{position:relative;height:1720px;overflow:hidden}
+.bend .water{position:absolute;inset:0;width:100%;height:100%;z-index:0}
+.bend .water path{fill:none;stroke:var(--rust);stroke-width:1.4;stroke-dasharray:1;stroke-dashoffset:calc(1 - var(--flow,0))}
+.bend figure{position:absolute;z-index:2;overflow:hidden}.bend figure img{width:100%;height:100%;transition:transform 1.6s}.bend figure:hover img{transform:scale(1.045)}
+.bend .w{position:absolute;font:300 15.5vw/1 Cormorant,serif;letter-spacing:-.04em;white-space:nowrap}
+.k1{left:4vw;top:130px;width:39vw;height:30vw}.k2{right:4vw;top:330px;width:26vw;height:35vw}.k3{left:17vw;top:850px;width:25vw;height:33vw}.k4{right:9vw;top:1080px;width:39vw;height:29vw}
+.w1{left:41vw;top:190px;z-index:1;color:var(--plum);font-size:12.5vw!important}.w2{left:4vw;top:680px;z-index:3;color:transparent;-webkit-text-stroke:1px var(--rust)}.w3{right:5vw;top:1450px;z-index:3;color:var(--rust);font-style:italic!important}
+.bend .say{position:absolute;z-index:3;left:47vw;top:900px;width:350px;font-size:16.5px;background:var(--flour);padding:14px 16px}
+
+.griddle{background:var(--night);color:var(--flour);padding:150px 4vw}
+.griddle .hd{display:flex;align-items:end;justify-content:space-between;padding-bottom:50px}
+.griddle h2{font-size:clamp(60px,8vw,132px)}.griddle .hd p{max-width:320px;color:#c9c6bd}
+.griddle li{list-style:none;display:grid;grid-template-columns:70px 1.1fr 1fr;align-items:baseline;border-top:1px solid rgba(227,196,138,.24);padding:24px 0;transition:color .3s,padding .4s}
+.griddle li:last-child{border-bottom:1px solid rgba(227,196,138,.24)}
+.griddle li:hover{color:var(--butter);padding-left:20px}
+.griddle b{font:300 42px/1.1 Cormorant,serif}.griddle li i{font-style:normal;color:var(--butter)}.griddle li span{color:#c9c6bd}
+
+.case{display:grid;grid-template-columns:5fr 6fr;min-height:92vh}
+.case .cup{overflow:hidden;position:relative}.case .cup img{position:absolute;inset:-8% 0;width:100%;height:116%}
+.case .txt{padding:130px 7vw;display:flex;flex-direction:column;justify-content:center;background:var(--plum);color:var(--flour)}
+.case h2{font-size:clamp(52px,6vw,100px);margin:22px 0 30px}.case p{max-width:430px}
+.case blockquote{font:italic 300 31px/1.35 Cormorant,serif;margin-top:46px;padding-top:34px;border-top:1px solid rgba(227,196,138,.4);max-width:520px;color:var(--butter)}
+
+.road{background:#e9e1d2}
+.road .hd{flex:0 0 34vw;padding-right:4vw}.road .hd h2{font-size:clamp(56px,6.6vw,110px)}
+.slip{flex:0 0 430px;padding:0 40px 0 34px;border-left:1px solid var(--rust);min-height:310px;display:flex;flex-direction:column;justify-content:space-between}
+.slip p{font:400 29px/1.32 Cormorant,serif}.slip .lab{color:var(--rust)}
+
+.park{position:relative;min-height:100vh;display:flex;align-items:center;justify-content:flex-end;padding:110px 4vw 130px}
+.park>img{position:absolute;inset:0;width:100%;height:100%}
+.park .glass{position:relative;width:min(560px,100%);padding:56px 50px;background:rgba(30,37,41,.72);color:var(--flour);border-color:rgba(227,196,138,.3)}
+.park h2{font-size:62px;margin-bottom:28px}.park .row{display:flex;justify-content:space-between;gap:24px;padding:14px 0;border-top:1px solid rgba(244,239,230,.18)}
+.park .row span:last-child{text-align:right}
+.park .btn{display:block;text-align:center;border:1px solid var(--butter);padding:17px;margin-top:30px;transition:.35s}.park .btn:hover{background:var(--butter);color:var(--night)}
+
+@media(max-width:820px){
+ .top{inset:26px 22px auto;display:flex;justify-content:space-between}.top ul,.top span:nth-child(2){display:none}
+ .open{height:100svh}.title{left:22px;right:22px;bottom:96px;display:block}.title h1{font-size:25vw}.title h1 em{padding-left:.35em}.title p{margin-top:22px;padding:0;max-width:none}
+ .shieldmark{right:22px;top:80px;width:88px}.shieldmark svg{width:88px}
+ .bend{height:auto;padding:80px 22px 60px;display:grid;gap:20px}.bend .water{display:none}
+ .bend figure,.bend .w,.bend .say{position:static;width:100%}.bend figure{height:88vw}.bend .w{font-size:23vw;margin:6px 0 -6px}.bend .say{margin:6px 0 14px;padding:0}
+ .griddle{padding:84px 22px}.griddle .hd{display:block;padding-bottom:36px}.griddle .hd p{margin-top:18px}
+ .griddle li{grid-template-columns:44px 1fr;padding:20px 0}.griddle b{font-size:33px}.griddle li span{grid-column:2;margin-top:6px;line-height:1.5}
+ .case{grid-template-columns:1fr}.case .cup{height:104vw}.case .txt{padding:80px 22px}.case blockquote{font-size:27px}
+ .hs-track{scroll-padding-left:20px}.road .hd h2{font-size:58px}.slip{padding:0 20px 0 24px}.slip p{font-size:26px}
+ .park{padding:62vw 16px 100px;background:var(--night)}.park>img{height:74vw}.park .glass{padding:38px 24px}.park h2{font-size:48px}
+}
+</style></head>
+<body data-book="book.html" data-pvlabel="A preview made for Sweet Creek Diner">
+<section class="open"><div class="kb"><img src="img/gm00.jpg" alt="The stone front of Sweet Creek Diner on 7th Street"><img src="img/gm03.jpg" alt="Loaded skillet under melted cheddar"><img src="img/gm04.jpg" alt="Inside the dining room"></div><div class="veil"></div>
+<div class="top lab"><span>Galena, Kansas</span><span>Diner &amp; Bakery</span><ul><li><a href="#griddle">Menu</a></li><li><a href="#case">Bakery</a></li><li><a href="#road">Reviews</a></li><li><a href="#park">Visit</a></li></ul></div>
+<div class="shieldmark"><svg viewBox="0 0 124 134"><path d="M14 16Q30 22 40 8Q62 18 84 8Q94 22 110 16Q104 40 114 62Q118 104 62 126Q6 104 10 62Q20 40 14 16Z" fill="rgba(30,37,41,.55)" stroke="#e3c48a"/><text x="62" y="72" text-anchor="middle" fill="#e3c48a" font-family="Cormorant" font-size="44">4.7</text><text x="62" y="92" text-anchor="middle" fill="#f4efe6" font-family="Figtree" font-size="8.5" letter-spacing="1.6">329 REVIEWS</text></svg></div>
+<div class="title"><h1>Sweet<em>Creek</em></h1><p>Homestyle breakfast, lunch and a bakery case on old Route 66. Breakfast until 2, every day we're open.</p></div></section>
+<div class="marq"><div><u>Biscuits &amp; gravy</u><u>Country fried steak skillet</u><u>Cinnamon rolls</u><u>The Reuben</u><u>Onion rings</u><u>Chocolate chip cookies</u><u>Hash browns</u><u>Chili &amp; cheddar</u><u>Biscuits &amp; gravy</u><u>Country fried steak skillet</u><u>Cinnamon rolls</u><u>The Reuben</u><u>Onion rings</u><u>Chocolate chip cookies</u><u>Hash browns</u><u>Chili &amp; cheddar</u></div></div>
+
+<section class="bend"><svg class="water" viewBox="0 0 1000 1200" preserveAspectRatio="none"><path pathLength="1" d="M720 0C700 144 400 168 460 312S960 456 840 600 200 600 260 768 880 792 720 960 400 1080 460 1200"/></svg>
+<div class="w w1" data-speed="-.05">Follow</div>
+<figure class="k1" data-speed=".05"><img src="img/gm06.jpg" alt="The black buggy and tin rooster beside the diner"></figure>
+<figure class="k2" data-speed=".1"><img src="img/gm07.jpg" alt="Skillet with hash browns, egg and gravy"></figure>
+<div class="w w2" data-speed="-.04">the creek</div>
+<figure class="k3" data-speed=".03"><img src="img/gm05.jpg" alt="Coffee with whipped cream and chocolate"></figure>
+<p class="say" data-reveal>Past the black buggy and the tin rooster, through the stone front, and straight to whatever just came off the griddle.</p>
+<figure class="k4" data-speed=".07"><img src="img/gm03.jpg" alt="Diner skillet with peppers, ham, egg and cheddar"></figure>
+<div class="w w3" data-speed="-.03">to breakfast</div></section>
+
+<section class="griddle hoverlist" id="griddle"><div class="hd"><h2>Off the griddle</h2><p>The plates guests write about. Eggs your way, with your choice of meat, bread and potatoes.</p></div><ul>
+<li data-img="img/gm07.jpg"><i>01</i><b>Country Fried Steak Skillet</b><span>Shredded hash browns, sunny side eggs, sausage gravy</span></li>
+<li data-img="img/gm09.jpg"><i>02</i><b>Biscuits &amp; Gravy</b><span>Fluffy, buttery and covered in creamy sausage gravy</span></li>
+<li data-img="img/gm03.jpg"><i>03</i><b>Loaded Skillet</b><span>Peppers, ham and an egg under cheddar</span></li>
+<li><i>04</i><b>The Reuben</b><span>With onion rings, if you take a regular's advice</span></li>
+<li data-img="img/gm08.jpg"><i>05</i><b>Patty Melt</b><span>Toasted bread, hot fries</span></li>
+<li data-img="img/gm01.jpg"><i>06</i><b>Bowl of Chili</b><span>Cheddar and sour cream on top</span></li></ul></section>
+
+<section class="case" id="case"><div class="cup"><img data-speed=".05" src="img/gm05.jpg" alt="Whipped cream coffee on a red table"></div><div class="txt"><span class="lab">The bakery side</span><h2>One for here, a dozen for the car</h2><p>Cinnamon rolls, chocolate chip cookies and homestyle desserts, baked in house and boxed at the counter.</p><blockquote>“The cookies were soft and crispy with the right amount of chocolate chips.”<br><span class="lab">Leonard, Google review</span></blockquote></div></section>
+
+<section class="hs road" id="road"><div class="hs-sticky"><div class="hs-track">
+<div class="hd"><h2>Word travels on Route 66</h2><p>4.7 stars from 329 Google reviews.</p></div>
+<div class="slip"><p>“What a cool small-town cafe on Route 66! I've been here 3 times - lunch twice and breakfast once.”</p><span class="lab">Brent</span></div>
+<div class="slip"><p>“The fluffy and buttery biscuits were covered by a creamy, white, and flavorful sausage gravy.”</p><span class="lab">Leonard</span></div>
+<div class="slip"><p>“Good atmosphere, KS &amp; Route 66 inspired. Excellent Reuben.”</p><span class="lab">Jeff</span></div>
+<div class="slip"><p>“It's definitely a hot spot with the locals as well as visitors. There are plenty of decorations inside and outside to keep you busy during your visit.”</p><span class="lab">Robert</span></div>
+</div></div></section>
+
+<section class="park" id="park"><img src="img/gm00.jpg" alt="Sweet Creek Diner and Bakery, stone front with bunting"><div class="glass"><h2>Pull in</h2>
+<div class="row"><span>300 W 7th St</span><span>Galena, KS 66739</span></div><div class="row"><span>Tuesday to Saturday</span><span>6:30 AM to 2 PM</span></div><div class="row"><span>Sunday, Monday</span><span>Closed</span></div><div class="row"><span>Phone</span><span>(417) 385-5008</span></div><a class="btn lab" href="#">Get directions</a></div></section>
+<script src="../fx/fx.js"></script>
+<script>const b=document.querySelector('.bend'),f=()=>{const r=b.getBoundingClientRect();b.style.setProperty('--flow',Math.min(1,Math.max(0,(innerHeight*.75-r.top)/r.height)).toFixed(3))};addEventListener('scroll',f,{passive:true});f()</script>
+</body></html>
