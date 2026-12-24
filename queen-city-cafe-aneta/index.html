@@ -1,0 +1,108 @@
+<!doctype html><html lang="en"><head><meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Queen City Cafe · Aneta, North Dakota</title>
+<link href="https://fonts.googleapis.com/css2?family=Forum&family=Mulish:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../fx/fx.css">
+<style>
+:root{--lake:#2f535b;--deep:#1c353b;--crown:#d8ac5c;--plate:#f6f2ea;--mist:#dbe3e1;--clay:#8d5f4c}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Mulish,sans-serif;font-weight:300;font-size:16.5px;line-height:1.75;color:var(--deep);background:var(--deep)}
+img{display:block;object-fit:cover}a{text-decoration:none;color:inherit}
+h1,h2,h3,.fo{font-family:Forum,serif;font-weight:400;line-height:1}
+.cap{font-size:11px;font-weight:500;letter-spacing:.24em;text-transform:uppercase}
+.sheet{position:sticky;top:0;height:100vh;min-height:620px}
+.pane{height:100%;position:relative;overflow:hidden;transform-origin:50% 0;transform:scale(calc(1 - var(--c,0)*.07));border-radius:calc(var(--c,0)*18px)}
+.pane:after{content:"";position:absolute;inset:0;background:#0d1c20;opacity:calc(var(--c,0)*.55);pointer-events:none}
+
+.crownhall{background:var(--lake);color:var(--plate)}
+.crownhall .bar{position:absolute;top:32px;left:5vw;right:5vw;display:flex;justify-content:space-between;z-index:3}
+.crownhall .bar div{display:flex;gap:32px}
+.petals{position:absolute;left:-6vw;top:50%;width:74vw;transform:translateY(-54%);opacity:.24}
+.petals path{fill:none;stroke:var(--crown);stroke-width:.5;stroke-dasharray:1;stroke-dashoffset:1;animation:draw 3.2s ease forwards;animation-delay:calc(var(--n)*.16s)}
+@keyframes draw{to{stroke-dashoffset:0}}
+.crownhall h1{position:absolute;left:5vw;top:15vh;font-size:min(13vw,25vh);letter-spacing:-.02em;line-height:.86;z-index:2}
+.crownhall h1 .g{color:var(--crown)}
+.crownhall .lead{position:absolute;left:5vw;bottom:104px;max-width:390px;z-index:3}
+.oval{border-radius:50%;overflow:hidden}.oval img{width:100%;height:100%}
+.crownhall .oval{position:absolute;right:-5vw;top:18vh;width:50vw;height:38vw;max-height:76vh;transform:rotate(calc(-8deg + var(--t,0)*20deg));box-shadow:0 40px 90px rgba(8,22,26,.5)}
+.medal{position:absolute;right:43vw;bottom:15vh;width:126px;height:126px;border:1px solid var(--crown);border-radius:50%;background:var(--deep);display:grid;place-content:center;text-align:center;z-index:4}
+.medal .fo{font-size:42px;color:var(--crown)}.medal .cap{font-size:8.5px;letter-spacing:.16em}
+
+.day .pane{display:grid;grid-template-columns:44% 56%}
+.day .talk{padding:0 3vw 60px 5vw;display:flex;flex-direction:column;justify-content:center;position:relative;z-index:2}
+.day h2{font-size:clamp(58px,7.3vw,124px);margin:18px 0 22px;letter-spacing:-.015em}
+.day p{max-width:370px}
+.day .pic{position:relative}
+.day .oval{position:absolute;left:0;top:50%;width:52vw;height:39vw;max-height:78vh;margin-top:max(-19.5vw,-39vh);transform:rotate(calc(9deg - var(--t,0)*18deg));box-shadow:0 30px 70px rgba(20,40,45,.28)}
+.dots{display:flex;gap:26px;margin-top:44px}.dots span{padding-bottom:7px;border-bottom:1px solid transparent;opacity:.45}.dots .now{opacity:1;border-color:currentColor}
+.mon .pane{background:var(--plate)}.tue .pane{background:var(--mist)}.wed .pane{background:var(--deep);color:var(--plate)}.wed h2{color:var(--crown)}.thu .pane{background:#ead9bd}.fri .pane{background:var(--lake);color:var(--plate)}
+
+.always .pane{background:var(--plate);display:grid;grid-template-columns:1fr 38vw}
+.always .list{padding:9vh 5vw 90px;display:flex;flex-direction:column;justify-content:center}
+.always h2{font-size:clamp(48px,5.6vw,94px);margin-bottom:34px}
+.always li{list-style:none;display:flex;justify-content:space-between;align-items:baseline;gap:30px;padding:15px 0;border-top:1px solid rgba(28,53,59,.2);transition:color .3s,letter-spacing .4s}
+.always li:hover{color:var(--clay)}.always li:hover .fo{letter-spacing:.02em}
+.always li .fo{font-size:30px;transition:letter-spacing .4s}.always li span:last-child{text-align:right;font-size:15px;max-width:270px;line-height:1.5}
+.always .bar2{position:relative;overflow:hidden}.always .bar2 img{position:absolute;inset:0;width:100%;height:100%}
+
+.notes .pane{background:var(--mist)}
+.notes h2{position:absolute;left:5vw;top:9vh;font-size:clamp(54px,8vw,136px);color:var(--lake)}
+.notes .n{position:absolute;width:330px;background:var(--plate);padding:30px 28px 24px;border:1px solid rgba(28,53,59,.14);border-radius:3px;box-shadow:0 16px 40px rgba(28,53,59,.13);cursor:grab}
+.notes .n p{font-family:Forum,serif;font-size:23px;line-height:1.28;margin-bottom:18px}.notes .cap{color:var(--clay)}
+.n1{left:5vw;top:41vh;rotate:-2deg}.n2{left:29vw;top:33vh;rotate:1.6deg}.n3{left:53vw;top:44vh;rotate:-1.2deg}.n4{right:4vw;top:12vh;rotate:2.4deg}.n5{right:4vw;top:58vh;rotate:-2deg}
+
+.come .pane{background:var(--deep);color:var(--plate);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:0 5vw 70px}
+.come svg{width:150px;margin-bottom:22px}.come svg path{fill:none;stroke:var(--crown);stroke-width:1}
+.come h2{font-size:clamp(64px,10vw,170px);color:var(--crown);margin-bottom:46px}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);width:min(1000px,100%);border-top:1px solid rgba(216,172,92,.4);border-bottom:1px solid rgba(216,172,92,.4)}
+.facts div{padding:28px 20px}.facts div+div{border-left:1px solid rgba(216,172,92,.4)}.facts .cap{display:block;color:var(--crown);margin-bottom:10px}
+.ring{margin-top:38px;border:1px solid var(--plate);padding:16px 38px;transition:.35s}.ring:hover{background:var(--plate);color:var(--deep)}
+
+@media(max-width:820px){
+ .sheet{height:auto;min-height:0;position:relative}.pane{transform:none;border-radius:0}.pane:after{display:none}
+ .crownhall .pane{height:100svh;min-height:640px}.crownhall .bar{left:22px;right:22px;top:26px}.crownhall .bar div{display:none}
+ .crownhall h1{left:22px;top:62px;font-size:20.5vw}.petals{width:170vw;left:-35vw;top:38%}
+ .crownhall .oval{width:92vw;height:58vw;right:-7vw;top:286px;max-height:none}
+ .medal{right:20px;bottom:auto;top:84px;width:98px;height:98px}.medal .fo{font-size:32px}.medal .cap{font-size:7px}
+ .crownhall .lead{left:22px;right:22px;bottom:88px;font-size:15.5px;line-height:1.55}
+ .day .pane{display:flex;flex-direction:column-reverse;padding:54px 0 64px}.day .talk{padding:34px 22px 0}.day h2{font-size:17vw;margin:12px 0 14px}
+ .day .oval{position:relative;left:6vw;top:0;margin:0;width:88vw;height:67vw}.dots{gap:0;justify-content:space-between;margin-top:28px}.dots span{letter-spacing:.1em}
+ .always .pane{display:block}.always .list{padding:76px 22px}.always li{display:block}.always li span{display:block}.always li span:last-child{text-align:left;max-width:none;margin-top:4px}.always .bar2{height:96vw}
+ .notes .pane{padding:76px 22px 60px}.notes h2,.notes .n{position:static;width:auto}.notes h2{font-size:17vw;margin-bottom:30px}.notes .n{margin-bottom:16px;rotate:0deg}
+ .come .pane{padding:84px 22px 120px}.come h2{font-size:18vw}.facts{grid-template-columns:1fr}.facts div+div{border-left:0;border-top:1px solid rgba(216,172,92,.4)}
+}
+</style></head>
+<body data-book="book.html" data-pvlabel="A preview made for Queen City Cafe">
+<section class="sheet crownhall"><div class="pane">
+<svg class="petals" viewBox="0 0 200 110"><path pathLength="1" style="--n:0" d="M100 100C78 70 82 34 100 8C118 34 122 70 100 100Z"/><path pathLength="1" style="--n:1" d="M100 100C66 82 56 48 62 20C88 38 98 68 100 100Z"/><path pathLength="1" style="--n:2" d="M100 100C134 82 144 48 138 20C112 38 102 68 100 100Z"/><path pathLength="1" style="--n:3" d="M100 100C58 96 34 72 26 42C60 48 88 70 100 100Z"/><path pathLength="1" style="--n:4" d="M100 100C142 96 166 72 174 42C140 48 112 70 100 100Z"/><path pathLength="1" style="--n:5" d="M100 100C60 108 22 98 4 74C40 66 78 78 100 100Z"/><path pathLength="1" style="--n:6" d="M100 100C140 108 178 98 196 74C160 66 122 78 100 100Z"/></svg>
+<div class="bar cap"><span>Aneta, North Dakota</span><div><a href="#week">The week</a><a href="#always">Always on</a><a href="#notes">Reviews</a><a href="#come">Visit</a></div></div>
+<h1>Queen<br><span class="g">City</span><br>Cafe</h1>
+<div class="oval"><img src="img/gm05.jpg" alt="Barbecue ribs with a loaded baked potato, corn and a roll"></div>
+<div class="medal"><span class="fo">4.8</span><span class="cap">52 Google<br>reviews</span></div>
+<p class="lead">A different hot lunch every weekday, burgers and milkshakes any day, and a full coffee bar on Main Avenue.</p></div></section>
+
+<section class="sheet day mon" id="week"><div class="pane"><div class="talk"><span class="cap">From the specials board</span><h2>Tater tot hotdish</h2><p>With mixed vegetables and a warm roll. The most North Dakota way there is to start a week.</p><div class="dots cap"><span class="now">Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span></div></div><div class="pic"><div class="oval"><img src="img/gm02.jpg" alt="Tater tot hotdish plate"></div></div></div></section>
+<section class="sheet day tue"><div class="pane"><div class="talk"><span class="cap">From the specials board</span><h2>Spaghetti &amp; meatballs</h2><p>Red sauce, green beans, and a garlic knot for whatever is left on the plate.</p><div class="dots cap"><span>Mon</span><span class="now">Tue</span><span>Wed</span><span>Thu</span><span>Fri</span></div></div><div class="pic"><div class="oval"><img src="img/gm07.jpg" alt="Spaghetti and meatballs with green beans and a garlic knot"></div></div></div></section>
+<section class="sheet day wed"><div class="pane"><div class="talk"><span class="cap">From the specials board</span><h2>Barbecue ribs</h2><p>A loaded baked potato, a vegetable and a roll. Halfway through the week, and it shows.</p><div class="dots cap"><span>Mon</span><span>Tue</span><span class="now">Wed</span><span>Thu</span><span>Fri</span></div></div><div class="pic"><div class="oval"><img src="img/gm05.jpg" alt="Barbecue ribs plate"></div></div></div></section>
+<section class="sheet day thu"><div class="pane"><div class="talk"><span class="cap">From the specials board</span><h2>Beef enchiladas</h2><p>Smothered, topped with cheese and sour cream, corn on the side.</p><div class="dots cap"><span>Mon</span><span>Tue</span><span>Wed</span><span class="now">Thu</span><span>Fri</span></div></div><div class="pic"><div class="oval"><img src="img/gm04.jpg" alt="Beef enchiladas with corn and salad"></div></div></div></section>
+<section class="sheet day fri"><div class="pane"><div class="talk"><span class="cap">From the specials board</span><h2>Fish &amp; fries</h2><p>Golden, hot, in the checkered basket. Friday, done properly.</p><div class="dots cap"><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span class="now">Fri</span></div></div><div class="pic"><div class="oval"><img src="img/gm06.jpg" alt="Fried fish and fries"></div></div></div></section>
+
+<section class="sheet always" id="always"><div class="pane"><div class="list"><h2>Always worth the drive</h2><ul>
+<li><span class="fo">Mushroom &amp; Swiss burger</span><span>With deep fried pickle chips on the side</span></li>
+<li><span class="fo">Western burger</span><span>“Cooked perfectly,” says Mark</span></li>
+<li><span class="fo">Bacon cheeseburger</span><span>A favorite of folks passing through</span></li>
+<li><span class="fo">Pumpkin spice milkshake</span><span>Made with vanilla ice cream</span></li>
+<li><span class="fo">Strawberry rhubarb pie</span><span>Home baked</span></li>
+<li><span class="fo">Iced caramel macchiato</span><span>From the coffee bar</span></li></ul></div><div class="bar2"><img src="img/gm00.jpg" alt="The coffee bar at Queen City Cafe"></div></div></section>
+
+<section class="sheet notes" id="notes"><div class="pane"><h2>Royal notices</h2>
+<div class="n n1 drag"><p>“A+ worth going out of your way to check this place out.”</p><span class="cap">Kirk</span></div>
+<div class="n n2 drag"><p>“The grilled chicken and burgers were huge and delicious. The curly and sweet potato fries were so good!”</p><span class="cap">T. Bascom</span></div>
+<div class="n n3 drag"><p>“Definitely a spot to grab a quick lunch when out and about in the country”</p><span class="cap">Mark</span></div>
+<div class="n n4 drag"><p>“Home baked strawberry rhubarb pie with strawberry rhubarb ice cream. It was delicious!”</p><span class="cap">Colleen</span></div>
+<div class="n n5 drag"><p>“Got the best service ever and the Bacon cheeseburger was so delicious.”</p><span class="cap">Joy</span></div></div></section>
+
+<section class="sheet come" id="come"><div class="pane"><svg viewBox="0 0 200 110"><path d="M100 100C78 70 82 34 100 8C118 34 122 70 100 100ZM100 100C66 82 56 48 62 20C88 38 98 68 100 100ZM100 100C134 82 144 48 138 20C112 38 102 68 100 100ZM100 100C58 96 34 72 26 42C60 48 88 70 100 100ZM100 100C142 96 166 72 174 42C140 48 112 70 100 100Z"/></svg><h2>Lunch is on</h2><div class="facts"><div><span class="cap">Find us</span>310 Main Ave<br>Aneta, ND 58212</div><div><span class="cap">Open</span>Monday to Friday, 10 to 2<br>Closed Saturday and Sunday</div><div><span class="cap">Call &amp; catering</span>(701) 326-4141<br>Dine in or pick up</div></div><a class="ring cap" href="#">Order for pickup</a></div></section>
+<script src="../fx/fx.js"></script>
+<script>(()=>{const s=[...document.querySelectorAll('.sheet')],go=()=>{const h=innerHeight;s.forEach((e,i)=>{const r=e.getBoundingClientRect(),n=s[i+1];if(n&&innerWidth>820)e.style.setProperty('--c',Math.max(0,Math.min(1,1-n.getBoundingClientRect().top/h)).toFixed(3));e.style.setProperty('--t',Math.max(-1,Math.min(1,(n&&innerWidth>820&&r.top<=0?h-n.getBoundingClientRect().top:-r.top)/h)).toFixed(3))})};addEventListener('scroll',go,{passive:true});addEventListener('resize',go);go()})()</script>
+</body></html>
