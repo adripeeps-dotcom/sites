@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en"><head><meta name="robots" content="noindex,nofollow"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Omelet House | Breakfast and lunch in downtown Cheyenne</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Gilda+Display&family=Mulish:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../fx/fx.css">
+<style>
+:root{--plum:#2d2632;--dusk:#40364a;--rose:#dc9cab;--linen:#f5efe8;--brick:#94452f;--yolk:#dfb35a}
+*{box-sizing:border-box}body{margin:0;background:var(--linen);color:var(--plum);font:300 18px/1.7 Mulish,sans-serif}
+h1,h2,h3{font-family:"Gilda Display",serif;font-weight:400;margin:0}p,figure,ol{margin:0;padding:0}a{color:inherit;text-decoration:none}
+
+.dawn{position:relative;height:100vh;min-height:660px;background:var(--plum);color:var(--linen);overflow:hidden;text-align:center}
+.dawn .bar{position:absolute;inset:0 0 auto;display:flex;justify-content:space-between;padding:32px 4.5vw;font-size:15px;z-index:4}.dawn .bar a{border-bottom:1px solid var(--rose)}
+.dawn h1{position:relative;z-index:4;padding-top:12.5vh;font-size:min(11.4vw,24vh);line-height:1;letter-spacing:-.025em}
+.halfmoon{position:absolute;left:50%;bottom:0;width:min(88vw,122vh);aspect-ratio:2/1;transform:translateX(-50%);border-radius:50vw 50vw 0 0;overflow:hidden;z-index:2}
+.halfmoon::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 38%,rgba(45,38,50,.88) 78%)}
+.rim{position:absolute;left:50%;bottom:0;width:calc(min(88vw,122vh) + 44px);aspect-ratio:2/1;transform:translateX(-50%);border:1px solid var(--rose);border-bottom:0;border-radius:52vw 52vw 0 0;z-index:1}
+.beads{position:absolute;left:50%;bottom:0;width:calc(min(88vw,122vh) + 118px);aspect-ratio:2/1;transform:translateX(-50%);z-index:1;overflow:visible}.beads circle{fill:none;stroke:var(--linen);stroke-width:5;stroke-linecap:round;stroke-dasharray:0 25;animation:bead 5s linear infinite}@keyframes bead{to{stroke-dashoffset:-100}}
+.dawn .hello{position:absolute;z-index:4;left:0;right:0;bottom:104px;font-size:22px}
+
+.today{background:var(--rose);border-block:1px solid rgba(45,38,50,.35);padding:14px 0;font-size:13px;letter-spacing:.2em;text-transform:uppercase}.today u{text-decoration:none;margin:0 25px}
+
+.home{position:relative;height:216vh}
+.home figure{position:absolute;overflow:hidden}.home img{display:block;width:100%;height:100%;object-fit:cover}
+.home h2{position:absolute;font-size:10.8vw;line-height:1;letter-spacing:-.03em;white-space:nowrap}
+.h1a{left:5vw;top:15vh;width:37vw;height:82vh;border-radius:19vw 19vw 0 0;z-index:1}.h1b{right:5vw;top:65vh;width:36vw;height:42vh;z-index:3}.h1c{left:12vw;top:128vh;width:41vw;height:62vh;z-index:1}.h1d{right:7vw;top:143vh;width:27vw;height:27vw;border-radius:50%;z-index:1}
+.wa{left:31vw;top:24vh;z-index:2;color:var(--brick)}.wb{left:27vw;top:113vh;z-index:2;color:var(--plum)}
+.home p{position:absolute;right:9vw;top:50vh;width:27vw;z-index:2}
+
+.card{background:var(--plum);color:var(--linen);padding:17vh 6vw 19vh;display:grid;grid-template-columns:30vw 1fr;gap:7vw}
+.card>div{position:sticky;top:15vh;align-self:start}.card h2{font-size:6.6vw;line-height:1.02}.card h2+p{margin-top:22px;color:#cfc3d2}
+.card ol{list-style:none}.card li{display:grid;grid-template-columns:1fr 1fr;align-items:baseline;gap:30px;padding:21px 0;border-bottom:1px solid rgba(220,156,171,.35);transition:background .5s,padding .5s}.card li:hover{padding-left:20px;background:linear-gradient(90deg,rgba(220,156,171,.16),transparent)}.card h3{font-size:34px;line-height:1.2}.card li span{color:#cfc3d2;font-size:16px}
+.card .float{border-radius:200px 200px 0 0;width:360px;height:300px}
+
+.climb{position:relative;height:108vh;overflow:hidden;color:var(--linen)}.climb img{position:absolute;left:0;top:-13%;width:100%;height:126%;object-fit:cover;object-position:50% 40%}.climb::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(45,38,50,.88),rgba(45,38,50,.12) 75%)}
+.climb div{position:absolute;z-index:2;left:6vw;top:50%;translate:0 -50%;max-width:620px}.climb h2{font-size:6.2vw;line-height:1.04;margin-bottom:24px}
+
+.talk{background:#e9d3d3}.talk .hs-track{gap:46px;padding:0 6vw;align-items:center}
+.talk .intro{flex:none;width:31vw}.talk .intro b{display:block;font:400 15vw/.95 "Gilda Display",serif;color:var(--brick)}
+.half{flex:none;width:47vw;min-height:23.5vw;border-radius:24vw 24vw 0 0;background:var(--linen);display:flex;flex-direction:column;justify-content:flex-end;text-align:center;padding:9vw 6vw 34px;border-bottom:1px solid var(--brick)}.half p{font:400 28px/1.35 "Gilda Display",serif}.half span{font-size:15px;margin-top:20px;color:var(--brick)}
+
+.porch{position:relative;min-height:104vh;display:flex;align-items:flex-end;padding:120px 6vw 130px}.porch>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 45%}
+.porch .glass{position:relative;width:min(560px,100%);background:rgba(45,38,50,.76);color:var(--linen);padding:46px}.porch h2{font-size:52px;line-height:1.08;margin-bottom:18px}
+.porch table{width:100%;border-collapse:collapse;margin:24px 0 32px}.porch td{border-block:1px solid rgba(220,156,171,.45);padding:12px 0}.porch td+td{text-align:right}.ring{display:inline-block;border:1px solid var(--rose);padding:15px 27px;font-size:12px;font-weight:500;letter-spacing:.17em;text-transform:uppercase;transition:.4s}.ring:hover{background:var(--rose);color:var(--plum)}
+@media(max-width:820px){
+ .dawn{height:100svh;min-height:620px}.dawn .bar{padding:22px 20px;font-size:14px}.dawn h1{font-size:19.5vw;padding:112px 10px 0}
+ .halfmoon{width:112vw;aspect-ratio:auto;height:56svh;border-radius:56vw 56vw 0 0}.rim{width:120vw;aspect-ratio:auto;height:calc(56svh + 4vw);border-radius:60vw 60vw 0 0}.beads{display:none}.dawn .hello{bottom:84px;padding:0 34px;font-size:19px;line-height:1.45}
+ .home{height:auto;padding:70px 20px 80px}.home>*{position:relative!important;inset:auto!important;width:auto!important}.home h2{font-size:15.5vw;margin:26px 0 16px}.home p{margin:0 0 30px}.home figure{height:72vw}.home .h1a{height:112vw;border-radius:46vw 46vw 0 0}.home .h1d{height:calc(100vw - 80px);margin:30px 20px 0}
+ .card{display:block;padding:84px 20px 90px}.card>div{position:static}.card h2{font-size:14vw;margin-bottom:16px}.card ol{margin-top:36px}.card li{display:block;padding:17px 0}.card h3{font-size:27px}
+ .climb{height:88svh}.climb::after{background:linear-gradient(0deg,rgba(45,38,50,.94) 12%,rgba(45,38,50,.08) 80%)}.climb div{left:20px;right:20px;top:auto;bottom:92px;translate:none}.climb h2{font-size:12.5vw}
+ .talk .intro b{font-size:31vw}.half{border-radius:41vw 41vw 0 0;padding:25vw 28px 30px}.half p{font-size:22px}
+ .porch{padding:70vw 14px 92px;background:var(--plum);min-height:0}.porch>img{height:86vw}.porch .glass{padding:32px 24px}.porch h2{font-size:40px}
+}
+</style></head>
+<body data-book="book.html" data-pvlabel="A preview made for The Omelet House">
+<section class="dawn"><div class="bar"><span>216 E 17th St, Cheyenne</span><a href="tel:+13075140487">(307) 514-0487</a></div>
+ <h1 class="split">The Omelet House</h1>
+ <svg class="beads" viewBox="0 0 1000 500" aria-hidden="true"><circle cx="500" cy="500" r="496"/></svg><div class="rim"></div>
+ <div class="halfmoon"><div class="kb"><img src="img/omelet.jpg" alt="Cheese topped omelet with home fries"><img src="img/benedict.jpg" alt="Eggs benedict with hash browns"><img src="img/gm03.jpg" alt="Smothered breakfast burrito"></div></div>
+ <p class="hello">Breakfast and lunch in an old house downtown, from six in the morning.</p></section>
+<div class="today marq"><div><span>Omelets<u>+</u>Chicken fried steak<u>+</u>Breakfast nachos<u>+</u>Green chili<u>+</u>Homemade biscuits<u>+</u>Pancakes<u>+</u>Burritos<u>+</u></span><span>Omelets<u>+</u>Chicken fried steak<u>+</u>Breakfast nachos<u>+</u>Green chili<u>+</u>Homemade biscuits<u>+</u>Pancakes<u>+</u>Burritos<u>+</u></span></div></div>
+<section class="home">
+ <figure class="h1a" data-speed="-.05"><img src="img/omelet.jpg" alt="A folded omelet with melted cheese"></figure>
+ <h2 class="wa" data-speed=".1">Come hungry</h2>
+ <p data-reveal>Eggs folded, potatoes browned, and a chicken fried steak one guest called bigger than the plate.</p>
+ <figure class="h1b" data-speed=".07"><img src="img/gm01.jpg" alt="Ham, eggs and home fries"></figure>
+ <h2 class="wb" data-speed="-.07">Leave happy</h2>
+ <figure class="h1c" data-speed=".05"><img src="img/gm03.jpg" alt="A smothered breakfast burrito with cheese"></figure>
+ <figure class="h1d" data-speed="-.08"><img src="img/benedict.jpg" alt="Eggs benedict and hash browns"></figure>
+</section>
+<section class="card"><div><h2>What the table orders</h2><p>Favorites from their reviews and photos.</p></div><ol class="hoverlist">
+ <li data-img="img/omelet.jpg"><h3>Omelets</h3><span>The house name, with home fries</span></li>
+ <li><h3>Chicken fried steak</h3><span>“Hand breaded and bigger than the plate!”</span></li>
+ <li><h3>Breakfast nachos</h3><span>With queso, or with green chili</span></li>
+ <li data-img="img/gm03.jpg"><h3>Smothered burrito</h3><span>Under sauce and melted cheese</span></li>
+ <li data-img="img/benedict.jpg"><h3>Eggs benedict</h3><span>Hash browns on the side</span></li>
+ <li data-img="img/gm01.jpg"><h3>Ham and eggs</h3><span>With browned potatoes</span></li>
+ <li><h3>Pancakes and biscuits</h3><span>The biscuits are homemade</span></li>
+ <li><h3>Soup of the week</h3><span>Lately chicken tortilla, chicken noodle or tomato basil</span></li></ol></section>
+<section class="climb"><img src="img/stairs.jpg" data-speed="-.08" alt="The curved wooden staircase inside The Omelet House"><div><h2 class="split">It really is a house</h2><p data-reveal>A curved staircase, inlaid floors and tables tucked room to room.</p></div></section>
+<section class="talk hs"><div class="hs-sticky"><div class="hs-track"><div class="intro"><b>4.4</b>From 739 Google reviews</div>
+ <article class="half"><p>“If you like chicken fried steak this place is a must!”</p><span>Becky Minnick</span></article>
+ <article class="half"><p>“My husband and I walked in and fell in love with the atmosphere.”</p><span>Leticia West</span></article>
+ <article class="half"><p>“Everyone left full and happy.”</p><span>M J</span></article>
+ <article class="half"><p>“A great breakfast joint in the heart of Cheyenne.”</p><span>Scott P</span></article></div></div></section>
+<section class="porch"><img src="img/gm02.jpg" alt="The brick front and half-moon sign on East 17th Street"><div class="glass"><h2>Under the half&#8209;moon sign</h2><p>216 E 17th St, Cheyenne, WY 82001</p><table><tr><td>Monday to Friday</td><td>6 am to 1 pm</td></tr><tr><td>Saturday and Sunday</td><td>6 am to 2 pm</td></tr></table><a class="ring" href="tel:+13075140487">Call (307) 514-0487</a></div></section>
+<script src="../fx/fx.js"></script></body></html>
