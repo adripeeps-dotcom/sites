@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en-IE"><head><meta name="robots" content="noindex,nofollow"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dough Mamma, Listowel</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Yeseva+One&family=Jost:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../fx/fx.css">
+<style>
+:root{--clay:#b8582f;--bottle:#15322a;--flour:#f6eee0;--ember:#e39a5b;--sauce:#8e2f25;--soot:#1b1715}
+*{box-sizing:border-box}body{margin:0;background:var(--soot);color:var(--soot);font:300 19px/1.66 Jost,sans-serif}
+h1,h2,h3,p,figure{margin:0}h1,h2,h3{font-family:'Yeseva One',serif;font-weight:400;letter-spacing:-.015em;line-height:1.02}
+.sm{font-size:13px;letter-spacing:.19em;text-transform:uppercase;font-weight:400}
+.act{position:sticky;top:0;min-height:100vh;overflow:clip;transform-origin:50% 30%}
+.act .shade{position:absolute;inset:0;background:var(--soot);opacity:0;pointer-events:none;z-index:20}
+
+.a1{background:var(--clay);color:var(--flour);display:grid;grid-template-columns:1.08fr 1fr;align-items:center;padding:0 4.5vw;height:100vh;min-height:700px}
+.a1 .addr{position:absolute;top:38px;left:4.5vw;right:4.5vw;display:flex;justify-content:space-between}
+.a1 h1{font-size:clamp(90px,12.2vw,212px);line-height:.9}
+.a1 h1 .split{padding-bottom:.16em;margin-bottom:-.12em}
+.a1 .tagl{margin-top:30px;font-size:25px;line-height:1.45;max-width:20em}
+.a1 .rate{margin-top:38px;display:inline-flex;align-items:center;gap:20px;border-top:1px solid rgba(246,238,224,.5);padding-top:20px}.a1 .rate b{font:400 58px/1 'Yeseva One'}
+.oven{position:relative;width:min(43vw,84vh);justify-self:end;aspect-ratio:600/690}
+.oven svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.oven path{fill:var(--flour);animation:warm 5.4s ease-in-out infinite;animation-delay:calc(var(--n)*.22s)}
+@keyframes warm{0%,55%,100%{fill:#f6eee0}25%{fill:#eeb27a}}
+.mouth{position:absolute;left:12.3%;right:12.3%;top:10.7%;bottom:0;border-radius:50vw 50vw 3px 3px;overflow:hidden;background:var(--soot);box-shadow:inset 0 0 0 1px rgba(246,238,224,.6)}
+.mouth:after{content:'';position:absolute;inset:0;background:radial-gradient(circle at 50% 105%,rgba(227,120,50,.5),transparent 55%);animation:glow 3.2s ease-in-out infinite alternate}@keyframes glow{to{opacity:.35}}
+
+.ribbon{position:relative;z-index:3;background:var(--bottle);color:var(--flour);padding:14px 0;font-size:13px;letter-spacing:.19em;text-transform:uppercase;line-height:1.4;border-block:1px solid rgba(246,238,224,.22)}.ribbon span{padding:0 32px}
+
+.a2{background:var(--bottle);color:var(--flour);display:grid;grid-template-columns:1fr 1fr}
+.a2 .ph{position:relative;min-height:100vh}.a2 .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.a2 .tx{align-self:center;padding:90px 5.5vw 130px}.a2 h2{font-size:clamp(50px,5.7vw,98px);margin:20px 0 30px}.a2 .tx p+p{margin-top:16px}.a2 .sm{color:var(--ember)}
+
+.a3{background:var(--flour);padding:84px 4.5vw 130px}
+.a3 header{text-align:center;margin-bottom:46px}.a3 h2{font-size:clamp(56px,7vw,122px);color:var(--sauce)}.a3 header p{margin-top:12px}
+.bill{display:grid;grid-template-columns:1fr 1fr 1fr;border:1px solid var(--bottle);max-width:1380px;margin:auto}
+.bill>div{padding:36px 36px 30px}.bill>div+div{border-left:1px solid var(--bottle)}
+.bill h3{font-size:38px;color:var(--bottle);margin-bottom:14px}
+.bit{padding:13px 0;border-top:1px solid rgba(21,50,42,.24);line-height:1.35}.bit b{font-weight:400;font-size:21px;display:block}.bit small{font-size:16px;opacity:.85}
+
+.a4{background:var(--soot);color:var(--flour);padding:84px 0 130px}
+.a4 header{padding:0 4.5vw;display:flex;justify-content:space-between;align-items:end;margin-bottom:46px}.a4 h2{font-size:clamp(50px,6vw,104px)}
+.film{overflow-x:auto;scrollbar-width:none;cursor:grab;user-select:none;touch-action:pan-x pan-y}.film::-webkit-scrollbar{display:none}
+.cell{display:inline-flex;gap:16px;padding:44px 4.5vw;background:#0e0c0b;position:relative}
+.cell:before,.cell:after{content:'';position:absolute;left:0;right:0;height:16px;background:repeating-linear-gradient(90deg,transparent 0 14px,rgba(246,238,224,.78) 14px 36px,transparent 36px 50px)}.cell:before{top:14px}.cell:after{bottom:14px}
+.cell img{height:50vh;width:auto;max-width:none;display:block;pointer-events:none}
+
+.a5{background:var(--clay);padding:84px 4.5vw 140px;color:var(--flour)}
+.a5 h2{font-size:clamp(50px,6.4vw,110px);max-width:9.5em}
+.stubs{display:grid;grid-template-columns:repeat(12,1fr);gap:26px;margin-top:54px}
+.stub{grid-column:span 6;background:var(--flour);color:var(--soot);display:grid;grid-template-columns:1fr 92px;cursor:grab;-webkit-mask:radial-gradient(circle 13px at calc(100% - 92px) 0,transparent 98%,#000) top/100% 51% no-repeat,radial-gradient(circle 13px at calc(100% - 92px) 100%,transparent 98%,#000) bottom/100% 51% no-repeat;mask:radial-gradient(circle 13px at calc(100% - 92px) 0,transparent 98%,#000) top/100% 51% no-repeat,radial-gradient(circle 13px at calc(100% - 92px) 100%,transparent 98%,#000) bottom/100% 51% no-repeat}
+.stub div{padding:32px 34px}.stub p{font-size:23px;line-height:1.42}.stub .sm{display:block;margin-top:18px;color:var(--sauce)}
+.stub i{border-left:1px dashed rgba(27,23,21,.4);display:grid;place-items:center;font:400 23px 'Yeseva One';color:var(--clay);writing-mode:vertical-rl;letter-spacing:.03em}
+.stub:nth-child(1){grid-column:1/8}.stub:nth-child(2){grid-column:8/13}.stub:nth-child(3){grid-column:1/6}.stub:nth-child(4){grid-column:6/13}
+
+.a6{background:var(--bottle);color:var(--flour);display:grid;grid-template-columns:6fr 5fr}
+.a6 .shop{position:relative;min-height:100vh}.a6 .shop img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:62% 50%}
+.a6 .inf{align-self:center;padding:80px 4.5vw 130px}.a6 h2{font-size:clamp(50px,5.6vw,96px);margin-bottom:36px}
+.r{display:flex;justify-content:space-between;gap:22px;padding:15px 0;border-top:1px solid rgba(246,238,224,.26)}.r span:first-child{color:var(--ember);white-space:nowrap}.r span:last-child{text-align:right}
+.tel{display:inline-block;margin-top:32px;padding:16px 34px;border:1px solid var(--ember);color:var(--flour);text-decoration:none;border-radius:2px}
+
+@media(max-width:820px){
+.act{position:relative;min-height:0}.act .shade{display:none}
+.a1{display:flex;flex-direction:column;justify-content:flex-start;align-items:stretch;height:auto;min-height:100svh;padding:64px 22px 96px;gap:20px}.a1 .addr{left:22px;right:22px;top:26px}.a1 .addr span:last-child{display:none}
+.oven{order:-1;width:50vw;justify-self:auto;align-self:center;aspect-ratio:600/560}.a1 h1{font-size:19.6vw}.a1 .tagl{font-size:19px;margin-top:12px}.a1 .rate{margin-top:14px;padding-top:12px}
+.a2,.a6{grid-template-columns:minmax(0,1fr)}.a2 .ph,.a6 .shop{min-height:0;height:96vw}.a2 .tx{padding:64px 22px 76px}.a6 .inf{padding:60px 22px 120px}
+.a3{padding:74px 22px 84px}.bill{grid-template-columns:minmax(0,1fr)}.bill>div{padding:28px 22px}.bill>div+div{border-left:0;border-top:1px solid var(--bottle)}
+.a4{padding:74px 0 84px}.a4 header{display:block;padding:0 22px}.a4 header p{margin-top:14px}.cell img{height:74vw}.cell{padding:44px 22px}
+.a5{padding:74px 22px 90px}.stubs{grid-template-columns:minmax(0,1fr);gap:18px;margin-top:36px}.stub:nth-child(n){grid-column:auto;grid-template-columns:minmax(0,1fr) 58px;-webkit-mask:none;mask:none}.stub div{padding:26px 22px}.stub p{font-size:20px}.stub i{font-size:18px}}
+</style></head>
+<body data-book="book.html" data-pvlabel="A preview made for Dough Mamma">
+<section class="act a1"><div class="addr sm"><span>William Street, Listowel</span><span>Sit in or take away</span></div>
+<div><h1><span class="split">Dough</span><span class="split">Mamma</span></h1><p class="tagl">Wood fired pizza, smash burgers and good vibes in the heart of Listowel.</p><div class="rate"><b>4.9</b><span class="sm">from 949<br>Google reviews</span></div></div>
+<div class="oven"><svg viewBox="0 0 600 690" aria-hidden="true"><path style="--n:0" d="M64.1 295.1A236 236 0 0 1 76.6 223.9L25.5 206.5A290 290 0 0 0 10.1 293.9Z"/><path style="--n:1" d="M80.0 214.7A236 236 0 0 1 116.1 152.1L74.0 118.3A290 290 0 0 0 29.6 195.1Z"/><path style="--n:2" d="M122.4 144.5A236 236 0 0 1 177.7 98.1L149.8 51.9A290 290 0 0 0 81.8 109.0Z"/><path style="--n:3" d="M186.3 93.2A236 236 0 0 1 254.2 68.5L243.7 15.5A290 290 0 0 0 160.3 45.9Z"/><path style="--n:4" d="M263.9 66.8A236 236 0 0 1 336.1 66.8L344.4 13.4A290 290 0 0 0 255.6 13.4Z"/><path style="--n:5" d="M345.8 68.5A236 236 0 0 1 413.7 93.2L439.7 45.9A290 290 0 0 0 356.3 15.5Z"/><path style="--n:6" d="M422.3 98.1A236 236 0 0 1 477.6 144.5L518.2 109.0A290 290 0 0 0 450.2 51.9Z"/><path style="--n:7" d="M483.9 152.1A236 236 0 0 1 520.0 214.7L570.4 195.1A290 290 0 0 0 526.0 118.3Z"/><path style="--n:8" d="M523.4 223.9A236 236 0 0 1 535.9 295.1L589.9 293.9A290 290 0 0 0 574.5 206.5Z"/></svg><div class="mouth"><div class="kb"><img src="img/gm02.jpg" alt="Pepperoni pizzas in the wood fired oven"><img src="img/gm04.jpg" alt="Pizza on a gingham tablecloth"><img src="img/gm05.jpg" alt="Mushroom pizza"></div></div></div></section>
+<div class="marq ribbon"><div><span>Wood fired pizza</span><span>Rasher smash burger</span><span>Carbonara fries</span><span>Buffalo wings</span><span>Garlic dip</span><span>Gluten free options</span><span>Taco fries</span><span>Wood fired pizza</span><span>Rasher smash burger</span><span>Carbonara fries</span><span>Buffalo wings</span><span>Garlic dip</span><span>Gluten free options</span><span>Taco fries</span></div></div>
+<section class="act a2"><div class="ph"><img src="img/gm06.jpg" alt="The red domed oven beside a gingham table"></div><div class="tx"><p class="sm">Mamma’s story</p><h2>There’s no Mamma like a Dough Mamma</h2><p>It began with Eoin Foran and a pizza trailer. Now there is a big red oven on William Street, gingham on the tables and a dining area dedicated to the movies.</p><p>Hand painted sign over the door by Listowel signwriter Martin Chute. Good craic inside.</p></div></section>
+<section class="act a3"><header><h2>Now showing</h2><p class="sm">Straight from the oven</p></header><div class="bill">
+<div><h3>Pizza</h3><div class="bit"><b>Pepperoni and jalapeño</b><small>with a pot of garlic dip</small></div><div class="bit"><b>Mushroom</b><small>an old reliable</small></div><div class="bit"><b>The pear one</b><small>ask anyone who has had it</small></div><div class="bit"><b>Gluten free pizza</b><small>loads to choose from</small></div></div>
+<div><h3>Burgers and wings</h3><div class="bit"><b>Rasher Smash Burger</b><small>thin patties, gherkins and sauce</small></div><div class="bit"><b>Double smash burger</b><small>gluten free too</small></div><div class="bit"><b>Buffalo chicken wings</b><small>good for sharing</small></div></div>
+<div><h3>On the side</h3><div class="bit"><b>Carbonara fries</b><small>a regulars’ favourite</small></div><div class="bit"><b>Taco fries</b><small>another one</small></div><div class="bit"><b>Pasta</b><small>gluten free options</small></div><div class="bit"><b>Chocolate cookie</b><small>freshly baked</small></div></div></div></section>
+<section class="act a4"><header><h2>Coming attractions</h2><p class="sm">Drag the reel</p></header><div class="film"><div class="cell"><img src="img/gm09.jpg" alt="The bar and the Dough Mamma wall sign"><img src="img/gm08.jpg" alt="Smash burger on a seeded bun"><img src="img/gm04.jpg" alt="Pepperoni and jalapeño pizza on gingham"><img src="img/gm03.jpg" alt="The kitchen counter and stools"><img src="img/gm01.jpg" alt="Three pizzas on boards"><img src="img/gm05.jpg" alt="Mushroom pizza ready to go"></div></div></section>
+<section class="act a5"><h2 class="split">Rave reviews</h2><div class="stubs">
+<div class="stub drag"><div><p>“We’ve tried almost everything and loved it all, especially the pizzas and fries - highly recommend the carbonara fries and taco fries!”</p><span class="sm">Eimear Kelly</span></div><i>Admit one</i></div>
+<div class="stub drag"><div><p>“Great food, very cute dining area dedicated to movies, food arrived quickly.”</p><span class="sm">Jurga Margarita Sabataitytė</span></div><i>Admit one</i></div>
+<div class="stub drag"><div><p>“It is warm and the staff are so friendly and helpful”</p><span class="sm">Leanne Templeton</span></div><i>Admit one</i></div>
+<div class="stub drag"><div><p>“Pizzas were equally yummy - freshly made, topped and cooked to order in a professional wood fired stove ...”</p><span class="sm">K Cahill-Knight</span></div><i>Admit one</i></div></div></section>
+<section class="act a6"><div class="shop"><img src="img/gm00.jpg" alt="The orange and green Dough Mamma shopfront"></div><div class="inf"><h2>Look for the orange front</h2><div class="r"><span>Evenings</span><span>Oven on from 4pm</span></div><div class="r"><span>Sit in or take away</span><span>Ring to book or order</span></div><div class="r"><span>Find us</span><span>William St, Listowel, Co. Kerry V31 NP99</span></div><a class="tel sm" href="#">087 447 1943</a></div></section>
+<script src="../fx/fx.js"></script>
+<script>
+(()=>{const acts=[...document.querySelectorAll('.act')],phone=matchMedia('(max-width:820px)');
+const shades=acts.map(a=>{const e=document.createElement('div');e.className='shade';return a.appendChild(e)});
+function lay(){acts.forEach(a=>{a.style.top=phone.matches?'':Math.min(0,innerHeight-a.offsetHeight)+'px'});roll()}
+function roll(){acts.forEach((a,i)=>{const nx=acts[i+1];if(!nx)return;if(phone.matches){a.style.scale='';return}
+const c=Math.max(0,Math.min(1,(innerHeight-nx.getBoundingClientRect().top)/innerHeight));a.style.scale=c?1-c*.05:'';shades[i].style.opacity=c*.6})}
+lay();addEventListener('load',lay);addEventListener('resize',lay);addEventListener('scroll',roll,{passive:true});
+const f=document.querySelector('.film');let from=null;
+if(matchMedia('(pointer:fine)').matches){f.addEventListener('mousedown',e=>{from=[e.clientX,f.scrollLeft];window.__dragged=false;e.preventDefault()});addEventListener('mousemove',e=>{if(!from)return;const d=e.clientX-from[0];if(Math.abs(d)>4)window.__dragged=true;f.scrollLeft=from[1]-d});addEventListener('mouseup',()=>from=null)}
+})()
+</script></body></html>
