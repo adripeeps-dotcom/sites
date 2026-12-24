@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en-AU"><head><meta name="robots" content="noindex,nofollow"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>T-Table Cafe, Narrabri</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Antonio:wght@300;400;500&family=Petit+Formal+Script&family=Mulish:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../fx/fx.css">
+<style>
+:root{--ink:#15181a;--tile:#eef0ed;--chair:#a63a33;--arcade:#2d6f7b;--steel:#8f9a9c}
+*{box-sizing:border-box}body{margin:0;font:300 18px/1.72 Mulish,sans-serif;background:var(--tile);color:var(--ink)}
+h1,h2,p,figure,blockquote{margin:0}
+.nar{font-family:Antonio,sans-serif;font-weight:300;text-transform:uppercase;line-height:1.04;letter-spacing:-.005em}
+.scr{font-family:'Petit Formal Script',cursive;font-weight:400}
+.cap{font-size:12.5px;letter-spacing:.21em;text-transform:uppercase;font-weight:400}
+
+.front{height:100vh;min-height:700px;position:relative;overflow:clip;color:#fff;background:var(--ink)}
+.front .dusk{position:absolute;inset:0;background:linear-gradient(180deg,rgba(13,16,18,.5),rgba(13,16,18,.18) 38%,rgba(13,16,18,.86))}
+.front .line{position:absolute;top:38px;left:4vw;right:4vw;display:flex;justify-content:space-between}
+.front .line a{color:inherit;text-decoration:none;margin-left:34px}
+.front h1{position:absolute;left:3.7vw;bottom:172px;font-size:min(25vw,44vh);display:flex;align-items:baseline}
+.front h1 .scr{font-size:.86em;text-transform:none;line-height:1;margin-right:.1em}
+.front .lead{position:absolute;left:4vw;bottom:104px;font-size:21px;line-height:1.5;max-width:31em}
+.disc{position:absolute;right:4vw;bottom:108px;width:168px;height:168px;border:1px solid rgba(255,255,255,.75);border-radius:50%;overflow:hidden;text-align:center;display:grid;grid-template-rows:1.15fr 1fr;background:rgba(13,16,18,.35)}
+.disc b{font:300 62px/1 Antonio;align-self:end;padding-bottom:7px}.disc span{background:#fff;color:var(--ink);padding-top:11px;font-size:11px;line-height:1.45;letter-spacing:.13em;text-transform:uppercase}
+
+.rail{background:var(--ink);color:var(--tile);border-top:1px solid rgba(255,255,255,.2);padding:14px 0;font-size:13px;letter-spacing:.2em;text-transform:uppercase;line-height:1.4}
+.rail span{padding:0 28px}.rail span:nth-child(odd){color:#d9a29d}
+
+.wall{padding:24vh 9vw;min-height:120vh;display:flex;flex-direction:column;justify-content:center;background:#fbfbf9}
+.wall p.nar{font-size:clamp(46px,8vw,138px);line-height:1.12;max-width:11.5em}
+.wall i{font-style:normal;color:#d5dad7;transition:color .5s}.wall i.lit{color:var(--ink)}.wall i.red.lit{color:var(--chair)}
+.wall .cap{margin-top:44px;color:var(--arcade)}
+
+.stroll{position:relative;height:1720px;overflow:clip;background:var(--tile)}
+.stroll figure{position:absolute;overflow:hidden;border-radius:2px;margin:0}.stroll figure img{width:100%;height:100%;object-fit:cover}
+.stroll .giant{position:absolute;font-size:21vw;color:var(--arcade);white-space:nowrap}
+.stroll .giant.b{color:transparent;-webkit-text-stroke:1px var(--chair);z-index:3}
+.stroll .txt{position:absolute;width:min(380px,30vw)}.stroll .txt .cap{color:var(--chair);margin-bottom:14px}
+
+.counter{background:var(--arcade);color:#fff;padding:130px 4vw;display:grid;grid-template-columns:4fr 7fr;gap:7vw}
+.counter h2{font-size:clamp(60px,8.2vw,140px)}.counter .lft p{margin-top:28px;max-width:23em}
+.counter .cab{margin-top:44px;border:1px solid rgba(255,255,255,.4);padding:10px}.counter .cab img{display:block;width:100%}
+.plate{display:grid;grid-template-columns:1fr auto;align-items:baseline;gap:20px;border-bottom:1px solid rgba(255,255,255,.3);padding:17px 0;transition:padding .4s,border-color .4s}
+.plate b{font:300 clamp(31px,3.1vw,52px)/1.2 Antonio;text-transform:uppercase}.plate span{font-size:16px;text-align:right}
+@media(hover:hover){.plate:hover{padding-left:22px;border-color:#fff}}
+
+.talk{background:var(--ink);color:#fff}
+.talk .hs-track{align-items:center}
+.talk .head{flex:none;width:520px}.talk .head h2{font-size:132px}.talk .head .cap{margin-top:24px;color:var(--steel)}
+.word{flex:none;width:640px;border-left:1px solid rgba(255,255,255,.35);padding:14px 30px 14px 40px;min-height:440px;display:flex;flex-direction:column;justify-content:space-between;gap:34px}
+.word p{font-size:38px;line-height:1.36}.word .cap{color:#d9a29d}
+
+.come{position:relative;min-height:100vh;display:flex;align-items:center;justify-content:flex-end;padding:100px 4vw 130px;overflow:clip;color:#fff}
+.come>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.come:before{content:'';position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(13,16,18,.25),rgba(13,16,18,.72))}
+.pane{position:relative;z-index:2;width:min(590px,100%);padding:46px;border-radius:3px;background:rgba(18,22,24,.66)}
+.pane .topr{display:flex;justify-content:space-between;align-items:center;gap:24px;margin-bottom:28px}
+.pane h2{font-size:clamp(46px,4.6vw,76px)}
+.clock{flex:none;width:128px;height:128px;border-radius:50%;border:9px solid var(--chair);background:#fbfbf9;position:relative}
+.clock:before{content:'';position:absolute;inset:7px;border-radius:50%;background:repeating-conic-gradient(from -1deg,#15181a 0 2deg,transparent 2deg 30deg);-webkit-mask:radial-gradient(transparent 63%,#000 64%);mask:radial-gradient(transparent 63%,#000 64%)}
+.clock u{position:absolute;left:50%;bottom:50%;width:3px;margin-left:-1.5px;background:var(--ink);transform-origin:50% 100%;transition:transform 2.6s cubic-bezier(.3,.8,.2,1)}
+.clock u.h{height:27px}.clock u.m{height:40px;width:2px;margin-left:-1px}
+.clock.in u.h{transform:rotate(555deg)}.clock.in u.m{transform:rotate(1260deg)}
+.ln{display:flex;justify-content:space-between;gap:20px;padding:14px 0;border-top:1px solid rgba(255,255,255,.26)}.ln span:first-child{white-space:nowrap}.ln span:last-child{text-align:right}
+.phone{display:block;text-align:center;margin-top:24px;padding:16px;border:1px solid rgba(255,255,255,.65);color:#fff;text-decoration:none;border-radius:2px}
+
+@media(max-width:820px){
+.front{height:100svh;min-height:640px}.front .line{left:22px;right:22px;top:26px}.front .line div{display:none}
+.front h1{left:18px;bottom:196px;font-size:31vw}.front .lead{left:22px;right:22px;bottom:90px;font-size:17px}
+.disc{width:112px;height:112px;right:22px;bottom:auto;top:78px}.disc b{font-size:40px}.disc span{font-size:8.5px;padding-top:7px}
+.wall{min-height:0;padding:96px 22px}.wall p.nar{font-size:13.4vw}
+.stroll{height:auto;padding:70px 22px;display:grid;grid-template-columns:minmax(0,1fr);gap:22px}.stroll>*:nth-child(n){position:static;width:100%!important;height:auto!important}.stroll figure:nth-child(n){height:88vw!important}
+.stroll .giant{font-size:25vw}.stroll .txt{margin:8px 0 14px}
+.counter{grid-template-columns:minmax(0,1fr);padding:76px 22px;gap:44px}.counter h2{font-size:20vw}.plate{display:block;padding:14px 0}.plate b{display:block;font-size:32px}.plate span{text-align:left}
+.talk .head h2{font-size:23vw}.word{padding:6px 14px 6px 24px}.word p{font-size:23px}
+.come{display:block;padding:0 0 100px;background:var(--ink)}.come>img{position:static;height:86vw;display:block}.come:before{display:none}.pane{margin:-44px 14px 0;width:auto;padding:32px 22px}.clock{width:96px;height:96px;border-width:7px}.clock u.h{height:19px}.clock u.m{height:29px}}
+</style></head>
+<body data-book="book.html" data-pvlabel="A preview made for T-Table Cafe">
+<section class="front"><div class="kb"><img src="img/gm05.jpg" alt="Chicken and avocado wrap with chips"><img src="img/gm00.jpg" alt="T-Table Cafe in the Narrabri arcade"><img src="img/gm04.jpg" alt="Steak sandwich and chips"></div><div class="dusk"></div>
+<div class="line cap"><span>The Arcade, Narrabri</span><div><a href="#c">Menu</a><a href="#v">Hours</a></div></div>
+<h1 class="nar"><span class="scr">T</span><span class="split">Table</span></h1><p class="lead">Merlo coffee, good toasties and homemade cakes, in the arcade on Maitland Street.</p>
+<div class="disc"><b>4.5</b><span>113 Google<br>reviews</span></div></section>
+<div class="marq rail"><div><span>Merlo coffee</span><span>Steak sandwich</span><span>Homemade slices</span><span>Breakfast wraps</span><span>T2 tea</span><span>Toasted sandwiches</span><span>Poached eggs</span><span>Banana bread</span><span>Merlo coffee</span><span>Steak sandwich</span><span>Homemade slices</span><span>Breakfast wraps</span><span>T2 tea</span><span>Toasted sandwiches</span><span>Poached eggs</span><span>Banana bread</span></div></div>
+<section class="wall"><p class="nar" id="wq">One cannot think well, love well, sleep well, if one has not dined well.</p><p class="cap">Virginia Woolf, and the wall at T&#8209;Table</p></section>
+<section class="stroll">
+<div class="giant nar" style="left:3vw;top:40px" data-speed=".07">Up early</div>
+<figure style="left:52vw;top:190px;width:39vw;height:620px" data-speed="-.05"><img style="object-position:50% 8%" src="img/gm03.jpg" alt="The T-Table sign on the wall, with red chairs"></figure>
+<figure style="left:9vw;top:480px;width:30vw;height:500px" data-speed=".05"><img src="img/gm02.jpg" alt="Poached eggs on toast"></figure>
+<div class="txt" style="left:52vw;top:880px"><p class="cap">In the arcade</p><p>Red chairs, white tables and the coffee machine going from half past six. Grab a wrap for the road, or sit in and let the morning wait.</p></div>
+<div class="giant nar b" style="right:2vw;top:1050px" data-speed="-.06">Cake later</div>
+<figure style="left:16vw;top:1130px;width:28vw;height:500px" data-speed="-.03"><img src="img/gm07.jpg" alt="Two decorated homemade cakes"></figure>
+<figure style="left:58vw;top:1290px;width:27vw;height:370px" data-speed=".04"><img src="img/gm01.jpg" alt="Iced cake with chocolate crumb"></figure></section>
+<section class="counter" id="c"><div class="lft"><h2 class="nar split">At the counter</h2><p>Breakfast, lunch and whatever is looking good behind the glass today.</p><div class="cab"><img src="img/cabinet.jpg" alt="The cabinet marked Homemade Cakes and Slices"></div></div>
+<div class="hoverlist"><div class="plate" data-img="img/gm02.jpg"><b>Poached eggs</b><span>on toast</span></div><div class="plate"><b>Breakfast wrap</b><span>a favourite in the reviews</span></div><div class="plate" data-img="img/gm08.jpg"><b>Toasted sandwich</b><span>chicken, cheese and avocado</span></div><div class="plate" data-img="img/gm04.jpg"><b>Steak sandwich</b><span>with chips</span></div><div class="plate" data-img="img/gm06.jpg"><b>Chicken wrap</b><span>fresh or with chips</span></div><div class="plate" data-img="img/gm07.jpg"><b>Cakes and slices</b><span>homemade, in the cabinet</span></div><div class="plate"><b>Merlo coffee</b><span>T2 tea and milkshakes too</span></div></div></section>
+<section class="hs talk"><div class="hs-sticky"><div class="hs-track"><div class="head"><h2 class="nar">Best in town</h2><p class="cap">Bill's words, and he is not alone</p></div>
+<div class="word"><p>“Always came here for coffee. Best in town. And the new breakfast menu is sensational, looks and tastes terrific.”</p><span class="cap">Bill McLean</span></div>
+<div class="word"><p>“The chicken, cheese, and avocado toasted sandwich was freshly prepared, served hot, and exceptionally delicious.”</p><span class="cap">Fel</span></div>
+<div class="word"><p>“Well worth searching out for lovers of good simple food. The staff are efficient yet polite. My day has been made”</p><span class="cap">Phill O'Meley</span></div>
+<div class="word"><p>“Delicious coffee, friendly happy staff.”</p><span class="cap">Shelley Howard</span></div></div></div></section>
+<section class="come" id="v"><img src="img/gm00.jpg" alt="Tables in the arcade outside T-Table Cafe"><div class="pane glass"><div class="topr"><h2 class="nar">Half past six sharp</h2><div class="clock" data-reveal><u class="h"></u><u class="m"></u></div></div>
+<div class="ln"><span>Monday to Friday</span><span>6.30am to 2pm</span></div><div class="ln"><span>Saturday</span><span>8am to 11am</span></div><div class="ln"><span>Sunday</span><span>Closed</span></div><div class="ln"><span>Find us</span><span>The Arcade, 100 Maitland St, Narrabri NSW 2390</span></div><a class="phone cap" href="#">0458 446 193</a></div></section>
+<script src="../fx/fx.js"></script>
+<script>(()=>{const q=document.getElementById('wq');q.innerHTML=q.textContent.split(' ').map((w,i,a)=>`<i${i>a.length-3?' class="red"':''}>${w}</i>`).join(' ');const w=[...q.children];
+const f=()=>{const r=q.getBoundingClientRect(),p=(innerHeight*.85-r.top)/(r.height+innerHeight*.25);w.forEach((e,i)=>e.classList.toggle('lit',p>=(i+1)/w.length))};f();addEventListener('scroll',f,{passive:true})})()</script>
+</body></html>
