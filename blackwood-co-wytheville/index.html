@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en"><head><meta name="robots" content="noindex,nofollow"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>blackwood co | Craft BBQ in Wytheville, Virginia</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Urbanist:wght@200;300;400;500&family=Spectral:ital,wght@0,300;1,300&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../fx/fx.css">
+<style>
+:root{--soot:#17181a;--slate:#2b2f34;--ash:#d9d5cc;--bone:#f1ede4;--ember:#c8703a;--cedar:#8a5c3b;--sage:#7d8b73}
+*{box-sizing:border-box}body{margin:0;background:var(--soot);color:var(--bone);font:300 18px/1.65 Urbanist,sans-serif}
+h1,h2,p,figure,ul{margin:0;padding:0}a{color:inherit;text-decoration:none}
+.said{font-family:Spectral,serif;font-style:italic;font-weight:300}
+#sparks{position:absolute;inset:0;width:100%;height:100%;z-index:3;pointer-events:none}
+
+.pit{position:relative;height:100vh;min-height:640px;overflow:hidden}
+.pit .kb::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,15,16,.62),rgba(15,15,16,.28) 42%,rgba(15,15,16,.93))}
+.plate{position:absolute;z-index:5;top:34px;left:4vw;border:1px solid rgba(241,237,228,.75);padding:9px 20px 11px;font-size:21px;font-weight:400;letter-spacing:.01em}
+.plate+a{position:absolute;z-index:5;top:36px;right:4vw;border:1px solid rgba(241,237,228,.5);font-size:12px;font-weight:500;letter-spacing:.2em;text-transform:uppercase;padding:13px 22px}
+.pit h1{position:absolute;z-index:4;left:3.4vw;bottom:19vh;font-weight:200;font-size:17.6vw;line-height:.9;letter-spacing:-.055em}
+.pit h1 .ch{padding:0 .035em .1em 0;margin:0 -.035em -.1em 0}
+.underpit{position:absolute;z-index:5;left:4vw;right:4vw;bottom:92px;display:flex;justify-content:space-between;align-items:end;gap:40px;border-top:1px solid rgba(241,237,228,.35);padding-top:18px}
+.underpit .said{font-size:25px;line-height:1.3}.underpit span{font-size:15px;letter-spacing:.06em}
+
+.smoke{border-block:1px solid rgba(241,237,228,.16);padding:14px 0;font-size:13px;letter-spacing:.24em;text-transform:uppercase;color:var(--ash)}.smoke b{font-weight:300;color:var(--ember);margin:0 26px}
+
+.yard{position:relative;height:222vh;background:linear-gradient(var(--soot),var(--slate) 45%,var(--soot))}
+.yard figure{position:absolute;overflow:hidden}.yard figure img{width:100%;height:100%;object-fit:cover;display:block;transition:transform 1.6s}.yard figure:hover img{transform:scale(1.05)}
+.yard .word{position:absolute;font-weight:200;font-size:15.5vw;line-height:1;letter-spacing:-.05em;white-space:nowrap;z-index:2}
+.yard .word.back{z-index:0;color:var(--ember)}
+.y1{left:7vw;top:13vh;width:35vw;height:74vh;z-index:1}.y2{right:6vw;top:43vh;width:30vw;height:40vh;z-index:3}.y3{left:16vw;top:112vh;width:27vw;height:58vh;z-index:1}.y4{right:9vw;top:134vh;width:35vw;height:52vh;z-index:1}
+.w1{left:31vw;top:20vh}.w2{left:4vw;top:92vh}.w3{left:34vw;top:187vh}
+.aside{position:absolute;right:9vw;top:113vh;width:28vw;font-size:19px;z-index:4;color:var(--ash)}
+
+.slate{background:#1e2022;padding:150px 7vw 160px;border-block:14px solid #6d4c33;outline:1px solid rgba(255,255,255,.08);outline-offset:-20px;position:relative}
+.slate>h2{font-weight:200;font-size:7.4vw;letter-spacing:-.045em;line-height:1;margin-bottom:74px}.slate>h2 em{color:var(--ember)}
+.cols{display:grid;grid-template-columns:1.35fr 1fr 1fr;gap:64px}
+.cols h3{font-size:13px;font-weight:400;letter-spacing:.24em;text-transform:uppercase;color:var(--ember);margin:0 0 14px}.cols h3 small{letter-spacing:.04em;text-transform:none;color:var(--ash);font-size:14px;font-weight:300;margin-left:10px}
+.cols li{list-style:none;border-bottom:1px solid rgba(241,237,228,.17);padding:13px 0;font-size:21px;transition:padding .4s,color .4s}.cols li:hover{padding-left:14px;color:#eda271}.cols .big li{font-size:30px;font-weight:200;letter-spacing:-.01em}
+.spud{margin-top:58px;font-size:26px;color:var(--ash)}
+
+.ropes{position:relative;height:104vh;overflow:hidden}.ropes>img{position:absolute;inset:-14% 0;width:100%;height:128%;object-fit:cover;object-position:50% 20%}
+.ropes::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(18,18,19,.92),rgba(18,18,19,.05) 62%)}
+.ropes div{position:absolute;z-index:3;left:7vw;bottom:17vh;max-width:760px}.ropes h2{font-weight:200;font-size:6vw;letter-spacing:-.04em;line-height:1.02;margin-bottom:18px}
+
+.word-of{background:var(--bone);color:var(--soot)}.word-of .hs-track{align-items:stretch;padding:0 7vw;gap:0}
+.word-of .intro{width:36vw;flex:none;align-self:center}.word-of .intro strong{display:block;font-weight:200;font-size:15vw;line-height:.9;letter-spacing:-.06em;color:#a8542a}
+.say{width:33vw;flex:none;border-left:1px solid rgba(23,24,26,.28);padding:12px 44px 26px;display:flex;flex-direction:column;justify-content:space-between;min-height:46vh}
+.say .said{font-size:29px;line-height:1.38}.say span{font-size:14px;letter-spacing:.1em;margin-top:34px}
+
+.come{position:relative;min-height:100vh;display:flex;align-items:center;justify-content:flex-end;padding:110px 7vw 150px;overflow:hidden}.come>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.come::before{content:"";position:absolute;inset:0;z-index:1;background:rgba(18,18,19,.28)}
+.pane{position:relative;z-index:2;width:min(540px,100%);padding:50px 48px;background:rgba(20,21,23,.68);border-color:rgba(241,237,228,.24)}
+.pane h2{font-weight:200;font-size:56px;letter-spacing:-.035em;line-height:1.05;margin-bottom:22px}.pane dl{margin:30px 0;border-top:1px solid rgba(241,237,228,.25)}.pane dl div{display:flex;justify-content:space-between;border-bottom:1px solid rgba(241,237,228,.25);padding:12px 0}.pane dd{margin:0}
+.pane a{display:inline-block;border:1px solid var(--ash);font-size:12px;font-weight:500;letter-spacing:.2em;text-transform:uppercase;padding:15px 26px;transition:.4s}.pane a:hover{background:var(--ember);border-color:var(--ember)}
+@media(max-width:820px){
+ .pit{height:100svh;min-height:600px}.plate{top:22px;left:20px;font-size:18px}.plate+a{top:22px;right:20px;padding:12px 15px;font-size:11px}
+ .pit h1{left:16px;bottom:236px;font-size:20.5vw}.underpit{left:20px;right:20px;bottom:88px;display:block}.underpit .said{font-size:22px;margin-bottom:10px}
+ .yard{height:auto;padding:70px 20px 80px;display:grid;grid-template-columns:1fr 1fr;gap:14px}.yard>*{position:relative!important;inset:auto!important;width:auto!important}.yard .word{grid-column:1/-1;font-size:19vw}.yard figure{height:64vw;grid-column:1/-1}.yard .y1,.yard .y4{grid-column:1/-1;height:92vw}.aside{grid-column:1/-1;margin:8px 0 20px}
+ .slate{padding:90px 26px 90px;border-block-width:8px;outline:0}.slate>h2{font-size:15vw;margin-bottom:44px}.cols{grid-template-columns:1fr;gap:46px}.cols .big li{font-size:25px}.spud{font-size:22px}
+ .ropes{height:86svh}.ropes div{left:22px;right:22px;bottom:90px}.ropes h2{font-size:12.5vw}
+ .word-of .intro{align-self:center}.word-of .intro strong{font-size:31vw}.say{padding:4px 24px 14px}.say .said{font-size:23px}
+ .come{padding:56vh 16px 96px}.come>img{height:64vh}.pane{padding:34px 26px}.pane h2{font-size:42px}
+}
+</style></head>
+<body data-book="book.html" data-pvlabel="A preview made for blackwood co">
+<section class="pit">
+ <div class="kb"><img src="img/gm01.jpg" alt="Pulled pork sandwich with bourbon beans"><img src="img/gm06.jpg" alt="Loaded baked potato"><img src="img/gm08.jpg" alt="A tray of glazed wings"></div>
+ <canvas id="sparks"></canvas>
+ <div class="plate">blackwood co</div><a href="#find">Find us</a>
+ <h1 class="split">blackwood</h1>
+ <div class="underpit"><p class="said">Craft barbecue on Church Street, a short drive off the interstate.</p><span>4.8 from 157 Google reviews</span></div>
+</section>
+<div class="smoke marq"><div><span>Texas brisket tacos<b>/</b>Bourbon beans<b>/</b>Pulled pork<b>/</b>Sweet heat tacos<b>/</b>Mac and cheese<b>/</b>Loaded baked potatoes<b>/</b>Gourmet hot dawgs<b>/</b></span><span>Texas brisket tacos<b>/</b>Bourbon beans<b>/</b>Pulled pork<b>/</b>Sweet heat tacos<b>/</b>Mac and cheese<b>/</b>Loaded baked potatoes<b>/</b>Gourmet hot dawgs<b>/</b></span></div></div>
+<section class="yard">
+ <figure class="y1" data-speed="-.05"><img src="img/gm02.jpg" alt="Two tacos and a scoop of bourbon beans"></figure>
+ <div class="word w1" data-speed=".12">split wood</div>
+ <figure class="y2" data-speed=".09"><img src="img/wood.jpg" alt="The stacked woodpile beside the smokers"></figure>
+ <div class="word back w2" data-speed="-.1">slow smoke</div>
+ <p class="aside" data-reveal>The woodpile by the door tells you most of it. Brisket, pork and chicken come off the smoke, then land on plates, in quesadillas and in tacos.</p>
+ <figure class="y3" data-speed=".06"><img src="img/gm05.jpg" alt="Tacos, beans and a pulled pork sandwich to go"></figure>
+ <figure class="y4" data-speed="-.07"><img src="img/gm06.jpg" alt="Loaded baked potato with cheese, sauce and scallions"></figure>
+ <div class="word w3" data-speed=".05">big plates</div>
+</section>
+<section class="slate" id="menu"><h2>On the <em class="said">chalkboard</em></h2>
+ <div class="cols hoverlist">
+  <div class="big"><h3>Blackwood tacos <small>two, with a side</small></h3><ul><li data-img="img/gm02.jpg">Texas Brisket</li><li data-img="img/gm05.jpg">Verde Pork</li><li data-img="img/gm02.jpg">Sweet Heat</li><li>Bacon Cheeseburger</li><li>Sweet Thai Chicken</li><li>Buffalo Chicken</li></ul></div>
+  <div><h3>From the smoker</h3><ul><li data-img="img/gm03.jpg">Plates with sides</li><li data-img="img/gm01.jpg">Sandwiches with slaw</li><li>Quesadillas</li></ul><h3 style="margin-top:40px">Your pick of</h3><ul><li>Brisket</li><li data-img="img/gm03.jpg">Pork</li><li>Chicken</li></ul></div>
+  <div><h3>Sides</h3><ul><li data-img="img/gm01.jpg">Bourbon Beans</li><li data-img="img/gm03.jpg">Mac &amp; Cheese</li><li>Coleslaw</li><li>Potato Salad</li></ul><h3 style="margin-top:40px">Gourmet hot dawgs</h3><ul><li>Blackwood Dawg</li><li>LA Dawg</li></ul></div>
+ </div>
+ <p class="said spud" data-reveal>And the baked potatoes, loaded or animal style. One guest calls them magic.</p>
+</section>
+<section class="ropes"><img src="img/gm04.jpg" data-speed="-.08" alt="Rope lights strung over wooden tables inside blackwood co"><div><h2 class="split">Rope lights and a pool table</h2><p data-reveal>Wooden walls, big garage doors and a game while you wait.</p></div></section>
+<section class="word-of hs"><div class="hs-sticky"><div class="hs-track">
+ <div class="intro"><strong>4.8</strong>From 157 Google reviews</div>
+ <article class="say"><p class="said">“We had the brisket tacos and they were phenomenal! The beans were amazing!! Truly delicious and unique!”</p><span>Kelsey Miyahara</span></article>
+ <article class="say"><p class="said">“Everything we had was delicious, but the bourbon beans are phenomenal!”</p><span>Caroline Hauser</span></article>
+ <article class="say"><p class="said">“Probably some of the best food I've ever had.”</p><span>Peyton Hubble</span></article>
+ <article class="say"><p class="said">“It was well worth the stop and the short drive from the interstate.”</p><span>Doug Lehman</span></article>
+</div></div></section>
+<section class="come" id="find"><img src="img/front.jpg" alt="The grey brick front of blackwood co with its woodpile and smokers"><div class="pane glass"><h2>Look for the woodpile</h2><p>155 Church St<br>Wytheville, VA 24382</p><dl><div><dt>Thursday</dt><dd>11 am to 4 pm</dd></div><div><dt>Friday, Saturday</dt><dd>11 am to 7 pm</dd></div><div><dt>Sunday to Wednesday</dt><dd>Closed</dd></div></dl><a href="#">Get directions</a></div></section>
+<script src="../fx/fx.js"></script>
+<script>
+(()=>{const c=document.getElementById('sparks'),g=c.getContext('2d');let P=[];const fit=()=>{c.width=c.offsetWidth;c.height=c.offsetHeight};fit();addEventListener('resize',fit);
+const born=y=>({x:Math.random()*c.width,y:y??c.height+10,r:.6+Math.random()*1.7,v:.4+Math.random()*1.1,w:Math.random()*6});for(let i=0;i<46;i++)P.push(born(Math.random()*c.height));
+(function burn(){g.clearRect(0,0,c.width,c.height);P.forEach((p,i)=>{p.y-=p.v;p.x+=Math.sin(p.y/46+p.w)*.5;if(p.y<c.height*.12)P[i]=born();g.globalAlpha=Math.max(0,p.y/c.height-.1);g.fillStyle='#eb9150';g.beginPath();g.arc(p.x,p.y,p.r,0,7);g.fill()});requestAnimationFrame(burn)})()})();
+</script></body></html>
