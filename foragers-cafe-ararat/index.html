@@ -1,0 +1,118 @@
+<!doctype html><html lang="en-AU"><head><meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Foragers Cafe · Ararat</title>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;1,6..72,300&family=Josefin+Sans:wght@300;400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../fx/fx.css">
+<style>
+:root{--felt:#191b1f;--oakwood:#b88d60;--brickwork:#7d4133;--saucer:#24405f;--linen:#f2ede4;--moss:#5f6a4c}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Josefin Sans',sans-serif;font-weight:300;font-size:18px;line-height:1.65;color:var(--linen);background:var(--felt)}
+a{text-decoration:none;color:inherit}
+h1,h2,.serif{font-family:Newsreader,serif;font-weight:300;letter-spacing:-.02em;line-height:1.05}
+h2{font-size:clamp(46px,5.8vw,96px)}
+.cap{font-size:13px;letter-spacing:.2em;text-transform:uppercase;font-weight:400}
+.deck{position:relative}
+.sheet{position:sticky;min-height:100vh;overflow:clip}
+.sheet>.inner{min-height:100vh;transition:filter .2s linear;transform-origin:center top}
+
+#open .inner{display:grid;grid-template-columns:44% 56%;background:var(--saucer)}
+#open .words{padding:44px 0 0 56px;display:flex;flex-direction:column;justify-content:space-between;position:relative;z-index:3}
+#open h1{font-size:clamp(90px,12.6vw,214px);margin-right:-22vw;text-shadow:0 2px 40px rgba(18,30,46,.35)}
+#open .words p.say{max-width:350px;margin:22px 0 96px}
+#open .plate{position:relative;overflow:hidden}
+#open .plate img{width:100%;height:100%;object-fit:cover;object-position:50% 60%;position:absolute}
+#open .plate::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--saucer) 0,rgba(36,64,95,.35) 38%,rgba(36,64,95,0) 70%)}
+.toplinks{display:flex;gap:34px}
+.mug{position:absolute;right:52px;top:48px;z-index:4;width:176px;height:176px}
+.mug svg.turn{width:100%;height:100%;animation:spin 32s linear infinite}
+.mug .mid{position:absolute;inset:26px;border-radius:50%;background:var(--oakwood);color:var(--felt);display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1.1;text-align:center}
+.mug .mid b{font:300 42px/1 Newsreader,serif}
+.mug .mid small{font-size:11px;letter-spacing:.14em;text-transform:uppercase;margin-top:6px}
+
+#prize .inner{background:var(--linen);color:var(--felt);display:grid;grid-template-columns:repeat(12,1fr);align-content:center;padding:100px 56px;column-gap:24px}
+#prize h2{grid-column:1/8;color:var(--brickwork)}
+#prize .story{grid-column:1/6;padding-top:38px}
+#prize .story p+p{margin-top:18px}
+#prize figure{position:relative;grid-column:8/13;grid-row:1/3;height:74vh}
+#prize figure img{width:100%;height:100%;object-fit:cover}
+#prize figure img+img{position:absolute;width:52%;height:38%;left:-26%;bottom:-24px;border:10px solid var(--linen)}
+
+#board .inner{background:#d9d4c9;color:var(--felt);padding:92px 56px;display:flex;flex-direction:column;justify-content:center}
+#board .lead{display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:44px}
+.frames{display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:34px;perspective:1600px}
+.felt{background:repeating-linear-gradient(0deg,#16181b 0 5px,#1f2226 5px 6px);border:13px solid var(--oakwood);box-shadow:0 24px 44px rgba(40,30,18,.28);color:#f7f5ef;padding:34px 30px;text-transform:uppercase;letter-spacing:.13em;transition:transform .7s cubic-bezier(.2,.8,.2,1);min-height:450px}
+.felt:hover{transform:rotateX(3deg) translateY(-9px)}
+.felt h3{font-weight:400;font-size:24px;letter-spacing:.24em;margin-bottom:22px}
+.felt li{list-style:none;padding:8px 0;font-size:17px;line-height:1.4}
+.felt li:hover{color:#e8c296}
+
+#week .inner{background:var(--moss);padding:96px 0;display:flex;flex-direction:column;justify-content:center}
+#week .lead{padding:0 56px 44px;display:flex;align-items:flex-end;justify-content:space-between}
+.pull{display:flex;gap:22px;padding-left:56px;width:max-content}
+.pull figure{height:470px;position:relative}
+.pull img{height:100%;width:auto;max-width:none;display:block;pointer-events:none}
+.pull figcaption{position:absolute;left:18px;bottom:14px;padding:7px 14px 4px;background:var(--linen);color:var(--felt)}
+
+#said .inner{background:var(--brickwork);padding:100px 56px;display:grid;grid-template-columns:300px 1fr;gap:60px;align-items:center}
+#said .score{font-size:158px;line-height:.9}
+.wall{columns:2;column-gap:22px}
+.wall blockquote{break-inside:avoid;margin-bottom:22px;background:#f7f2e9;color:var(--felt);padding:30px 28px 22px;border-radius:2px;box-shadow:0 14px 30px rgba(50,18,10,.22);transition:rotate .5s}
+.wall blockquote:nth-child(even){rotate:.9deg}.wall blockquote:nth-child(odd){rotate:-.7deg}.wall blockquote:hover{rotate:0deg}
+.wall p{font:300 25px/1.35 Newsreader,serif;margin-bottom:16px}
+
+#flag .inner{display:grid;grid-template-columns:1fr 1fr;background:var(--felt)}
+#flag .shot{position:relative;min-height:100vh}
+#flag .shot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+#flag .details{padding:90px 6vw;align-self:center}
+#flag dl{margin:36px 0;display:grid;grid-template-columns:auto 1fr;border-top:1px solid rgba(242,237,228,.24)}
+#flag dt,#flag dd{padding:14px 0 11px;border-bottom:1px solid rgba(242,237,228,.24)}
+#flag dd{text-align:right}
+.ringup{border:1px solid var(--oakwood);padding:17px 30px 13px;display:inline-block;transition:background .4s,color .4s}
+.ringup:hover{background:var(--oakwood);color:var(--felt)}
+
+@media(max-width:820px){
+body{font-size:17px}
+.sheet{position:relative;top:0!important;min-height:0}.sheet>.inner{min-height:0;transform:none!important;filter:none!important}
+#open .inner{display:flex;flex-direction:column}
+#open .words{padding:26px 22px 34px}.toplinks{display:none}#open h1{font-size:23.5vw;margin:34px 0 0}#open .words p.say{margin:14px 0 0}
+#open .plate{height:112vw}#open .plate::after{background:linear-gradient(180deg,var(--saucer),rgba(36,64,95,0) 26%)}
+.mug{width:136px;height:136px;right:12px;top:auto;bottom:80vw}.mug .mid{inset:20px}.mug .mid b{font-size:32px}.mug .mid small{font-size:9px}
+#prize .inner{display:block;padding:76px 22px}#prize figure{height:118vw;margin-top:44px}#prize figure img+img{left:-8px;width:56%;bottom:-30px}
+#board .inner{padding:76px 22px}#board .lead,#week .lead{display:block}.frames{grid-template-columns:1fr;gap:22px}.felt{min-height:0;padding:28px 22px}
+#week .inner{padding:76px 0}#week .lead{padding:0 22px 32px}.pull{width:auto;overflow-x:auto;padding:0 22px;gap:14px}.pull figure{height:380px;flex:none}
+#said .inner{display:block;padding:76px 22px}#said .score{font-size:110px}.wall{columns:1;margin-top:34px}.wall p{font-size:22px}
+#flag .inner{display:block}#flag .shot{min-height:96vw}#flag .details{padding:66px 22px 130px}
+}
+</style></head>
+<body data-book="book.html" data-pvlabel="A preview made for Foragers Cafe">
+<main class="deck">
+<section class="sheet" id="open"><div class="inner">
+ <div class="words"><div class="toplinks cap"><a href="#board">The board</a><a href="#week">The table</a><a href="#flag">Find us</a></div>
+ <div><p class="cap">82 Vincent Street, Ararat</p><h1 class="split">Foragers</h1><p class="say">Good coffee and fresh food done well, opposite the gallery and away from the busy street.</p></div></div>
+ <div class="plate"><img src="img/gm04.jpg" alt="Latte in a glass on a blue saucer at Foragers Cafe"></div>
+ <div class="mug"><svg class="turn" viewBox="0 0 176 176"><defs><path id="mg" d="M88 88m-74 0a74 74 0 1 1 148 0a74 74 0 1 1-148 0"/></defs><text fill="#f2ede4" font-family="Josefin Sans" font-size="13" textLength="455"><textPath href="#mg">GRAMPIANS GOLDEN MUG WINNER 2025 · ARARAT ·</textPath></text></svg><div class="mid"><b>4.6</b><small>158 Google<br>reviews</small></div></div>
+</div></section>
+<section class="sheet" id="prize"><div class="inner"><h2 class="split">The Golden Mug lives here</h2>
+ <div class="story"><p>Sixteen venues went after the title of the region's best hot drink. Customers voted, and Sarah Ramsay and Foragers Cafe took the first Grampians Golden Mug by a single vote.</p><p>Come for the Seven Seeds coffee, the Turkish hot chocolate, or a chai latte in the cosy nook.</p></div>
+ <figure><img src="img/gm01.jpg" alt="Coffees, croissants and a wrap on the table"><img src="img/gm00.jpg" alt="Striped umbrella and picnic table outside Foragers"></figure></div></section>
+<section class="sheet" id="board"><div class="inner"><div class="lead"><h2 class="split">On the letter board</h2><p class="cap">Order at the counter</p></div>
+ <div class="frames"><div class="felt"><h3>Breakfast</h3><ul><li>Fruit toast</li><li>Smashed avo &amp; feta</li><li>Add bacon, add eggs</li><li>Croissant</li><li>Breakfast bagel</li><li>Waffles w fresh berries, vanilla yoghurt &amp; maple syrup</li></ul></div>
+ <div class="felt"><h3>Coffee</h3><ul><li>Short black</li><li>Flat white</li><li>Latte</li><li>Long black</li><li>Piccolo</li><li>Chai</li><li>Pot of tea</li></ul></div>
+ <div class="felt"><h3>Cold drinks</h3><ul><li>Cold brew</li><li>Iced coffee</li><li>Iced choc or chai</li><li>Spider</li><li>Milkshakes</li><li>Kombucha</li><li>Juice</li></ul></div></div></div></section>
+<section class="sheet" id="week"><div class="inner"><div class="lead"><h2 class="split">Pull up a chair</h2><p class="cap">Drag to look around</p></div>
+ <div class="pull drag"><figure><img src="img/gm08.jpg" alt=""><figcaption class="cap">Smashed avo &amp; feta</figcaption></figure><figure><img src="img/gm03.jpg" alt=""><figcaption class="cap">Off the grill</figcaption></figure><figure><img src="img/gm05.jpg" alt=""><figcaption class="cap">The counter</figcaption></figure><figure><img src="img/gm06.jpg" alt=""><figcaption class="cap">The gallery view</figcaption></figure><figure><img src="img/gm02.jpg" alt=""><figcaption class="cap">Brick &amp; sun</figcaption></figure></div></div></section>
+<section class="sheet" id="said"><div class="inner"><div><p class="serif score">4.6</p><p class="cap">158 Google reviews</p></div><div class="wall">
+ <blockquote><p>“Best and most CONSISTENT coffee in Ararat.”</p><span class="cap">Ant Last</span></blockquote>
+ <blockquote><p>“What a gem of a place! ... The pumpkin frittata was delicious. It has a lovely vibe and attentive staff.”</p><span class="cap">Patrizia Bordignon</span></blockquote>
+ <blockquote><p>“A friend is vegan and gluten free and the staff were extremely knowledgeable and understanding.”</p><span class="cap">Neville Noller</span></blockquote>
+ <blockquote><p>“I had a chicken focaccia, 10/10. Good fresh food done very well.”</p><span class="cap">Anthony Quilter</span></blockquote></div></div></section>
+<section class="sheet" id="flag"><div class="inner"><div class="shot"><img src="img/gm07.jpg" alt="The covered outdoor tables at Foragers Cafe"></div><div class="details"><p class="cap">Dine in, take away, catering</p><h2 class="split">If our flag is out, we are open</h2>
+ <dl><dt>Tuesday to Friday</dt><dd>9 am to 3 pm</dd><dt>Saturday &amp; Monday</dt><dd>9 am to 2 pm</dd><dt>Sunday</dt><dd>Closed</dd><dt>Address</dt><dd>82 Vincent St, Ararat</dd></dl><a class="ringup cap" href="tel:+61490340314">0490 340 314</a></div></div></section>
+</main>
+<script src="../fx/fx.js"></script>
+<script>
+const sheets=Array.from(document.querySelectorAll('.sheet')),small=matchMedia('(max-width:820px)');
+function pin(){sheets.forEach(s=>{s.style.top=small.matches?'0':Math.min(0,innerHeight-s.offsetHeight)+'px'})}
+function slide(){if(small.matches)return;for(let i=0;i<sheets.length-1;i++){const t=sheets[i+1].getBoundingClientRect().top/innerHeight,c=1-Math.min(1,Math.max(0,t)),n=sheets[i].firstElementChild;n.style.transform=c?'scale('+(1-c*.06)+')':'';n.style.filter=c?'brightness('+(1-c*.45)+')':''}}
+window.addEventListener('scroll',slide,{passive:true});['load','resize'].forEach(e=>window.addEventListener(e,pin));pin();slide();
+</script></body></html>
