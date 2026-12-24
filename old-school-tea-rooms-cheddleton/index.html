@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en-GB"><head><meta name="robots" content="noindex,nofollow"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cheddleton Old School Tea Rooms | Hollow Lane, near Leek</title>
+<link href="https://fonts.googleapis.com/css2?family=Karla:wght@300;400;500&family=Libre+Caslon+Display&family=Libre+Caslon+Text:ital@1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../fx/fx.css">
+<style>
+:root{--beam:#25211d;--paper:#f8f3e6;--berry:#98394a;--stem:#4c6147;--gilt:#b8955a;--rule:rgba(76,97,71,.28)}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font:300 18px/1.65 Karla,sans-serif;color:var(--beam);background:var(--beam)}
+h1,h2,h3{font-family:'Libre Caslon Display',serif;font-weight:400}
+.hand{font-family:'Libre Caslon Text',serif;font-style:italic}
+.split{padding-top:.2em;margin-top:-.2em}
+.bell{font-size:12px;font-weight:500;letter-spacing:.24em;text-transform:uppercase;display:block}
+.leaf{position:sticky;top:0;min-height:100vh;overflow:hidden;transform-origin:50% 20%;box-shadow:0 -22px 60px rgba(0,0,0,.28)}
+.leaf .dim{position:absolute;inset:0;background:#120f0c;opacity:0;pointer-events:none;z-index:20}
+.gate{display:grid;grid-template-columns:47% 53%;background:var(--paper)}
+.gate .words{padding:44px 3vw 110px 56px;display:flex;flex-direction:column;justify-content:space-between}
+.gate h1{font-size:min(8.6vw,136px);line-height:.94;letter-spacing:-.02em;color:var(--stem)}
+.gate h1 em{display:block;font-style:normal;color:var(--berry)}
+.gate .sub{max-width:430px;font-size:20px;margin-top:26px}
+.gate .pic{position:relative;overflow:hidden}
+.gate .pic:after{content:'';position:absolute;inset:26px;border:1px solid rgba(248,243,230,.7);border-radius:50vw 50vw 0 0;pointer-events:none}
+.gate .pic .kb img:nth-child(1){object-position:50% 30%}
+.mark{position:absolute;left:47%;top:58%;margin-left:-88px;width:176px;height:176px;z-index:5;background:var(--paper);border-radius:50%;display:grid;place-items:center;text-align:center;transition:transform .6s}
+.mark svg{position:absolute;inset:0;overflow:visible}
+.mark path{fill:none;stroke:var(--berry);stroke-width:1.6;stroke-dasharray:900;stroke-dashoffset:900;animation:tick 2.6s 1.2s ease-out forwards}
+@keyframes tick{to{stroke-dashoffset:0}}
+.mark b{font:400 60px/1 'Libre Caslon Display',serif;color:var(--berry);display:block}
+.mark span{font-size:11px;letter-spacing:.14em;text-transform:uppercase;font-weight:500}
+.facts{display:flex;gap:40px;font-size:15.5px;line-height:1.55}
+.marq{position:relative;z-index:6;background:var(--stem);color:var(--paper);padding:14px 0;font-size:13px;letter-spacing:.22em;text-transform:uppercase;border-top:1px solid var(--gilt)}
+.marq span{padding-right:54px}
+.hall{color:var(--paper);display:flex;align-items:flex-end}
+.hall>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 22%}
+.hall:before{content:'';position:absolute;inset:0;z-index:1;background:linear-gradient(78deg,rgba(37,33,29,.93) 14%,rgba(37,33,29,.5) 52%,rgba(37,33,29,.08))}
+.hall article{position:relative;z-index:2;padding:0 56px 130px;max-width:860px}
+.hall h2{font-size:clamp(50px,6.6vw,104px);line-height:.98;margin:20px 0 26px}
+.hall p{max-width:520px}
+.book{background-color:var(--paper);background-image:linear-gradient(90deg,transparent 0 113px,rgba(152,57,74,.45) 113px 114px,transparent 114px),repeating-linear-gradient(transparent 0 47px,rgba(76,97,71,.15) 47px 48px);padding:76px 56px 110px 158px}
+.book h2{font-size:clamp(48px,5.6vw,88px);line-height:1;color:var(--berry)}
+.lessons{display:grid;grid-template-columns:1fr 1fr .86fr;gap:52px;margin-top:44px}
+.lessons h3{font-size:31px;color:var(--stem);padding-bottom:12px;border-bottom:1px solid var(--stem)}
+.lessons li{list-style:none;padding:11px 0;font-size:19px;border-bottom:1px solid var(--rule);display:flex;justify-content:space-between;gap:14px}
+.lessons li:before{content:'';order:2;width:15px;height:8px;border-left:1.4px solid var(--berry);border-bottom:1.4px solid var(--berry);transform:rotate(-45deg) scale(0);transition:transform .35s;margin-top:8px;flex:none}
+.lessons li:hover:before{transform:rotate(-45deg) scale(1)}
+.lessons figure{overflow:hidden;border-radius:50vw 50vw 0 0;height:min(56vh,500px);border:1px solid var(--gilt);padding:9px}
+.lessons figure img{width:100%;height:100%;object-fit:cover;border-radius:50vw 50vw 0 0}
+.tour{background:var(--stem);color:var(--paper);padding:74px 0 110px}
+.tour header{padding:0 56px;display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:38px}
+.tour h2{font-size:clamp(48px,6vw,94px);line-height:1}
+.reel{display:flex;gap:22px;overflow-x:auto;padding:0 56px 18px;cursor:grab;scrollbar-width:none}
+.reel::-webkit-scrollbar{display:none}
+.reel figure{flex:none;height:min(58vh,520px)}
+.reel img{height:calc(100% - 38px);width:auto;max-width:none;pointer-events:none;border-radius:2px}
+.reel figcaption{font:italic 15.5px/38px 'Libre Caslon Text',serif;color:#dfe3d2}
+.pin{background:#e9dfc8;padding:70px 56px 120px}
+.pin h2{font-size:clamp(46px,5.6vw,88px);line-height:1;color:var(--beam);max-width:760px}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:26px;margin-top:52px;align-items:start}
+.memo{background:#fffdf6;padding:34px 28px 28px;border-radius:2px;box-shadow:0 18px 36px rgba(37,33,29,.14);position:relative;font:italic 17.5px/1.62 'Libre Caslon Text',serif;cursor:grab}
+.memo:before{content:'';position:absolute;top:-7px;left:50%;width:13px;height:13px;border-radius:50%;background:var(--berry)}
+.memo:nth-child(1){transform:rotate(-2deg)}.memo:nth-child(2){transform:translateY(38px) rotate(1.4deg)}.memo:nth-child(3){transform:translateY(-6px) rotate(-1deg)}.memo:nth-child(4){transform:translateY(30px) rotate(2.2deg)}
+.memo small{display:block;margin-top:20px;font:500 11.5px Karla;letter-spacing:.17em;text-transform:uppercase;color:var(--stem)}
+.home{background:var(--berry);color:var(--paper);display:grid;grid-template-columns:1fr 1fr}
+.home .tea{background:url(img/tea.jpg) 40% 60%/cover;min-height:420px}
+.home .info{padding:80px 56px 130px;align-self:center}
+.home h2{font-size:clamp(56px,7vw,112px);line-height:.94;margin:18px 0 34px}
+.home li{list-style:none;display:flex;justify-content:space-between;gap:20px;padding:14px 0;border-top:1px solid rgba(248,243,230,.3)}
+.home li span:last-child{text-align:right}
+.home a{display:inline-block;margin-top:30px;border:1px solid var(--paper);padding:15px 30px;color:inherit;text-decoration:none;font-size:12.5px;font-weight:500;letter-spacing:.2em;text-transform:uppercase;transition:.35s}
+.home a:hover{background:var(--paper);color:var(--berry)}
+@media(max-width:820px){
+.leaf{position:relative;min-height:0;box-shadow:none}
+.gate{display:flex;flex-direction:column-reverse}.gate .pic{height:94vw}.gate .pic:after{inset:16px}.gate .words{padding:84px 22px 64px;gap:34px}
+.gate h1{font-size:17.6vw}.gate .words>.bell{display:none}.mark{width:126px;height:126px;left:auto;right:22px;top:calc(94vw - 63px);margin:0}.mark b{font-size:42px}.mark span{font-size:9px}.facts{flex-direction:column;gap:12px}
+.hall{min-height:112vw}.hall:before{background:linear-gradient(0deg,rgba(37,33,29,.95) 30%,rgba(37,33,29,.15))}.hall article{padding:58vw 22px 64px}
+.book{padding:72px 22px 72px 48px;background-image:linear-gradient(90deg,transparent 0 29px,rgba(152,57,74,.45) 29px 30px,transparent 30px),repeating-linear-gradient(transparent 0 47px,rgba(76,97,71,.15) 47px 48px)}
+.lessons{grid-template-columns:minmax(0,1fr);gap:40px}.lessons figure{height:104vw}
+.tour{padding:72px 0}.tour header{display:block;padding:0 22px}.tour header p{margin-top:12px}.reel{padding:0 22px 10px;gap:14px}.reel figure{height:112vw}
+.pin{padding:72px 22px 84px}.cards{grid-template-columns:minmax(0,1fr);gap:30px}.memo:nth-child(n){transform:none}
+.home{grid-template-columns:minmax(0,1fr)}.home .tea{min-height:88vw}.home .info{padding:64px 22px 120px}
+}
+</style></head>
+<body data-book="book.html" data-pvlabel="A preview made for Cheddleton Old School Tea Rooms">
+<section class="leaf gate">
+ <div class="words"><span class="bell">Hollow Lane, near Leek</span><div><h1>Cheddleton Old School <em>Tea Rooms</em></h1><p class="sub">Proper pots of tea, home cooked lunches and homemade baking, in the old village schoolroom.</p></div>
+ <div class="facts"><p><b class="hand">Open</b><br>Thursday to Sunday<br>10am to 3pm</p><p><b class="hand">Ring</b><br>01538 528942</p></div></div>
+ <div class="pic"><div class="kb"><img src="img/gm05.jpg" alt="The old schoolroom, with its arched window"><img src="img/gm03.jpg" alt="The counter under the beams"></div></div>
+ <div class="mark"><svg viewBox="0 0 176 176"><path d="M88 7C36 5 6 46 9 92c3 48 42 80 86 76 48-4 76-44 72-88C163 34 128 4 74 12"/></svg><div><b>4.7</b><span>349 Google<br>reviews</span></div></div>
+</section>
+<div class="marq"><div><span>Victoria sponge</span><span>Traditional breakfasts</span><span>Scones with jam and cream</span><span>Cherry bakewell</span><span>Barista coffee</span><span>Cheese scones</span><span>Rocky road</span><span>Victoria sponge</span><span>Traditional breakfasts</span><span>Scones with jam and cream</span><span>Cherry bakewell</span><span>Barista coffee</span><span>Cheese scones</span><span>Rocky road</span></div></div>
+<section class="leaf hall"><img src="img/gm08.jpg" alt="Inside the tea rooms">
+ <article><span class="bell">The schoolroom</span><h2 class="split">Same beams, better dinners</h2><p>High black rafters, a tall arched window and walls full of pictures. Take a table in the main room, or find the sofas next door and stay a while.</p></article></section>
+<section class="leaf book"><h2>Today’s lessons</h2>
+ <div class="lessons"><div><h3>Savoury</h3><ul><li>Traditional breakfasts</li><li>Pancakes and bacon</li><li>Home cooked lunches</li><li>The day’s specials</li><li>Cheese scone and butter</li><li>Barista coffee, teas, milkshakes</li></ul></div>
+ <div><h3>Jane’s cakes</h3><ul><li>Victoria sponge</li><li>Chocolate fudge cake</li><li>Scone with jam and cream</li><li>Cherry bakewell</li><li>Rocky road and brownies</li><li>Gluten free carrot cake</li><li>Vegan banana cake</li></ul></div>
+ <figure><img src="img/gm06.jpg" alt="Hot chocolate with cream and marshmallows"></figure></div></section>
+<section class="leaf tour"><header><h2>Have a look round</h2><p class="hand">Drag along the wall</p></header>
+ <div class="reel"><figure><img src="img/tea.jpg" alt=""><figcaption>China pot, pretty cups</figcaption></figure><figure><img src="img/gm00.jpg" alt=""><figcaption>The old school door</figcaption></figure><figure><img src="img/gm04.jpg" alt=""><figcaption>A bap and something frothy</figcaption></figure><figure><img src="img/gm03.jpg" alt=""><figcaption>Bunting and beams</figcaption></figure><figure><img src="img/gm09.jpg" alt=""><figcaption>The cosy room</figcaption></figure><figure><img src="img/gm02.jpg" alt=""><figcaption>From Hollow Lane</figcaption></figure></div></section>
+<section class="leaf pin"><h2>Good reports, pinned up</h2>
+ <div class="cards"><div class="memo drag">“Love the tea served in a proper china teapot and pretty cups and saucers, and my son gave the milkshake a big thumbs up!”<small>Amanda Hemmings</small></div>
+ <div class="memo drag">“It’s a lovely old village school and much of its character has been retained adding a touch of nostalgia to the visit.”<small>Michael Larner</small></div>
+ <div class="memo drag">“Proper home made food, made with love. Pancakes and bacon, highly recommend.”<small>Josie Onions</small></div>
+ <div class="memo drag">“The staff were so friendly and welcoming. The food and coffee was delicious, with a great range on offer.”<small>Kathryn McFarlane</small></div></div></section>
+<section class="leaf home"><div class="tea"></div><div class="info"><span class="bell">Home time is 3 o’clock</span><h2 class="split">Kettle’s on</h2><ul><li><span>Thursday to Sunday</span><span>10am to 3pm</span></li><li><span>Monday to Wednesday</span><span>Closed</span></li><li><span>Find us</span><span>Hollow Lane, Cheddleton, Leek ST13 7HP</span></li></ul><a href="#">Ring 01538 528942</a></div></section>
+<script src="../fx/fx.js"></script>
+<script>
+(()=>{const L=[...document.querySelectorAll('.leaf')],m=matchMedia('(max-width:820px)');
+L.forEach(l=>{const d=document.createElement('i');d.className='dim';l.appendChild(d)});
+const fit=()=>L.forEach(l=>l.style.top=m.matches?'':Math.min(0,innerHeight-l.offsetHeight)+'px');
+const go=()=>L.forEach((l,i)=>{const n=L[i+1];if(!n)return;const d=l.lastChild;if(m.matches){l.style.transform='';d.style.opacity=0;return}
+const p=Math.min(1,Math.max(0,1-n.getBoundingClientRect().top/innerHeight));l.style.transform=p?`scale(${1-p*.06})`:'';d.style.opacity=p*.55});
+fit();go();addEventListener('resize',()=>{fit();go()});addEventListener('load',fit);addEventListener('scroll',go,{passive:true});
+const r=document.querySelector('.reel');let x=null,s=0;
+if(matchMedia('(pointer:fine)').matches){r.onpointerdown=e=>{x=e.clientX;s=r.scrollLeft;window.__dragged=false};addEventListener('pointermove',e=>{if(x===null)return;if(Math.abs(e.clientX-x)>4)window.__dragged=true;r.scrollLeft=s-(e.clientX-x)});addEventListener('pointerup',()=>x=null)}
+})();
+</script></body></html>
