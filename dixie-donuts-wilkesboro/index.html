@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en"><head><meta name="robots" content="noindex,nofollow"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dixie Donuts | Handmade donuts in Wilkesboro, North Carolina</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Gloock&family=Figtree:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../fx/fx.css">
+<style>
+:root{--cream:#f6eddb;--cocoa:#38211a;--oxide:#97312a;--mint:#b9d0c4;--butter:#e8cf92}
+*{box-sizing:border-box}body{margin:0;background:var(--cocoa);color:var(--cocoa);font-family:Figtree,sans-serif;font-weight:300;font-size:18px;line-height:1.6}
+h1,h2{font-family:Gloock,serif;font-weight:400;margin:0;line-height:1.02}p,figure,blockquote,ul{margin:0;padding:0}
+.tray{position:sticky;top:0;height:100vh;min-height:620px;overflow:hidden;transform-origin:50% 0;box-shadow:0 -24px 60px rgba(30,14,10,.28)}
+.pillbtn{display:inline-block;color:inherit;text-decoration:none;border:1px solid currentColor;border-radius:2px;padding:14px 25px;font-size:12px;font-weight:500;letter-spacing:.17em;text-transform:uppercase}
+
+.lid{background:var(--cream)}
+.lid .edge{position:absolute;left:0;right:0;top:0;display:flex;justify-content:flex-start;gap:34px;align-items:center;padding:30px 5vw;font-size:15px;z-index:5}
+.lid h1{position:absolute;left:5vw;top:21vh;font-size:min(14vw,31vh);color:var(--oxide);z-index:3;line-height:.93;letter-spacing:-.02em}
+.lid .lead{position:absolute;left:5.4vw;bottom:15vh;width:31vw;min-width:330px;font-size:21px}
+.orbit{position:absolute;width:104vh;height:104vh;right:-17vh;top:-2vh;border-radius:50%;animation:spin 80s linear infinite;--rad:41vh}
+.orbit img{position:absolute;left:50%;top:50%;width:23vh;height:23vh;margin:-11.5vh;transform:rotate(calc(var(--n)*36deg)) translateY(calc(var(--rad)*-1));filter:drop-shadow(0 14px 18px rgba(56,33,26,.3))}
+.score{position:absolute;right:35vh;top:50vh;translate:50% -50%;text-align:center;font-size:15px;z-index:2}.score b{display:block;font:400 17vh/1 Gloock,serif;color:var(--cocoa)}
+
+.rack{color:var(--cream)}.rack>img{max-width:none;position:absolute;inset:-6%;width:112%;height:112%;object-fit:cover;translate:calc((var(--mx,.5) - .5)*-34px) calc((var(--my,.5) - .5)*-24px)}.rack::after{content:"";position:absolute;inset:0;background:linear-gradient(75deg,rgba(38,20,15,.9) 12%,rgba(38,20,15,.1) 78%)}
+.rack blockquote{position:absolute;z-index:2;left:6vw;bottom:17vh;width:min(780px,60vw);font:400 clamp(34px,4.1vw,66px)/1.14 Gloock,serif}.rack cite{display:block;font:300 16px Figtree,sans-serif;margin-top:26px}
+
+.case{background:var(--mint);padding:0 6vw;display:grid;grid-template-columns:27vw 1fr;gap:5vw;align-items:center}
+.case h2{font-size:5.6vw;margin-bottom:24px}.shelves{display:grid;gap:3.1vh}
+.shelves h3{font-weight:400;font-size:15px;margin:0 0 1.3vh;padding-bottom:1vh;border-bottom:1px solid rgba(56,33,26,.4)}
+.shelves ul{display:flex;flex-wrap:wrap;gap:10px}.shelves li{list-style:none;background:#241b19;color:#f3efe6;padding:9px 16px 10px;font-size:16px;border-radius:2px;transform-origin:50% -8px;transition:transform .5s cubic-bezier(.3,1.9,.5,1),background .3s;box-shadow:0 5px 12px rgba(40,20,14,.22)}.shelves li:hover{transform:rotate(-5deg) translateY(-4px);background:var(--oxide)}
+
+.dozen{background:var(--butter)}.dozen h2{position:absolute;left:6vw;top:10vh;font-size:5.6vw}.dozen>p{position:absolute;right:6vw;top:12vh;width:26vw}
+.belt{position:absolute;left:0;top:34vh;display:flex;gap:26px;padding:0 6vw;cursor:grab}.belt figure{flex:none;height:48vh;background:var(--cream);padding:12px 12px 0;border-radius:2px;box-shadow:0 20px 40px rgba(80,46,20,.2)}.belt figure:nth-child(even){margin-top:3.4vh}.belt img{height:calc(48vh - 62px);width:auto;max-width:none;display:block;pointer-events:none}.belt figcaption{font-size:15px;line-height:50px}
+
+.fridge{background:var(--oxide);color:var(--cream)}.fridge h2{position:absolute;left:6vw;top:11vh;font-size:6.6vw;width:42vw}.fridge .tally{position:absolute;left:6vw;bottom:15vh;font-size:18px}
+.slip{position:absolute;background:var(--cream);color:var(--cocoa);padding:36px 34px 28px;width:27vw;min-width:310px;box-shadow:0 22px 46px rgba(40,8,6,.34);border-radius:2px;font-size:20px;line-height:1.5}.slip::before{content:"";position:absolute;width:84px;height:24px;left:50%;top:-12px;margin-left:-42px;background:rgba(232,207,146,.82)}.slip span{display:block;font-size:14px;margin-top:20px;color:var(--oxide)}
+.s1{left:49vw;top:9vh;rotate:-2.4deg}.s2{right:4vw;top:35vh;rotate:2deg}.s3{left:41vw;top:56vh;rotate:-1deg}
+
+.sign{background:var(--cream);display:grid;grid-template-columns:50vw 1fr}.sign>img{width:100%;height:100%;object-fit:cover}.sign>div{align-self:center;padding:0 6vw 5vh}.sign h2{font-size:5vw;color:var(--oxide);margin-bottom:26px}
+.times{margin:28px 0 34px;border-top:1px solid rgba(56,33,26,.3)}.times p{display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px solid rgba(56,33,26,.3)}
+@media(max-width:820px){
+ .tray{position:relative;height:auto;min-height:0;box-shadow:none}
+ .lid{height:100svh;min-height:640px}.lid .edge{padding:20px}.lid .edge span{display:none}.lid h1{left:20px;top:88px;font-size:24vw}.lid .lead{left:20px;right:64px;width:auto;min-width:0;top:calc(98px + 46vw);bottom:auto;font-size:18px}
+ .orbit{width:116vw;height:116vw;right:-34vw;top:auto;bottom:-10vw;--rad:45vw}.orbit img{width:27vw;height:27vw;margin:-13.5vw}.score{right:24vw;top:auto;bottom:48vw;translate:50% 50%;font-size:12px;line-height:1.35}.score b{font-size:20vw}
+ .rack{height:92svh}.rack::after{background:linear-gradient(0deg,rgba(38,20,15,.94) 20%,rgba(38,20,15,.05) 82%)}.rack blockquote{left:20px;right:20px;width:auto;bottom:96px;font-size:31px}
+ .case{display:block;padding:80px 20px 90px}.case h2,.dozen h2,.fridge h2,.sign h2{font-size:13.5vw}.shelves{gap:32px;margin-top:40px}
+ .dozen{padding:80px 0 90px}.dozen h2,.dozen>p{position:static;width:auto;margin:0 20px 18px}.belt{position:static;overflow-x:auto;gap:14px;padding:16px 20px;scroll-snap-type:x mandatory}.belt figure{height:auto;margin:0!important;scroll-snap-align:center}.belt img{height:88vw;width:76vw;object-fit:cover}
+ .fridge{padding:80px 20px 96px}.fridge h2,.fridge .tally{position:static;width:auto;margin-bottom:14px}.slip{position:relative;inset:auto;width:auto;min-width:0;margin-top:40px}
+ .sign{display:block}.sign>img{height:104vw;display:block}.sign>div{padding:56px 20px 116px}
+}
+</style></head>
+<body data-book="book.html" data-pvlabel="A preview made for Dixie Donuts">
+<section class="tray lid"><div class="edge"><span>1802 NC-268, Wilkesboro</span><a class="pillbtn" href="tel:+13369214555">(336) 921-4555</a></div>
+<h1>Dixie<br>Donuts</h1><p class="lead">Handmade and fresh daily, from the plain glazed to the apple fritter.</p>
+<div class="orbit"><img src="img/d0.webp" alt="" style="--n:0"><img src="img/d1.webp" alt="" style="--n:1"><img src="img/d2.webp" alt="" style="--n:2"><img src="img/d3.webp" alt="" style="--n:3"><img src="img/d4.webp" alt="" style="--n:4"><img src="img/d5.webp" alt="" style="--n:5"><img src="img/d6.webp" alt="" style="--n:6"><img src="img/d7.webp" alt="" style="--n:7"><img src="img/d8.webp" alt="" style="--n:8"><img src="img/d9.webp" alt="" style="--n:9"></div><div class="score"><b>4.8</b>504 Google reviews</div></section>
+<section class="tray rack"><img src="img/gm02.jpg" alt="Rows of cookie crumb donuts on the rack"><blockquote>“These are handmade and remind me of what donuts are supposed to taste like when I was a kid.”<cite>Jeremy Heemskerk, on Google</cite></blockquote></section>
+<section class="tray case"><div><h2>Read the little tags</h2><p>A look along the glass case. Ask at the counter what came out today.</p></div><div class="shelves">
+<div><h3>Filled</h3><ul><li>Boston</li><li>Lemon</li><li>Raspberry</li><li>Blueberry</li><li>Cherry</li><li>Strawberry Filled</li><li>Chocolate Filled</li><li>Oreo Cream</li></ul></div>
+<div><h3>Piled high</h3><ul><li>Reese's</li><li>M&amp;M</li><li>Oreo</li><li>Snickers</li><li>Almond Joy</li><li>Peanut Butter Delight</li><li>Coconut Cream</li><li>Key Lime</li></ul></div>
+<div><h3>Glazed, spiced and cake</h3><ul><li>Glazed</li><li>Maple Glazed</li><li>Coffee Glaze</li><li>Apple Cinnamon</li><li>Caramel Apple</li><li>French Toast</li><li>Red Velvet</li><li>Blueberry Cake</li><li>Chocolate Fudge</li></ul></div>
+<div><h3>Also here</h3><ul><li>Apple Fritters</li><li>Turnovers</li><li>Cannolis</li><li>Shaved Ice</li><li>Ice Cream</li></ul></div></div></section>
+<section class="tray dozen"><h2>Box up a dozen</h2><p>Mixed, matched, or spelled out for a birthday. And yes, they deliver.</p><div class="belt" id="belt">
+<figure><img src="img/gm04.jpg" alt="An open box of twelve assorted donuts"><figcaption>One of everything</figcaption></figure>
+<figure><img src="img/gm06.jpg" alt="Letter donuts spelling out a birthday message"><figcaption>Happy birthday, in donuts</figcaption></figure>
+<figure><img src="img/gm05.jpg" alt="Candy topped donuts behind chalk name tags"><figcaption>The candy shelf</figcaption></figure>
+<figure><img src="img/gm07.jpg" alt="The full glass donut case"><figcaption>The whole case</figcaption></figure>
+<figure><img src="img/gm00.jpg" alt="The front window painted with donut letters"><figcaption>The front window</figcaption></figure></div></section>
+<section class="tray fridge"><h2>Kind words, stuck up</h2><p class="tally">4.8 stars from 504 Google reviews</p>
+<div class="slip s1 drag">“There is no better place to get donuts in the surrounding area than Dixie donuts!”<span>Jeremy Heemskerk</span></div>
+<div class="slip s2 drag">“The ladies that worked there were so friendly and they gave us really good recommendations on what to try.”<span>Sarah M</span></div>
+<div class="slip s3 drag">“Great service great new building and amazing staff!!!”<span>Jeremy Heemskerk</span></div></section>
+<section class="tray sign"><img src="img/sign.jpg" alt="The Dixie Donut roadside sign with its big chocolate donut"><div><h2>Look for the big donut</h2><p>1802 NC-268<br>Wilkesboro, NC 28697</p><div class="times"><p><span>Tuesday to Sunday</span><span>6:30 am to 7 pm</span></p><p><span>Monday</span><span>Closed</span></p></div><a class="pillbtn" href="tel:+13369214555">Call the shop</a></div></section>
+<script src="../fx/fx.js"></script>
+<script>
+(()=>{const wide=matchMedia('(min-width:821px)'),T=[...document.querySelectorAll('.tray')],b=document.getElementById('belt');
+const slide=()=>T.forEach((t,i)=>{const n=T[i+1];if(!wide.matches||!n){t.style.transform='';t.style.filter='';return}const k=Math.min(1,Math.max(0,1-n.getBoundingClientRect().top/innerHeight));t.style.transform=k?`scale(${1-k*.07})`:'';t.style.filter=k?`brightness(${1-k*.4})`:''});
+addEventListener('scroll',slide,{passive:true});slide();
+let on=0,x0=0,x=0;const put=v=>{x=Math.max(Math.min(0,innerWidth-b.scrollWidth),Math.min(0,v));b.style.transform=`translateX(${x}px)`};
+b.addEventListener('pointerdown',e=>{if(!wide.matches)return;on=1;x0=e.clientX-x;b.setPointerCapture(e.pointerId)});b.addEventListener('pointermove',e=>{if(!on)return;window.__dragged=true;put(e.clientX-x0)});b.addEventListener('pointerup',()=>on=0);})();
+</script></body></html>
