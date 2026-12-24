@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+<head><meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vaughn &amp; Co Bakery and Cafe · Thomaston, Georgia</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;1,6..96,400&family=Figtree:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../fx/fx.css">
+<style>
+:root{--pine:#24403c;--deep:#182b29;--flour:#eef0ea;--block:#c99d6b;--berry:#94293a;--sage:#a9bdb2}
+body{margin:0;background:var(--deep);color:var(--flour);font-family:Figtree,sans-serif;font-weight:300;font-size:17px;line-height:1.65}
+h1,h2,h3,p,blockquote,ol{margin:0;padding:0}
+h1,h2,h3,.bod{font-family:'Bodoni Moda',serif;font-weight:400;line-height:1.02;letter-spacing:-.022em}
+.tag{display:inline-block;border:1px solid;border-radius:3px;padding:13px 22px 12px;font-size:11px;line-height:16px;letter-spacing:.18em;text-transform:uppercase;font-weight:500;color:inherit;text-decoration:none;transition:.35s}
+.tag:hover{letter-spacing:.24em}
+
+.tray{position:sticky;top:0;height:100vh;min-height:660px;overflow:hidden;transform-origin:50% 0}
+.tray>.dim{position:absolute;inset:0;background:#0d1817;opacity:var(--dim,0);pointer-events:none;z-index:50}
+
+#t1{display:grid;grid-template-columns:46% 54%;background:var(--pine)}
+#t1 .txt{padding:0 3vw 0 5vw;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:26px}
+#t1 h1{font-size:clamp(64px,8.7vw,152px);line-height:.88}
+#t1 h1>span{display:block;padding-bottom:.26em;margin-bottom:-.24em}
+#t1 .txt p{max-width:400px;font-size:19px}
+#t1 .pics{position:relative;overflow:hidden}
+#t1 .top{position:absolute;z-index:9;top:28px;left:5vw;right:3vw;display:flex;justify-content:space-between;font-size:14px}
+#t1 .top span+span{color:#fff;text-shadow:0 1px 10px rgba(0,0,0,.6)}
+.dial{position:absolute;z-index:8;left:46%;bottom:11vh;width:158px;height:158px;margin-left:-79px;border-radius:50%;background:var(--flour);color:var(--pine);display:grid;place-items:center;text-align:center;box-shadow:0 14px 44px rgba(0,0,0,.34)}
+.dial:before{content:"";position:absolute;inset:9px;border-radius:50%;background:repeating-conic-gradient(var(--pine) 0 .8deg,transparent .8deg 15deg);-webkit-mask:radial-gradient(circle,transparent 59px,#000 60px);mask:radial-gradient(circle,transparent 59px,#000 60px);animation:spin 40s linear infinite}
+.dial div{position:relative;font-size:11.5px;line-height:1.35}
+.dial b{display:block;font:400 46px/1 'Bodoni Moda',serif;color:var(--berry)}
+
+#t2{background:var(--flour);color:var(--deep);display:flex;flex-direction:column;justify-content:center;gap:34px}
+#t2 .hd{padding:0 5vw;display:flex;justify-content:space-between;align-items:flex-end;gap:40px}
+#t2 h2{font-size:clamp(48px,5.8vw,98px)}
+#t2 .hd p{max-width:330px}
+.rack{display:flex;gap:18px;overflow-x:auto;padding:0 5vw 14px;scrollbar-width:none;cursor:grab}
+.rack::-webkit-scrollbar{display:none}
+.rack figure{margin:0;flex:none;width:var(--w,340px)}
+.rack img{display:block;width:100%;height:49vh;object-fit:cover;border-radius:3px;-webkit-user-drag:none;transition:filter .6s}
+.rack figure:hover img{filter:saturate(1.18) brightness(1.05)}
+.rack figcaption{font:italic 400 21px/1.2 'Bodoni Moda',serif;padding-top:14px}
+
+#t3{background:var(--berry);display:grid;grid-template-columns:1fr 1fr}
+#t3 .see{position:relative;overflow:hidden}
+#t3 .see img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .7s}
+#t3 .see img.now{opacity:1}
+#t3 .list{padding:0 5vw;display:flex;flex-direction:column;justify-content:center}
+#t3 h2{font-size:clamp(42px,4.6vw,78px);margin-bottom:28px}
+#t3 ol{list-style:none}
+#t3 li{padding:15px 0;border-top:1px solid rgba(238,240,234,.28);display:grid;grid-template-columns:1fr 1.15fr;gap:20px;align-items:baseline;transition:padding .4s}
+#t3 li:last-child{border-bottom:1px solid rgba(238,240,234,.28)}
+#t3 li h3{font-size:27px}
+#t3 li p{font-size:15px;line-height:1.5}
+#t3 li:hover,#t3 li.sel{padding-left:18px}
+
+#t4{background:var(--sage);color:var(--deep)}
+#t4 .mid{position:absolute;left:5vw;top:11vh;width:470px}
+#t4 .mid h2{font-size:clamp(46px,5vw,84px);margin-bottom:18px}
+.jar{position:absolute;box-sizing:border-box;width:330px;padding:34px 30px 26px;background:#fffdf7;text-align:center;border-radius:4px;outline:1px solid rgba(36,64,60,.35);outline-offset:-9px;box-shadow:0 12px 30px rgba(24,43,41,.18);rotate:var(--tilt)}
+.jar blockquote{font:400 21px/1.35 'Bodoni Moda',serif}
+.jar p{font-size:13px;margin-top:14px;color:var(--berry)}
+
+#t5{display:grid;grid-template-columns:1.1fr .9fr;background:var(--deep)}
+#t5>img{width:100%;height:100%;object-fit:cover;min-height:0}
+#t5 .go{padding:0 5vw;display:flex;flex-direction:column;justify-content:center;gap:24px;align-items:flex-start}
+#t5 h2{font-size:clamp(46px,5.2vw,86px)}
+#t5 .hrs{width:100%;max-width:400px}
+#t5 .hrs p{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid rgba(169,189,178,.28)}
+
+.marq{background:var(--pine);border-bottom:1px solid rgba(169,189,178,.3);position:absolute;left:0;right:0;bottom:0;z-index:7;padding:14px 0;border-top:1px solid rgba(169,189,178,.3)}
+.marq span{font-size:13px;line-height:18px;text-transform:uppercase;letter-spacing:.2em;margin-right:46px}
+
+@media(max-width:820px){
+ .tray{position:relative;height:auto;min-height:0;transform:none!important}
+ #t1,#t3,#t5{display:block}
+ #t1 .pics{height:56vh}#t1 .txt{padding:44px 20px 96px;gap:20px}#t1 h1{font-size:20vw}
+ #t1 .top{left:20px;right:20px;top:18px;color:#fff;text-shadow:0 1px 10px rgba(0,0,0,.7)}#t1 .top span+span{display:none}
+ .dial{left:auto;right:16px;bottom:auto;top:calc(56vh - 66px);width:124px;height:124px;margin:0}.dial:before{-webkit-mask:radial-gradient(circle,transparent 44px,#000 45px);mask:radial-gradient(circle,transparent 44px,#000 45px)}.dial b{font-size:34px}.dial div{font-size:9.5px}
+ #t2{padding:70px 0}#t2 .hd{display:block;padding:0 20px}#t2 .hd p{margin-top:16px}#t2 h2{font-size:13vw}.rack{padding:0 20px 10px}.rack figure{width:74vw}.rack img{height:88vw}
+ #t3 .see{height:300px}#t3 .list{padding:54px 20px 70px}#t3 h2{font-size:12vw}#t3 li{display:block}#t3 li p{margin-top:6px}
+ #t4{padding:70px 20px;display:grid;grid-template-columns:minmax(0,1fr);gap:18px}#t4 .mid,.jar{position:static;width:auto!important}.jar{rotate:0deg}#t4 .mid h2{font-size:13vw}
+ #t5>img{height:320px}#t5 .go{padding:52px 20px 116px}#t5 h2{font-size:13vw}
+}
+</style>
+</head>
+<body data-book="book.html" data-pvlabel="A preview made for Vaughn &amp; Co Bakery and Cafe">
+
+<section class="tray" id="t1">
+  <div class="top"><span class="bod" style="font-size:22px">Vaughn &amp; Co</span><span>1440 US-19, Thomaston</span></div>
+  <div class="pics" style="order:2"><div class="kb">
+    <img src="img/gm05.jpg" alt="Croissants filled with cream and fresh strawberries">
+    <img src="img/gm07.jpg" alt="Glossy cinnamon rolls fresh from the oven">
+    <img src="img/gm09.jpg" alt="Cream being piped onto a pastry beside a jar of jam">
+  </div></div>
+  <div class="txt">
+    <h1><span class="split">Vaughn</span><span class="split">&amp; Co</span></h1>
+    <p>Scratch-made pastries, fresh jellies, breakfast and lunch from a bakery that started with porch pick-ups and farmers markets.</p>
+    <a class="tag" href="#t3">What we bake</a>
+  </div>
+  <div class="dial"><div><b>4.7</b>on Google</div></div>
+  <div class="marq"><div><span>Strawberry croissants</span><span>Cinnamon rolls</span><span>Peach danish</span><span>Bagel sandwiches</span><span>Fresh jellies</span><span>Cupcakes</span><span>Espresso</span><span>Soups &amp; salads</span><span>Strawberry croissants</span><span>Cinnamon rolls</span><span>Peach danish</span><span>Bagel sandwiches</span><span>Fresh jellies</span><span>Cupcakes</span><span>Espresso</span><span>Soups &amp; salads</span></div></div>
+  <div class="dim"></div>
+</section>
+
+<section class="tray" id="t2">
+  <div class="hd"><h2>On the cooling rack</h2><p>Drag along the trays. The kitchen is open to the room, so you can watch the dough being worked.</p></div>
+  <div class="rack">
+    <figure style="--w:360px"><img src="img/gm01.jpg" alt="Tarts topped with strawberries, blackberries and blueberries"><figcaption>Berry cream cups</figcaption></figure>
+    <figure style="--w:440px"><img src="img/gm00.jpg" alt="Counter with chocolate croissants and red velvet cinnamon rolls"><figcaption>Chocolate croissants, red velvet cinnamon rolls</figcaption></figure>
+    <figure style="--w:480px"><img src="img/gm07.jpg" alt="Cinnamon rolls"><figcaption>Cinnamon rolls</figcaption></figure>
+    <figure style="--w:520px"><img src="img/gm06.jpg" alt="Trays of frosted brownies and bars"><figcaption>Frosted brownies and bars</figcaption></figure>
+    <figure style="--w:480px"><img src="img/gm04.jpg" alt="Cupcakes with peppermint striped toppers"><figcaption>Cupcakes, dressed for the season</figcaption></figure>
+    <figure style="--w:340px"><img src="img/gm02.jpg" alt="Two iced coffees in Vaughn and Co cups"><figcaption>Iced coffee, bakery cup</figcaption></figure>
+  </div>
+  <div class="dim"></div>
+</section>
+
+<section class="tray" id="t3">
+  <div class="see"><img class="now" src="img/gm05.jpg" alt="Strawberry cream croissants"><img src="img/gm00.jpg" alt="Pastry counter"><img src="img/gm08.jpg" alt="Pasta salad with a pickle"><img src="img/gm02.jpg" alt="Iced coffees"></div>
+  <div class="list"><h2>From scratch, all day long</h2><ol>
+    <li data-n="0" class="sel"><h3>Pastry</h3><p>Croissants, danishes, cinnamon rolls, donuts</p></li>
+    <li data-n="1"><h3>Bakery case</h3><p>Cakes, breads, cupcakes, cookies, brownies</p></li>
+    <li data-n="2"><h3>Lunch</h3><p>Bagel sandwiches, wraps, soups, salads and weekly menus</p></li>
+    <li data-n="3"><h3>Coffee &amp; tea</h3><p>Espresso drinks, iced coffee, a tea selection</p></li>
+    <li data-n="1"><h3>To take home</h3><p>Fresh-made jellies and frozen casseroles</p></li>
+  </ol></div>
+  <div class="dim"></div>
+</section>
+
+<section class="tray" id="t4">
+  <div class="mid"><h2>Labeled with love</h2><p>4.7 stars from 78 Google reviews, in the words of the people who left them.</p></div>
+  <div class="jar" style="left:5vw;bottom:13vh;--tilt:-2.5deg"><blockquote>&ldquo;Our ham and cheese croissants were amazing.&rdquo;</blockquote><p>Keith Kalbfleisch</p></div>
+  <div class="jar" style="left:37vw;top:44vh;--tilt:2deg"><blockquote>&ldquo;Definitely get the peach danish.&rdquo;</blockquote><p>Allison Sudlow</p></div>
+  <div class="jar" style="right:5vw;top:9vh;width:400px;--tilt:1.5deg"><blockquote>&ldquo;Very charming environment! It's a Real Café in a small quaint town.&rdquo;</blockquote><p>LaRaven Gordon</p></div>
+  <div class="jar" style="right:6vw;bottom:12vh;width:370px;--tilt:-1.5deg"><blockquote>&ldquo;We highly recommend trying all of the food and pastries. Everything is delicious!&rdquo;</blockquote><p>Cheryl Bauman</p></div>
+  <div class="dim"></div>
+</section>
+
+<section class="tray" id="t5">
+  <img src="img/gm03.jpg" alt="Inside the bakery with its dark green counter, pastry case and wood floor">
+  <div class="go"><h2>Come by while it's warm</h2>
+    <p>1440 US-19, Thomaston, GA 30286<br>(706) 646-2515</p>
+    <div class="hrs"><p><span>Monday to Friday</span><span>6:30 am to 6 pm</span></p><p><span>Saturday</span><span>7 am to 2 pm</span></p><p><span>Sunday</span><span>Closed</span></p></div>
+    <a class="tag" href="tel:+17066462515">Call the bakery</a></div>
+</section>
+
+<script src="../fx/fx.js"></script>
+<script>
+const trays=[...document.querySelectorAll('.tray')],small=matchMedia('(max-width:820px)');
+function lay(){trays.forEach((t,i)=>{const n=trays[i+1];if(!n)return;if(small.matches){t.style.transform='';t.style.setProperty('--dim',0);return}
+ const p=Math.min(1,Math.max(0,1-n.getBoundingClientRect().top/innerHeight));t.style.transform=`scale(${1-p*.07})`;t.style.setProperty('--dim',(p*.55).toFixed(2))})}
+addEventListener('scroll',lay,{passive:true});addEventListener('resize',lay);lay();
+const pics=document.querySelectorAll('#t3 .see img'),rows=document.querySelectorAll('#t3 li');
+rows.forEach(r=>r.addEventListener('mouseenter',()=>{rows.forEach(x=>x.classList.toggle('sel',x===r));pics.forEach((q,i)=>q.classList.toggle('now',i==r.dataset.n))}));
+const rk=document.querySelector('.rack');let on=0,x0,s0;
+rk.addEventListener('mousedown',e=>{on=1;x0=e.clientX;s0=rk.scrollLeft;e.preventDefault()});
+addEventListener('mousemove',e=>{if(on){rk.scrollLeft=s0-(e.clientX-x0);if(Math.abs(e.clientX-x0)>6)window.__dragged=true}});addEventListener('mouseup',()=>on=0);
+</script>
+</body>
+</html>
