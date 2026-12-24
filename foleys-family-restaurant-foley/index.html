@@ -1,0 +1,102 @@
+<!doctype html><html lang="en"><head><meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Foley's Family Restaurant · Foley, Minnesota</title>
+<link href="https://fonts.googleapis.com/css2?family=Goudy+Bookletter+1911&family=Karla:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../fx/fx.css">
+<style>
+:root{--umber:#2c2018;--sign:#f1e1cb;--paper:#faf5ec;--roof:#3b5b4c;--copper:#a96a3c}
+*{box-sizing:border-box;padding:0;margin:0}
+body{background:var(--paper);color:var(--umber);font-family:Karla,sans-serif;font-weight:300;font-size:17.5px;line-height:1.7}
+a{text-decoration:none;color:inherit}img{display:block;object-fit:cover}
+h1,h2,h3,.gd{font-family:"Goudy Bookletter 1911",serif;font-weight:400;line-height:1.03}
+.sm{font-size:12px;font-weight:500;text-transform:uppercase;letter-spacing:.22em}
+
+.front{height:100vh;min-height:660px;position:relative;background:var(--umber);color:var(--sign);overflow:hidden}
+.front .shade{position:absolute;inset:0;background:radial-gradient(120% 90% at 50% 45%,rgba(44,32,24,.3),rgba(30,20,14,.86))}
+.front .row1{position:absolute;z-index:3;top:30px;left:48px;right:48px;display:flex;justify-content:space-between}
+.front .mid{position:absolute;z-index:3;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding-bottom:40px}
+.front h1{font-size:min(19.5vw,38vh);letter-spacing:-.03em;line-height:.86}
+.front .fam{display:flex;align-items:center;gap:26px;margin-top:5vw;font-size:15px;letter-spacing:.42em}
+.front .fam i{width:9vw;height:1px;background:var(--sign);opacity:.6}
+.cutlery{width:150px;margin-bottom:12px}.cutlery path{fill:none;stroke:var(--sign);stroke-width:1.3;stroke-linecap:round}
+.cutlery .f{animation:lay 1.8s .3s both cubic-bezier(.2,.8,.2,1)}.cutlery .s{animation:lay2 1.8s .3s both cubic-bezier(.2,.8,.2,1)}
+@keyframes lay{from{transform:translateX(-70px);opacity:0}}@keyframes lay2{from{transform:translateX(70px);opacity:0}}
+.front .foot1{position:absolute;z-index:3;left:48px;right:48px;bottom:38px;display:flex;justify-content:space-between;align-items:end}
+.front .foot1 p{max-width:300px;line-height:1.55}
+
+.ribbon{background:var(--paper);padding:14px 0;border-bottom:1px solid rgba(44,32,24,.18);line-height:1.4;font-size:13px;letter-spacing:.2em;text-transform:uppercase;font-weight:300}
+.ribbon em{font-style:normal;padding:0 28px;border-right:1px solid rgba(44,32,24,.25)}
+
+.walk{position:relative;height:2080px;overflow:hidden}
+.walk .big{position:absolute;font:400 14vw/.9 "Goudy Bookletter 1911",serif;letter-spacing:-.04em;white-space:nowrap}
+.walk figure{position:absolute;overflow:hidden;border-radius:2px;z-index:2}.walk figure img{width:100%;height:100%;transition:transform 1.5s ease}.walk figure:hover img{transform:scale(1.05)}
+.b1{left:3vw;top:130px;color:var(--roof);z-index:3}.b2{right:4vw;top:930px;z-index:3;color:var(--copper)}.b3{left:3vw;top:1730px;z-index:3;color:var(--roof)}
+.a1{right:6vw;top:300px;width:40vw;height:31vw}.a2{left:8vw;top:430px;width:27vw;height:32vw}.a3{right:22vw;top:1130px;width:30vw;height:36vw}.a4{left:13vw;top:1270px;width:22vw;height:25vw}
+.walk .note{position:absolute;right:5vw;top:1420px;width:14.5vw;min-width:200px;z-index:4;font-size:16px}
+.walk .note2{position:absolute;right:6vw;top:1780px;width:350px}
+
+.board{background:var(--sign);padding:0 48px 150px}
+.hang{height:380px;position:relative;margin:0 auto 70px;width:min(660px,80vw);transform-origin:50% -60px;transform:rotate(calc((var(--mx,.5) - .5)*5deg));transition:transform 1.2s cubic-bezier(.3,1.8,.5,1)}
+.hang:before,.hang:after{content:"";position:absolute;top:0;width:1px;height:96px;background:var(--umber)}.hang:before{left:14%}.hang:after{right:14%}
+.hang img{position:absolute;top:96px;width:100%;box-shadow:0 26px 50px rgba(44,32,24,.22)}
+.threes{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid rgba(44,32,24,.3)}
+.threes>div{padding:44px 38px 0}.threes>div+div{border-left:1px solid rgba(44,32,24,.3)}.threes>div:first-child{padding-left:0}.threes>div:last-child{padding-right:0}
+.threes h2{font-size:clamp(46px,4.8vw,82px);color:var(--roof);margin:8px 0 28px}.threes .sm{color:var(--copper)}
+.threes li{list-style:none;padding:14px 0;border-bottom:1px solid rgba(44,32,24,.16);transition:padding .35s,color .35s}.threes li:hover{padding-left:12px;color:var(--copper)}
+.threes li b{display:block;font:400 25px/1.2 "Goudy Bookletter 1911",serif}.threes li small{font-size:15px;line-height:1.45;display:block;opacity:.8}
+
+.yard{position:relative;height:120vh;overflow:hidden}.yard img{width:100%;height:125%;position:absolute;top:-10%;object-position:50% 70%}
+.yard h2{position:absolute;left:0;right:0;top:13vh;text-align:center;color:#fff;font-size:clamp(64px,11.4vw,196px);letter-spacing:-.03em;text-shadow:0 4px 60px rgba(16,40,70,.35)}
+
+.voices{background:var(--roof);color:var(--sign)}.voices .hs-track{gap:0;align-items:center}
+.voices .v0{flex:0 0 38vw}.voices .v0 h2{font-size:clamp(60px,7.4vw,126px)}.voices .v0 p{margin-top:22px}
+.voices .v{flex:0 0 auto;width:36vw;padding:0 5vw 0 0}.voices .v p{font:400 clamp(28px,2.7vw,44px)/1.2 "Goudy Bookletter 1911",serif}.voices .v .sm{display:block;margin-top:28px;padding-top:18px;border-top:1px solid rgba(241,225,203,.4);width:120px}
+
+.door{position:relative;min-height:100vh;display:flex;align-items:center;padding:100px 48px 130px;background:var(--umber)}
+.door>img{position:absolute;right:0;top:0;width:58%;height:100%;object-position:50% 40%}
+.door .glass{position:relative;width:min(620px,100%);padding:58px 54px;color:var(--sign);background:rgba(44,32,24,.8);border-color:rgba(241,225,203,.3)}
+.door h2{font-size:78px;margin-bottom:30px}.door p{padding:15px 0;border-top:1px solid rgba(241,225,203,.22);display:grid;grid-template-columns:110px 1fr}.door p .sm{padding-top:5px;opacity:.75}
+.door .tap{display:inline-block;margin-top:26px;padding:16px 32px;border:1px solid var(--sign);transition:.3s}.door .tap:hover{background:var(--sign);color:var(--umber)}
+
+@media(max-width:820px){
+ .front{height:100svh}.front .row1{left:20px;right:20px;top:26px}.front .row1 span:nth-child(2){display:none}
+ .front h1{font-size:29vw}.front .fam{letter-spacing:.24em;font-size:12px;gap:14px}.front .fam i{width:24px}.cutlery{width:120px}
+ .front .foot1{left:20px;right:20px;bottom:86px;display:block}.front .foot1 p{max-width:none}.front .foot1 .sm{display:block;margin-top:12px}
+ .walk{height:auto;padding:76px 20px;display:flex;flex-direction:column;gap:18px}.walk .big,.walk figure,.walk .note,.walk .note2{position:static;width:100%}.walk .big{font-size:21vw;margin-top:14px}.walk figure{height:86vw}
+ .board{padding:0 20px 80px}.hang{width:88vw;height:300px;margin-bottom:10px}
+ .threes{display:block}.threes>div{padding:38px 0 12px!important;border-left:0!important}.threes h2{font-size:52px;margin-bottom:14px}
+ .yard{height:78vh}.yard h2{font-size:18vw;top:9vh}
+ .voices .hs-track{scroll-padding-left:20px}.voices .v0 h2{font-size:56px}.voices .v{padding:0 14px 0 0;width:auto}.voices .v p{font-size:29px}
+ .door{display:block;padding:0 0 100px;min-height:0}.door>img{position:static;width:100%;height:88vw}.door .glass{padding:46px 20px 0;border:0;background:none;backdrop-filter:none;-webkit-backdrop-filter:none}.door h2{font-size:58px}.door p{grid-template-columns:86px 1fr}
+}
+</style></head>
+<body data-book="book.html" data-pvlabel="A preview made for Foley's Family Restaurant">
+<section class="front"><div class="kb"><img src="img/gm08.jpg" alt="Bacon burger with melted white cheese and barbecue sauce"><img src="img/gm09.jpg" alt="Marble rye sandwich with fries"><img src="img/gm06.jpg" alt="Eggs, bacon, sausage and hash browns"></div><div class="shade"></div>
+<div class="row1 sm"><span>Foley, Minnesota</span><span>Breakfast &nbsp;·&nbsp; Lunch &nbsp;·&nbsp; Dinner</span><span>(320) 818-1188</span></div>
+<div class="mid"><svg class="cutlery" viewBox="0 0 150 46"><g class="s"><path d="M8 12C8 4 34 2 44 12C34 22 8 20 8 12ZM44 12H140"/></g><g class="f"><path d="M142 36C142 30 118 28 108 35M142 41C130 45 116 44 108 37M142 38.500H116M108 36H10"/></g></svg><h1>Foley's</h1><div class="fam"><i></i>FAMILY RESTAURANT<i></i></div></div>
+<div class="foot1"><p>Eggs any style in the morning, hot beef and walleye by supper. Dine in or carry out.</p><span class="sm">4.8 stars · 200 Google reviews</span></div></section>
+<div class="ribbon marq"><div><em>Biscuits &amp; gravy</em><em>Country skillet</em><em>Hot roast beef</em><em>Walleye dinner</em><em>Fried chicken</em><em>Waffles &amp; strawberries</em><em>Shakes &amp; malts</em><em>Chicken Alfredo</em><em>Biscuits &amp; gravy</em><em>Country skillet</em><em>Hot roast beef</em><em>Walleye dinner</em><em>Fried chicken</em><em>Waffles &amp; strawberries</em><em>Shakes &amp; malts</em><em>Chicken Alfredo</em></div></div>
+
+<section class="walk"><div class="big b1" data-speed="-.04">Sit down,</div>
+<figure class="a1" data-speed=".05"><img src="img/gm02.jpg" alt="Bacon cheeseburger and fries"></figure><figure class="a2" data-speed=".09"><img src="img/gm06.jpg" alt="Breakfast plate with bacon, sausage, eggs and hash browns"></figure>
+<div class="big b2" data-speed="-.05">stay a while,</div>
+<figure class="a3" data-speed=".04"><img src="img/gm07.jpg" alt="Pancakes with a sausage patty"></figure><figure class="a4" data-speed=".08"><img src="img/gm01.jpg" alt="Patio table with umbrella"></figure>
+<p class="note" data-reveal>Pancakes in the morning, or a table out on the patio when Minnesota allows it.</p>
+<div class="big b3" data-speed="-.03">have a malt</div><p class="note2" data-reveal>Vanilla, chocolate or strawberry. Shakes and malts are on the menu right next to the coffee.</p></section>
+
+<section class="board" id="menu"><div class="hang"><img src="img/gm03.jpg" alt="Foley's Family Restaurant sign, 320 818 1188"></div>
+<div class="threes hoverlist"><div><span class="sm">From 7 AM</span><h2>Breakfast</h2><ul>
+<li data-img="img/gm06.jpg"><b>Two Eggs, Meat &amp; Hash Browns</b><small>Bacon, sausage links, patties or ham</small></li><li><b>Country Skillet</b><small>Bacon, sausage, ham, onion, peppers, cheese, two eggs</small></li><li><b>Mushroom &amp; Swiss Omelet</b><small>Three eggs, hash browns, toast or pancakes</small></li><li><b>The Sunrise Special</b><small>Half order of biscuits and gravy, hash browns, two eggs</small></li><li data-img="img/gm07.jpg"><b>Pancakes &amp; French Toast</b><small>One or two, with or without meat</small></li></ul></div>
+<div><span class="sm">Served with soup</span><h2>Salads &amp; pasta</h2><ul><li><b>Taco Salad</b><small>Lettuce, cheese, tomatoes, beef or chicken</small></li><li><b>Chef's Salad</b><small>Ham, turkey, cheese, hard boiled egg</small></li><li><b>Crispy Chicken Salad</b><small>Onions, green peppers, tomatoes, cucumbers</small></li><li><b>Chicken Alfredo</b><small>Soup or salad, garlic toast</small></li><li><b>Chicken Parmesan</b><small>Soup or salad, garlic toast</small></li></ul></div>
+<div><span class="sm">Until 9 PM</span><h2>Dinners</h2><ul><li><b>Hot Roast Beef</b><small>Choice of potatoes, gravy, soup or salad</small></li><li><b>Walleye Dinner</b><small>Or cod, if you would rather</small></li><li><b>Fried Chicken</b><small>A quarter or a half</small></li><li><b>Country Fried Steak</b><small>With country gravy</small></li><li><b>Shakes &amp; Malts</b><small>Vanilla, chocolate and strawberry</small></li></ul></div></div></section>
+
+<section class="yard"><img data-speed=".06" src="img/gm04.jpg" alt="Foley's under a blue sky, green roof and fieldstone"><h2>Under the green roof</h2></section>
+
+<section class="hs voices" id="voices"><div class="hs-sticky"><div class="hs-track"><div class="v0"><h2>Foley talks</h2><p>4.8 stars across 200 Google reviews.</p></div>
+<div class="v"><p>“My husband had the fried chicken, I kept stealing bites. It was the best I have had since my grandma's!!!”</p><span class="sm">Tracy</span></div>
+<div class="v"><p>“I can honestly say I do not have a favorite meal, everything is good!”</p><span class="sm">Deb</span></div>
+<div class="v"><p>“Really great food and good service in a friendly environment.”</p><span class="sm">Bob</span></div>
+<div class="v"><p>“I also liked the classic small-town diner atmosphere...”</p><span class="sm">Fred</span></div></div></div></section>
+
+<section class="door" id="visit"><img src="img/gm00.jpg" alt="Front door with fieldstone and the hanging sign"><div class="glass"><h2>Come on in</h2><p><span class="sm">Find us</span><span>220 1st Ave W, Foley, MN 56329</span></p><p><span class="sm">Open</span><span>Every day, 7 AM to 9 PM</span></p><p><span class="sm">Call</span><span>(320) 818-1188</span></p><a class="tap sm" href="#">Start a carry out order</a></div></section>
+<script src="../fx/fx.js"></script></body></html>
