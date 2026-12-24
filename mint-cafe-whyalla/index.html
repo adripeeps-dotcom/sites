@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en-AU"><head><meta name="robots" content="noindex,nofollow"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mint Café, Whyalla</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,900;1,8..60,300;1,8..60,400&family=Outfit:wght@300;400;500&family=Caveat:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../fx/fx.css">
+<style>
+:root{--gum:#1d4438;--leafy:#a9d3bf;--slate:#272b2c;--oak:#9b6240;--chalk:#f4f2eb;--crema:#d9b98e}
+*{box-sizing:border-box}
+body{margin:0;background:var(--chalk);color:var(--slate);font:300 18px/1.7 Outfit,sans-serif}
+h1,h2,h3,p,figure,blockquote,ul{margin:0;padding:0}
+.hv{font-family:'Source Serif 4',serif;font-weight:900;letter-spacing:-.035em;line-height:.9}
+.it{font-family:'Source Serif 4',serif;font-style:italic;font-weight:300}
+.tag{font-size:12.5px;letter-spacing:.2em;text-transform:uppercase;font-weight:400}
+
+.open{position:relative;height:100vh;min-height:720px;background:var(--gum);color:var(--chalk);overflow:clip}
+.open>.lines{position:absolute;inset:0;width:100%;height:100%;stroke:var(--leafy);stroke-width:1;opacity:.24;fill:none}
+.halo{position:absolute;left:0;top:0;width:620px;height:620px;margin:-310px;border-radius:50%;background:radial-gradient(circle,rgba(169,211,191,.33),transparent 68%);transform:translate(var(--cx,38vw),var(--cy,42vh));pointer-events:none}
+.where{position:absolute;left:4.5vw;top:40px;z-index:3}
+.platter{position:absolute;z-index:1;width:min(84vh,56vw);aspect-ratio:1;right:-9vw;top:8vh}
+.platter img{width:100%;height:100%;border-radius:50%;object-fit:cover;animation:spin 90s linear infinite;box-shadow:0 40px 90px rgba(7,24,18,.5)}
+.platter:after{content:'';position:absolute;inset:-26px;border:1px solid rgba(169,211,191,.45);border-radius:50%}
+.open h1{position:absolute;z-index:2;left:3.6vw;top:15vh;font-size:min(29vw,56vh);line-height:.95;padding:0 .06em .06em 0;margin:0}
+.open .sub{position:absolute;z-index:3;left:4.6vw;bottom:112px;font-size:clamp(24px,2.35vw,36px);line-height:1.28;max-width:16em}
+.note{position:absolute;z-index:3;right:4vw;bottom:96px;width:290px;padding:24px 26px;border-radius:4px;background:rgba(24,52,43,.72);font-size:16px;line-height:1.55}
+.note b{display:block;font-weight:400;color:var(--leafy);margin-bottom:6px}
+.seal{position:absolute;z-index:4;right:44vw;top:62vh;width:148px;height:148px;display:grid;place-items:center;background:var(--chalk);color:var(--gum);border-radius:50%}
+.seal svg{position:absolute;inset:0;animation:spin 26s linear infinite}
+.seal strong{font:900 40px/1 'Source Serif 4',serif;letter-spacing:-.03em}
+
+.tape{border-block:1px solid rgba(39,43,44,.22);padding:13px 0;font-size:13px;letter-spacing:.19em;text-transform:uppercase;line-height:1.4}
+.tape span{padding:0 30px}
+
+.lawn{padding:130px 4.5vw 120px;display:grid;grid-template-columns:7fr 5fr;gap:70px 6vw;align-items:end}
+.lawn h2{font-size:clamp(60px,9.4vw,164px);color:var(--gum)}.lawn h2 em{font-style:normal;color:var(--oak)}
+.lawn blockquote{font-size:clamp(23px,2.05vw,32px);line-height:1.38}
+.lawn blockquote cite{display:block;margin-top:20px;font-style:normal;font-family:Outfit,sans-serif}
+.lawn figure{height:64vh;overflow:hidden;border-radius:3px}.lawn figure img{width:100%;height:100%;object-fit:cover}
+
+.cupbar{background:var(--slate);color:var(--chalk);display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:5vw;padding:110px 4.5vw}
+.cup{position:relative;width:min(38vw,560px);aspect-ratio:1;justify-self:center;border-radius:50%;background:#ece8df;box-shadow:0 40px 80px rgba(0,0,0,.42),inset 0 0 0 1px #fff}
+.cup:before{content:'';position:absolute;inset:7%;border-radius:50%;background:radial-gradient(circle at 46% 42%,#faeedb 0 38%,#e3c193 62%,#a9703f 84%,#74421f)}
+.cup:after{content:'';position:absolute;right:-13%;top:39%;width:19%;height:22%;border:20px solid #ece8df;border-left:0;border-radius:0 90px 90px 0;z-index:-1}
+.cup{isolation:isolate}
+.cup span{position:absolute;inset:0;display:grid;place-items:center;font:500 clamp(54px,8vw,124px)/1 Caveat,cursive;color:#54290f;transform:rotate(-8deg);clip-path:inset(0 100% 0 0);opacity:0;padding:0 8%;text-align:center}
+.cup span.w{opacity:1;clip-path:inset(0 0 0 0);transition:clip-path 1.5s cubic-bezier(.5,.1,.3,1)}
+.cupbar h2{font-size:clamp(48px,5.6vw,98px)}.cupbar p{max-width:29em;margin-top:26px}
+.pair{display:flex;gap:18px;margin-top:38px}.pair img{width:47%;max-width:250px;height:210px;object-fit:cover;border-radius:3px}
+
+.board{padding:120px 4.5vw;background:var(--leafy);color:var(--gum)}
+.board header{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:54px}
+.board h2{font-size:clamp(56px,8vw,140px)}
+.grps{display:grid;grid-template-columns:repeat(3,1fr);gap:0 4vw}
+.grps h3{font:italic 300 32px/1.2 'Source Serif 4',serif;padding-bottom:16px;border-bottom:1px solid var(--gum)}
+.grps li{list-style:none;padding:13px 0;border-bottom:1px solid rgba(29,68,56,.25);font-size:19px;font-weight:400;line-height:1.35;transition:padding .35s}
+.grps li small{display:block;font-size:15px;font-weight:300}
+@media(hover:hover){.grps li:hover{padding-left:14px}}
+
+.snaps{display:grid;grid-template-columns:5fr 4fr 6fr;grid-template-rows:38vh 34vh;gap:14px;padding:14px}
+.snaps figure{overflow:hidden;position:relative;border-radius:3px}.snaps img{width:100%;height:100%;object-fit:cover;transition:transform 1.3s}
+.snaps figure:hover img{transform:scale(1.05)}
+.snaps figure:nth-child(1){grid-row:1/3}.snaps figure:nth-child(4){grid-column:2/4}
+
+.said{background:var(--chalk)}.said .hs-track{align-items:stretch}
+.score{width:480px;flex:none;align-self:center;color:var(--gum)}.score .hv{font-size:230px}
+.slip{width:470px;flex:none;min-height:min(54vh,470px);padding:44px 40px;background:#fff;border:1px solid rgba(29,68,56,.2);border-radius:3px;display:flex;flex-direction:column;justify-content:space-between;gap:30px;box-shadow:0 22px 50px rgba(29,68,56,.08)}
+.slip p{font-size:30px;line-height:1.34}.slip .tag{color:var(--oak)}
+
+.drop{display:grid;grid-template-columns:1fr 1fr;background:var(--gum);color:var(--chalk);min-height:100vh}
+.drop>img{width:100%;height:100%;object-fit:cover;min-height:0;max-height:110vh}
+.drop>div{padding:90px 5vw 130px;align-self:center}
+.drop h2{font-size:clamp(54px,6.6vw,114px);margin-bottom:38px}
+.row{display:flex;justify-content:space-between;gap:22px;border-top:1px solid rgba(169,211,191,.35);padding:15px 0}.row span:last-child{text-align:right}.row span:first-child{white-space:nowrap;color:var(--leafy)}
+.ring{display:inline-block;margin-top:30px;padding:16px 32px;border:1px solid var(--leafy);color:var(--chalk);text-decoration:none;border-radius:2px}
+
+@media(max-width:820px){
+.open{height:100svh;min-height:680px}.platter{width:70vw;right:-14vw;top:58px}.platter:after{inset:-14px}
+.where{left:22px;top:26px}.open h1{left:16px;top:auto;bottom:228px;font-size:39vw}
+.open .sub{left:22px;right:22px;bottom:150px;font-size:22px}.note{left:22px;right:auto;bottom:80px;width:auto;padding:0;background:none;border:0;backdrop-filter:none;-webkit-backdrop-filter:none;font-size:15px}
+.seal{right:auto;left:20px;top:88px;width:112px;height:112px}.seal strong{font-size:31px}
+.lawn{grid-template-columns:minmax(0,1fr);padding:78px 22px;gap:36px}.lawn h2{font-size:19vw}.lawn figure{height:74vw}
+.cupbar{grid-template-columns:minmax(0,1fr);padding:76px 22px;gap:52px}.cup{width:76vw}.cup span{font-size:18vw}.cup:after{border-width:13px}.pair img{height:150px}
+.board{padding:76px 22px}.board header{display:block;margin-bottom:34px}.board h2{font-size:20vw}.board header p{margin-top:16px}.grps{grid-template-columns:minmax(0,1fr);gap:44px}
+.snaps{grid-template-columns:1fr 1fr;grid-template-rows:auto}.snaps figure:nth-child(n){grid-row:auto;grid-column:auto;height:52vw}.snaps figure:nth-child(1),.snaps figure:nth-child(4){grid-column:1/3;height:74vw}
+.slip{padding:32px 26px}.slip p{font-size:24px}.score .hv{font-size:140px}
+.drop{grid-template-columns:minmax(0,1fr)}.drop>img{height:92vw}.drop>div{padding:64px 22px 120px}}
+</style></head>
+<body data-book="book.html" data-pvlabel="A preview made for Mint Café">
+<section class="open"><svg class="lines" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice"><path d="M0 210 430 0M430 0 610 900M0 640 1440 120M250 900 1120 0M760 0 1440 610M0 330 900 900M980 900 1440 340"/></svg><div class="halo"></div>
+<p class="where tag">Nicolson Avenue, Whyalla Norrie</p>
+<div class="platter"><img src="img/plate.jpg" alt="Big breakfast at Mint Café with eggs, bacon, hash browns and tomatoes"></div>
+<div class="seal"><svg viewBox="0 0 148 148"><defs><path id="ov" d="M74 74m-58 0a58 58 0 1 1 116 0a58 58 0 1 1-116 0"/></defs><text fill="#1d4438" font-size="11" font-family="Outfit" textLength="358"><textPath href="#ov">191 GOOGLE REVIEWS · MINT CAFÉ WHYALLA ·</textPath></text></svg><strong>4.6</strong></div>
+<h1 class="hv split foodtext" data-food="img/gm01.jpg" style="--foodsize:820px">Mint</h1>
+<p class="it sub">Big breakfasts, fresh lunches and a message on your coffee.</p>
+<div class="note glass"><b>Monday to Friday</b>7.30am to 4pm</div></section>
+<div class="marq tape"><div><span>Eggs Benedict</span><span>Whyalla whiting</span><span>Lemon curd cheesecake</span><span>The Big Smash</span><span>Choc banana smoothie</span><span>Lemon pepper calamari</span><span>Club sandwich</span><span>Eggs Benedict</span><span>Whyalla whiting</span><span>Lemon curd cheesecake</span><span>The Big Smash</span><span>Choc banana smoothie</span><span>Lemon pepper calamari</span><span>Club sandwich</span></div></div>
+<section class="lawn"><h2 class="hv">Take the rug, <em>find the grass</em></h2>
+<blockquote class="it">“They even provided rugs and pillows for outdoor sitting as there is a big grass area outside at the back. What a wonderful idea!”<cite class="tag">Jiexi Wu, Google review</cite></blockquote>
+<figure data-reveal><img src="img/gm05.jpg" alt="The big lawn behind the café"></figure><figure data-reveal><img src="img/gm00.jpg" alt="Inside Mint Café, with the cushions stacked and ready"></figure></section>
+<section class="cupbar"><div class="cup"><span>thank you</span><span>shine</span><span>Whyalla</span><span>hello</span></div>
+<div><h2 class="hv">Your coffee has something to say</h2><p>Watch the cup when it lands on the table. There may be a word waiting for you in the foam, written in chocolate.</p><div class="pair"><img src="img/gm04.jpg" alt="Cappuccino with the word Shine in the foam"><img src="img/gm01.jpg" alt="Cappuccino reading thank you, beside a granola bowl"></div></div></section>
+<section class="board"><header><h2 class="hv">On the board</h2><p class="it" style="font-size:25px;line-height:1.35">A few favourites from above the counter</p></header>
+<div class="grps"><div><h3>Morning</h3><ul><li>Mint Breakfast</li><li>Eggs Benedict</li><li>Smashed avocado</li><li>The Big Smash</li><li>Mint breaky roll</li><li>Vegetarian quiche</li></ul></div>
+<div><h3>Midday</h3><ul><li>Whyalla whiting</li><li>Lemon pepper calamari</li><li>Mint seafood board</li><li>Marinated lamb steaks</li><li>Pumpkin and spinach arancini</li><li>Club sandwich and chips</li></ul></div>
+<div><h3>Something sweet</h3><ul><li>Baked lemon curd cheesecake</li><li>Milkshakes<small>Banana, strawberry, lime, choc caramel</small></li><li>Smoothies<small>Berry Blitz, Super Green, Choc Banana</small></li><li>Flat white, mocha, chai</li><li>Babycinos for the little ones</li></ul></div></div></section>
+<section class="snaps"><figure><img src="img/gm07.jpg" alt="Burger and chips"></figure><figure><img src="img/gm08.jpg" alt="Baked lemon curd cheesecake"></figure><figure><img src="img/gm03.jpg" alt="Poached eggs with salmon and bacon on toast"></figure><figure><img src="img/gm09.jpg" alt="The mint tiled counter and menu board"></figure></section>
+<section class="hs said"><div class="hs-sticky"><div class="hs-track"><div class="score"><div class="hv">4.6</div><p class="tag">from 191 Google reviews</p></div>
+<div class="slip"><p class="it">“Staff looked after us during a busy period, food was amazing. Coffee is great.”</p><span class="tag">Ben Morris</span></div>
+<div class="slip"><p class="it">“Gorgeous little place ... At the back there are tables that get morning sun and not as much wind as out the front.”</p><span class="tag">Nim Ja</span></div>
+<div class="slip"><p class="it">“I had Mint Breakfast, it had a big serve and everything in the plate was yummy.”</p><span class="tag">Jiexi Wu</span></div>
+<div class="slip"><p class="it">“... staff were happy and made you feel like your special, definitely going back ...”</p><span class="tag">Neil Humphries</span></div>
+<div class="slip"><p class="it">“Good fresh food , delicious taste .”</p><span class="tag">Simran Acharya</span></div></div></div></section>
+<section class="drop"><img src="img/sign.jpg" alt="The round timber Mint sign"><div><h2 class="hv">Find the round timber sign</h2><div class="row"><span>Monday to Friday</span><span>7.30am to 4pm</span></div><div class="row"><span>Weekends</span><span>Closed</span></div><div class="row"><span>Address</span><span>111 Nicolson Ave, Whyalla Norrie SA 5608</span></div><div class="row"><span>On campus</span><span>Adelaide University Whyalla</span></div><a class="ring tag" href="#">08 8644 0787</a></div></section>
+<script src="../fx/fx.js"></script>
+<script>(()=>{const w=[...document.querySelectorAll('.cup span')];let i=0;w[0].classList.add('w');setInterval(()=>{w[i].classList.remove('w');i=(i+1)%w.length;w[i].classList.add('w')},3600)})()</script>
+</body></html>
