@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<head><meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Goodness Gracious · Southern home cooking in Tupelo, Mississippi</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Mulish:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../fx/fx.css">
+<style>
+:root{--plum:#38264f;--plum-d:#241833;--rose:#dfb3bb;--blush:#f5e6e5;--glaze:#8c2a20;--stone:#b59f86}
+body{margin:0;background:var(--plum-d);color:var(--blush);font:300 17px/1.68 Mulish,sans-serif}
+h1,h2,h3,p,ul,figure{margin:0;padding:0}ul{list-style:none}
+h1,h2,h3{font-family:Marcellus,serif;font-weight:400;line-height:1.03}
+.slide{position:sticky;top:0;box-sizing:border-box;height:100vh;min-height:690px;overflow:hidden;will-change:transform}
+.slide:not(:first-of-type){box-shadow:0 -24px 60px rgba(20,10,30,.36)}
+.go{display:inline-block;color:inherit;text-decoration:none;border:1px solid currentColor;border-radius:99px;padding:12px 28px;font-size:13px;font-weight:400;letter-spacing:.08em;transition:padding .35s}
+.go:hover{padding:12px 38px}
+
+.s-hi{background:var(--plum)}
+.s-hi .pic{position:absolute;left:34vw;right:0;top:0;bottom:0;border-radius:0 0 0 46vh;overflow:hidden}
+.s-hi .pic img{width:100%;height:100%;object-fit:cover;transform:scale(1.08) translate(calc((.5 - var(--mx,.5))*26px),calc((.5 - var(--my,.5))*26px));transition:transform .5s ease-out}
+.s-hi .pic:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(56,38,79,.62),rgba(56,38,79,.12) 48%,transparent)}
+.s-hi header{position:absolute;z-index:3;top:30px;left:4vw;right:4vw;display:flex;gap:30px;align-items:center}
+.s-hi header b{font:400 20px Marcellus,serif;flex:1}
+.s-hi header a{color:#fff;text-decoration:none;font-size:15px;font-weight:400;text-shadow:0 1px 9px rgba(0,0,0,.65)}
+.s-hi h1{position:absolute;z-index:2;left:4vw;top:22vh;font-size:clamp(76px,11.4vw,204px);line-height:.95;text-shadow:0 3px 34px rgba(36,24,51,.55)}
+.s-hi h1 span{padding-right:.1em}
+.s-hi .blurb{position:absolute;z-index:3;left:4vw;bottom:15vh;width:27vw}
+.s-hi .blurb p{margin-bottom:24px;font-size:18px}
+.crest{position:absolute;z-index:4;right:4vw;bottom:14vh;width:150px;height:150px;border-radius:50%;background:var(--plum);border:1px solid var(--blush);outline:7px solid var(--plum);text-align:center;box-sizing:border-box;padding-top:34px;font-size:12px;line-height:1.4}
+.crest b{display:block;font:400 48px/1 Marcellus,serif}
+
+.marq{background:var(--plum-d);padding:13px 0;border-top:1px solid rgba(223,179,187,.3);position:absolute;bottom:0;left:0;right:0;z-index:5}
+.marq span{font-size:13px;letter-spacing:.17em;text-transform:uppercase;line-height:20px;margin-right:50px;color:var(--rose)}
+
+.s-plate{background:var(--blush);color:var(--plum-d);display:grid;grid-template-columns:3fr 4fr 3fr;gap:4vw;align-items:center;padding:0 5vw}
+.s-plate h2{font-size:clamp(46px,5.1vw,86px);margin-bottom:20px}
+.dishy{position:relative;aspect-ratio:1;border-radius:50%;background:#fff;box-shadow:0 26px 70px rgba(56,38,79,.24),inset 0 0 0 1px rgba(56,38,79,.1)}
+.dishy img{position:absolute;inset:7%;width:86%;height:86%;border-radius:50%;object-fit:cover;opacity:0;rotate:-40deg;transition:opacity .6s,rotate .9s cubic-bezier(.2,.8,.2,1)}
+.dishy img.up{opacity:1;rotate:0deg}
+.pick button{all:unset;box-sizing:border-box;display:block;width:100%;padding:17px 0;border-bottom:1px solid rgba(56,38,79,.2);font:400 27px/1.15 Marcellus,serif;transition:color .3s,padding .3s}
+.pick button small{display:block;font:300 14.5px/1.5 Mulish,sans-serif;margin-top:3px}
+.pick button.up{color:var(--glaze);padding-left:16px}
+
+.s-board{background:var(--rose);color:var(--plum-d);padding:12vh 5vw 0}
+.s-board h2{font-size:clamp(50px,6.2vw,106px);margin-bottom:7vh}
+.cols{display:grid;grid-template-columns:repeat(4,1fr);gap:3.4vw}
+.cols h3{font-size:25px;padding-bottom:13px;border-bottom:1px solid var(--plum);margin-bottom:13px;color:var(--plum)}
+.cols li{padding:5px 0;font-weight:400;transition:translate .3s}.cols li:hover{translate:7px 0}
+
+.s-reel{background:var(--glaze);display:flex;flex-direction:column;justify-content:center;gap:4.4vh}
+.s-reel h2{padding:0 5vw;font-size:clamp(44px,5.4vw,92px)}
+.film{display:flex;gap:22px;overflow-x:scroll;padding:6px 5vw;cursor:grab;scrollbar-width:none}.film::-webkit-scrollbar{display:none}
+.film figure{flex:0 0 auto;height:55vh;aspect-ratio:var(--ar);border-radius:18px;overflow:hidden;position:relative}
+.film img{width:100%;height:100%;object-fit:cover;pointer-events:none}
+.film figcaption{position:absolute;left:0;right:0;bottom:0;padding:50px 20px 16px;background:linear-gradient(transparent,rgba(36,12,14,.8));font-size:16px}
+
+.s-notes{background:var(--plum)}
+.s-notes h2{position:absolute;left:0;right:0;top:50%;translate:0 -50%;text-align:center;font-size:clamp(130px,25vw,440px);line-height:.8;color:rgba(223,179,187,.2)}
+.sticky{position:absolute;box-sizing:border-box;width:350px;padding:32px 30px;background:var(--blush);color:var(--plum-d);border-radius:2px;box-shadow:0 16px 36px rgba(20,10,30,.36);cursor:grab;font-size:19px;line-height:1.5}
+.sticky:before{content:"";position:absolute;top:-11px;left:50%;width:88px;height:23px;margin-left:-44px;background:rgba(223,179,187,.72)}
+.sticky small{display:block;margin-top:16px;font-size:14px;font-weight:400;color:var(--glaze)}
+.s-notes .cap{position:absolute;left:5vw;top:9vh;font-size:19px}
+
+.s-find{background:var(--plum-d);display:grid;grid-template-columns:1fr 1fr}
+.s-find .l{padding:0 5vw;align-self:center}
+.s-find h2{font-size:clamp(48px,5.8vw,96px);margin-bottom:24px}
+.s-find ul{margin:26px 0 32px;max-width:420px}.s-find li{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid rgba(223,179,187,.25)}
+.s-find>img{width:100%;height:100%;object-fit:cover;object-position:50% 40%;border-radius:0 0 0 46vh;min-height:0}
+
+@media(max-width:820px){
+ .slide{position:relative;height:auto;min-height:0;transform:none!important;filter:none!important}
+ .s-hi .pic{position:relative;left:0;height:60vh;border-radius:0 0 0 32vw}
+ .s-hi header{top:18px;left:20px;right:20px}.s-hi header a:not(:last-child){display:none}
+ .s-hi h1{position:relative;top:auto;left:auto;margin:-15vw 20px 0;font-size:17.2vw}
+ .s-hi .blurb{position:static;width:auto;padding:20px 20px 92px}
+ .crest{bottom:auto;top:calc(60vh - 190px);right:18px;width:112px;height:112px;padding-top:24px;font-size:10px}.crest b{font-size:36px}
+ .s-plate{grid-template-columns:minmax(0,1fr);gap:34px;padding:72px 20px}.s-plate h2{font-size:12.5vw}
+ .s-board{padding:72px 20px}.s-board h2{font-size:13.5vw;margin-bottom:34px}.cols{grid-template-columns:1fr;gap:34px}
+ .s-reel{padding:70px 0}.s-reel h2{padding:0 20px;font-size:12.5vw}.film{padding:6px 20px;gap:14px}.film figure{height:98vw;max-width:80vw}
+ .s-notes{padding:64px 20px 70px;display:grid;grid-template-columns:minmax(0,1fr);gap:30px}.s-notes h2{position:static;translate:none;font-size:42vw;color:var(--rose)}.s-notes .cap{position:static}
+ .sticky{position:relative;inset:auto!important;width:auto;rotate:0deg!important}
+ .s-find{display:block}.s-find>img{height:340px;display:block}.s-find .l{padding:56px 20px 118px}.s-find h2{font-size:14vw}
+}
+</style>
+</head>
+<body data-book="book.html" data-pvlabel="A preview made for Goodness Gracious">
+
+<section class="slide s-hi">
+  <div class="pic"><img src="img/gm08.jpg" alt="A thick slice of meatloaf under a glossy tomato glaze"></div>
+  <header><b>Goodness Gracious</b><a href="#plate">The plate</a><a href="#board">Menu</a><a href="tel:+16622604881">(662) 260-4881</a></header>
+  <h1><span class="split">Goodness</span><span class="split">Gracious</span></h1>
+  <div class="blurb"><p>Smothered pork chops, meatloaf and all the sides. Home cooking on West Main in Tupelo.</p><a class="go" href="#board">See the menu</a></div>
+  <div class="crest"><b>4.7</b>205 Google<br>reviews</div>
+  <div class="marq"><div><span>Smothered pork chops</span><span>Meatloaf</span><span>Mac &amp; cheese</span><span>Black eyed peas</span><span>Grecian chicken</span><span>Yams</span><span>Peach cobbler</span><span>Banana pudding</span><span>Smothered pork chops</span><span>Meatloaf</span><span>Mac &amp; cheese</span><span>Black eyed peas</span><span>Grecian chicken</span><span>Yams</span><span>Peach cobbler</span><span>Banana pudding</span></div></div>
+</section>
+
+<section class="slide s-plate" id="plate">
+  <div><h2>Fix yourself a plate</h2><p>Run down the list and watch it land on the table. The specials change by the day, the comfort stays put.</p></div>
+  <div class="dishy"><img class="up" src="img/gm02.jpg" style="object-position:50% 72%" alt="Meatloaf with green beans and mac and cheese"><img src="img/gm03.jpg" alt="Pork chop with gravy potatoes and mac"><img src="img/gm07.jpg" alt="Grecian chicken with lemon, tomatoes, mac and mashed potatoes"><img src="img/gm04.jpg" alt="Smothered plate with mashed potatoes and mac"></div>
+  <div class="pick"><button class="up">Meatloaf<small>Green beans, mac &amp; cheese</small></button><button>Pork chop<small>Potatoes and gravy, mac &amp; cheese</small></button><button>Grecian chicken<small>Lemon, tomatoes, mashed potatoes</small></button><button>Smothered pork chops<small>The one guests write home about</small></button></div>
+</section>
+
+<section class="slide s-board" id="board">
+  <h2>Up on the board</h2>
+  <div class="cols">
+    <div><h3>Daily specials</h3><ul><li>Smothered pork chops</li><li>Fried chicken</li><li>BBQ chicken</li><li>Chicken spaghetti</li><li>Chicken &amp; dressing</li><li>Lasagna rolls</li></ul></div>
+    <div><h3>Sandwiches</h3><ul><li>Gracious Burger</li><li>Super Gracious Burger</li><li>Mac &amp; Cheese Burger</li><li>Pulled pork</li><li>Italian roast beef</li><li>Club</li></ul></div>
+    <div><h3>Sides</h3><ul><li>Mac &amp; cheese</li><li>Yams</li><li>Greens</li><li>Black eyed peas</li><li>Pinto beans</li><li>Cauliflower mac &amp; cheese</li></ul></div>
+    <div><h3>Something sweet</h3><ul><li>Peach cobbler</li><li>Banana pudding</li><li>Cake by the slice</li><li>Brownies</li><li>Ice cream</li><li>Fresh lemonade</li></ul></div>
+  </div>
+</section>
+
+<section class="slide s-reel">
+  <h2>Second helpings</h2>
+  <div class="film">
+    <figure style="--ar:4/3"><img src="img/gm08.jpg" alt="Glazed meatloaf"><figcaption>Meatloaf, glazed and shining</figcaption></figure>
+    <figure style="--ar:3/4"><img src="img/gm02.jpg" alt="Meatloaf plate with sides"><figcaption>With green beans and mac</figcaption></figure>
+    <figure style="--ar:4/3"><img src="img/gm07.jpg" alt="Lemon herb chicken plate"><figcaption>Grecian chicken</figcaption></figure>
+    <figure style="--ar:4/3"><img src="img/gm06.jpg" alt="Mashed potatoes and gravy beside mac and cheese"><figcaption>Mashed potatoes, gravy, mac</figcaption></figure>
+    <figure style="--ar:3/4"><img src="img/gm05.jpg" alt="The pink front counter with the menu board"><figcaption>The pink wall up front</figcaption></figure>
+    <figure style="--ar:4/3"><img src="img/gm03.jpg" alt="Pork chop plate"><figcaption>Pork chop, potatoes, mac</figcaption></figure>
+  </div>
+</section>
+
+<section class="slide s-notes">
+  <h2>4.7</h2><p class="cap">Notes from the table, out of 205 on Google.</p>
+  <div class="sticky drag" style="left:7vw;top:22vh;rotate:-3deg">&ldquo;BEST smothered pork chops I've ever eaten!!&rdquo;<small>John</small></div>
+  <div class="sticky drag" style="left:37vw;top:13vh;rotate:2deg">&ldquo;Mouthwatering southern home cooking. Just what I needed to remind me of my grandmother&rsquo;s cooking.&rdquo;<small>Ashley E</small></div>
+  <div class="sticky drag" style="right:6vw;top:29vh;rotate:-1.5deg">&ldquo;We each had the meatloaf and LOVED it&rdquo;<small>Dee Thompson</small></div>
+  <div class="sticky drag" style="left:23vw;bottom:14vh;rotate:1.5deg">&ldquo;We had the smothered pork chops and they just melted in your mouth!&rdquo;<small>Elaine Robbins</small></div>
+  <div class="sticky drag" style="right:16vw;bottom:13vh;rotate:3deg">&ldquo;Great little place to eat a home cooked meal for a fair price!&rdquo;<small>John</small></div>
+</section>
+
+<section class="slide s-find" id="find">
+  <div class="l"><h2>Look for the white bench</h2><p>2601 W Main St, Suite F, Tupelo, MS 38801<br>(662) 260-4881</p><ul><li><span>Sunday to Friday</span><span>11 am to 3 pm</span></li><li><span>Saturday</span><span>Closed</span></li></ul><a class="go" href="tel:+16622604881">Call ahead</a></div>
+  <img src="img/gm00.jpg" alt="Goodness Gracious entrance with the purple sign, stone wall and white church bench">
+</section>
+
+<script src="../fx/fx.js"></script>
+<script>
+(()=>{const S=[...document.querySelectorAll('.slide')],m=matchMedia('(max-width:820px)');
+const f=()=>S.forEach((el,k)=>{const nx=S[k+1];if(!nx||m.matches){el.style.transform=el.style.filter='';return}
+ const t=Math.max(0,Math.min(1,1-nx.getBoundingClientRect().top/innerHeight));el.style.transform=t?`scale(${1-.06*t})`:'';el.style.filter=t?`brightness(${1-.5*t})`:''});
+addEventListener('scroll',f,{passive:true});addEventListener('resize',f);f();
+const B=[...document.querySelectorAll('.pick button')],I=[...document.querySelectorAll('.dishy img')];let auto=0;
+const set=i=>{B.forEach((b,j)=>b.classList.toggle('up',i===j));I.forEach((b,j)=>b.classList.toggle('up',i===j));auto=i};
+B.forEach((b,i)=>b.addEventListener('mouseenter',()=>set(i)));if(matchMedia('(hover:none)').matches)setInterval(()=>set((auto+1)%4),3200);
+const F=document.querySelector('.film');let g=null;
+F.addEventListener('mousedown',e=>g=[e.clientX,F.scrollLeft]);addEventListener('mouseup',()=>g=null);
+addEventListener('mousemove',e=>{if(!g)return;const d=e.clientX-g[0];F.scrollLeft=g[1]-d;if(Math.abs(d)>5)window.__dragged=true});})();
+</script>
+</body>
+</html>
