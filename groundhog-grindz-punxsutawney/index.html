@@ -1,0 +1,101 @@
+<!doctype html><html lang="en"><head><meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Groundhog Grindz · Coffee in Punxsutawney, Pennsylvania</title>
+<link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,300;0,900;1,300&family=Manrope:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../fx/fx.css">
+<style>
+:root{--pond:#2c625d;--deep:#1c423f;--wall:#27304a;--sofa:#b9513b;--milk:#f6f1e7;--oatm:#dccdb4}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font:300 17px/1.75 Manrope,sans-serif;color:var(--wall);background:var(--milk)}
+a{color:inherit;text-decoration:none}
+.heavy{font:900 1em/.82 "Crimson Pro",serif;letter-spacing:-.045em}
+.soft{font:italic 300 1em/1.3 "Crimson Pro",serif}
+.mini{font-size:11.5px;letter-spacing:.2em;font-weight:500;text-transform:uppercase}
+
+.feb{position:relative;height:100vh;min-height:730px;overflow:hidden;background:var(--pond);color:var(--milk)}
+.feb .glow{position:absolute;left:0;top:0;width:560px;height:560px;margin:-280px;border-radius:50%;background:radial-gradient(circle,rgba(246,225,180,.42),transparent 67%);transform:translate(var(--cx,58vw),var(--cy,34vh));transition:transform .45s ease-out}
+.feb nav{position:absolute;z-index:5;top:36px;left:5vw;right:5vw;display:flex;justify-content:space-between}
+.feb nav span i{font-style:normal;margin-left:34px}
+.feb .stage{position:absolute;z-index:3;left:4.6vw;top:50%;transform:translateY(-55%);font-size:clamp(88px,11.6vw,214px)}
+.feb .stage h1{position:relative;font-size:1em;padding-top:.06em}
+.feb .stage h1 .split{padding-bottom:.2em;margin-bottom:-.18em}
+.feb .cast{position:absolute;left:0;top:0;padding-top:.06em;color:var(--deep);opacity:.75;filter:blur(3px);transform-origin:0 100%;transform:translate(calc((.5 - var(--mx,.25))*90px),calc(26px + (.6 - var(--my,.3))*50px)) skewX(calc((var(--mx,.25) - .5)*26deg));transition:transform .5s ease-out;white-space:nowrap}
+.feb .cast span{display:block;padding-bottom:.2em;margin-bottom:-.18em}
+.feb .stage .soft{font-size:clamp(24px,2.5vw,42px);margin-top:30px;position:relative}
+.saucer{position:absolute;z-index:1;right:-6vw;top:50%;width:min(47vw,88vh);aspect-ratio:1;translate:0 -50%}
+.saucer img{width:100%;height:100%;border-radius:50%;object-fit:cover;animation:stir 14s ease-in-out infinite;display:block}
+.saucer svg{position:absolute;inset:-7%;width:114%;height:114%;animation:spin 70s linear infinite}
+.saucer text{font:500 11px Manrope,sans-serif;letter-spacing:.33em;text-transform:uppercase;fill:var(--oatm)}
+@keyframes stir{0%,100%{transform:rotate(-7deg)}50%{transform:rotate(7deg)}}
+.feb .slip{position:absolute;z-index:4;left:5vw;bottom:92px;display:flex;border:1px solid rgba(246,241,231,.4);background:rgba(28,66,63,.4);backdrop-filter:blur(13px);-webkit-backdrop-filter:blur(13px);border-radius:3px}
+.feb .slip div{padding:17px 27px;line-height:1.5}.feb .slip div+div{border-left:1px solid rgba(246,241,231,.3)}
+
+.marq{background:var(--milk);border-bottom:1px solid rgba(39,48,74,.28);padding:13px 0;line-height:19px;color:var(--pond)}
+.marq span{font-size:13px;text-transform:uppercase;letter-spacing:.2em;margin-right:22px}.marq span::after{content:"";display:inline-block;width:6px;height:6px;background:var(--sofa);border-radius:50%;margin-left:22px;vertical-align:2px}
+
+.again{padding:180px 5vw 150px}
+.again h2{font-size:clamp(90px,14.6vw,250px)}
+.again h2 span{display:block;color:var(--sofa)}.again h2 span+span{color:var(--wall);margin-left:12vw}.again h2 span+span+span{color:#9fb5a9;margin-left:24vw}
+.again .soft{max-width:700px;margin:80px 0 0 auto;font-size:38px;border-top:1px solid rgba(39,48,74,.35);padding-top:32px}.again .soft small{display:block;margin-top:20px;font-family:Manrope,sans-serif;font-style:normal}
+
+.snaps{display:flex;gap:2vw;padding:0 5vw 170px;align-items:flex-start}
+.snaps figure{overflow:hidden;border-radius:3px;position:relative}
+.snaps figure:nth-child(1){flex:1.15;height:640px}.snaps figure:nth-child(2){flex:1;height:520px;margin-top:150px}.snaps figure:nth-child(3){flex:1.5;height:580px;margin-top:40px}
+.snaps img{width:100%;height:100%;object-fit:cover;display:block;transition:scale 1.5s}.snaps figure:hover img{scale:1.06}
+
+.list{background:var(--wall);color:var(--milk);padding:150px 5vw 160px}
+.list .hd{display:grid;grid-template-columns:auto 300px;justify-content:space-between;align-items:end;padding-bottom:64px}
+.list h2{font-size:clamp(80px,10.6vw,184px)}
+.list .hoverlist{display:grid;grid-template-columns:repeat(3,1fr)}
+.list .grp{border-top:1px solid rgba(246,241,231,.4);padding:28px 38px 10px 0}.list .grp+.grp{padding-left:38px;border-left:1px solid rgba(246,241,231,.17)}
+.list .grp h3{font-size:34px;color:#e5a08d;margin-bottom:22px}
+.list .grp a{display:flex;justify-content:space-between;gap:14px;padding:11px 0;font-size:18px;transition:.4s}.list .grp a::after{content:"○";color:var(--oatm);font-size:12px;transition:.4s}.list .grp a:hover{color:var(--oatm)}.list .grp a:hover::after{content:"●"}
+
+.couch{display:grid;grid-template-columns:1.25fr 1fr;min-height:92vh;background:var(--sofa);color:var(--milk)}
+.couch .see{overflow:hidden;position:relative}.couch .see img{position:absolute;left:0;top:-8%;width:100%;height:116%;object-fit:cover}
+.couch .tell{padding:110px 5.5vw;align-self:center}
+.couch h2{font-size:clamp(72px,8.4vw,146px);margin-bottom:38px}.couch p{max-width:420px}
+
+.fans .hs-track{padding:0 5vw;gap:5vw}
+.fans .tot{flex:0 0 33vw}.fans .tot b{display:block;font-size:clamp(170px,22vw,360px);color:var(--pond)}
+.fans .cup{flex:0 0 500px;display:flex;flex-direction:column;justify-content:center;border-top:1px solid var(--wall);border-bottom:1px solid var(--wall);min-height:400px;padding:36px 0}
+.fans .cup p{font-size:33px}.fans .cup .mini{margin-top:28px;color:var(--sofa)}
+
+.park{background:var(--pond);color:var(--milk);display:grid;grid-template-columns:1fr 1fr;align-items:stretch}
+.park .txt{padding:130px 5vw 150px}.park h2{font-size:clamp(76px,9.4vw,164px);margin-bottom:54px}
+.park .row{display:flex;justify-content:space-between;border-bottom:1px solid rgba(246,241,231,.3);padding:14px 0;gap:20px}.park .row b{font-weight:300;text-align:right}
+.park .btn{display:inline-block;border:1px solid var(--milk);margin-top:36px;padding:16px 32px}
+.park .out{position:relative;overflow:hidden}.park .out img{position:absolute;width:100%;height:100%;object-fit:cover;object-position:30% 50%}
+
+@media(max-width:820px){
+ .feb{height:auto;min-height:0;padding:96px 20px 96px}.feb nav{padding:0!important;top:26px!important;left:20px!important;right:20px!important}.feb nav span+span{display:none}
+ .feb .stage{position:relative;left:0;top:0;transform:none;font-size:18.4vw}.feb .stage .soft{font-size:24px;margin-top:20px}.feb .cast{transform:translate(9px,13px) skewX(-7deg)}
+ .saucer{position:relative;right:auto;top:auto;translate:none;width:82vw;margin:64px auto 52px}.feb .slip{position:relative;left:0;bottom:0;margin-top:26px;font-size:14.5px}.feb .slip div{padding:15px 16px;flex:1}
+ .again{padding:94px 20px 84px}.again h2{font-size:25vw}.again h2 span+span{margin-left:8vw}.again h2 span+span+span{margin-left:0}.again .soft{font-size:27px;margin-top:52px}
+ .snaps{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:0 20px 90px}.snaps figure:nth-child(n){margin:0;height:60vw}.snaps figure:nth-child(3){grid-column:1/3;height:66vw}
+ .list{padding:88px 20px}.list .hd{display:block;padding-bottom:42px}.list .hd p{margin-top:26px}.list h2{font-size:22vw}.list .hoverlist{grid-template-columns:1fr;gap:34px}.list .grp,.list .grp+.grp{padding:24px 0 0;border-left:0}
+ .couch{display:block}.couch .see{height:96vw}.couch .tell{padding:72px 20px 84px}.couch h2{font-size:19vw}
+ .fans .hs-track{scroll-padding-left:20px}.fans .tot b{font-size:44vw}.fans .cup p{font-size:26px}.fans .cup{padding:28px 0}
+ .park{display:flex;flex-direction:column-reverse}.park .out{height:62vw}.park .txt{padding:72px 20px 116px}.park h2{font-size:20vw;margin-bottom:36px}
+}
+</style></head>
+<body data-book="book.html" data-pvlabel="A preview made for Groundhog Grindz">
+<section class="feb"><div class="glow"></div><nav class="mini"><span>Punxsutawney, Pennsylvania</span><span><i>Menu</i><i>The sofa</i><i>Visit</i></span></nav>
+<div class="saucer"><img src="img/cup.jpg" alt="Iced coffee with cold foam and chocolate drizzle"><svg viewBox="0 0 400 400"><defs><path id="ring" d="M200 200m-186 0a186 186 0 1 1 372 0a186 186 0 1 1-372 0"/></defs><text><textPath href="#ring" textLength="1150">4.8 stars · 211 Google reviews · hot, iced, blended, loaded · 4.8 stars · 211 Google reviews · </textPath></text></svg></div>
+<div class="stage"><div class="cast heavy" aria-hidden="true"><span>Groundhog</span><span>Grindz</span></div><h1 class="heavy"><span class="split foodtext" data-food="img/foam.jpg">Groundhog</span><span class="split foodtext" data-food="img/foam.jpg">Grindz</span></h1><p class="soft">Shadow or no shadow, there's coffee.</p></div>
+<div class="slip"><div><span class="mini">Weekdays</span><br>7 AM to 3 PM</div><div><span class="mini">In a hurry?</span><br>Use the drive-thru</div></div></section>
+<div class="marq"><div><span>Loaded teas</span><span>Snickers cold brew</span><span>Lattes &amp; mochas</span><span>Pecan stickies</span><span>Smoothies</span><span>Chocolate eclairs</span><span>Spinach knish</span><span>Loaded teas</span><span>Snickers cold brew</span><span>Lattes &amp; mochas</span><span>Pecan stickies</span><span>Smoothies</span><span>Chocolate eclairs</span><span>Spinach knish</span></div></div>
+<section class="again"><h2 class="heavy"><span>Rise.</span><span>Grind.</span><span>Repeat.</span></h2><p class="soft" data-reveal>“This is a great location with the drive-thru, and lends itself to multiple visits per day.”<small class="mini">Greg Hager</small></p></section>
+<section class="snaps"><figure><img src="img/gm01.jpg" alt="Frozen coffee with whipped cream and a toasted bagel"></figure><figure><img src="img/gm03.jpg" alt="Iced coffee and a drizzled cookie"></figure><figure><img src="img/gm00.jpg" alt="The coffee bar with reclaimed wood and teal chairs"></figure></section>
+<section class="list"><div class="hd"><h2 class="heavy split">On the board</h2><p>The whiteboard by the counter changes with whatever came out of the oven. Here is a good morning's worth.</p></div><div class="hoverlist">
+<div class="grp"><h3 class="soft">To drink</h3><a data-img="img/gm05.jpg">Cold brew</a><a data-img="img/gm03.jpg">Lattes, hot or iced</a><a data-img="img/gm01.jpg">Mochas</a><a>Espresso</a><a>Loaded tea</a><a>Smoothies</a><a>Hot chocolate</a></div>
+<div class="grp"><h3 class="soft">Savory</h3><a>Bacon, egg &amp; cheese</a><a>Veggie, egg &amp; cheese</a><a>Broccoli cheddar quiche</a><a>Ham cheddar quiche</a><a>Potato or spinach knish</a><a>Triple cheese croissant</a><a data-img="img/gm01.jpg">Bagels</a></div>
+<div class="grp"><h3 class="soft">Sweet</h3><a>Sticky buns &amp; pecan stickies</a><a>Cinnamon rolls</a><a>Apple fritters</a><a>Chocolate eclairs</a><a>Lemon or chocolate tarts</a><a>Cream puffs</a><a>Strawberry cheesecake</a></div></div></section>
+<section class="couch"><div class="see"><img data-speed="-.04" src="img/sofa.jpg" alt="The red sofa at Groundhog Grindz"></div><div class="tell"><h2 class="heavy">Dibs on the sofa</h2><p>Red sofa, navy walls, booths along the barn wood, and tables out front when it's warm. As burrows go, hard to beat.</p></div></section>
+<section class="hs fans"><div class="hs-sticky"><div class="hs-track"><div class="tot intro"><b class="heavy">4.8</b><p class="mini">211 Google reviews</p></div>
+<div class="cup"><p class="soft">“I was recommended the Snickers cold brew and it was incredible.”</p><span class="mini">Brandon Ritenour</span></div>
+<div class="cup"><p class="soft">“The staff are always super friendly and do a great job suggesting new things to try.”</p><span class="mini">jsincm21</span></div>
+<div class="cup"><p class="soft">“I love visiting Groundhog Grindz! Such an assortment of flavors and food as well.”</p><span class="mini">Cassia</span></div>
+<div class="cup"><p class="soft">“The owner was very knowledgeable and meticulous about coffee selection, and quality.”</p><span class="mini">Greg Hager</span></div></div></div></section>
+<section class="park"><div class="txt"><h2 class="heavy">Come on out</h2><div class="row"><span>Monday to Friday</span><b>7 AM to 3 PM</b></div><div class="row"><span>Saturday</span><b>8 AM to 2 PM</b></div><div class="row"><span>Sunday</span><b>9 AM to 1 PM</b></div><div class="row"><span>Burrow</span><b>219 W Mahoning St<br>Punxsutawney, PA 15767</b></div><a class="btn mini" href="tel:+18146185340">(814) 618-5340</a></div><div class="out"><img src="img/gm07.jpg" alt="Groundhog Grindz storefront"></div></section>
+<script src="../fx/fx.js"></script></body></html>
