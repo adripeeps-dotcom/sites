@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en-IE"><head><meta name="robots" content="noindex,nofollow"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gapo's Restaurant | Armenian and European cooking in Listowel</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Armenian:wght@300&family=Noto+Serif+Display:ital,wght@0,400;0,900;1,300&family=Outfit:wght@300;400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../fx/fx.css">
+<style>
+:root{--plum:#43203c;--dusk:#29122a;--pom:#933341;--apricot:#dba066;--linen:#f5ede2;--vine:#837a4c}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--linen);color:var(--dusk);font-family:Outfit,sans-serif;font-weight:300;font-size:18px;line-height:1.7}
+h1,h2,h3{font-family:'Noto Serif Display',serif;font-weight:900;letter-spacing:-.025em}
+.it{font-family:'Noto Serif Display',serif;font-style:italic;font-weight:300}
+.am{font-family:'Noto Serif Armenian',serif}
+.split{padding-top:.16em;margin-top:-.16em}
+#name h2,#door h2{padding-top:.1em}
+.kick{display:block;font-size:12px;font-weight:400;letter-spacing:.3em;text-transform:uppercase}
+#table{height:100vh;min-height:720px;position:relative;overflow:hidden;background:var(--plum);color:var(--linen)}
+#table .ember{position:absolute;left:0;top:0;width:760px;height:760px;margin:-380px 0 0 -380px;transform:translate(var(--cx,70vw),var(--cy,55vh));background:radial-gradient(closest-side,rgba(219,160,102,.3),transparent);pointer-events:none}
+#table .side{position:absolute;left:32px;top:50%;writing-mode:vertical-rl;transform:translateY(-50%) rotate(180deg);font-size:17px;letter-spacing:.24em;color:var(--apricot);border-left:1px solid rgba(219,160,102,.4);padding-left:16px}
+#table h1{position:absolute;z-index:3;left:108px;top:11vh;font-size:min(27vw,440px);line-height:.84;letter-spacing:-.045em}
+#table .lead{position:absolute;z-index:3;left:114px;bottom:122px;font-size:clamp(26px,2.7vw,42px);line-height:1.22;max-width:640px}
+#table .plate{position:absolute;right:-9vw;bottom:-17vh;width:min(50vw,780px);aspect-ratio:1/1;border-radius:50%;box-shadow:0 0 0 14px rgba(245,237,226,.05),0 60px 120px rgba(10,3,10,.6);animation:spin 95s linear infinite;z-index:2}
+#table .plate img{width:100%;height:100%;border-radius:50%;object-fit:cover}
+#table .crest{position:absolute;z-index:4;right:56px;top:44px;text-align:right}
+#table .crest b{display:block;font:400 74px/1 'Noto Serif Display',serif;color:var(--apricot)}
+.crest .ring{position:absolute;right:-22px;top:-22px;width:150px;height:130px;border:1px solid rgba(219,160,102,.4);border-radius:50%;animation:spin 24s linear infinite}
+#table .crest small{font-size:12px;letter-spacing:.14em}
+.marq{background:var(--dusk);color:var(--apricot);padding:13px 0;font-size:13px;line-height:1.6;letter-spacing:.25em;text-transform:uppercase}
+.marq span{padding:0 30px;border-right:1px solid rgba(219,160,102,.35)}
+#name{padding:160px 7vw 130px}
+#name h2{font-size:clamp(56px,8.6vw,146px);line-height:.95;max-width:1200px}
+#name h2 span{color:var(--pom)}
+#name .tell{display:grid;grid-template-columns:1fr 1fr 1fr;gap:56px;margin-top:80px}
+#name .tell p{border-top:1px solid var(--vine);padding-top:22px}
+#name .tell b{display:block;font:300 italic 29px/1.2 'Noto Serif Display',serif;color:var(--pom);margin-bottom:12px}
+.route{margin-top:90px;display:flex;align-items:center;gap:26px;font-size:15px}
+.route i{flex:1;height:1px;background:var(--vine);position:relative}
+.route i:after{content:'';position:absolute;top:-5px;width:11px;height:11px;border-radius:50%;background:var(--pom);animation:sail 9s ease-in-out infinite alternate}
+@keyframes sail{from{left:0}to{left:calc(100% - 11px)}}
+#spread{background:var(--pom);padding:120px 7vw 140px;display:grid;grid-template-columns:1.5fr 1fr 1.1fr;gap:26px;align-items:start}
+#spread figure{overflow:hidden;border-radius:3px}
+#spread img{display:block;width:100%;object-fit:cover;transition:scale 1.6s}
+#spread figure:hover img{scale:1.06}
+#spread .a img{height:560px}#spread .b{margin-top:130px}#spread .b img{height:430px}#spread .c{margin-top:-60px}#spread .c img{height:500px}
+#spread blockquote{grid-column:1/-1;color:var(--linen);font-size:clamp(30px,4vw,62px);line-height:1.2;margin-top:44px;max-width:1150px}
+#spread cite{display:block;font:300 14px Outfit;letter-spacing:.16em;margin-top:22px;color:#f0cfae}
+#carta{display:grid;grid-template-columns:5fr 7fr;gap:7vw;padding:150px 7vw}
+#carta .stay{position:sticky;top:110px;align-self:start}
+#carta h2{font-size:clamp(60px,7.6vw,124px);line-height:.9}
+#carta .stay p{margin-top:28px;max-width:360px}
+#carta h3{font-weight:300;font-style:italic;font-size:34px;color:var(--pom);margin:0 0 8px}
+#carta ul{list-style:none;margin-bottom:56px}
+#carta li{padding:17px 0;border-bottom:1px solid rgba(41,18,42,.18);display:grid;grid-template-columns:1fr 1.2fr;gap:24px;align-items:baseline;transition:border-color .4s,color .4s}
+#carta li:hover{color:var(--pom);border-color:var(--pom)}
+#carta li strong{font:400 27px/1.2 'Noto Serif Display',serif}
+#carta li span{font-size:16px;line-height:1.5}
+#evening{position:relative;background:var(--dusk);color:var(--linen);min-height:96vh;display:flex;align-items:center;overflow:hidden}
+#evening .pic{position:absolute;right:0;top:0;bottom:0;width:54%;overflow:hidden}
+#evening .pic img{width:100%;height:120%;object-fit:cover;margin-top:-6%}
+#evening .pic:after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,var(--dusk),transparent 48%)}
+#evening div.txt{position:relative;padding:0 7vw;max-width:800px}
+#evening h2{font-size:clamp(52px,6.6vw,108px);line-height:.95;margin:22px 0 28px}
+#evening p{max-width:430px}
+.hs{background:var(--linen)}
+.hs .intro{flex:0 0 460px;color:var(--pom)}
+.hs .intro b{display:block;font:900 210px/.8 'Noto Serif Display',serif;letter-spacing:-.06em;margin-bottom:34px}
+.word{flex:0 0 500px;white-space:normal;background:#fffaf2;border:1px solid rgba(131,122,76,.4);border-radius:3px;padding:48px 42px;box-shadow:0 20px 44px rgba(41,18,42,.07);font-size:27px;line-height:1.42}
+.word small{display:block;margin-top:30px;font:400 12px Outfit;letter-spacing:.2em;text-transform:uppercase;color:var(--vine)}
+#door{background:var(--plum);color:var(--linen);display:grid;grid-template-columns:1fr 1fr;align-items:stretch}
+#door img{width:100%;height:100%;min-height:640px;object-fit:cover}
+#door section{padding:110px 7vw 150px 6vw}
+#door h2{font-size:clamp(54px,6.4vw,104px);line-height:.95;margin:16px 0 36px}
+#door dl{display:grid;grid-template-columns:auto 1fr;gap:0}
+#door dt,#door dd{border-top:1px solid rgba(219,160,102,.32);padding:14px 0}#door dd{text-align:right}
+#door a{display:inline-block;border:1px solid var(--apricot);color:var(--apricot);text-decoration:none;font-size:12.5px;font-weight:400;letter-spacing:.22em;text-transform:uppercase;padding:16px 30px;margin-top:34px;transition:.35s}
+#door a:hover{color:var(--plum);background:var(--apricot)}
+@media(max-width:820px){
+#table{height:100svh;min-height:700px}#table .side{display:none}
+#table h1{left:20px;top:112px;font-size:29.5vw}#table .crest{right:22px;top:24px}#table .crest b{font-size:42px}.crest .ring{display:none}
+#table .plate{width:104vw;right:-34vw;bottom:118px}
+#table .lead{left:22px;right:22px;bottom:92px;font-size:23px;background:linear-gradient(transparent,var(--plum) 40%);margin:0 -22px;padding:60px 22px 10px;bottom:70px}
+#name{padding:88px 22px 80px}#name h2{font-size:12.6vw;line-height:1.02}#name .tell{grid-template-columns:minmax(0,1fr);gap:34px;margin-top:48px}.route{margin-top:54px;gap:14px;font-size:13px}
+#spread{display:flex;flex-direction:column;align-items:stretch;padding:64px 22px 80px}#spread .b,#spread .c{margin:0}#spread figure img{height:88vw}#spread blockquote{margin-top:20px}
+#carta{grid-template-columns:minmax(0,1fr);padding:88px 22px 50px;gap:48px}#carta .stay{position:static}#carta li{grid-template-columns:minmax(0,1fr);gap:4px}
+#evening{display:block;min-height:0}#evening .pic{position:relative;width:100%;height:112vw}#evening .pic:after{background:linear-gradient(0deg,var(--dusk),transparent 50%)}#evening div.txt{padding:20px 22px 84px}
+.hs .intro b{font-size:130px}.hs-track{scroll-padding-left:20px}.word{padding:32px 26px;font-size:22px}
+#door{grid-template-columns:minmax(0,1fr)}#door img{min-height:0;height:76vw}#door section{padding:70px 22px 120px}
+}
+</style></head>
+<body data-book="book.html" data-pvlabel="A preview made for Gapo's">
+<header id="table">
+ <div class="ember"></div><span class="side am">Բարի գալուստ</span>
+ <h1 class="split foodtext" data-food="img/grill.jpg" style="--foodsize:900px">Gapo’s</h1>
+ <div class="plate"><img src="img/lamb.jpg" alt="A main course at Gapo's"></div>
+ <p class="lead it">Armenian and European cooking, on William Street in Listowel.</p>
+ <div class="crest"><i class="ring"></i><b>4.6</b><small>189 Google reviews</small></div>
+</header>
+<div class="marq"><div><span>Armenian dishes</span><span>Lamb cutlets</span><span>Tabule</span><span>Steaks</span><span>Changing specials</span><span>Extensive wine list</span><span>Family run</span><span>Armenian dishes</span><span>Lamb cutlets</span><span>Tabule</span><span>Steaks</span><span>Changing specials</span><span>Extensive wine list</span><span>Family run</span></div></div>
+<section id="name">
+ <span class="kick">Who is Gapo?</span><h2 data-reveal>Named for a grandfather. <span>Cooked for a town.</span></h2>
+ <div class="tell"><p data-reveal><b>The village cook</b>Artur Gabrielyan grew up near Yerevan in a family steeped in food. His grandmother Nvart was the one the village called on for birthdays, christenings and weddings.</p><p data-reveal><b>The long way round</b>Artur came to Listowel and cooked on William Street for sixteen years. It is where he met Liene, who is from Tukums in Latvia.</p><p data-reveal><b>Their own door</b>On 11 May 2016 the couple opened a place of their own, and gave it the name of Artur’s grandfather, Gapo.</p></div>
+ <div class="route"><span>Yerevan</span><i></i><span>Listowel</span></div>
+</section>
+<section id="spread">
+ <figure class="a" data-reveal><img src="img/gm02.jpg" alt=""></figure><figure class="b" data-reveal><img src="img/gm09.jpg" alt=""></figure><figure class="c" data-reveal><img src="img/gm01.jpg" alt=""></figure>
+ <blockquote class="it" data-reveal>“Armenian isn’t a nationality I’ve tried the food from before and to find it in Kerry was a surprise. We enjoyed everything we ordered ...”<cite>STEWART KENNEDY, GOOGLE REVIEW</cite></blockquote>
+</section>
+<section id="carta">
+ <div class="stay"><h2 class="split">The menu</h2><p>Armenian and European cooking, side by side. The specials change all the time, so ask what is on tonight.</p></div>
+ <div><h3>To begin</h3><ul><li><strong>Tabule</strong><span>The Armenian starter, and a good way in</span></li><li><strong>Chicken starter</strong><span>A reviewers’ pick</span></li></ul>
+ <h3>From the kitchen</h3><ul><li><strong>Lamb cutlets</strong><span>Mentioned again and again in reviews</span></li><li><strong>Roast lamb</strong><span>Another one reviewers bring up</span></li><li><strong>Steaks</strong><span>Ask which cuts are on tonight</span></li><li><strong>Vegetable risotto</strong><span>Can be made vegan, just ask</span></li></ul>
+ <h3>And then</h3><ul><li><strong>Something sweet</strong><span>With ice cream and mint</span></li><li><strong>Wine</strong><span>An extensive list</span></li></ul></div>
+</section>
+<section id="evening"><div class="pic"><img src="img/gm05.jpg" alt="The dining room in the evening" data-speed=".05"></div>
+ <div class="txt"><span class="kick">After four</span><h2 class="split">Low light, slow dinner</h2><p>White linen, old stone and a bar at the end of the room. A small family run restaurant that takes its time over dinner.</p></div></section>
+<section class="hs"><div class="hs-sticky"><div class="hs-track">
+ <div class="intro"><b>4.6</b><span class="kick">189 Google reviews</span></div>
+ <div class="word it">“Every time the service, the food and atmosphere have been fantastic. Can not fault it!”<small>Hannah Brouder</small></div>
+ <div class="word it">“Fantastic food, amazing wine, brilliant staff. One of the best dining experiences I’ve ever had ...”<small>Anne O’Reilly</small></div>
+ <div class="word it">“I look forward to coming home so I can go to Gapo’s every summer.”<small>R J</small></div>
+ <div class="word it">“Fantastic food, interesting and amazing flavours.”<small>Sean Hayden</small></div>
+</div></div></section>
+<section id="door"><img src="img/gm00.jpg" alt="Gapo's shopfront on William Street"><section><span class="kick">Bookings advised</span><h2>Fáilte, come in</h2><dl><dt>Tuesday to Friday</dt><dd>4pm to 9pm</dd><dt>Weekends</dt><dd>Times on our Facebook page</dd><dt>Address</dt><dd>24 William Street, Listowel, Co. Kerry V31 RY86</dd></dl><a href="#">Call 068 23144</a></section></section>
+<script src="../fx/fx.js"></script></body></html>
