@@ -1,0 +1,134 @@
+<!doctype html><html lang="en"><head><meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Leila Jo's Cafe &amp; Bakery · Punxsutawney, Pennsylvania</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Infant:ital,wght@0,300;0,400;1,300&family=Karla:wght@300;400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../fx/fx.css">
+<style>
+:root{--cocoa:#4a2c33;--mauve:#8d6470;--icing:#faf5f2;--sugar:#efe3de;--jam:#8f2f3c;--custard:#ecd9a8}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Karla,sans-serif;font-weight:300;font-size:18px;line-height:1.7;background:var(--cocoa);color:var(--cocoa)}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,.entry{font-family:'Cormorant Infant',serif;font-weight:300}
+.tag{font-size:12px;letter-spacing:.2em;text-transform:uppercase;font-weight:400}
+.phon{font-family:'Cormorant Infant',serif;font-style:italic;font-size:29px;color:var(--mauve)}
+
+.tray{position:relative;background:var(--icing)}
+.tray>.lid{position:relative;min-height:100vh;overflow:hidden;transform-origin:50% 0}
+.tray>.lid::after{content:"";position:absolute;inset:0;background:#24141a;opacity:var(--dim,0);pointer-events:none;z-index:20}
+
+.say .lid{display:grid;grid-template-columns:55% 45%}
+.say .words{padding:44px 5vw 110px;display:flex;flex-direction:column;justify-content:space-between}
+.say .crumbs{display:flex;gap:36px}
+.say h1{font-size:clamp(90px,12.4vw,208px);line-height:.86;letter-spacing:-.045em}
+.say h1+.phon{margin:26px 0 34px}
+.say ol{list-style:none;counter-reset:d;max-width:470px}
+.say ol li{counter-increment:d;padding:13px 0 13px 42px;position:relative;border-top:1px solid rgba(74,44,51,.2)}
+.say ol li::before{content:counter(d);position:absolute;left:4px;font:italic 300 25px/1.2 'Cormorant Infant',serif;color:var(--jam)}
+.say .kb{position:relative;inset:auto}
+.doily{position:absolute;left:55%;bottom:92px;margin-left:-86px;width:172px;height:172px;z-index:5;display:grid;place-items:center}
+.doily svg{position:absolute;inset:0;animation:spin 48s linear infinite}
+.doily div{position:relative;text-align:center;line-height:1}
+.doily b{font:300 54px/1 'Cormorant Infant',serif;display:block}
+.doily small{font-size:10px;letter-spacing:.16em;text-transform:uppercase}
+
+.marq{border-bottom:1px solid rgba(74,44,51,.22);border-top:1px solid rgba(74,44,51,.22);background:var(--sugar);line-height:18px;padding:13px 0;position:relative;z-index:2}
+.marq span{font-size:13px;letter-spacing:.19em;text-transform:uppercase;padding-right:54px}
+.marq span::after{content:"~";padding-left:54px;color:var(--jam);margin-right:-54px}
+
+.sweet{background:var(--sugar)}
+.sweet .lid{padding:86px 0 100px;display:flex;flex-direction:column;justify-content:center}
+.sweet header{display:flex;align-items:flex-end;justify-content:space-between;padding:0 5vw 44px}
+.sweet h2,.noon h2,.fete h2,.notes h2,.door h2{font-size:clamp(54px,6.5vw,108px);line-height:.95;letter-spacing:-.03em}
+.sweet header p{max-width:330px}
+.reel{display:flex;gap:26px;padding:0 5vw 8px;overflow-x:auto;scrollbar-width:none;user-select:none}
+.reel::-webkit-scrollbar{display:none}
+.reel figure{flex:0 0 340px}.reel figure:nth-child(even){padding-top:46px}
+.reel .pic{height:380px;overflow:hidden;border-radius:4px}
+.reel img{width:100%;height:100%;object-fit:cover;display:block;pointer-events:none;transition:transform 1.4s}
+.reel figure:hover img{transform:scale(1.07)}
+.reel figcaption{display:flex;justify-content:space-between;align-items:baseline;padding-top:12px}
+.reel .entry{font-size:29px}
+
+.noon{color:var(--icing);background:#33191f}
+.noon .lid{background:linear-gradient(120deg,#4a2c33,#672f3b);padding:92px 5vw 110px;display:grid;grid-template-columns:1fr 2.1fr;gap:6vw;align-items:center}
+.noon .lid p{color:#e6d3cf}
+.noon h2{margin-bottom:28px}
+.board{display:grid;grid-template-columns:1fr 1fr;gap:44px 60px}
+.board h3{font-size:36px;color:var(--custard);padding-bottom:12px;border-bottom:1px solid rgba(236,217,168,.4)}
+.board li{list-style:none;padding:10px 0;border-bottom:1px solid rgba(250,245,242,.13);transition:padding .4s,color .4s}
+.board li:hover{padding-left:14px;color:var(--custard)}
+.board li small{display:block;color:#cdb1b0;font-size:14.5px;line-height:1.45}
+
+.fete .lid{display:grid;grid-template-columns:42% 1fr;align-items:stretch}
+.fete .pole{overflow:hidden;position:relative}.fete .pole img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 78%}
+.fete .txt{padding:90px 7vw 110px;align-self:center}
+.fete .txt p{max-width:530px;margin-top:28px}
+.fete blockquote{margin-top:44px;padding-left:30px;border-left:1px solid var(--jam);font:italic 300 31px/1.32 'Cormorant Infant',serif;max-width:620px}
+.fete cite,.slip cite{display:block;font:400 12px/1.6 Karla,sans-serif;letter-spacing:.17em;text-transform:uppercase;margin-top:16px;color:var(--mauve)}
+
+.notes{background:#dccbc9}
+.notes .lid{padding:80px 5vw 0;background:radial-gradient(circle at var(--cx,50%) var(--cy,40%),#f1e4e0,#d9c5c4 60%)}
+.notes .wall{position:relative;height:600px;margin-top:10px}
+.slip{position:absolute;width:352px;padding:44px 32px 30px;background:#fffdfb;border:1px solid rgba(74,44,51,.14);border-radius:2px;box-shadow:0 16px 40px rgba(74,44,51,.13);cursor:grab}
+.slip::before{content:"";position:absolute;left:50%;top:-11px;width:92px;height:23px;margin-left:-46px;background:rgba(236,217,168,.72)}
+.slip p{font:300 27px/1.27 'Cormorant Infant',serif}
+
+.door{color:var(--icing);background:var(--cocoa)}
+.door .lid{display:flex;align-items:center;justify-content:flex-end;padding:90px 5vw 120px}
+.door .lid>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.door .card{position:relative;width:560px;background:rgba(74,44,51,.86);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid rgba(250,245,242,.3);padding:54px 50px;border-radius:3px}
+.door .card h2{font-size:66px;margin-bottom:24px}
+.door dl{display:grid;grid-template-columns:auto 1fr}
+.door dt,.door dd{padding:11px 0;border-top:1px solid rgba(250,245,242,.2)}.door dd{text-align:right}
+.door .ring{display:inline-block;border:1px solid var(--custard);color:var(--custard);margin-top:30px;padding:14px 28px}
+
+@media(min-width:821px) and (min-height:700px){.tray{position:sticky;top:0;height:100vh}.tray>.lid{height:100vh;transform:scale(var(--sc,1))}.tray.sweet>.lid{height:calc(100vh - 46px);min-height:0;padding:50px 0 84px}}
+@media(max-width:820px){
+ body{font-size:17px}.tray>.lid{min-height:0}
+ .say .lid{display:flex;flex-direction:column-reverse}.say .kb{height:104vw}.say .words{padding:34px 22px 56px;gap:26px}.say .crumbs{display:none}
+ .say h1{font-size:25vw}.say h1+.phon{font-size:24px;margin:16px 0 22px}
+ .doily{left:auto;right:16px;bottom:auto;top:calc(104vw - 78px);width:122px;height:122px;margin:0;color:var(--cocoa)}.doily b{font-size:38px}.doily small{font-size:8px}
+ .marq span{font-size:12px}
+ .sweet .lid{padding:74px 0 70px}.sweet header{display:block;padding:0 22px 32px}.sweet header p{margin-top:18px}.reel{padding:0 22px;gap:16px}.reel figure{flex-basis:70vw}.reel .pic{height:78vw}.reel figure:nth-child(even){padding-top:0}
+ .noon .lid{display:block;padding:78px 22px}.board{grid-template-columns:1fr;margin-top:44px;gap:38px}
+ .fete .lid{display:block}.fete .pole{height:118vw}.fete .txt{padding:62px 22px 76px}.fete blockquote{font-size:26px;padding-left:20px}
+ .notes .lid{padding:74px 22px 80px}.notes .wall{height:auto;display:grid;gap:30px;margin-top:46px}.slip{position:relative;inset:auto!important;width:auto;rotate:0deg!important}
+ .door .lid{display:block;padding:0 0 96px}.door .lid>img{position:static;height:74vw}.door .card{width:auto;margin:-46px 14px 0;padding:42px 24px}.door .card h2{font-size:50px}
+}
+</style></head>
+<body data-book="book.html" data-pvlabel="A preview made for Leila Jo's Cafe &amp; Bakery">
+<section class="tray say"><div class="lid"><div class="words"><div class="crumbs tag"><span>The case</span><span>Lunch</span><span>Catering</span><span>Visit</span></div>
+<div><h1 class="split">Leila Jo's</h1><p class="phon">pronounced Lay-la Jo</p><ol><li>A pastry case on West Mahoning Street, packed with cookies, Danish and gobs.</li><li>A lunch counter with homemade soup, subs and pizza.</li><li>Punxsutawney's reason to turn the car around.</li></ol></div></div>
+<div class="kb"><img src="img/gm05.jpg" alt="Fruit and cream cheese Danish"><img src="img/gm01.jpg" alt=""><img src="img/gm08.jpg" alt=""></div>
+<div class="doily"><svg viewBox="0 0 172 172" fill="#faf5f2" stroke="#8d6470" stroke-width="1"><path d="M86 4c9 0 10 9 18 11s14-5 21 0 4 13 10 19 16 4 20 12-3 15 0 23 13 11 13 20-11 11-14 19 5 16 1 23-13 6-19 13-3 15-10 20-14 0-22 3-10 13-18 13-10-10-18-13-15 3-22-3-4-14-10-20-15-5-19-13 4-15 1-23S4 98 4 89s10-12 13-20-4-16 0-23 14-6 20-12 3-14 10-19 13 2 21 0S77 4 86 4z"/><circle cx="86" cy="86" r="60" fill="none" stroke-dasharray="1 7"/></svg><div><b>4.8</b><small>105 reviews</small></div></div></div></section>
+<section class="tray sweet"><div class="marq"><div><span>Thumbprints</span><span>Snickerdoodles</span><span>Cinnamon rolls</span><span>Danish</span><span>Cheesecake by the slice</span><span>Burnt almond cupcakes</span><span>Tomato basil soup</span><span>White pizza</span><span>Thumbprints</span><span>Snickerdoodles</span><span>Cinnamon rolls</span><span>Danish</span><span>Cheesecake by the slice</span><span>Burnt almond cupcakes</span><span>Tomato basil soup</span><span>White pizza</span></div></div>
+<div class="lid"><header><h2 class="split">What's in the case</h2><p>Baked and restocked through the day. Drag along the glass and pick a favorite.</p></header>
+<div class="reel" data-cursor="drag">
+<figure><div class="pic"><img src="img/gm07.jpg" alt="Trays of cookies"></div><figcaption><span class="entry">Cookies galore</span></figcaption></figure>
+<figure><div class="pic"><img src="img/gm05.jpg" alt="Danish"></div><figcaption><span class="entry">Assorted Danish</span></figcaption></figure>
+<figure><div class="pic"><img src="img/gm04.jpg" alt="Glazed donuts"></div><figcaption><span class="entry">Glazed donuts</span></figcaption></figure>
+<figure><div class="pic"><img src="img/gm01.jpg" alt="Chocolate cupcakes"></div><figcaption><span class="entry">Cupcakes</span></figcaption></figure>
+<figure><div class="pic"><img src="img/gm03.jpg" alt="Cream pie with chocolate curls"></div><figcaption><span class="entry">Pies</span></figcaption></figure>
+<figure><div class="pic"><img src="img/gm09.jpg" alt="Frosted brownies"></div><figcaption><span class="entry">Brownies</span></figcaption></figure>
+<figure><div class="pic"><img src="img/gm00.jpg" alt="The full pastry case"></div><figcaption><span class="entry">One of everything</span></figcaption></figure></div></div></section>
+<section class="tray noon"><div class="lid"><div><h2 class="split">Lunch is served</h2><p>Dessert first is allowed. But the soup is homemade, and the pizza has a name around here.</p></div>
+<div class="board"><div><h3>Sandwiches</h3><ul><li>Italian<small>Salami, bologna, ham, cheese, lettuce, tomato, onion</small></li><li>Chicken Parmesan</li><li>Steak<small>With peppers, onions and cheese</small></li><li>Turkey Bacon Ranch</li></ul></div>
+<div><h3>Soup's on</h3><ul><li>Tomato Basil</li><li>Chicken &amp; Dumpling</li><li>Chicken Tortilla</li></ul></div>
+<div><h3>Salads &amp; bowls</h3><ul><li>Apple Feta, Greek or House</li><li>Protein bowl<small>Quinoa, chicken, sweet potato, asparagus, cranberries, pumpkin seeds, feta</small></li></ul></div>
+<div><h3>Pizza</h3><ul><li>The original Shaffer's pizza</li><li>White pizza</li></ul></div></div></div></section>
+<section class="tray fete"><div class="lid"><div class="pole"><img src="img/gm02.jpg" alt="The painted groundhog outside Leila Jo's front door"></div><div class="txt"><h2 class="split">Look for the groundhog</h2><p>The one in every color, waving beside the front door. Inside there is a full case and a kitchen that also caters showers and parties.</p><blockquote>“There was an impressive variety of food and everything was delicious and made with high quality ingredients.”<cite>Sophie Woods, bridal shower</cite></blockquote></div></div></section>
+<section class="tray notes"><div class="lid"><h2 class="split">Kind words, sweet tooth</h2><div class="wall">
+<div class="slip drag" style="left:1vw;top:50px;rotate:-3deg"><p>“The sweets were AMAZING! The best M&amp;M cookies I've ever had.”</p><cite>Melody Luker</cite></div>
+<div class="slip drag" style="left:27vw;top:170px;rotate:2deg"><p>“Loved this charming restaurant with great white pizza. Bakery items exceptional.”</p><cite>Julie McCully</cite></div>
+<div class="slip drag" style="left:49vw;top:16px;rotate:-1.5deg"><p>“Great pizza! If you're in the area, this is the place to go!”</p><cite>Joseph Vorrier</cite></div>
+<div class="slip drag" style="left:64vw;top:240px;rotate:3deg"><p>“The food, atmosphere, and customer service is some of the best in the area.”</p><cite>William Rouse</cite></div></div></div></section>
+<section class="tray door"><div class="lid"><img src="img/gm00.jpg" alt="Leila Jo's pastry case"><div class="card"><h2>Come hungry</h2><dl><dt>Wednesday, Thursday</dt><dd>11 AM to 3 PM</dd><dt>Friday, Saturday</dt><dd>11 AM to 7 PM</dd><dt>Sunday to Tuesday</dt><dd>Closed</dd><dt>Find us</dt><dd>246 W Mahoning St, Punxsutawney, PA 15767</dd></dl><a class="ring tag" href="tel:+18149384700">(814) 938-4700</a></div></div></section>
+<script src="../fx/fx.js"></script>
+<script>
+(()=>{const t=[...document.querySelectorAll('.tray')],big=matchMedia('(min-width:821px) and (min-height:700px)');
+const f=()=>t.forEach((s,i)=>{const n=t[i+1],l=s.querySelector('.lid');if(!n||!big.matches){l.style.setProperty('--sc',1);l.style.setProperty('--dim',0);return}
+const p=Math.min(1,Math.max(0,1-n.getBoundingClientRect().top/innerHeight));l.style.setProperty('--sc',1-p*.07);l.style.setProperty('--dim',p*.45)});
+addEventListener('scroll',f,{passive:true});addEventListener('resize',f);f();
+const r=document.querySelector('.reel');let d=0,x,s;r.addEventListener('pointerdown',e=>{if(e.pointerType!='mouse')return;d=1;x=e.clientX;s=r.scrollLeft;window.__dragged=false});
+addEventListener('pointermove',e=>{if(!d)return;if(Math.abs(e.clientX-x)>4)window.__dragged=true;r.scrollLeft=s-(e.clientX-x)});addEventListener('pointerup',()=>d=0)})();
+</script></body></html>
