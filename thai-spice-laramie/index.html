@@ -1,0 +1,69 @@
+<!doctype html><html lang="en"><head><meta name="robots" content="noindex,nofollow"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Thai Spice | Laramie, Wyoming</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Chonburi&family=Sarabun:ital,wght@0,300;0,400;1,300&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../fx/fx.css">
+<style>
+:root{--door:#1f3d63;--deep:#13263f;--chili:#a8332a;--rice:#f7f2e7;--lime:#8d9a4b;--sun:#d99a3c}
+*{box-sizing:border-box}
+body{background:var(--rice);color:var(--deep);font:300 18px/1.65 Sarabun,sans-serif;margin:0}
+h1,h2,h3{font-family:Chonburi,serif;font-weight:400;margin:0}
+.door{position:relative;height:100vh;min-height:680px;background:var(--door);color:var(--rice);overflow:hidden}
+.halo{position:absolute;width:620px;height:620px;border-radius:50%;left:calc(var(--cx,40vw) - 310px);top:calc(var(--cy,40vh) - 310px);background:radial-gradient(circle,rgba(217,154,60,.36),transparent 66%);pointer-events:none}
+.bowl{position:absolute;right:-15vw;top:50%;translate:0 -50%;width:56vw;height:56vw;max-width:960px;max-height:960px;border-radius:50%;overflow:hidden;box-shadow:0 0 0 1px rgba(247,242,231,.4),0 0 0 22px rgba(247,242,231,.06),0 50px 90px rgba(0,0,0,.4);animation:spin 90s linear infinite}
+.bowl img{width:100%;height:100%;object-fit:cover;object-position:51% 50%;scale:1.36}
+.door h1{position:absolute;left:5vw;top:14vh;font-size:clamp(110px,17.2vw,290px);line-height:.88;z-index:2;filter:drop-shadow(0 6px 24px rgba(10,20,35,.45))}
+.door h1 .split{padding-top:.1em}
+.door .under{position:absolute;left:5.4vw;bottom:112px;font:italic 300 25px/1.4 Sarabun;max-width:440px;z-index:2}
+.bar{position:absolute;inset:34px 5vw auto;display:flex;justify-content:space-between;z-index:4;font-size:13px;letter-spacing:.18em;text-transform:uppercase}.bar a{color:inherit;text-decoration:none;border-bottom:1px solid rgba(247,242,231,.6)}
+.info{position:absolute;right:5vw;bottom:92px;z-index:4;padding:20px 26px;border-radius:3px;font-size:15px;background:rgba(19,38,63,.6)}.info b{font:400 34px Chonburi;display:block;line-height:1.2}
+.tape{background:var(--deep);color:var(--rice);border-top:1px solid rgba(247,242,231,.25);border-bottom:1px solid rgba(247,242,231,.25);padding:14px 0;font-size:13px;letter-spacing:.22em;text-transform:uppercase}.tape u{text-decoration:none;margin:0 24px}
+.big{padding:17vh 5vw 12vh;display:grid;grid-template-columns:1.35fr 1fr;gap:6vw;align-items:end}
+.big h2{font-size:clamp(50px,7.6vw,128px);line-height:1.02}.big h2 span{color:var(--chili)}
+.big q{quotes:none;display:block;font-size:27px;line-height:1.45;font-style:italic}.big cite{font-style:normal;font-size:14px;letter-spacing:.1em;color:var(--chili)}
+.plates{display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:9vw;gap:16px;padding:0 5vw 15vh}
+.plates figure{margin:0;overflow:hidden;position:relative;border-radius:2px}.plates img{width:100%;height:100%;object-fit:cover;transition:transform 1.4s}.plates figure:hover img{transform:scale(1.06) rotate(1.2deg)}
+.plates figcaption{position:absolute;left:14px;bottom:12px;background:var(--rice);padding:6px 14px;font-size:14px}
+.p1{grid-area:1/1/6/6}.p2{grid-area:1/6/4/13}.p3{grid-area:4/6/7/10}.p4{grid-area:4/10/7/13}.p5{grid-area:6/1/7/6}
+.p5{display:grid;place-content:center start;font:italic 300 22px Sarabun;color:var(--chili)}
+.heat{background:var(--chili);color:var(--rice);padding:15vh 5vw;transition:background .8s;text-align:center}
+.heat h2{font-size:clamp(44px,6vw,100px);line-height:1.05}.heat p{max-width:640px;margin:26px auto 0}
+.dial{display:flex;justify-content:center;margin:54px auto 0;max-width:760px;border:1px solid rgba(247,242,231,.5);border-radius:60px;overflow:hidden}.dial span{flex:1;padding:20px 0;border-right:1px solid rgba(247,242,231,.4);font-size:14px;letter-spacing:.2em;text-transform:uppercase;transition:background .4s,color .4s}.dial span:last-child{border:0}.dial span:hover{background:var(--rice);color:var(--chili)}
+.heat:has(.m:hover){background:#66733a}.heat:has(.md:hover){background:#b3762a}.heat:has(.ht:hover){background:#5e1613}
+.carte{padding:16vh 5vw;display:grid;grid-template-columns:1fr 2.3fr;gap:5vw}
+.carte h2{font-size:74px;line-height:1;position:sticky;top:110px}
+.quad{display:grid;grid-template-columns:1fr 1fr;gap:58px 5vw}.quad h3{font-size:28px;color:var(--door);padding-bottom:14px;border-bottom:1px solid var(--door)}
+.quad p{margin:0;padding:12px 0;border-bottom:1px solid rgba(19,38,63,.16);font-size:19px;transition:.35s}.quad p:hover{color:var(--chili);padding-left:12px}
+.quiet{position:relative;height:88vh;overflow:hidden;color:var(--rice)}.quiet img{position:absolute;left:0;top:-14%;width:100%;height:128%;object-fit:cover;object-position:50% 30%}.quiet::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(19,38,63,.82),rgba(19,38,63,.12))}
+.quiet div{position:absolute;z-index:2;left:5vw;bottom:15vh;max-width:620px}.quiet h2{font-size:62px;line-height:1.08}
+.folks{background:var(--rice)}.slip{flex:0 0 460px;background:#fff;border:1px solid rgba(19,38,63,.17);border-radius:4px;padding:40px 36px;min-height:40vh;display:flex;flex-direction:column;justify-content:space-between;box-shadow:0 18px 40px rgba(19,38,63,.07)}.slip q{quotes:none;font-size:27px;line-height:1.42}.slip cite{font-style:normal;color:var(--chili);font-size:15px}
+.tally{flex:0 0 400px;align-self:center}.tally b{font:400 150px/1 Chonburi;color:var(--door);display:block}
+.find{background:var(--door);color:var(--rice);display:grid;grid-template-columns:.8fr 1.4fr;min-height:92vh}.find .shop{background:url(img/gm00.jpg) 55% 42%/cover}
+.find .txt{padding:13vh 6vw 150px;align-self:center}.find h2{font-size:clamp(48px,6vw,92px);line-height:1}.find .hrs{display:grid;grid-template-columns:auto 1fr;gap:12px 44px;margin:38px 0;padding-top:26px;border-top:1px solid rgba(247,242,231,.3)}
+.find a{border:1px solid var(--rice);color:var(--rice);text-decoration:none;font-size:13px;letter-spacing:.18em;text-transform:uppercase;padding:15px 24px;display:inline-block}
+@media(max-width:820px){
+.door{min-height:0;height:100svh}.hs-track{scroll-padding-left:22px}.door h1{font-size:28.5vw;top:13vh;left:22px;line-height:.94}.door h1 .ft{--foodsize:560px}.bowl{width:112vw;height:112vw;right:-52vw;top:74%}.door .under{left:24px;right:90px;bottom:auto;top:calc(13vh + 64vw);font-size:19px;text-shadow:0 1px 14px rgba(19,38,63,.9)}
+.info{right:20px;left:20px;bottom:88px;padding:12px 18px;background:rgba(19,38,63,.84)}.info b{display:inline;font-size:24px;margin-right:10px}.bar{inset:22px 22px auto;font-size:11px}
+.big{grid-template-columns:1fr;padding:80px 22px 60px}.big h2{font-size:15vw}.big q{font-size:21px}
+.plates{display:flex;flex-direction:column;padding:0 22px 80px}.plates figure{height:84vw}.p5{height:auto}
+.heat{padding:80px 22px}.dial{flex-wrap:nowrap;margin-top:34px}.dial span{font-size:11px;letter-spacing:.08em;padding:16px 0}
+.carte{grid-template-columns:1fr;padding:80px 22px}.carte h2{position:static;font-size:56px}.quad{grid-template-columns:1fr;gap:38px}
+.quiet{height:120vw}.quiet h2{font-size:40px}.quiet div{left:22px;right:22px;bottom:50px}
+.slip{padding:28px 24px;gap:26px}.slip q{font-size:19px}.tally b{font-size:100px}
+.find{grid-template-columns:1fr}.find .shop{min-height:100vw}.find .txt{padding:60px 22px 120px}.find .hrs{gap:10px 20px;font-size:16px}}
+</style></head>
+<body data-book="book.html" data-pvlabel="A preview made for Thai Spice">
+<section class="door"><div class="halo"></div><div class="bar"><span>Laramie, Wyoming</span><a href="book.html">(307) 460-3440</a></div>
+<div class="bowl"><img src="img/gm08.jpg" alt="Thai fried rice in a bowl"></div>
+<h1><span class="split foodtext" data-food="img/title.jpg">Thai</span><span class="split foodtext" data-food="img/title.jpg">Spice</span></h1>
+<p class="under">Pad Thai, curries and a good bowl of noodle soup, right on Third Street.</p>
+<div class="info glass"><b>4.3 on Google</b>446 reviews</div></section>
+<div class="tape marq"><div><u>Pad Thai</u><u>Pad See Ew</u><u>Drunken noodles</u><u>Duck noodle soup</u><u>Red curry</u><u>Pineapple fried rice</u><u>Mango sticky rice</u><u>Pad Thai</u><u>Pad See Ew</u><u>Drunken noodles</u><u>Duck noodle soup</u><u>Red curry</u><u>Pineapple fried rice</u><u>Mango sticky rice</u></div></div>
+<section class="big"><h2 data-reveal>A little Thailand <span>in the middle of Wyoming</span></h2><div data-reveal><q>Laramie's best kept secret! The food is knock your socks off good, generous portions, the atmosphere is cool (they put out real plants and fresh cut flowers!)</q><cite>mh, Google review</cite></div></section>
+<section class="plates"><figure class="p1" data-reveal><img src="img/gm03.jpg" alt="Noodles with shrimp and peanuts"><figcaption>Noodles with shrimp</figcaption></figure><figure class="p2" data-reveal><img src="img/gm04.jpg" alt="Crispy chicken with peppers"><figcaption>Crispy chicken and peppers</figcaption></figure><figure class="p3" data-reveal><img src="img/gm07.jpg" alt="Beef noodle soup"><figcaption>Beef noodle soup</figcaption></figure><figure class="p4" data-reveal><img src="img/gm09.jpg" alt="Wide noodles with broccoli"><figcaption>Wide noodles</figcaption></figure><div class="p5">From the kitchen on South 3rd</div></section>
+<section class="heat"><h2 data-reveal>Medium is medium.<br>Hot is hot.</h2><p>One regular put it best: the spice levels here are accurate. Pick yours.</p><div class="dial"><span class="m">Mild</span><span class="md">Medium</span><span class="ht">Hot</span></div></section>
+<section class="carte"><h2>The menu</h2><div class="quad"><div data-reveal><h3>Noodles</h3><p>Pad Thai</p><p>Pad See Ew</p><p>Drunken Noodles</p></div><div data-reveal><h3>Soups</h3><p>Pho Noodle Soup</p><p>Duck Noodle Soup</p><p>Braised Beef Noodle Soup</p></div><div data-reveal><h3>Curry and rice</h3><p>Red Curry</p><p>Yellow Curry with Rice</p><p>Pineapple Fried Rice</p></div><div data-reveal><h3>Plates and sweets</h3><p>Crispy Chicken</p><p>Orange Chicken</p><p>Mango Sticky Rice</p></div></div></section>
+<section class="quiet"><img src="img/gm06.jpg" alt="Dining room at Thai Spice" data-speed="-.08"><div><h2>Cozy booths, tall ceilings, an easy evening.</h2><p>Dine in, take out, or have it delivered. Beer and wine too.</p></div></section>
+<section class="hs folks"><div class="hs-sticky"><div class="hs-track"><div class="tally"><b>4.3</b>446 Google reviews, and a few words from the table.</div>
+<div class="slip"><q>Kinda random there is excellent Thai food in the middle of Wyoming, but you will not go wrong here.</q><cite>M Alex</cite></div><div class="slip"><q>The Pad Thai was made perfectly. Noodles were cooked just right and the spices were delicious. Great Thai in Laramie!</q><cite>Scott P</cite></div><div class="slip"><q>Our meals were hot, fresh and spiced perfectly to our tastes.</q><cite>Kathi S</cite></div><div class="slip"><q>The pho noodle soup is some of the best soup ive ever had the pleasure of eating. And the duck noodle soup is even better!</q><cite>jacob michael</cite></div></div></div></section>
+<section class="find"><div class="shop"></div><div class="txt"><h2>204 South Third</h2><p>204 S 3rd St, Laramie, WY 82070</p><div class="hrs"><span>Monday to Friday</span><span>11 AM to 3 PM, 4:30 to 8:30 PM</span><span>Saturday</span><span>12 to 8 PM</span><span>Sunday</span><span>4 to 8 PM</span></div><a href="book.html">Call (307) 460-3440</a></div></section>
+<script src="../fx/fx.js"></script></body></html>
