@@ -1,0 +1,96 @@
+<!doctype html><html lang="en"><head><meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Frannie's Cafe · Onawa, Iowa</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,900;1,9..144,300;1,9..144,400&family=Outfit:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../fx/fx.css">
+<style>
+:root{--denim:#33475a;--dusk:#22313f;--linen:#faf5eb;--butter:#efd6a0;--pie:#8a2f3d;--sprig:#7d9180}
+*{padding:0;margin:0;box-sizing:border-box}
+body{font:300 17px/1.75 Outfit,sans-serif;color:var(--dusk);background:var(--linen)}
+a{color:inherit;text-decoration:none}img{display:block;object-fit:cover}
+h1,h2,.fat{font-family:Fraunces,serif;font-weight:900;letter-spacing:-.045em;word-spacing:.09em;line-height:.93}
+.lean{font-family:Fraunces,serif;font-style:italic;font-weight:300;letter-spacing:-.01em}
+.mini{font-size:12px;font-weight:400;letter-spacing:.2em;text-transform:uppercase}
+
+.sunup{background:var(--denim);color:var(--linen);height:100vh;min-height:680px;position:relative;overflow:hidden}
+.sunup .halo{position:absolute;width:62vw;height:62vw;border-radius:50%;left:calc(var(--mx,.6)*100vw - 31vw);top:calc(var(--my,.5)*100vh - 31vw);background:radial-gradient(closest-side,rgba(239,214,160,.32),transparent)}
+.sunup .head{position:absolute;top:32px;left:52px;right:52px;display:flex;gap:36px;z-index:5}.sunup .head b{font-weight:400;flex:1}
+.sunup h1{position:absolute;left:44px;top:17vh;font-size:min(17.2vw,38vh);z-index:4;padding-right:.1em}
+.sunup .lean{position:absolute;left:54px;top:calc(17vh + min(17.6vw,39vh));font-size:clamp(28px,3vw,48px);line-height:1.2;z-index:4;max-width:44vw}
+.dish{position:absolute;z-index:2;right:-7vw;bottom:-9vw;width:min(50vw,96vh)}.dish img{width:100%;border-radius:50%;aspect-ratio:1;animation:spin 80s linear infinite;box-shadow:0 40px 100px rgba(10,18,26,.55)}
+.pane2{position:absolute;z-index:5;left:52px;bottom:98px;padding:24px 30px;display:flex;gap:38px;border-color:rgba(239,214,160,.4)}
+.pane2 span{display:block;font-size:15px;line-height:1.5}.pane2 .mini{font-size:10.5px;color:var(--butter);margin-bottom:5px}
+.seal{position:absolute;z-index:5;right:41vw;bottom:11vh;width:132px;height:132px}.seal svg{animation:spin 30s linear infinite;width:100%}.seal .fat{position:absolute;inset:0;display:grid;place-content:center;font-size:33px;color:var(--butter)}
+
+.thin{padding:14px 0;border-bottom:1px solid rgba(34,49,63,.18);font-size:13px;line-height:1.4;letter-spacing:.18em;text-transform:uppercase;color:var(--pie)}.thin b{font-weight:300;margin-right:54px}
+
+.lane{padding:150px 52px 0;overflow:hidden;position:relative}
+.lane h2{font-size:clamp(72px,12.6vw,218px)}.lane h2 i{font-style:normal;color:var(--sprig)}
+.lane .q{margin:70px 0 0 42vw;max-width:640px;font-size:clamp(27px,2.7vw,43px);line-height:1.28}.lane .q+span{display:block;margin:22px 0 0 42vw}
+.ride{height:270px;margin-top:20px;position:relative;border-bottom:1px solid var(--dusk)}
+.ride svg{position:absolute;bottom:0;left:0;width:330px;overflow:visible;transform:translateX(calc(var(--go,0)*(100vw - 420px)))}
+.ride svg *{fill:none;stroke:var(--dusk);stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round}.ride .wh{transform-box:fill-box;transform-origin:center;transform:rotate(calc(var(--go,0)*1080deg))}.ride .pi path{stroke:var(--pie)}
+
+.shop{display:grid;grid-template-columns:1.25fr 1fr;gap:20px;padding:120px 52px 20px}.shop figure{overflow:hidden;height:66vh;border-radius:3px}.shop img{width:100%;height:112%;transition:scale 1.3s}.shop figure:hover img{scale:1.04}
+
+.nine{padding:130px 52px 150px;display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.nine h2{grid-column:span 2;font-size:clamp(56px,7.4vw,128px);align-self:center}.nine h2 .lean{display:block;color:var(--pie);letter-spacing:-.03em}
+.nine figure{position:relative;aspect-ratio:1;overflow:hidden;border-radius:50%;transition:border-radius .8s cubic-bezier(.3,.8,.2,1)}.nine figure:hover{border-radius:3px}
+.nine img{width:100%;height:100%;transition:transform 1s}.nine figure:hover img{transform:scale(1.07)}
+.nine figcaption{position:absolute;inset:auto 0 0;padding:44px 18px 16px;text-align:center;color:#fff;background:linear-gradient(transparent,rgba(24,30,36,.78));font:italic 400 21px/1.15 Fraunces,serif;opacity:0;transition:opacity .5s}.nine figure:hover figcaption{opacity:1}
+
+.chalk{background:var(--dusk);color:var(--linen);padding:140px 52px 150px}
+.chalk .t{display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:64px;gap:40px}.chalk h2{font-size:clamp(60px,9vw,158px);color:var(--butter)}.chalk .t p{max-width:300px}
+.chalk .g{display:grid;grid-template-columns:repeat(3,1fr)}.chalk .g>div{padding:6px 40px 10px;border-left:1px solid rgba(239,214,160,.3)}
+.chalk .g .mini{color:var(--butter);margin-bottom:20px;display:block}.chalk .g p{font-size:20px;padding:11px 0;border-bottom:1px solid rgba(250,245,235,.13);transition:.3s}.chalk .g p:hover{color:var(--butter);letter-spacing:.01em}
+
+.said{background:var(--butter)}.said .hs-track{align-items:center;gap:0}
+.said .n{flex:0 0 auto;padding-right:7vw}.said .n b{display:block;font-size:min(27vw,54vh);line-height:.78;color:var(--pie)}.said .n span{display:block;margin-top:44px}
+.said q{flex:0 0 37vw;quotes:none;padding:0 4vw;border-left:1px solid rgba(34,49,63,.35);font-size:clamp(27px,2.6vw,40px);line-height:1.28}.said q .mini{display:block;font-style:normal;font-family:Outfit;margin-top:30px}
+
+.stop{position:relative;padding:130px 52px 160px;background:var(--denim);color:var(--linen);display:grid;grid-template-columns:1fr 46vw;gap:6vw;align-items:center}
+.stop img{width:100%;height:70vh;border-radius:3px}.stop h2{font-size:clamp(58px,7vw,120px);margin-bottom:38px}
+.stop dl div{display:flex;justify-content:space-between;gap:20px;padding:15px 0;border-top:1px solid rgba(250,245,235,.24)}.stop dt{color:var(--butter);padding-top:3px}.stop dd{text-align:right}
+.stop .b{display:inline-block;margin-top:30px;border:1px solid var(--butter);color:var(--butter);padding:16px 34px;transition:.3s}.stop .b:hover{color:var(--dusk);background:var(--butter)}
+
+@media(max-width:820px){
+ .sunup{height:100svh;min-height:640px}.sunup .head{top:24px;left:20px;right:20px}.sunup .head a{display:none}
+ .sunup h1{left:16px;top:66px;font-size:22.5vw}.sunup .lean{left:20px;right:20px;top:164px;max-width:none;font-size:24px}
+ .dish{width:73vw;right:-15vw;bottom:146px}.seal{right:auto;left:20px;bottom:290px;width:98px;height:98px}.seal .fat{font-size:25px}
+ .pane2{left:16px;right:16px;bottom:78px;padding:14px 16px;gap:14px;justify-content:space-between;background:rgba(34,49,63,.72)}.pane2 span{font-size:12.5px}.pane2 .mini{font-size:9px}.pane2 div:last-child{display:none}
+ .lane{padding:80px 20px 0}.lane h2{font-size:18vw}.lane .q,.lane .q+span{margin-left:0}.lane .q{margin-top:36px}.ride{height:170px}.ride svg{width:190px;transform:translateX(calc(var(--go,0)*(100vw - 230px)))}
+ .shop{padding:60px 20px 0;grid-template-columns:1fr;gap:12px}.shop figure{height:74vw}
+ .nine{grid-template-columns:1fr 1fr;padding:76px 20px 84px;gap:12px}.nine h2{font-size:15vw;margin-bottom:20px}.nine figure{border-radius:3px}.nine figcaption{opacity:1;font-size:17px;padding:34px 8px 10px}
+ .chalk{padding:80px 20px}.chalk .t{display:block;margin-bottom:36px}.chalk h2{font-size:17vw;margin-bottom:18px}.chalk .g{grid-template-columns:1fr;gap:38px}.chalk .g>div{padding:0 0 0 20px}
+ .said .hs-track{scroll-padding-left:20px}.said .n b{font-size:40vw}.said .n{padding-right:0}.said q{padding:0 22px;font-size:27px}
+ .stop{display:block;padding:76px 20px 120px}.stop img{height:74vw;margin-top:46px}.stop h2{font-size:16vw}
+}
+</style></head>
+<body data-book="book.html" data-pvlabel="A preview made for Frannie's Cafe">
+<header class="sunup"><div class="halo"></div><div class="head mini"><b>Onawa, Iowa</b><a href="#plates">Plates</a><a href="#board">Specials</a><a href="#said">Reviews</a><a href="#stop">Visit</a></div>
+<h1 class="split foodtext" data-food="img/t5.jpg" style="--foodsize:760px">Frannie's</h1><p class="lean">From our family's kitchen to your family's table.</p>
+<div class="dish"><img src="img/plate.jpg" alt="Hot beef with mashed potatoes and gravy"></div>
+<div class="seal"><svg viewBox="0 0 140 140"><defs><path id="r" d="M70 70m-57 0a57 57 0 1 1 114 0a57 57 0 1 1-114 0"/></defs><circle cx="70" cy="70" r="69" fill="#22313f" stroke="#efd6a0" stroke-width=".9"/><text fill="#faf5eb" font-family="Outfit" font-size="10.6" letter-spacing="2.9"><textPath href="#r">692 GOOGLE REVIEWS • IOWA AVENUE • </textPath></text></svg><span class="fat">4.7</span></div>
+<div class="pane2 glass"><div><span class="mini">Mon to Sat</span><span>6 AM to 2 PM</span></div><div><span class="mini">Sunday</span><span>10 AM to 2 PM</span></div><div><span class="mini">Call</span><span>(712) 433-1200</span></div></div></header>
+<div class="thin marq"><div><b>Hot beef</b><b>Pancakes</b><b>Chicken fried steak</b><b>Cinnamon rolls</b><b>Beef &amp; noodles</b><b>Apple caramel crumble pie</b><b>Biscuits &amp; gravy</b><b>Pork tenderloin</b><b>Hot beef</b><b>Pancakes</b><b>Chicken fried steak</b><b>Cinnamon rolls</b><b>Beef &amp; noodles</b><b>Apple caramel crumble pie</b><b>Biscuits &amp; gravy</b><b>Pork tenderloin</b></div></div>
+
+<section class="lane" id="lane"><h2 data-reveal>Bicycles in <i>the windows</i></h2><p class="q lean" data-reveal>“I travel the Midwest it's not often you find a special cafe like this.”</p><span class="mini">John, Google review</span>
+<div class="ride"><svg viewBox="0 0 330 200"><g class="wh"><circle cx="66" cy="142" r="56"/><path d="M66 86V198M10 142H122M26 102L106 182M106 102L26 182"/></g><g class="wh"><circle cx="258" cy="142" r="56"/><path d="M258 86V198M202 142H314M218 102L298 182M298 102L218 182"/></g><path d="M66 142L112 66H226L150 142H66M112 66L150 142M226 66L258 142M226 66L218 38M218 38C230 30 246 32 250 42M104 52H92C98 44 124 44 128 50H104L112 66"/><circle cx="150" cy="142" r="13"/><path d="M150 142L166 162M160 162H174M236 60H296L288 92H244Z"/><g class="pi"><path d="M238 58C244 38 290 38 296 58M252 50L256 44M266 47V40M280 50L277 44"/></g></svg></div></section>
+
+<section class="shop"><figure><img data-speed=".05" src="img/gm03.jpg" alt="The dining room with brick wall and wood booths"></figure><figure><img data-speed=".05" src="img/gm01.jpg" alt="Guests by the front windows"></figure></section>
+
+<section class="nine" id="plates"><h2>Fill up,<span class="lean">then have pie</span></h2>
+<figure><img src="img/t7.jpg" alt="Pancakes with butter"><figcaption>Pancakes</figcaption></figure><figure><img src="img/t8.jpg" alt="Hot beef sandwich"><figcaption>Hot beef sandwich</figcaption></figure>
+<figure><img src="img/t4.jpg" alt="Omelet with hash browns"><figcaption>Omelet &amp; hash browns</figcaption></figure><figure><img src="img/t6.jpg" alt="Chicken fried steak with potatoes and green beans"><figcaption>Chicken fried steak</figcaption></figure><figure><img src="img/t9.jpg" alt="Ham dinner with mashed potatoes and gravy"><figcaption>Ham dinner</figcaption></figure><figure><img src="img/t1.jpg" alt="Eggs, sausage and potatoes"><figcaption>Eggs, sausage, potatoes</figcaption></figure>
+<figure><img src="img/t2.jpg" alt="Slice of cherry pie"><figcaption>Cherry pie</figcaption></figure><figure><img src="img/t5.jpg" alt="Caramel crumble pies"><figcaption>Caramel crumble pie</figcaption></figure><figure><img src="img/t3.jpg" alt="Frosted cinnamon roll"><figcaption>Cinnamon roll</figcaption></figure><figure><img src="img/gm02.jpg" alt="Skillet scramble with an English muffin"><figcaption>Breakfast, piled up</figcaption></figure></section>
+
+<section class="chalk" id="board"><div class="t"><h2>The specials</h2><p>They change with the day. Here are a few straight from the Frannie's board.</p></div><div class="g">
+<div><span class="mini">A Wednesday</span><p>Beef &amp; Noodles</p><p>Chicken Salad Croissant &amp; Tomato Soup</p><p>Hot Turkey</p><p>Honey Bun Cake</p></div><div><span class="mini">A Friday</span><p>Fried Chicken</p><p>Pork Tenderloin</p><p>Mac Salad or Rice Pudding</p><p>Triple Berry Shortcake</p></div><div><span class="mini">A Saturday</span><p>Biscuits &amp; Gravy</p><p>Roast Beef Dinner</p><p>Baked Pit Ham Dinner</p><p>XL Cinnamon Roll, caramel, cream cheese or both</p></div></div></section>
+
+<section class="hs said" id="said"><div class="hs-sticky"><div class="hs-track"><div class="n"><b class="fat">4.7</b><span class="mini">692 Google reviews</span></div>
+<q class="lean">“...cool bicycles in the windows and good food and an awesome staff...”<span class="mini">Brad</span></q><q class="lean">“The atmosphere is modern farmhouse. Very welcoming &amp; cozy.”<span class="mini">Suzie</span></q><q class="lean">“Small town cafe serving delicious food with fast and friendly service.”<span class="mini">Martin</span></q><q class="lean">“The food came out quickly, hot, and delicious.”<span class="mini">Jennifer</span></q></div></div></section>
+
+<section class="stop" id="stop"><div><h2>Park out front</h2><dl><div><dt class="mini">Where</dt><dd>812 Iowa Ave, Onawa, IA 51040</dd></div><div><dt class="mini">Mon to Sat</dt><dd>6 AM to 2 PM</dd></div><div><dt class="mini">Sunday</dt><dd>10 AM to 2 PM</dd></div><div><dt class="mini">Phone</dt><dd>(712) 433-1200</dd></div></dl><a class="b mini" href="#">Order for pickup</a></div><img src="img/gm00.jpg" alt="Frannie's Cafe storefront on Iowa Avenue"></section>
+<script src="../fx/fx.js"></script>
+<script>{const r=document.querySelector('.ride'),m=()=>{const t=r.getBoundingClientRect().bottom;r.style.setProperty('--go',Math.max(0,Math.min(1,(innerHeight*1.02-t)/(innerHeight*.75))).toFixed(4))};addEventListener('scroll',m,{passive:true});m()}</script>
+</body></html>
