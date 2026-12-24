@@ -1,0 +1,99 @@
+<!doctype html><html lang="en-AU"><head><meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>White Rose Cafe · Temora</title>
+<link href="https://fonts.googleapis.com/css2?family=Italiana&family=Figtree:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../fx/fx.css">
+<style>
+:root{--walnut:#22130e;--booth:#4a2a1d;--laminate:#a2484a;--neon:#ff6a5c;--signgreen:#26403b;--milk:#f5ebdf;--brass:#cfa567}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--walnut);color:var(--milk);font:300 17px/1.75 Figtree,sans-serif}
+a{color:inherit;text-decoration:none}
+.deco{font-family:Italiana,serif;font-weight:400;line-height:1.02}
+.lbl{font-weight:400;font-size:12px;letter-spacing:.24em;text-transform:uppercase}
+
+.marquee-front{height:100vh;position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;overflow:clip}
+.marquee-front .veil{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 48%,rgba(28,13,9,.5),rgba(28,13,9,.86))}
+.marquee-front>*:not(.kb):not(.veil){position:relative;z-index:2}
+.marquee-front h1{font-size:clamp(88px,15.4vw,262px);color:#fff1ea;text-shadow:0 0 14px rgba(255,106,92,.75),0 0 60px rgba(255,80,66,.55);animation:hum 7s infinite}
+@keyframes hum{0%,91%,94%,97%,100%{opacity:1}92.5%{opacity:.72}95.5%{opacity:.85}}
+.marquee-front .under{max-width:470px;margin-top:18px}
+.corner{position:absolute!important;top:36px;left:46px;right:46px;display:flex;justify-content:space-between}
+.corner div{display:flex;gap:30px}
+.rosette{position:absolute!important;right:56px;bottom:76px;width:142px;height:142px}
+.rosette svg{animation:spin 40s linear infinite reverse;width:100%}
+.rosette strong{position:absolute;inset:0;display:grid;place-items:center;font:400 44px Italiana,serif;color:var(--neon)}
+
+.ticker{border-block:1px solid rgba(207,165,103,.4);padding:15px 0;line-height:1}
+.ticker span{font-size:13px;letter-spacing:.22em;text-transform:uppercase;padding:0 32px;color:var(--brass)}
+
+.lane{position:relative;height:1560px;background:var(--milk);color:var(--walnut);overflow:clip}
+.lane .big{position:absolute;font-size:clamp(130px,20vw,330px);color:var(--laminate);white-space:nowrap}
+.lane .big.hollow{font-size:clamp(90px,11.5vw,190px);color:transparent;-webkit-text-stroke:1px var(--signgreen)}
+.lane figure{position:absolute;overflow:hidden;box-shadow:0 30px 70px rgba(34,19,14,.25)}
+.lane figure img{width:100%;height:100%;object-fit:cover;transition:scale 1.4s}
+.lane figure:hover img{scale:1.06}
+.lane .para{position:absolute;width:360px}
+
+.card{background:var(--signgreen);padding:130px 7vw;display:grid;grid-template-columns:1fr 1.5fr;gap:7vw}
+.card h2{font-size:clamp(56px,6.6vw,112px)}
+.card .aside{position:sticky;top:110px;align-self:start}
+.card .aside p{max-width:310px;margin-top:26px;opacity:.85}
+.dish{display:grid;grid-template-columns:1fr auto;align-items:baseline;border-bottom:1px solid rgba(245,235,223,.2);padding:22px 0;transition:padding .45s,color .45s}
+.dish:hover{padding-left:24px;color:var(--brass)}
+.dish .deco{font-size:clamp(30px,3.1vw,50px)}
+.dish small{font-size:14px;opacity:.78}
+
+.booths{position:relative;height:92vh;overflow:clip;display:grid;place-items:center;text-align:center}
+.booths img{position:absolute;left:0;top:-12%;width:100%;height:124%;object-fit:cover;filter:brightness(.5)}
+.booths blockquote{position:relative;max-width:1000px;padding:0 24px}
+.booths blockquote p{font-size:clamp(38px,5vw,80px)}
+
+.hs{background:var(--laminate)}
+.ticket{width:420px;flex:none;background:var(--milk);color:var(--walnut);border-radius:3px;padding:44px 36px;min-height:390px;display:flex;flex-direction:column;justify-content:space-between}
+.ticket p{font:400 29px/1.28 Italiana,serif}
+.tally{width:460px;flex:none;align-self:center}.tally .deco{font-size:210px;line-height:.9}
+
+.night{position:relative;min-height:100vh;display:grid;grid-template-columns:57fr 43fr;align-items:center;overflow:clip}
+.night>img{width:100%;height:100vh;object-fit:cover;object-position:50% 30%;display:block}
+.night .panel{position:relative;margin:0 5vw 0 -5vw;padding:52px 46px;background:rgba(58,32,23,.82);border-radius:3px}
+.panel h2{font-size:clamp(46px,4.6vw,74px);margin:10px 0 28px}
+.panel .hr{display:flex;justify-content:space-between;padding:12px 0;border-top:1px solid rgba(245,235,223,.2)}
+.panel .dial{display:block;text-align:center;border:1px solid var(--brass);margin-top:28px;padding:16px}
+
+@media(max-width:820px){
+.corner{top:24px;left:20px;right:20px;justify-content:center}.corner div{display:none}
+.marquee-front{padding:0 20px 90px}.marquee-front h1{font-size:25vw;line-height:.94}.marquee-front .under{font-size:16px}
+.rosette{right:calc(50% - 56px);bottom:92px;width:112px;height:112px}.rosette strong{font-size:34px}
+.lane{height:auto;padding:70px 20px;display:flex;flex-direction:column;gap:18px}
+.lane .big{position:static;font-size:21vw}.lane .big.hollow{font-size:16vw}.lane figure{position:relative;inset:auto!important;width:100%!important;height:74vw!important;margin:0}.lane .para{position:static;width:auto;padding:10px 0}
+.card{display:block;padding:80px 20px}.card .aside{position:static;margin-bottom:34px}.dish{grid-template-columns:1fr}
+.booths{height:auto;padding:130px 0}.booths img{top:0;height:100%}
+.ticket{padding:32px 26px;min-height:320px!important}.ticket p{font-size:25px}.tally .deco{font-size:140px}
+.night{display:block;padding-bottom:110px}.night>img{height:112vw}.night .panel{padding:36px 24px;margin:-40px 14px 0}.hs-track{scroll-padding-left:20px}
+}
+</style></head>
+<body data-book="book.html" data-pvlabel="A preview made for White Rose Cafe">
+<header class="marquee-front"><div class="kb"><img src="img/gm00.jpg" alt="The lit White Rose Cafe sign on Hoskins Street at night"><img src="img/gm02.jpg" alt="Timber booths inside White Rose Cafe"><img src="img/gm09.jpg" alt="Cappuccino on the red laminate tables"></div><div class="veil"></div>
+<div class="corner lbl"><span>186 Hoskins Street, Temora</span><div><a href="#menu">Menu</a><a href="#booths">The booths</a><a href="#visit">Hours</a></div></div>
+<h1 class="deco">White Rose</h1><p class="under">Timber booths, red laminate tables and homemade plates on the main street of Temora.</p>
+<div class="rosette"><svg viewBox="0 0 142 142"><defs><path id="rs" d="M71 71m-60 0a60 60 0 1 1 120 0a60 60 0 1 1-120 0"/></defs><text fill="#f5ebdf" font-size="10.5" font-family="Figtree" textLength="370"><textPath href="#rs">296 GOOGLE REVIEWS · WHITE ROSE CAFE ·</textPath></text></svg><strong>4.4</strong></div></header>
+<div class="marq ticker"><div><span>Hamburgers</span><span>Milkshakes</span><span>Potato scallops</span><span>Barramundi burger</span><span>All day breakfast</span><span>Rissoles &amp; gravy</span><span>Lamb burger</span><span>Hamburgers</span><span>Milkshakes</span><span>Potato scallops</span><span>Barramundi burger</span><span>All day breakfast</span><span>Rissoles &amp; gravy</span><span>Lamb burger</span></div></div>
+<section class="lane">
+ <div class="deco big" style="left:4vw;top:70px" data-speed=".08">Slide in</div>
+ <figure style="left:46vw;top:250px;width:44vw;height:520px" data-speed="-.05"><img src="img/gm07.jpg" alt="Mirrors and booths at White Rose Cafe"></figure>
+ <div class="para" style="left:7vw;top:470px" data-reveal><p class="lbl" style="color:var(--laminate);margin-bottom:14px">A bit of history</p><p>The 1950s style decor is still here, and so is the welcome. Jade Jordan looks after both.</p><p style="margin-top:14px">“It's nice owning a bit of history,” Jade told The Land.</p></div>
+ <figure style="left:10vw;top:810px;width:29vw;height:440px" data-speed=".06"><img src="img/gm05.jpg" alt="Rissoles with gravy, mash and vegetables"></figure>
+ <div class="deco big hollow" style="right:5vw;top:880px" data-speed="-.07">Stay a while</div>
+ <figure style="left:55vw;top:1130px;width:31vw;height:350px" data-speed=".04"><img src="img/gm01.jpg" alt="Burger and chips"></figure>
+</section>
+<section class="card" id="menu"><div class="aside"><p class="lbl" style="margin:0 0 12px">From the kitchen</p><h2 class="deco split">Homemade, every week</h2><p>Jade's own must-try? The hamburgers. The weekly specials are all made here too.</p></div>
+<div class="hoverlist"><div class="dish" data-img="img/gm01.jpg"><span class="deco">The hamburger</span><small>Jade's must-try</small></div><div class="dish" data-img="img/gm05.jpg"><span class="deco">Rissoles</span><small>mash, veg &amp; gravy</small></div><div class="dish"><span class="deco">Schnitzel</span><small>chips &amp; gravy</small></div><div class="dish" data-img="img/gm03.jpg"><span class="deco">Seafood plate</span><small>chips &amp; lemon</small></div><div class="dish"><span class="deco">Barramundi burger</span><small>hot chips on the side</small></div><div class="dish"><span class="deco">Lasagne &amp; quiche</span><small>on the specials</small></div><div class="dish"><span class="deco">Milkshakes</span><small>a reviewer favourite</small></div><div class="dish" data-img="img/gm09.jpg"><span class="deco">Coffee</span><small>Dimattina beans</small></div></div></section>
+<section class="booths" id="booths"><img src="img/gm02.jpg" alt="" data-speed="-.08"><blockquote><p class="deco">“The red laminated tables with booth seating adds another enjoyable experience.”</p><p class="lbl" style="font-size:12px;margin-top:26px">Gaye Thompson, Google review</p></blockquote></section>
+<section class="hs"><div class="hs-sticky"><div class="hs-track"><div class="tally"><div class="deco">4.4</div><p class="lbl">296 Google reviews</p></div>
+<div class="ticket"><p>“...the food is always fresh, delicious, and full of flavour.”</p><span class="lbl">Humans of Punjab</span></div>
+<div class="ticket"><p>“Enjoyed a delicious barramundi burger with hot chips ... Wonderful ambiance and friendly staff.”</p><span class="lbl">Gaye Thompson</span></div>
+<div class="ticket"><p>“Had beef schnitzel with gravy and lots of chips ... Another reason to love Temora.”</p><span class="lbl">Wina Silfanna</span></div>
+<div class="ticket"><p>“The prices are very reasonable, and the service is consistently friendly and welcoming.”</p><span class="lbl">Humans of Punjab</span></div>
+<div class="ticket"><p>“Glass etchings on surrounding mirrors are a must see.”</p><span class="lbl">Gaye Thompson</span></div></div></div></section>
+<section class="night" id="visit"><img src="img/gm00.jpg" alt="White Rose Cafe at night"><div class="panel glass"><p class="lbl">Look for the neon</p><h2 class="deco split">Come on in</h2><div class="hr"><span>Monday to Wednesday</span><span>9 am to 4 pm</span></div><div class="hr"><span>Thursday to Saturday</span><span>9 am to 8 pm</span></div><div class="hr"><span>Sunday</span><span>9 am to 3 pm</span></div><div class="hr"><span>Address</span><span>186 Hoskins St</span></div><a class="dial lbl" href="tel:+61269772131">02 6977 2131</a></div></section>
+<script src="../fx/fx.js"></script></body></html>
