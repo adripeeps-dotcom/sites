@@ -1,0 +1,100 @@
+<!doctype html><html lang="en"><head><meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rossville Family Restaurant · Rossville, Illinois</title>
+<link href="https://fonts.googleapis.com/css2?family=Gloock&family=Hanken+Grotesk:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../fx/fx.css">
+<style>
+:root{--cherry:#4a1c20;--night:#241213;--china:#f5f0e4;--stripe:#8a4f33;--mum:#d9a83f;--slate:#6d7679}
+*{margin:0;box-sizing:border-box;padding:0}
+body{background:var(--night);color:var(--night);font:300 17px/1.72 "Hanken Grotesk",sans-serif}
+img{display:block;object-fit:cover;width:100%}a{color:inherit;text-decoration:none}
+h1,h2,h3,.gl{font-family:Gloock,serif;font-weight:400;line-height:1.02;letter-spacing:-.02em}
+.k{font-size:11.5px;letter-spacing:.23em;font-weight:500;text-transform:uppercase}
+.leaf{position:sticky;top:0;height:100vh;min-height:650px;border-radius:30px 30px 0 0;overflow:hidden;box-shadow:0 -20px 60px rgba(20,8,8,.35)}
+.leaf .body{height:100%;position:relative;transform:translateY(calc(var(--out,0)*-9vh)) scale(calc(1 - var(--out,0)*.05));filter:brightness(calc(1 - var(--out,0)*.5))}
+
+.hi{border-radius:0;color:var(--china)}
+.hi img{position:absolute;inset:0;height:100%;object-position:50% 42%;transform:scale(calc(1.06 + var(--out,0)*.14))}
+.hi .dim{position:absolute;inset:0;background:linear-gradient(180deg,rgba(36,18,19,.62),rgba(36,18,19,.05) 34%,rgba(36,18,19,.9))}
+.hi nav{position:absolute;top:34px;left:44px;right:44px;display:grid;grid-template-columns:1fr auto;z-index:3}.hi nav div{display:flex;gap:34px}
+.hi h1{position:absolute;left:40px;bottom:112px;font-size:min(16.4vw,40vh);line-height:.8;z-index:3}
+.hi h1 small{display:block;font:300 min(2.3vw,34px)/1 "Hanken Grotesk";letter-spacing:.36em;text-transform:uppercase;margin:0 0 3.2vw .3em}
+.hi .side{position:absolute;right:44px;bottom:112px;width:240px;z-index:3}
+.china{position:absolute;z-index:3;right:44px;top:15vh;width:170px;height:170px;border-radius:50%;background:var(--china);color:var(--cherry);display:grid;place-content:center;text-align:center;box-shadow:0 20px 50px rgba(20,8,8,.5)}
+.china:before,.china:after{content:"";position:absolute;border-radius:50%;border:1px solid var(--stripe)}.china:before{inset:8px;border-width:1px}.china:after{inset:15px}
+.china b{font:400 50px/1 Gloock,serif}.china .k{font-size:8.5px;letter-spacing:.14em;line-height:1.5;margin-top:4px}
+
+.allday{background:var(--china)}
+.allday .body{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:4vw;padding:0 6vw 40px}
+.face{width:min(40vw,74vh);justify-self:center}.face circle{fill:none;stroke:var(--stripe)}.face .h{transform-origin:200px 200px;transform:rotate(calc(210deg + var(--turn,0)*390deg))}.face .m{transform-origin:200px 200px;transform:rotate(calc(var(--turn,0)*4680deg))}
+.face text{font:400 25px Gloock,serif;fill:var(--cherry);text-anchor:middle}
+.allday h2{font-size:clamp(64px,8.6vw,150px);color:var(--cherry)}.allday p{max-width:430px;margin:28px 0}.allday .sp{display:flex;flex-wrap:wrap;gap:10px}.allday .sp span{border:1px solid var(--stripe);border-radius:40px;padding:8px 20px;font-size:15px;transition:.3s}.allday .sp span:hover{background:var(--cherry);color:var(--china)}
+
+.reel{background:var(--cherry);color:var(--china)}
+.reel .top{display:flex;justify-content:space-between;align-items:end;padding:9vh 44px 5vh}.reel h2{font-size:clamp(54px,6.8vw,116px)}
+.strip{display:flex;gap:20px;overflow-x:auto;padding:0 44px;scrollbar-width:none;cursor:grab}.strip::-webkit-scrollbar{display:none}
+.strip figure{flex:none;height:54vh;position:relative;border-radius:4px;overflow:hidden}.strip figure:nth-child(odd){width:46vw}.strip figure:nth-child(even){width:31vw}
+.strip img{height:100%;pointer-events:none}.strip figcaption{position:absolute;inset:auto 0 0;padding:70px 24px 18px;background:linear-gradient(transparent,rgba(36,18,19,.85));font:400 27px/1.1 Gloock,serif}
+
+.carte{background:#ebe3d1}
+.carte .body{padding:9vh 44px 0;display:grid;grid-template-columns:27vw 1fr;gap:5vw}
+.carte h2{font-size:clamp(52px,6vw,104px);color:var(--cherry)}.carte .body>div:first-child p{margin-top:24px;max-width:290px}
+.lists{columns:2;column-gap:4vw}.lists section{break-inside:avoid;margin-bottom:30px}.lists .k{color:var(--stripe);display:block;border-bottom:3px double var(--stripe);padding-bottom:9px;margin-bottom:9px}
+.lists p{font:400 22.5px/1.62 Gloock,serif;transition:color .25s}.lists p:hover{color:var(--stripe)}
+
+.wall2{background:var(--slate)}
+.wall2 h2{position:absolute;left:44px;top:8vh;color:var(--china);font-size:clamp(50px,7vw,120px)}
+.slip2{position:absolute;width:350px;padding:34px 30px 26px;background:var(--china);border-radius:2px;box-shadow:0 18px 40px rgba(20,20,24,.28);cursor:grab}
+.slip2:before{content:"";position:absolute;width:12px;height:12px;border-radius:50%;background:var(--mum);left:50%;top:12px;box-shadow:0 3px 5px rgba(0,0,0,.3)}
+.slip2 p{font:400 22px/1.36 Gloock,serif;letter-spacing:-.005em;margin:8px 0 18px}.slip2 .k{color:var(--stripe)}
+.p1{left:44px;top:42vh;rotate:-1.6deg}.p2{left:31vw;top:33vh;rotate:1.2deg}.p3{right:4vw;top:10vh;rotate:-1deg}.p4{right:9vw;top:52vh;rotate:1.8deg}
+
+.last{color:var(--china);background:var(--night)}
+.last .body{display:grid;grid-template-columns:54vw 1fr}.last img{height:100%;object-position:18% 50%}
+.last .info{padding:0 44px 60px;display:flex;flex-direction:column;justify-content:center}.last h2{font-size:clamp(50px,5.6vw,96px);margin-bottom:34px}
+.last table{width:100%;border-collapse:collapse}.last td{padding:14px 0;border-top:1px solid rgba(245,240,228,.22);vertical-align:top}.last td:first-child{color:var(--mum);width:40%;padding-top:17px}
+.last .cta{align-self:start;border:1px solid var(--mum);color:var(--mum);padding:16px 32px;margin-top:28px;transition:.3s}.last .cta:hover{background:var(--mum);color:var(--night)}
+
+@media(max-width:820px){
+ .leaf{position:relative;height:auto;min-height:0;border-radius:22px 22px 0 0;margin-top:-22px}.leaf .body{transform:none;filter:none}
+ .hi{height:100svh;margin:0;border-radius:0}.hi nav{left:20px!important;right:20px!important;top:16px!important;padding:10px 0!important}.hi nav div{display:none}
+ .hi h1{left:18px;bottom:168px;font-size:21.5vw}.hi h1 small{font-size:12.5px;letter-spacing:.26em;margin-bottom:18px}.hi .side{left:20px;right:20px;width:auto;bottom:92px;font-size:15.5px;line-height:1.5}
+ .china{right:20px;top:76px;width:122px;height:122px}.china b{font-size:35px}.china .k{font-size:7px}
+ .allday .body{display:block;padding:76px 20px 90px}.face{width:74vw;margin:0 auto 44px;display:block}.allday h2{font-size:18vw}
+ .reel{padding-bottom:84px}.reel .top{display:block;padding:72px 20px 30px}.reel .top p{margin-top:14px}.strip{padding:0 20px;gap:12px}.strip figure:nth-child(n){width:78vw;height:92vw}
+ .carte .body{display:block;padding:72px 20px 76px}.carte h2{font-size:15vw}.lists{columns:1;margin-top:40px}
+ .wall2 .body{padding:72px 20px 90px}.wall2 h2,.slip2{position:static;width:auto;rotate:0deg}.wall2 h2{font-size:15vw;margin-bottom:30px}.slip2{margin-bottom:14px;padding:26px 24px 22px}.slip2:before{display:none}
+ .last .body{display:block}.last img{height:74vw}.last .info{padding:54px 20px 120px}.last h2{font-size:14vw}
+}
+</style></head>
+<body data-book="book.html" data-pvlabel="A preview made for Rossville Family Restaurant">
+<section class="leaf hi"><div class="body"><img src="img/gm06.jpg" alt="Bacon, eggs and potatoes under country gravy"><div class="dim"></div><nav class="k"><span>715 S Chicago Street</span><div><a href="#allday">All day</a><a href="#carte">Menu</a><a href="#wall2">Reviews</a><a href="#last">Visit</a></div></nav>
+<div class="china"><b>4.5</b><span class="k">511 Google<br>reviews</span></div><h1><small>Family Restaurant</small>Rossville</h1><p class="side">Breakfast, lunch and dinner, where family and friends come together.</p></div></section>
+
+<section class="leaf allday" id="allday"><div class="body"><svg class="face" viewBox="0 0 400 400"><circle cx="200" cy="200" r="196" stroke-width="1.2"/><circle cx="200" cy="200" r="184" stroke-width="4"/><circle cx="200" cy="200" r="174" stroke-width="1.2"/><text x="200" y="60">12</text><text x="349" y="209">3</text><text x="200" y="360">6</text><text x="51" y="209">9</text><g stroke="#4a1c20" stroke-linecap="round"><path class="h" d="M200 214V112" stroke-width="5"/><path class="m" d="M200 222V66" stroke-width="2.2"/></g><circle cx="200" cy="200" r="6" style="fill:#d9a83f;stroke:none"/></svg>
+<div><span class="k">7 in the morning till close</span><h2>Breakfast, all day</h2><p>Omelettes with cheese and toast, skillets with two eggs, crepes, waffles, steak and eggs. Order them at seven in the morning or seven at night.</p><div class="sp"><span>Skillets</span><span>3 egg omelettes</span><span>Crepes</span><span>French toast</span><span>Waffles</span><span>Biscuits</span><span>Pancakes</span><span>Steak &amp; eggs</span></div></div></div></section>
+
+<section class="leaf reel"><div class="body"><div class="top"><h2>Pass the plates</h2><p>Drag along the table.</p></div><div class="strip"><figure><img src="img/gm05.jpg" alt="Omelette with potatoes, toast and coffee"><figcaption>Omelette, potatoes, toast</figcaption></figure><figure><img src="img/gm02.jpg" alt="Cheeseburger with fries and pickles"><figcaption>Cheeseburger &amp; fries</figcaption></figure><figure><img src="img/gm07.jpg" alt="Eggs, hash and potatoes with toast"><figcaption>Eggs, hash &amp; potatoes</figcaption></figure><figure><img src="img/gm08.jpg" alt="Fried shrimp with a baked potato"><figcaption>Shrimp &amp; a baked potato</figcaption></figure><figure><img src="img/gm06.jpg" alt="Bacon and eggs with gravy"><figcaption>Bacon, eggs &amp; country gravy</figcaption></figure></div></div></section>
+
+<section class="leaf carte" id="carte"><div class="body"><div><h2>Take your time deciding</h2><p>“The variety and sheer quantity of options on the menu was crazy and it took some time to decide what to order.”</p><span class="k">Travis</span></div>
+<div class="lists"><section><span class="k">Comfort</span><p>Homemade Meatloaf, Brown Gravy</p><p>Half Fried Chicken</p><p>Breaded Pork Tenderloin</p><p>Combo Platter</p></section><section><span class="k">Burgers</span><p>Haystack Burger, Half Pound</p><p>Pizza Burger</p><p>Super Stacker</p></section><section><span class="k">Sandwiches</span><p>Loaded Steak Sandwich</p><p>Italian Beef</p><p>Gyro</p><p>Cod Sandwich</p></section><section><span class="k">Italian, with garlic bread</span><p>Chicken Fettuccine Alfredo</p><p>Cheese Ravioli</p><p>Spaghetti</p></section></div></div></section>
+
+<section class="leaf wall2" id="wall2"><div class="body"><h2>Like old friends</h2>
+<div class="slip2 p1 drag"><p>“It was our first time visiting and we were welcomed like old friends. The food was AMAZING, the best over medium egg I've ever had.”</p><span class="k">Mary</span></div>
+<div class="slip2 p2 drag"><p>“Classic meatloaf and potatoes, great soup, and I took home an amazing slice of cherry pie.”</p><span class="k">Richard</span></div>
+<div class="slip2 p3 drag"><p>“Wife and I ordered omelets and they were amazing!”</p><span class="k">Travis</span></div>
+<div class="slip2 p4 drag"><p>“The food came out hot and fresh and was very filling.”</p><span class="k">Sherri</span></div></div></section>
+
+<section class="leaf last" id="last"><div class="body"><img src="img/gm00.jpg" alt="The sign out front with pumpkins, mums and hay bales"><div class="info"><h2>There's a table for you</h2><table><tr><td class="k">Find us</td><td>715 S Chicago St<br>Rossville, IL 60963</td></tr><tr><td class="k">Sun to Thu</td><td>7 AM to 8 PM</td></tr><tr><td class="k">Fri &amp; Sat</td><td>7 AM to 8:30 PM</td></tr><tr><td class="k">Call</td><td>(217) 748-6201</td></tr></table><a class="cta k" href="#">Order pickup</a></div></div></section>
+<script src="../fx/fx.js"></script>
+<script>
+(()=>{const L=[...document.querySelectorAll('.leaf')],A=document.querySelector('.allday');
+const tick=()=>{const v=innerHeight;if(innerWidth>820)L.forEach((l,i)=>L[i+1]&&l.style.setProperty('--out',Math.min(1,Math.max(0,1-L[i+1].getBoundingClientRect().top/v)).toFixed(3)));
+const a=A.getBoundingClientRect().top,n=L[2].getBoundingClientRect().top;A.style.setProperty('--turn',Math.min(1,Math.max(0,((v-a)+(v*(innerWidth>820?1:0)-(innerWidth>820?Math.min(n,v):0)))/(v*2))).toFixed(4))};
+addEventListener('scroll',tick,{passive:true});tick();
+const s=document.querySelector('.strip');let x=null,o=0,moved=false;
+s.addEventListener('pointerdown',e=>{if(e.pointerType==='mouse'){x=e.clientX;o=s.scrollLeft;moved=false}});
+addEventListener('pointermove',e=>{if(x!==null){if(Math.abs(e.clientX-x)>5)moved=true;s.scrollLeft=o-(e.clientX-x)}});
+addEventListener('pointerup',()=>{x=null});
+addEventListener('click',e=>{if(moved){e.stopImmediatePropagation();e.preventDefault();moved=false}},true)})()
+</script></body></html>
