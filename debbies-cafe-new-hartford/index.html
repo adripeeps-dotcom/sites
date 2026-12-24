@@ -1,0 +1,122 @@
+<!doctype html><html lang="en"><head><meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Debbie's Cafe · Breakfast and lunch in New Hartford, New York</title>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,300;0,8..60,900;1,8..60,300&family=Instrument+Sans:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../fx/fx.css">
+<style>
+:root{--hollandaise:#dcb565;--plum:#3b2233;--petunia:#b9a3c4;--cream:#fbf6ea;--berry:#a3333f;--sage:#7d8a68}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--cream);color:var(--plum);font:400 17px/1.72 "Instrument Sans",sans-serif}
+a{text-decoration:none;color:inherit}
+.fat{font-family:"Source Serif 4",serif;font-weight:900;letter-spacing:-.045em;line-height:.88}
+.slim{font-family:"Source Serif 4",serif;font-weight:300;font-style:italic}
+.eyebrow{font-size:12px;font-weight:500;letter-spacing:.18em;text-transform:uppercase}
+
+#morning{background:var(--hollandaise);height:100vh;min-height:720px;position:relative;overflow:hidden}
+#morning .sun{position:absolute;width:640px;height:640px;border-radius:50%;left:calc(var(--cx,60vw) - 320px);top:calc(var(--cy,40vh) - 320px);background:radial-gradient(circle,rgba(255,244,205,.85),rgba(255,244,205,0) 68%);transition:left .5s ease-out,top .5s ease-out}
+#morning .bar{position:absolute;z-index:3;left:5.5vw;right:5.5vw;top:34px;padding-bottom:20px;display:flex;gap:40px;border-bottom:1px solid rgba(59,34,51,.35)}
+#morning .bar span:first-child{margin-right:auto}
+.platter{position:absolute;z-index:1;width:min(56vw,96vh);aspect-ratio:1;right:-11vw;top:50%;margin-top:calc(min(56vw,96vh)/-2 + 30px)}
+.platter .turn{width:100%;height:100%;border-radius:50%;overflow:hidden;animation:spin 95s linear infinite;box-shadow:0 0 0 1px rgba(59,34,51,.3),0 0 0 22px var(--cream),0 0 0 23px rgba(59,34,51,.3),0 40px 90px rgba(59,34,51,.28)}
+.platter img{width:100%;height:100%;object-fit:cover;transform:scale(1.12)}
+#morning .title{position:absolute;z-index:2;left:5vw;top:50%;transform:translateY(-58%)}
+#morning h1{font-size:clamp(110px,15vw,280px);padding-top:.1em}
+#morning .title .slim{font-size:clamp(28px,3vw,50px);line-height:1.2;margin:16px 0 0 .3em}
+#morning .info{position:absolute;z-index:3;left:5.5vw;bottom:96px;padding:20px 28px;border-radius:4px;display:flex;gap:44px;background:rgba(251,246,234,.45);border:1px solid rgba(59,34,51,.28);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+#morning .info b{display:block;font-weight:500}
+.seal{position:absolute;z-index:4;right:38vw;bottom:86px;width:148px;height:148px;border-radius:50%;background:var(--berry);color:var(--cream);display:grid;place-items:center}
+.seal svg{position:absolute;inset:9px;animation:spin 26s linear infinite reverse}
+.seal text{font:500 11.2px "Instrument Sans",sans-serif;letter-spacing:.21em;text-transform:uppercase;fill:var(--cream)}
+.seal strong{font:300 44px/1 "Source Serif 4",serif}
+
+.marq{background:var(--plum);color:var(--hollandaise);padding:14px 0;line-height:18px;font-size:13px;letter-spacing:.2em;text-transform:uppercase}
+.marq q{quotes:none;margin-right:26px}.marq q::after{content:"";display:inline-block;width:26px;height:1px;background:currentColor;vertical-align:middle;margin-left:26px}
+
+#hello{padding:190px 5.5vw 170px;display:grid;grid-template-columns:1.5fr 1fr;gap:7vw;align-items:end}
+#hello h2{font-size:clamp(66px,9vw,158px)}
+#hello h2 em{color:var(--berry);font-style:normal;display:block}
+#hello blockquote{font-size:33px;line-height:1.32}
+#hello blockquote footer{margin-top:24px;font-style:normal}
+
+#plates{padding:0 5.5vw 180px;display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:90px;gap:22px}
+#plates figure{overflow:hidden;position:relative;border-radius:3px}
+#plates img{width:100%;height:100%;object-fit:cover;transition:transform 1.6s cubic-bezier(.2,.7,.2,1);display:block}
+#plates figure:hover img{transform:scale(1.06) rotate(.6deg)}
+#plates figcaption{position:absolute;left:18px;bottom:16px;background:var(--cream);padding:7px 15px;font-size:14px;border-radius:2px}
+.p1{grid-area:1/1/7/8}.p2{grid-area:2/8/6/13}.p3{grid-area:7/2/11/6}.p4{grid-area:6/8/12/13}.p5{grid-area:11/4/14/8}
+
+#carte{background:var(--plum);color:var(--cream);padding:150px 5.5vw}
+#carte .top{display:flex;justify-content:space-between;align-items:end;margin-bottom:70px}
+#carte h2{font-size:clamp(64px,8.6vw,150px);color:var(--hollandaise)}
+#carte .top p{max-width:320px;color:#d9cbd6}
+#carte .cols{display:grid;grid-template-columns:1fr 1fr 1fr;gap:4.5vw}
+#carte h3{font-size:32px;color:var(--petunia);padding-bottom:18px;border-bottom:1px solid rgba(185,163,196,.45)}
+#carte .hoverlist a{display:block;padding:19px 0;border-bottom:1px solid rgba(251,246,234,.15);transition:color .35s,letter-spacing .5s}
+#carte .hoverlist a:hover{color:var(--hollandaise);letter-spacing:.015em}
+#carte .hoverlist strong{font:300 25px/1.25 "Source Serif 4",serif;display:block}
+#carte .hoverlist span{font-size:14.5px;color:#bfaebb}
+
+#porch{display:grid;grid-template-columns:1fr 1fr;background:var(--petunia)}
+#porch .view{min-height:760px;position:relative;overflow:hidden}
+#porch .view img{position:absolute;inset:-9% 0;height:118%;width:100%;object-fit:cover;object-position:50% 50%}
+#porch .say{padding:130px 6vw;align-self:center}
+#porch h2{font-size:clamp(58px,6.4vw,112px);margin-bottom:34px}
+#porch .say>p{max-width:450px}
+#porch .say .slim{font-size:29px;line-height:1.35;margin-top:36px;padding-top:30px;border-top:1px solid rgba(59,34,51,.4);max-width:520px}
+
+#table .hs-track{align-items:stretch;gap:24px;padding:0 5.5vw}
+#table .total{flex:0 0 470px;display:flex;flex-direction:column;justify-content:flex-end}
+#table .total b{font-size:250px;color:var(--berry)}
+#table article{flex:0 0 480px;min-height:450px;border:1px solid rgba(59,34,51,.24);border-radius:3px;padding:44px 40px;display:flex;flex-direction:column;justify-content:space-between;background:#fffdf6}
+#table article:nth-child(odd){background:#f4e6c4}
+#table article p{font-size:27px;line-height:1.38}
+
+#visit{background:var(--hollandaise);padding:150px 5.5vw 170px;display:grid;grid-template-columns:1.1fr .9fr;gap:7vw;align-items:center}
+#visit h2{font-size:clamp(70px,9.6vw,170px)}
+#visit h2+p{font-size:28px;margin-top:22px}
+#visit table{width:100%;border-collapse:collapse}
+#visit td{padding:17px 0;border-bottom:1px solid rgba(59,34,51,.32)}#visit td+td{text-align:right}
+#visit .ring{display:inline-block;margin-top:36px;border:1px solid var(--plum);padding:16px 32px}
+
+@media(max-width:820px){
+ #table .hs-track{scroll-padding-left:20px}
+ #morning{height:auto;min-height:0;padding:92px 20px 40px}
+ #morning .bar{left:20px;right:20px;top:24px;padding-bottom:14px}#morning .bar span+span{display:none}
+ #morning .title{position:relative;left:0;top:0;transform:none}#morning h1{font-size:22.4vw}#morning .title .slim{font-size:25px;margin:8px 0 0}
+ .platter{position:relative;right:auto;top:auto;width:100vw;margin:44px 0 0 9vw}.platter .turn{box-shadow:0 0 0 1px rgba(59,34,51,.3),0 0 0 12px var(--cream),0 0 0 13px rgba(59,34,51,.3)}
+ .seal{right:auto;left:14px;bottom:172px;width:116px;height:116px}.seal strong{font-size:34px}
+ #morning .info{position:relative;left:0;bottom:0;margin-top:44px;gap:24px;padding:18px 20px;font-size:14.5px;justify-content:space-between}
+ #hello{grid-template-columns:1fr;padding:96px 20px 84px;gap:44px}#hello h2{font-size:17.5vw}#hello blockquote{font-size:25px}
+ #plates{padding:0 20px 90px;grid-template-columns:1fr 1fr;grid-auto-rows:auto;gap:12px}#plates figure{grid-area:auto;height:52vw}#plates .p1,#plates .p4{grid-column:1/3;height:76vw}#plates .p5{grid-column:1/3}
+ #carte{padding:88px 20px}#carte .top{display:block;margin-bottom:48px}#carte .top p{margin-top:22px}#carte h2{font-size:19vw}#carte .cols{grid-template-columns:1fr;gap:52px}
+ #porch{grid-template-columns:1fr}#porch .view{min-height:0;height:84vw}#porch .say{padding:70px 20px 80px}#porch .say .slim{font-size:24px}
+ #table .total b{font-size:150px}#table article{padding:32px 26px}#table article p{font-size:22px;margin-bottom:34px}
+ #visit{grid-template-columns:1fr;padding:88px 20px 120px;gap:44px}#visit h2{font-size:19vw}#visit h2+p{font-size:23px}
+}
+</style></head>
+<body data-book="book.html" data-pvlabel="A preview made for Debbie's Cafe">
+<section id="morning"><div class="sun"></div><div class="bar eyebrow"><span>New Hartford, New York</span><span>Menu</span><span>Patio</span><span>Visit</span></div>
+<div class="title"><h1 class="fat split foodtext" data-food="img/gm06.jpg" style="--foodsize:760px">Debbie's</h1><p class="slim">breakfast, lunch and home baked pie</p></div>
+<div class="platter"><div class="turn"><img src="img/gm06.jpg" alt="Belgian waffle with strawberries and banana"></div></div>
+<div class="seal"><svg viewBox="0 0 130 130"><defs><path id="r" d="M65 65m-52 0a52 52 0 1 1 104 0a52 52 0 1 1-104 0"/></defs><text><textPath href="#r">366 Google reviews · 366 Google reviews ·</textPath></text></svg><strong>4.7</strong></div>
+<div class="info"><div><b>Tuesday to Sunday</b>7 AM to 2 PM</div><div><b>3963 Oneida St</b>New Hartford, NY</div></div></section>
+<div class="marq"><div><q>Cranberry orange French toast</q><q>Blueberry Belgian waffle</q><q>Giambotte</q><q>Corned beef hash</q><q>Grilled tuna melt</q><q>Chocolate pie</q><q>Cranberry orange French toast</q><q>Blueberry Belgian waffle</q><q>Giambotte</q><q>Corned beef hash</q><q>Grilled tuna melt</q><q>Chocolate pie</q></div></div>
+<section id="hello"><h2 class="fat">Go to <em>Debbie's.</em></h2><blockquote class="slim" data-reveal>“You can always count on an outstanding breakfast.”<footer class="eyebrow">Charles Z, a regular for years</footer></blockquote></section>
+<section id="plates">
+<figure class="p1"><img src="img/gm01.jpg" alt="Pancakes with strawberries and chocolate"><figcaption>Pancakes, strawberries, chocolate</figcaption></figure>
+<figure class="p2"><img src="img/gm09.jpg" alt="Eggs Benedict with home fries"><figcaption>Eggs Benedict</figcaption></figure>
+<figure class="p3"><img src="img/gm05.jpg" alt="Pancakes with powdered sugar"></figure>
+<figure class="p4"><img src="img/gm07.jpg" alt="Iced French toast with powdered sugar"><figcaption>French toast, iced and dusted</figcaption></figure>
+<figure class="p5"><img src="img/gm03.jpg" alt="Omelet with toast"></figure></section>
+<section id="carte"><div class="top"><h2 class="fat split">The menu</h2><p>Bring an appetite, or a friend who shares. A few of the plates people write home about.</p></div>
+<div class="hoverlist cols"><div><h3 class="slim">From the griddle</h3><a data-img="img/gm06.jpg"><strong>Blueberry Belgian waffle</strong><span>Strawberries and banana on top</span></a><a data-img="img/gm07.jpg"><strong>Cranberry orange French toast</strong></a><a data-img="img/gm05.jpg"><strong>Pancakes</strong></a></div>
+<div><h3 class="slim">With eggs</h3><a data-img="img/gm09.jpg"><strong>Eggs Benedict</strong><span>Home fries alongside</span></a><a><strong>Corned beef hash</strong><span>Over hash browns, with an over easy egg</span></a><a data-img="img/gm03.jpg"><strong>Omelets</strong></a><a><strong>Giambotte</strong><span>The local favorite</span></a></div>
+<div><h3 class="slim">Lunch, then pie</h3><a><strong>Grilled tuna melt</strong></a><a><strong>Fried Buffalo chicken sandwich</strong><span>Say yes to the fries</span></a><a><strong>Soups and salads</strong></a><a><strong>Chocolate pie</strong><span>Home baked, like the rest of them</span></a></div></div></section>
+<section id="porch"><div class="view"><img data-speed="-.05" src="img/entry.jpg" alt="The entrance to Debbie's Cafe with hanging baskets"></div><div class="say"><h2 class="fat split">Under the flower baskets</h2><p>Follow the little sign past the garden. There are stools at the counter, tables upstairs, and a patio for when the sun is out.</p><p class="slim">“Great atmosphere ... the patio was a bonus”</p><p class="eyebrow">Priyanka Bamnikar</p></div></section>
+<section class="hs" id="table"><div class="hs-sticky"><div class="hs-track"><div class="total intro"><b class="fat">4.7</b><p class="eyebrow">From 366 Google reviews</p></div>
+<article><p class="slim">“Blueberry Belgian Waffle with Strawberries and Banana, corned beef hash over hash browns ... and a cranberry orange French toast. Delicious!”</p><span class="eyebrow">Kevin Stott</span></article>
+<article><p class="slim">“The first bite I took, I actually moaned! No joke!!”</p><span class="eyebrow">Kyndal Bentley, on the tuna melt</span></article>
+<article><p class="slim">“Do try the chocolate pie”</p><span class="eyebrow">Priyanka Bamnikar</span></article>
+<article><p class="slim">“Been coming here for several years now when visiting the area.”</p><span class="eyebrow">Charles Z</span></article></div></div></section>
+<section id="visit"><div><h2 class="fat split">See you at seven</h2><p class="slim">Coffee first, decisions after.</p></div><div><table><tr><td>Tuesday to Sunday</td><td>7 AM to 2 PM</td></tr><tr><td>Monday</td><td>Closed</td></tr><tr><td>Address</td><td>3963 Oneida St<br>New Hartford, NY 13413</td></tr></table><a class="ring eyebrow" href="tel:+13158643707">(315) 864-3707</a></div></section>
+<script src="../fx/fx.js"></script></body></html>
