@@ -1,0 +1,126 @@
+<!doctype html><html lang="en"><head><meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Horseshoe Cafe · North Blenheim, New York</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;1,9..144,300&family=Mulish:wght@300;400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../fx/fx.css">
+<style>
+:root{--saddle:#3d281b;--hay:#dcc391;--valley:#4d5b45;--oat:#f6f0e4;--rust:#9a5230;--ink:#261a12}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--oat);color:var(--ink);font:300 17.5px/1.78 Mulish,sans-serif}
+a{color:inherit;text-decoration:none}
+.fr{font-family:Fraunces,serif;font-weight:300;letter-spacing:-.03em;line-height:1.02}
+.it{font-family:Fraunces,serif;font-style:italic;font-weight:300}
+.cap{font-size:11.5px;font-weight:400;letter-spacing:.24em;text-transform:uppercase}
+
+.route{height:100vh;min-height:690px;position:relative;color:var(--oat);overflow:hidden;background:var(--saddle)}
+.route .veil{position:absolute;inset:0;z-index:1;background:radial-gradient(ellipse at 50% 45%,rgba(38,26,18,.18),rgba(38,26,18,.82) 95%)}
+.route .edge{position:absolute;inset:22px;border:1px solid rgba(246,240,228,.45);z-index:2;pointer-events:none}
+.route header{position:absolute;z-index:3;top:52px;left:58px;right:58px;display:flex;justify-content:space-between}
+.route header em{font-style:normal;margin-left:30px}
+.route .mid{position:absolute;z-index:3;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+.route h1{font-size:clamp(88px,15.4vw,262px)}
+.route .mid .it{font-size:clamp(23px,2.3vw,37px)}
+.shoe{position:absolute;z-index:4;right:70px;bottom:78px;width:138px;height:160px;text-align:center}
+.shoe svg{width:100%;height:100%;overflow:visible}
+.shoe path{fill:none;stroke:var(--hay);stroke-linecap:round}
+.shoe b{position:absolute;left:0;right:0;top:45px;font-size:40px;color:var(--hay)}
+.shoe{animation:sway 6s ease-in-out infinite;transform-origin:50% 0}
+@keyframes sway{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(5deg)}}
+
+.marq{border-top:1px solid rgba(61,40,27,.35);border-bottom:1px solid rgba(61,40,27,.35);color:var(--saddle);padding:14px 0;line-height:17px}
+.marq s{text-decoration:none;font-size:13px;letter-spacing:.21em;text-transform:uppercase;padding:0 30px;position:relative}
+.marq s::before{content:"";position:absolute;left:-3px;top:6px;width:6px;height:6px;border:1px solid var(--rust);border-radius:50%}
+
+.hello{padding:190px 6vw 150px;text-align:center}
+.hello h2{font-size:clamp(46px,6.6vw,112px);max-width:11em;margin:0 auto 44px;color:var(--saddle)}
+.hello p{max-width:540px;margin:auto}
+
+.trail{position:relative;height:1640px;overflow:clip}
+.trail .road{position:absolute;top:0;left:0;width:100%;height:100%}
+.trail .road path{fill:none;stroke:var(--rust);stroke-opacity:.55;stroke-dasharray:14 12}
+.trail figure{position:absolute;margin:0}
+.trail figure div{height:100%;overflow:hidden}
+.trail img{width:100%;height:100%;object-fit:cover;display:block}
+.trail .arch div{border-radius:50% 50% 0 0/34% 34% 0 0}
+.trail figcaption{padding-top:13px;color:var(--rust)}
+.trail .word{position:absolute;color:var(--valley);font-size:clamp(100px,15.5vw,258px);z-index:2}
+.trail .line{color:transparent;-webkit-text-stroke:1px var(--rust);z-index:0}
+
+.supper{background:var(--valley);color:var(--oat);padding:160px 6vw}
+.supper .grid{display:grid;grid-template-columns:.8fr 1.6fr;gap:7vw}
+.supper h2{font-size:clamp(56px,6.6vw,110px);position:sticky;top:130px}
+.supper h2+p{position:sticky;top:380px;max-width:270px;margin-top:26px}
+.supper .hoverlist{border-top:1px solid rgba(246,240,228,.35)}
+.supper .hoverlist a{display:block;padding:26px 0 24px;border-bottom:1px solid rgba(246,240,228,.22);transition:.5s}
+.supper .hoverlist a b{font:300 clamp(30px,3.3vw,52px)/1.1 Fraunces,serif;display:block;letter-spacing:-.02em}
+.supper .hoverlist a small{font-size:15.5px;color:#d5dbc9}
+.supper .hoverlist a:hover{padding-left:30px;color:var(--hay)}
+
+.party{display:grid;grid-template-columns:1fr 1fr;background:var(--saddle);color:var(--oat);align-items:center}
+.party figure{height:96vh;min-height:620px;overflow:hidden;position:relative}
+.party figure img{position:absolute;left:0;top:-10%;height:120%;width:100%;object-fit:cover}
+.party article{padding:90px 7vw}
+.party h2{font-size:clamp(44px,4.9vw,82px);margin-bottom:32px}
+.party blockquote{margin-top:36px;padding-top:30px;border-top:1px solid rgba(220,195,145,.5);font-size:25px;line-height:1.4;color:var(--hay)}
+.party cite{display:block;font-style:normal;margin-top:16px;font-family:Mulish,sans-serif}
+
+.guest .hs-track{gap:36px}
+.guest .open9{flex:0 0 430px}.guest .open9 b{font-size:190px;color:var(--rust);display:block;line-height:.95}
+.guest .leaf{flex:0 0 500px;min-height:400px;background:#fffaf0;border:1px solid rgba(154,82,48,.32);border-radius:3px;padding:46px 44px;display:flex;flex-direction:column;justify-content:space-between;box-shadow:0 18px 50px rgba(61,40,27,.07)}
+.guest .leaf .it{font-size:28px;line-height:1.4}.guest .leaf .cap{color:var(--rust);margin-top:28px}
+.guest .peek{flex:0 0 320px;height:430px;overflow:hidden;border-radius:160px 160px 0 0}.guest .peek img{width:100%;height:100%;object-fit:cover}
+
+.hitch{position:relative;padding:150px 6vw;background:linear-gradient(rgba(38,26,18,.12),rgba(38,26,18,.5)),url(img/gm00.jpg) center/cover}
+.hitch .pane{max-width:600px;padding:56px 52px;color:var(--oat);background:rgba(61,40,27,.8);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid rgba(220,195,145,.45)}
+.hitch h2{font-size:clamp(44px,4.7vw,74px);margin-bottom:28px}
+.hitch li{list-style:none;display:flex;justify-content:space-between;gap:20px;padding:12px 0;border-top:1px solid rgba(220,195,145,.28)}
+.hitch li span:last-child{text-align:right}
+.hitch .dial{display:inline-block;margin-top:32px;padding:15px 30px;border:1px solid var(--hay);color:var(--hay)}
+
+@media(max-width:820px){
+ .hs-track{scroll-padding-left:20px}.hitch li span:first-child{flex:0 0 auto}
+ .route{height:92vh;height:92svh;min-height:600px}.route .edge{inset:12px}.route header{top:32px;left:30px;right:30px;font-size:10px}.route header em{display:none}
+ .route h1{font-size:19.4vw}.route .mid{padding-bottom:70px}.route .mid .it{font-size:21px;padding:0 40px}
+ .shoe{width:92px;height:106px;right:calc(50% - 46px);bottom:92px}.shoe b{font-size:27px;top:28px}
+ .marq s{font-size:11.5px;padding:0 22px}
+ .hello{padding:92px 22px 70px}
+ .trail{height:auto;padding:0 20px 74px;display:grid;grid-template-columns:1fr 1fr;gap:26px 14px}.trail .road{display:none}
+ .trail figure{position:relative;inset:auto!important;width:auto!important;height:auto!important}.trail figure div{height:58vw}.trail .full{grid-column:1/3}.trail .full div{height:92vw}
+ .trail .word{position:relative;inset:auto!important;grid-column:1/3;font-size:20vw}.trail figcaption{font-size:10px;letter-spacing:.13em}
+ .supper{padding:86px 22px}.supper .grid{grid-template-columns:1fr;gap:40px}.supper h2,.supper h2+p{position:static}
+ .party{grid-template-columns:1fr}.party figure{height:88vw;min-height:0}.party article{padding:64px 22px 76px}
+ .guest .open9 b{font-size:120px}.guest .leaf{padding:34px 28px}.guest .leaf .it{font-size:23px}.guest .peek{height:104vw!important;border-radius:41vw 41vw 0 0}
+ .hitch{padding:60vw 14px 104px;background-size:auto,auto 78vw;background-position:center,center top;background-repeat:no-repeat;background-color:var(--saddle)}.hitch .pane{padding:40px 24px;background:rgba(61,40,27,.94)}
+}
+</style></head>
+<body data-book="book.html" data-pvlabel="A preview made for The Horseshoe Cafe">
+<section class="route"><div class="kb"><img src="img/gm05.jpg" alt="A stack of pancakes at The Horseshoe Cafe"><img src="img/gm01.jpg" alt=""><img src="img/gm04.jpg" alt=""></div><div class="veil"></div><div class="edge"></div>
+<header class="cap"><span>State Route 30</span><span><em>Menu</em><em>Catering</em><em>Visit</em></span></header>
+<div class="mid"><p class="it">Breakfast &amp; lunch in North Blenheim</p><h1 class="fr split">Horseshoe</h1><p class="it">cafe and catering</p></div>
+<div class="shoe"><svg viewBox="0 0 138 160"><path stroke-width="1.4" d="M34 150C-14 92 8 8 69 8s83 84 35 142"/><path stroke-width="1.4" d="M52 142C16 92 28 30 69 30s53 62 17 112"/><path stroke-width="1.4" d="M34 150l18-8M104 150l-18-8"/><path stroke-width="4" d="M26 104v.1M20 72v.1M30 40v.1M112 104v.1M118 72v.1M108 40v.1"/></svg><b class="fr">4.9</b></div></section>
+<div class="marq"><div><s>Cowboy Mash</s><s>Housemade biscuits</s><s>Pastrami Reuben</s><s>Smash burger</s><s>Pancakes</s><s>Apple cider donuts</s><s>Homemade sauces</s><s>Cowboy Mash</s><s>Housemade biscuits</s><s>Pastrami Reuben</s><s>Smash burger</s><s>Pancakes</s><s>Apple cider donuts</s><s>Homemade sauces</s></div></div>
+<section class="hello"><h2 class="fr split">Worth the drive down Route 30</h2><p data-reveal>A cozy dining room, a patio with a view, and a kitchen that makes its own biscuits, buns and sauces. Come hungry, and come early if you want an apple cider donut.</p></section>
+<section class="trail"><svg class="road" viewBox="0 0 1440 1640" preserveAspectRatio="none"><path d="M720 0C240 260 1330 470 800 800S130 1240 720 1640"/></svg>
+<div class="word line fr" style="right:4vw;top:0">country</div>
+<figure class="full arch" data-speed=".08" style="left:7vw;top:90px;width:34vw;height:660px"><div><img src="img/gm01.jpg" alt="Omelet with home fries and toast"></div><figcaption class="cap">Omelet &amp; home fries</figcaption></figure>
+<figure data-speed="-.1" style="right:10vw;top:330px;width:28vw;height:380px"><div><img src="img/gm00.jpg" alt="The dining room"></div><figcaption class="cap">The dining room</figcaption></figure>
+<figure data-speed="-.07" style="left:14vw;top:960px;width:23vw;height:460px"><div><img src="img/gm03.jpg" alt="The Horseshoe Cafe road sign"></div><figcaption class="cap">Look for the sign</figcaption></figure>
+<figure class="full arch" data-speed=".09" style="right:8vw;top:870px;width:33vw;height:600px"><div><img src="img/gm06.jpg" alt="Grilled sandwich with fries"></div><figcaption class="cap">Lunch, with fries</figcaption></figure>
+<div class="word fr" style="left:5vw;top:1420px">cooking</div></section>
+<section class="supper"><div class="grid"><div><h2 class="fr">From the kitchen</h2><p>Two meals a day, both done properly.</p></div><div class="hoverlist">
+<a><b>Cowboy Mash</b><small>Fresh housemade biscuits and savory sausage gravy</small></a>
+<a data-img="img/gm05.jpg"><b>Pancakes</b><small>A golden stack, butter on the side</small></a>
+<a data-img="img/gm01.jpg"><b>Omelets</b><small>With home fries and toast</small></a>
+<a><b>Pastrami Reuben</b><small>Always a favorite</small></a>
+<a><b>Smash Burger</b><small>Juicy, and made for lunch</small></a>
+<a><b>Apple Cider Donuts</b><small>The early risers get them</small></a></div></div></section>
+<section class="party"><figure><img data-speed="-.05" src="img/gm07.jpg" alt="A Horseshoe Cafe catering table"></figure><article><h2 class="fr split">We cater, too</h2><p>Weddings, showers, family gatherings. Host it here at the cafe, or have the full spread brought to your venue.</p><blockquote class="it">“We had our wedding catered by Horseshoe. It was delicious!”<cite class="cap">Cathy Needleman</cite></blockquote></article></section>
+<section class="hs guest"><div class="hs-sticky"><div class="hs-track"><div class="open9 intro"><b class="fr">4.9</b><p class="cap">224 Google reviews</p></div>
+<div class="leaf"><p class="it">“So good I came back two days in a row! The service is amazing.”</p><span class="cap">Michael P. Prisco, Jr.</span></div>
+<div class="peek"><img src="img/gm05.jpg" alt=""></div>
+<div class="leaf"><p class="it">“Terrific food prepared by a chef, not a cook. The love is in the deets! Tasty homemade sauces, baked in house breakfast buns, and more.”</p><span class="cap">Aryn Quinn</span></div>
+<div class="leaf"><p class="it">“The food, staff &amp; atmosphere were outstanding, we truly felt at home!”</p><span class="cap">Kim Shoemaker</span></div>
+<div class="peek"><img src="img/gm08.jpg" alt=""></div>
+<div class="leaf"><p class="it">“Everyone at the party had high opinions and enjoyed every dish.”</p><span class="cap">Irene Rabinowitz</span></div></div></div></section>
+<section class="hitch"><div class="pane"><h2 class="fr">Pull in, sit down</h2><ul><li><span>Thursday, Friday</span><span>9 AM to 2 PM</span></li><li><span>Saturday, Sunday</span><span>8 AM to 2 PM</span></li><li><span>Monday to Wednesday</span><span>Closed</span></li><li><span>Find us</span><span>2102 NY-30, North Blenheim, NY 12131</span></li></ul><a class="dial cap" href="tel:+15188275588">(518) 827-5588</a></div></section>
+<script src="../fx/fx.js"></script></body></html>
