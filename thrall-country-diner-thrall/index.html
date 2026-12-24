@@ -1,0 +1,108 @@
+<!doctype html><html lang="en"><head><meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Thrall Country Diner · Thrall, Texas</title>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,900;1,6..96,400&family=Instrument+Sans:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../fx/fx.css">
+<style>
+:root{--pine:#1f3b32;--pine2:#162b25;--gravy:#f4eddd;--tea:#b86b33;--rose:#9d463d;--ink:#22261f}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--gravy);color:var(--ink);font:400 16.5px/1.7 "Instrument Sans",sans-serif}
+img{display:block;width:100%;object-fit:cover}a{color:inherit;text-decoration:none}ul{list-style:none}
+h1,h2,h3{font-family:"Bodoni Moda",serif;font-weight:900;line-height:.95;letter-spacing:-.025em}
+.it{font-family:"Bodoni Moda",serif;font-style:italic;font-weight:400;letter-spacing:0}
+.tag{font-size:11.5px;letter-spacing:.2em;text-transform:uppercase;font-weight:500}
+
+#porch{position:relative;min-height:max(100vh,680px);background:var(--pine);color:var(--gravy);overflow:hidden;display:flex;flex-direction:column;justify-content:space-between;padding:32px 56px 100px}
+#porch:before{content:"";position:absolute;width:760px;height:760px;border-radius:50%;left:calc(var(--mx,.5)*100% - 380px);top:calc(var(--my,.5)*100% - 380px);background:radial-gradient(circle,rgba(184,107,51,.42),transparent 66%)}
+#porch>*{position:relative}
+.links{display:flex;gap:38px;align-items:center}.links span{margin-right:auto}
+#porch h1{font-size:min(17.6vw,40vh);line-height:.9;margin-left:-.03em;z-index:3;width:max-content}
+#porch .sub{font-size:clamp(34px,4.3vw,70px);line-height:1.1;margin:8px 0 0 .3em;z-index:3}
+#porch .plate{position:absolute;width:min(47vw,92vh);right:-8vw;top:50%;margin-top:max(-22vw,-44vh);z-index:1}
+.plate img{border-radius:50%;aspect-ratio:1;animation:spin 90s linear infinite;box-shadow:0 0 0 1px rgba(244,237,221,.35),0 50px 100px rgba(8,20,16,.55)}
+#porch .low{display:flex;gap:60px;align-items:center;z-index:3}
+#porch .low p{max-width:400px}
+.star{width:138px;height:138px;flex:none;position:relative}.star svg{width:100%;animation:spin 26s linear infinite;overflow:visible}.star b{position:absolute;inset:0;display:grid;place-items:center;font:900 34px "Bodoni Moda",serif;color:var(--gravy)}
+
+.tape{border-bottom:1px solid rgba(34,38,31,.2);padding:14px 0;font-size:13px;line-height:1.4;letter-spacing:.17em;text-transform:uppercase}.tape s{text-decoration:none;margin:0 26px;color:var(--rose)}
+
+#story{padding:170px 56px 150px;display:grid;grid-template-columns:repeat(12,1fr);column-gap:24px}
+#story h2{grid-column:1/-1;font-size:clamp(70px,12.2vw,212px)}#story h2 span{color:var(--tea);display:block;text-align:right;margin-top:.1em}
+#story blockquote{grid-column:6/12;font-size:clamp(29px,2.9vw,46px);line-height:1.25;margin:80px 0 26px}
+#story .by{grid-column:6/12}
+#story .hist{grid-column:1/5;grid-row:2/4;margin-top:88px;padding-right:20px}#story .hist .tag{color:var(--rose);display:block;margin-bottom:14px}
+
+#wall{padding:0 56px 160px;display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:7.2vw;gap:18px}
+#wall figure{position:relative;overflow:hidden;border-radius:3px}#wall img{height:100%;transition:transform 1.4s cubic-bezier(.2,.7,.2,1),filter .8s}#wall figure:hover img{transform:scale(1.06) rotate(.6deg)}
+#wall figcaption{position:absolute;left:18px;bottom:14px;color:#fff;font-size:21px;text-shadow:0 1px 14px rgba(0,0,0,.8)}
+#wall :nth-child(1){grid-area:1/1/6/8}#wall :nth-child(2){grid-area:1/8/4/13}#wall :nth-child(3){grid-area:4/8/8/11}#wall :nth-child(4){grid-area:6/1/9/5}#wall :nth-child(5){grid-area:6/5/9/8}#wall :nth-child(6){grid-area:4/11/8/13}
+
+#supper{background:var(--pine2);color:var(--gravy);padding:140px 56px;display:grid;grid-template-columns:250px 1fr;gap:8vw}
+#supper .glassy{position:sticky;top:16vh;align-self:start;text-align:center}
+#supper .glassy svg{width:210px;display:block;margin:0 auto 20px}
+#supper .tea{transform:translateY(calc((1 - var(--fill,0))*250px))}
+#supper h2{font-size:clamp(56px,7.4vw,124px);margin-bottom:60px}
+.course{display:grid;grid-template-columns:180px 1fr;border-top:1px solid rgba(244,237,221,.24);padding:36px 0 40px}
+.course>.tag{color:#dc9a63;padding-top:9px}
+.course li{display:flex;gap:20px;justify-content:space-between;padding:9px 0;align-items:baseline;transition:translate .35s}.course li:hover{translate:12px 0;color:#eab589}
+.course h3{font-size:27px;font-weight:400;letter-spacing:-.01em;line-height:1.2}.course p{color:#c5cabb;text-align:right;max-width:330px;font-size:15px;line-height:1.5}
+
+#room{position:relative;height:110vh;overflow:hidden;color:var(--gravy)}
+#room img{position:absolute;top:-10%;height:120%}#room:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(18,30,25,.88),rgba(18,30,25,.12) 62%)}
+#room div{position:absolute;z-index:2;left:56px;right:56px;bottom:110px;display:flex;justify-content:space-between;align-items:end;gap:40px}#room h2{font-size:clamp(60px,9vw,156px)}#room p{max-width:330px}
+
+.talk{background:var(--tea);color:#fff8ea}.talk .hs-track{align-items:stretch;gap:0}
+.talk .score{flex:0 0 40vw;display:flex;flex-direction:column;justify-content:center}.talk .score b{font:900 min(25vw,46vh)/.8 "Bodoni Moda",serif;letter-spacing:-.06em}.talk .score span{margin-top:36px}
+.talk article{flex:0 0 34vw;border-left:1px solid rgba(255,248,234,.45);padding:12px 44px;display:flex;flex-direction:column;justify-content:space-between;min-height:46vh}.talk article p{font-size:33px;line-height:1.28}
+
+#gate{display:grid;grid-template-columns:1fr 1fr;background:var(--gravy)}
+#gate img{height:100%;min-height:92vh}#gate .in{padding:120px 5vw 130px;display:flex;flex-direction:column;justify-content:center}
+#gate h2{font-size:clamp(58px,7vw,120px);color:var(--pine);margin-bottom:44px}
+#gate dl{display:grid;grid-template-columns:120px 1fr}#gate dt,#gate dd{padding:17px 0;border-top:1px solid rgba(34,38,31,.2)}#gate dt{color:var(--rose);padding-top:20px}
+#gate .go{align-self:flex-start;margin-top:34px;border:1px solid var(--pine);color:var(--pine);padding:16px 34px;transition:.3s}#gate .go:hover{background:var(--pine);color:var(--gravy)}
+
+@media(max-width:820px){
+ #porch{padding:24px 20px 92px;min-height:100svh;justify-content:flex-start}.links a{display:none}
+ #porch h1{font-size:27.5vw;margin-top:0}#porch .sub{font-size:33px;margin:2px 0 0}
+ #porch .plate{position:relative;width:70vw;right:auto;left:32vw;top:auto;margin:18px 0 -8px}
+ #porch .low{gap:18px;align-items:center;margin-top:20px}#porch .low p{font-size:15px;line-height:1.5}.star{width:92px;height:92px}.star b{font-size:23px}
+ #story{padding:84px 20px;display:block}#story h2{font-size:19vw}#story blockquote{font-size:28px;margin:44px 0 18px}#story .hist{margin-top:44px;padding:0}
+ #wall{padding:0 20px 84px;grid-template-columns:1fr 1fr;grid-auto-rows:auto;gap:10px}#wall figure{grid-area:auto!important;height:58vw}#wall figure:nth-child(1),#wall figure:nth-child(2){grid-column:1/-1!important;height:66vw}#wall figcaption{font-size:17px;left:12px;bottom:10px}
+ #supper{display:block;padding:80px 20px}#supper .glassy{position:static;margin-bottom:46px}#supper .glassy svg{width:120px}#supper h2{font-size:15vw;margin-bottom:38px}
+ .course{display:block;padding:26px 0}.course>.tag{display:block;margin-bottom:10px}.course li{display:block}.course p{text-align:left}
+ #room{height:86vh}#room div{left:20px;right:20px;bottom:90px;display:block}#room h2{font-size:17vw;margin-bottom:18px}
+ .talk .score{padding-left:6px}.talk .score b{font-size:40vw}.talk article{padding:4px 24px;min-height:300px!important}.talk article p{font-size:26px}
+ #gate{display:block}#gate img{min-height:0;height:74vw}#gate .in{padding:64px 20px 120px}#gate h2{font-size:17vw}#gate dl{grid-template-columns:88px 1fr}
+}
+</style></head>
+<body data-book="book.html" data-pvlabel="A preview made for Thrall Country Diner">
+<header id="porch"><div class="links tag"><span>US-79, Thrall, Texas</span><a href="#supper">Menu</a><a href="#room">The diner</a><a href="#talk">Reviews</a><a href="#gate">Visit</a></div>
+<div class="plate"><img src="img/plate.jpg" alt="Chicken fingers, onion rings, green beans, toast and gravy"></div>
+<div><h1 class="split foodtext" data-food="img/tex.jpg" style="--foodsize:1000px">Thrall</h1><div class="sub it">Country Diner</div></div>
+<div class="low"><div class="star"><svg viewBox="0 0 140 140"><defs><path id="c" d="M70 70m-58 0a58 58 0 1 1 116 0a58 58 0 1 1-116 0"/></defs><circle cx="70" cy="70" r="69" fill="none" stroke="#dc9a63" stroke-width=".8"/><circle cx="70" cy="70" r="46" fill="none" stroke="#dc9a63" stroke-width=".8"/><text fill="#f4eddd" font-family="Instrument Sans" font-size="10.5" letter-spacing="2.55"><textPath href="#c">447 GOOGLE REVIEWS ★ THRALL, TEXAS ★ </textPath></text></svg><b>4.6</b></div><p>Chicken fried steak, housemade daily specials and pie, served with a roll and a glass of tea.</p></div></header>
+<div class="tape marq"><div><s>Chicken fried steak</s><s>Dirty fries</s><s>Patty melt</s><s>Fried bell peppers</s><s>Homemade ranch</s><s>Peach cobbler</s><s>Fried fish Friday</s><s>Tater tots</s><s>Chicken fried steak</s><s>Dirty fries</s><s>Patty melt</s><s>Fried bell peppers</s><s>Homemade ranch</s><s>Peach cobbler</s><s>Fried fish Friday</s><s>Tater tots</s></div></div>
+
+<section id="story"><h2 data-reveal>Come hungry,<span>bring a friend</span></h2>
+<div class="hist" data-reveal><span class="tag">The building</span><p>An old World War II barracks between the train tracks and Highway 79, now a family run diner. The Williamson County Sun told the story in 2023.</p></div>
+<blockquote class="it" data-reveal>“We eat here a few times a week. Very good home cooked food. We especially like the chicken fried steak &amp; the breaded pork chop specials.”</blockquote><span class="by tag">Zany, Google review</span></section>
+
+<section id="wall"><figure><img src="img/gm01.jpg" alt="Chicken fried steak with corn, roll and mashed potatoes"><figcaption class="it">Chicken fried steak</figcaption></figure><figure><img src="img/gm08.jpg" alt="Cheeseburger with fresh fried chips"><figcaption class="it">Cheeseburger and chips</figcaption></figure><figure><img src="img/gm06.jpg" alt="Fried chicken plate on red gingham"><figcaption class="it">Corn, green beans, a roll</figcaption></figure><figure><img src="img/plate.jpg" alt="Chicken fingers and onion rings"><figcaption class="it">Fingers and rings</figcaption></figure><figure><img src="img/gm05.jpg" alt="Toasted sandwich with potatoes and gravy"><figcaption class="it">On toast, with gravy</figcaption></figure><figure><img src="img/gm07.jpg" alt="Sandwich with tater tots"><figcaption class="it">Tots</figcaption></figure></section>
+
+<section id="supper"><div class="glassy"><svg viewBox="0 0 200 290"><defs><clipPath id="g"><path d="M22 14L178 14L160 270Q159 278 150 278L50 278Q41 278 40 270Z"/></clipPath></defs><g clip-path="url(#g)"><g class="tea"><rect x="0" y="40" width="200" height="260" fill="#b86b33"/><path d="M0 40Q50 30 100 40T200 40V50H0Z" fill="#d38a50"/><rect x="58" y="60" width="38" height="38" rx="5" fill="#fff" opacity=".2" transform="rotate(14 77 79)"/><rect x="104" y="84" width="38" height="38" rx="5" fill="#fff" opacity=".16" transform="rotate(-18 123 103)"/><rect x="70" y="118" width="36" height="36" rx="5" fill="#fff" opacity=".13" transform="rotate(30 88 136)"/></g></g><path d="M22 14L178 14L160 270Q159 278 150 278L50 278Q41 278 40 270Z" fill="none" stroke="#f4eddd" stroke-width="1.6"/></svg><span class="tag">Tea comes with<br>the daily special</span></div>
+<div><h2>What's cooking</h2>
+<div class="course"><span class="tag">Specials</span><ul><li><h3>Wednesday: Eric's Meatloaf</h3><p>Mashed potatoes, green beans, a roll</p></li><li><h3>Thursday: Roast Beef</h3><p>Red butter potatoes, seasoned carrots, a roll</p></li><li><h3>Friday: Fried Fish</h3><p>Your choice of two sides, hush puppies</p></li></ul></div>
+<div class="course"><span class="tag">Chicken fried</span><ul><li><h3>Chicken Fried Steak</h3><p>The one everybody writes about</p></li><li><h3>Chicken Fried Chicken</h3></li><li><h3>Chicken Fingers, Steak Fingers</h3><p>With toast and gravy</p></li><li><h3>Chicken Fried Sandwiches</h3><p>Steak or chicken</p></li></ul></div>
+<div class="course"><span class="tag">Cravin' more</span><ul><li><h3>Dirty Fries</h3><p>Roast beef, brown gravy, cheese, jalapeños, chives</p></li><li><h3>The Patty Melt</h3><p>“Amazing,” says Quang</p></li><li><h3>Fried Bell Peppers</h3><p>Ask for the homemade ranch</p></li><li><h3>Peach Cobbler</h3><p>Save room</p></li></ul></div></div></section>
+
+<section id="room"><img data-speed=".06" src="img/gm02.jpg" alt="The dining room, wood floors and counter"><div><h2>Pull up<br>a chair</h2><p>Wood floors, tin on the walls, and a dining room that feels like somebody's house. Catering offered, too.</p></div></section>
+
+<section class="hs talk" id="talk"><div class="hs-sticky"><div class="hs-track"><div class="score"><b>4.6</b><span class="tag">From 447 Google reviews</span></div>
+<article><p class="it">“Get the fried bell peppers! And ask for the homemade ranch...”</p><span class="tag">Quang</span></article>
+<article><p class="it">“We had the specials which were wonderful. My husband had the Chicken fried steak and I had chicken and dumplins...”</p><span class="tag">Liliana</span></article>
+<article><p class="it">“Overall, you really can't beat this place for consistency &amp; price.”</p><span class="tag">Zany</span></article>
+<article><p class="it">“Very reasonable price for great home cooking.”</p><span class="tag">Claudia</span></article></div></div></section>
+
+<section id="gate"><img src="img/gm03.jpg" alt="The diner from the lot, with a wagon wheel by the porch"><div class="in"><h2>See y'all soon</h2><dl><dt class="tag">Where</dt><dd>216 US-79, Thrall, TX 76578</dd><dt class="tag">Hours</dt><dd>Wednesday to Friday, 11 AM to 8 PM</dd><dt class="tag">Call</dt><dd>(512) 365-9554</dd></dl><a class="go tag" href="#">Get directions</a></div></section>
+<script src="../fx/fx.js"></script>
+<script>{const s=document.getElementById('supper'),f=()=>{const r=s.getBoundingClientRect();s.style.setProperty('--fill',Math.max(0,Math.min(1,(innerHeight*.7-r.top)/(r.height*.8))).toFixed(3))};addEventListener('scroll',f,{passive:true});f()}</script>
+</body></html>
