@@ -48,8 +48,9 @@ a{color:inherit;text-decoration:none}
 
 .supper{background:var(--valley);color:var(--oat);padding:160px 6vw}
 .supper .grid{display:grid;grid-template-columns:.8fr 1.6fr;gap:7vw}
-.supper h2{font-size:clamp(56px,6.6vw,110px);position:sticky;top:130px}
-.supper h2+p{position:sticky;top:380px;max-width:270px;margin-top:26px}
+.supper h2{font-size:clamp(56px,6.6vw,110px)}
+.supper .grid>div:first-child{position:sticky;top:130px;align-self:start}
+.supper h2+p{max-width:270px;margin-top:26px}
 .supper .hoverlist{border-top:1px solid rgba(246,240,228,.35)}
 .supper .hoverlist a{display:block;padding:26px 0 24px;border-bottom:1px solid rgba(246,240,228,.22);transition:.5s}
 .supper .hoverlist a b{font:300 clamp(30px,3.3vw,52px)/1.1 Fraunces,serif;display:block;letter-spacing:-.02em}
@@ -78,6 +79,7 @@ a{color:inherit;text-decoration:none}
 .hitch .dial{display:inline-block;margin-top:32px;padding:15px 30px;border:1px solid var(--hay);color:var(--hay)}
 
 @media(max-width:820px){
+.supper .grid>div:first-child{position:static}
  .hs-track{scroll-padding-left:20px}.hitch li span:first-child{flex:0 0 auto}
  .route{height:92vh;height:92svh;min-height:600px}.route .edge{inset:12px}.route header{top:32px;left:30px;right:30px;font-size:10px}.route header em{display:none}
  .route h1{font-size:19.4vw}.route .mid{padding-bottom:70px}.route .mid .it{font-size:21px;padding:0 40px}
