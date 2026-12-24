@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en-GB"><head><meta name="robots" content="noindex,nofollow"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fig &amp; Olive | Cafe on George Street, Stranraer</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,900;1,9..144,300;1,9..144,400&family=Mulish:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../fx/fx.css">
+<style>
+:root{--shop:#29454d;--deep:#1b3037;--blossom:#c0705a;--rim:#2f4684;--oat:#f4ece0;--fig:#4b2737;--leaf:#8b8a57;--line:rgba(244,236,224,.24)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--oat);color:var(--deep);font:300 18px/1.7 Mulish,sans-serif}
+img{display:block}
+.eyebrow{font-size:12px;font-weight:500;letter-spacing:.26em;text-transform:uppercase}
+.front{position:relative;min-height:100vh;background:var(--shop);color:var(--oat);overflow:hidden;padding:38px 5vw 120px;display:flex;flex-direction:column}
+.lamp{position:absolute;width:620px;height:620px;border-radius:50%;left:var(--cx,60vw);top:var(--cy,40vh);margin:-310px;background:radial-gradient(circle,rgba(192,112,90,.42),transparent 66%);pointer-events:none}
+.fascia{position:relative;z-index:4;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);padding-bottom:20px}
+.fascia b{font:400 22px Fraunces,serif}
+.fascia p{display:flex;gap:38px}
+.title{position:relative;z-index:3;margin:auto 0 0;font:900 min(17.5vw,268px)/.86 Fraunces,serif;letter-spacing:-.035em}
+.title .split+.split{margin-left:.42em}
+.strap{position:relative;z-index:3;font:italic 300 clamp(24px,2.3vw,34px)/1.35 Fraunces,serif;margin-top:26px;max-width:590px}
+.disc{position:absolute;z-index:2;width:min(56vw,860px);aspect-ratio:1;right:-13vw;top:9vh;border-radius:50%;overflow:hidden;box-shadow:0 50px 110px rgba(8,18,22,.5);animation:spin 80s linear infinite}
+.disc img{width:100%;height:100%;object-fit:cover}
+.seal{position:absolute;z-index:4;right:36vw;top:15vh;width:148px;height:148px;border-radius:50%;background:var(--blossom);display:grid;place-items:center;text-align:center}
+.seal svg{position:absolute;inset:6px;animation:spin 30s linear infinite}
+.seal strong{font:400 40px/1 Fraunces,serif}
+.slip{position:absolute;z-index:4;right:5vw;bottom:104px;padding:24px 30px;border-radius:3px;background:rgba(27,48,55,.62);font-size:15px;line-height:1.75;width:310px}
+.slip em{display:block;font:italic 300 23px Fraunces,serif;margin-bottom:6px}
+.marq{background:var(--oat);color:var(--fig);padding:14px 0;border-bottom:1px solid rgba(75,39,55,.2);font-size:13px;letter-spacing:.24em;text-transform:uppercase;line-height:1.5}
+.marq span{padding:0 26px}.marq i{color:var(--blossom);font-style:normal}
+.hello{padding:150px 5vw 120px;display:grid;grid-template-columns:7fr 4fr;gap:7vw;align-items:end}
+.hello h2{font:900 clamp(50px,6.7vw,112px)/.98 Fraunces,serif;letter-spacing:-.03em}
+.hello h2 u{text-decoration:none;color:var(--blossom);font-style:italic;font-weight:300}
+.hello blockquote{font:italic 300 25px/1.5 Fraunces,serif;border-left:1px solid var(--blossom);padding-left:28px}
+.hello cite{display:block;margin-top:18px;font:500 12px Mulish;letter-spacing:.2em;text-transform:uppercase;color:var(--fig)}
+.wall{background:var(--blossom);padding:110px 5vw;display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:86px;gap:18px;position:relative}
+.wall figure{overflow:hidden;border-radius:3px;position:relative;background:var(--oat);padding:10px 10px 44px;box-shadow:0 24px 50px rgba(75,39,55,.28)}
+.wall figure img{width:100%;height:100%;object-fit:cover;transition:transform 1.4s}
+.wall figure:hover img{transform:scale(1.05)}
+.wall figcaption{position:absolute;left:14px;bottom:9px;font:italic 400 16px Fraunces,serif;color:var(--fig)}
+.wall .p1{grid-area:1/1/7/6}.wall .p2{grid-area:2/6/7/10}.wall .p3{grid-area:1/10/5/13}.wall .p4{grid-area:7/2/12/5}.wall .p5{grid-area:7/5/13/10}.wall .p6{grid-area:5/10/11/13}
+.board{background:var(--deep);color:var(--oat);padding:130px 5vw 140px}
+.board>h2{font:900 clamp(60px,9vw,150px)/.9 Fraunces,serif;letter-spacing:-.035em}
+.board>p{max-width:540px;margin:24px 0 70px;color:#c9d3d1}
+.sets{display:grid;grid-template-columns:repeat(3,1fr);gap:0 5vw}
+.sets h3{font:italic 300 32px Fraunces,serif;color:#dd9a86;padding-bottom:16px;border-bottom:1px solid var(--line)}
+.sets li{list-style:none;padding:17px 0;border-bottom:1px solid var(--line);font:400 22px/1.3 Fraunces,serif;transition:padding .4s,color .4s}
+.sets li:hover{padding-left:14px;color:#dd9a86}
+.sets small{display:block;font:300 14.5px/1.5 Mulish;color:#a9b8b7;margin-top:4px}
+.room{display:grid;grid-template-columns:1.35fr 1fr;min-height:92vh}
+.room>div:first-child{overflow:hidden;position:relative;min-height:480px}
+.room>div:first-child img{position:absolute;inset:-12% 0;width:100%;height:124%;object-fit:cover}
+.room section{padding:90px 5vw;align-self:center}
+.room h2{font:900 clamp(42px,4.5vw,74px)/1 Fraunces,serif;letter-spacing:-.025em;margin:16px 0 26px}
+.room dl{margin-top:34px;display:grid;gap:0}
+.room dl div{display:flex;justify-content:space-between;border-top:1px solid rgba(27,48,55,.2);padding:14px 0}
+.room dd{font-family:Fraunces,serif;font-style:italic}
+.hs{background:var(--fig);color:var(--oat)}
+.hs-track{scroll-padding-left:22px}
+.score{flex:0 0 440px}.score b{font:900 190px/.85 Fraunces,serif;color:#dd9a86;letter-spacing:-.05em;display:block}
+.say{flex:0 0 520px;min-height:400px;border:1px solid var(--line);border-radius:3px;padding:44px;display:flex;flex-direction:column;justify-content:space-between;font:300 26px/1.45 Fraunces,serif;white-space:normal}
+.say cite{font:500 12px Mulish;letter-spacing:.2em;text-transform:uppercase;color:#dd9a86;margin-top:30px}
+.call-in{position:relative;padding:130px 5vw 170px;background:var(--shop);color:var(--oat);display:grid;grid-template-columns:1fr 1fr;gap:6vw;align-items:center}
+.call-in h2{font:900 clamp(58px,8vw,132px)/.88 Fraunces,serif;letter-spacing:-.035em}
+.call-in table{width:100%;border-collapse:collapse;margin-top:26px}
+.call-in td{padding:12px 0;border-bottom:1px solid var(--line)}.call-in td+td{text-align:right}
+.pane{padding:46px;border-radius:3px}
+.pill{display:inline-block;margin:28px 12px 0 0;border:1px solid var(--oat);padding:14px 24px;border-radius:40px;font-size:12px;font-weight:500;letter-spacing:.2em;text-transform:uppercase;color:inherit;text-decoration:none;transition:.3s}
+.pill:hover{background:var(--oat);color:var(--shop)}
+@media(max-width:820px){
+ body{font-size:17px}
+ .front{padding:22px 22px 96px;min-height:100svh}.fascia p{display:none}
+ .disc{width:92vw;right:-30vw;top:76px}
+ .seal{width:108px;height:108px;right:auto;left:22px;top:104px}.seal strong{font-size:29px}
+ .title{font-size:27vw;padding-top:88vw}.title .split+.split{margin-left:0}
+ .strap{font-size:22px;margin-top:16px}
+ .slip{position:relative;right:auto;bottom:auto;width:100%;margin-top:24px}
+ .hello{grid-template-columns:1fr;padding:84px 22px;gap:44px}.hello h2{font-size:14vw}.hello blockquote{font-size:21px;padding-left:20px}
+ .wall{display:flex;flex-direction:column;padding:56px 22px}.wall figure{height:98vw}.wall .p2,.wall .p5{height:78vw}
+ .board{padding:84px 22px}.board>p{margin-bottom:44px}.sets{grid-template-columns:1fr;gap:46px}
+ .room{grid-template-columns:1fr;min-height:0}.room>div:first-child{min-height:84vw}.room section{padding:64px 22px}
+ .score b{font-size:128px}.say{padding:28px;font-size:21px}
+ .call-in{grid-template-columns:1fr;padding:84px 22px 130px}.pane{padding:28px 22px}
+}
+</style></head>
+<body data-book="book.html" data-pvlabel="A preview made for Fig &amp; Olive">
+<main class="front">
+ <div class="lamp"></div>
+ <div class="fascia"><b>Fig &amp; Olive</b><p class="eyebrow"><span>Plates</span><span>Cakes</span><span>The room</span><span>Find us</span></p></div>
+ <div class="disc"><img src="img/pancakes.jpg" alt="Pancakes with chocolate and cream at Fig &amp; Olive"></div>
+ <div class="seal"><svg viewBox="0 0 136 136"><defs><path id="r" d="M68 68m-54 0a54 54 0 1 1 108 0a54 54 0 1 1-108 0"/></defs><text fill="#f4ece0" font-size="10.5" letter-spacing="3.1" font-family="Mulish"><textPath href="#r">350 GOOGLE REVIEWS · GEORGE STREET ·</textPath></text></svg><strong>4.7</strong></div>
+ <h1 class="title"><span class="split foodtext" data-food="img/golden.jpg" style="--foodsize:760px">Fig &amp;</span><span class="split foodtext" data-food="img/golden.jpg" style="--foodsize:760px">Olive</span></h1>
+ <p class="strap">Quiet early coffees, bustling brunches and long, cosy lunches in the middle of Stranraer.</p>
+ <div class="slip glass"><em>99 George Street</em>Stranraer DG9 7JP<br>01776 700099<br>Dogs and children welcome</div>
+</main>
+<div class="marq"><div><span>Eggs royale</span><i>·</i><span>Pancakes</span><i>·</i><span>Chicken club</span><i>·</i><span>Giant meringues</span><i>·</i><span>Dark chocolate florentines</span><i>·</i><span>Treacle scones</span><i>·</i><span>Carrot cake</span><i>·</i><span>Eggs royale</span><i>·</i><span>Pancakes</span><i>·</i><span>Chicken club</span><i>·</i><span>Giant meringues</span><i>·</i><span>Dark chocolate florentines</span><i>·</i><span>Treacle scones</span><i>·</i><span>Carrot cake</span><i>·</i></div></div>
+<section class="hello">
+ <h2 data-reveal>Made to order. <u>Hard to walk past.</u></h2>
+ <blockquote data-reveal>“Lovely service from Donna &amp; team. Food made fresh to order by Katie. Amazing cakes. Spacious bright cafe.”<cite>Barbara Chalmers, Google review</cite></blockquote>
+</section>
+<section class="wall">
+ <figure class="p1" data-reveal><img src="img/gm04.jpg" alt=""><figcaption>Two plates, one happy table</figcaption></figure>
+ <figure class="p2" data-reveal><img src="img/gm00.jpg" alt=""><figcaption>Meringues on the silver stand</figcaption></figure>
+ <figure class="p3" data-reveal><img src="img/gm06.jpg" alt=""><figcaption>A proper heart</figcaption></figure>
+ <figure class="p4" data-reveal><img src="img/gm09.jpg" alt=""><figcaption>Soup and bread</figcaption></figure>
+ <figure class="p5" data-reveal><img src="img/gm02.jpg" alt=""><figcaption>Today, behind the glass</figcaption></figure>
+ <figure class="p6" data-reveal><img src="img/gm08.jpg" alt=""><figcaption>Cake, cream, coffee</figcaption></figure>
+</section>
+<section class="board">
+ <h2 class="split">On the plate</h2>
+ <p>A taste of what people order and what sits on the counter. The chalkboard has the rest.</p>
+ <div class="sets">
+  <div data-reveal><h3>Breakfast &amp; brunch</h3><ul><li>Eggs royale</li><li>Eggs Benedict</li><li>Pancakes<small>With syrup, or chocolate and cream</small></li><li>Canadian breakfast<small>Gluten free pancakes on request</small></li></ul></div>
+  <div data-reveal><h3>Lunch</h3><ul><li>Chicken club sandwich<small>Toasted multigrain, grilled chicken, crispy bacon, greens</small></li><li>Soup and bread</li><li>Fresh salads</li><li>Coffee, loose teas, milkshakes</li></ul></div>
+  <div data-reveal><h3>From the counter</h3><ul><li>Giant meringues</li><li>Dark chocolate florentines</li><li>Ginger nut &amp; double chocolate slice</li><li>Orange &amp; poppyseed cake</li><li>Scones<small>Plain, cheese, fruit or treacle</small></li></ul></div>
+ </div>
+</section>
+<section class="room">
+ <div><img src="img/gm03.jpg" alt="Inside Fig &amp; Olive" data-speed=".08"></div>
+ <section data-reveal><span class="eyebrow">The room</span><h2>Red blooms, bare bulbs, blue counter.</h2><p>Art on the walls, flowers by the till and a blackboard that does most of the talking. Bring the dog. Plenty of people do.</p>
+ <dl><div><dt>Dogs</dt><dd>very welcome</dd></div><div><dt>Little ones</dt><dd>very welcome</dd></div><div><dt>Vegan or gluten free</dt><dd>just ask</dd></div></dl></section>
+</section>
+<section class="hs"><div class="hs-sticky"><div class="hs-track">
+ <div class="score intro"><b>4.7</b><span class="eyebrow">from 350 Google reviews</span></div>
+ <div class="say">“I loved the charming artwork on the walls and the steady stream of dogs that came in with their owners.”<cite>Julie Belmore</cite></div>
+ <div class="say">“Awesome breakfast. The quality of the meat was amazing. Service was friendly and the space was clean and aesthetically pleasing.”<cite>Sam Fuller</cite></div>
+ <div class="say">“I had a breakfast there - eggs royale- with a cappuccino. Tasty, friendly, great wee cafe!”<cite>Mhairi Gibson</cite></div>
+ <div class="say">“... the gluten free pancakes in the Canadian breakfast were delicious. Freshly made. A real treat!”<cite>Lorraine McKillop</cite></div>
+</div></div></section>
+<section class="call-in">
+ <h2 class="split">Pull up a chair</h2>
+ <div class="pane glass"><span class="eyebrow">99 George Street, Stranraer DG9 7JP</span>
+ <table><tr><td>Tuesday to Friday</td><td>10am to 4pm</td></tr><tr><td>Saturday</td><td>9.30am to 4pm</td></tr><tr><td>Sunday</td><td>Closed</td></tr><tr><td>Monday</td><td>See our Facebook page</td></tr></table>
+ <a class="pill" href="#">Call 01776 700099</a><a class="pill" href="#">Directions</a></div>
+</section>
+<script src="../fx/fx.js"></script></body></html>
