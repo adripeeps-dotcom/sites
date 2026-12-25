@@ -1,0 +1,93 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Branding Iron Cafe, Wahoo, Nebraska</title><meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Rokkitt:wght@200;300;400&family=Libre+Franklin:wght@300;500&display=swap" rel="stylesheet"><link rel="stylesheet" href="../fx/fx.css">
+<style>
+:root{--barn:#eceae3;--batten:#d6d2c6;--walnut:#3a2114;--petal:#c98a1f;--latch:#7c2529;--straw:#f7f1e2}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font:300 17px/1.7 "Libre Franklin",sans-serif;color:var(--walnut);background:var(--straw)}
+img{display:block;object-fit:cover}a{color:inherit;text-decoration:none}
+h1,h2,h3,.slab{font-family:Rokkitt,serif;font-weight:200;line-height:.92;letter-spacing:-.02em}
+.tag{font-size:11.5px;font-weight:500;letter-spacing:.24em;text-transform:uppercase}
+
+.barn{position:relative;height:210vh}
+.stall{position:sticky;top:0;height:100vh;min-height:620px;overflow:hidden;background:var(--walnut)}
+.stall .kb:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(40,20,10,.5),rgba(40,20,10,.22) 45%,rgba(40,20,10,.78))}
+.door{position:absolute;top:0;bottom:0;width:50.2%;z-index:3;background:repeating-linear-gradient(90deg,var(--barn) 0 86px,#c4bfb1 86px 87px,var(--batten) 87px 97px,#bdb7a8 97px 98px);will-change:transform}
+.door.l{left:0;transform:translateX(calc(var(--open,0)*-100%))}.door.r{right:0;transform:translateX(calc(var(--open,0)*100%))}
+.door:before{content:"";position:absolute;inset:46px;border:1px solid rgba(124,37,41,.55)}
+.door:after{content:"";position:absolute;top:7%;width:7px;height:52px;margin-top:0;border:1px solid var(--latch);border-radius:9px;background:var(--straw)}.door.l:after{right:22px}.door.r:after{left:22px}
+.over{position:absolute;inset:0;z-index:5;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;color:color-mix(in srgb,var(--straw) calc(var(--open,0)*100%),var(--walnut))}
+.over h1{font-size:min(17.5vw,36vh);text-transform:uppercase;line-height:.8}.over h1 span{display:block}.over h1 .c{font-size:.3em;letter-spacing:.5em;margin:.45em -.5em 0 0;font-weight:300}
+.over .tag{margin-bottom:34px}.over p{margin-top:34px;max-width:430px}
+.edge{position:absolute;z-index:6;left:60px;right:60px;bottom:88px;display:flex;justify-content:space-between;color:color-mix(in srgb,var(--straw) calc(var(--open,0)*100%),var(--walnut))}
+
+.rail{border-bottom:1px solid rgba(58,33,20,.25);padding:14px 0;font-size:13px;letter-spacing:.22em;text-transform:uppercase;line-height:1.4}.rail span{padding:0 34px}.rail span:nth-child(even){color:var(--petal)}
+
+.yard{position:relative;height:2250px;overflow:hidden}
+.yard figure{position:absolute;overflow:hidden}.yard figure img{width:100%;height:100%;transition:transform 1.6s}.yard figure:hover img{transform:scale(1.06)}
+.yard .huge{position:absolute;font-size:11.4vw;white-space:nowrap}
+.h1a{left:4vw;top:110px;color:var(--latch)}.h2a{right:3vw;top:960px;color:var(--petal);z-index:3}.h3a{left:4vw;top:1960px;z-index:3}
+.p1{left:27vw;top:290px;width:66vw;height:37vw}.p2{left:4vw;top:620px;width:25vw;height:32vw;z-index:2}.p3{left:9vw;top:1230px;width:38vw;height:42vw}.p4{right:7vw;top:1380px;width:32vw;height:24vw;z-index:2}
+.yard .say{position:absolute;right:7vw;top:1790px;width:360px}.yard .say b{display:block;font:300 32px/1.1 Rokkitt,serif;margin-bottom:14px;color:var(--latch)}
+
+.sign{background:var(--walnut);color:var(--straw);display:grid;grid-template-columns:1.1fr 1fr;align-items:center;gap:7vw;padding:150px 7vw}
+.sign .plank img{width:100%;border:1px solid rgba(247,241,226,.3)}.sign h2{font-size:clamp(50px,6.4vw,108px)}.sign p{margin-top:28px;max-width:470px}
+.sign .n{display:flex;gap:46px;margin-top:44px;padding-top:26px;border-top:1px solid rgba(247,241,226,.3)}.sign .n b{display:block;font:200 66px/1 Rokkitt,serif;color:#e4b04c}
+
+.chalk{padding:150px 7vw;display:grid;grid-template-columns:30% 1fr;gap:6vw}
+.chalk h2{font-size:clamp(60px,8vw,136px);color:var(--latch)}.chalk aside p{margin-top:24px;max-width:290px}
+.chalk h3{font-size:22px;font-weight:400;letter-spacing:.02em;color:var(--petal);margin:0 0 10px}.chalk .grp+.grp{margin-top:54px}
+.chalk li{list-style:none;display:flex;justify-content:space-between;align-items:baseline;gap:24px;border-top:1px solid rgba(58,33,20,.22);padding:19px 0;transition:.4s}.chalk li b{font:300 clamp(28px,3vw,44px)/1.05 Rokkitt,serif}.chalk li small{font-size:14.5px;max-width:300px;text-align:right}.chalk li:hover{color:var(--latch);padding-left:18px}
+
+.guest{background:var(--barn)}.guest .hs-track{align-items:stretch;gap:0}
+.guest .lead{flex:0 0 40vw;padding-right:5vw;align-self:center}.guest .lead h2{font-size:clamp(70px,9.4vw,156px);color:var(--latch)}
+.guest .q{flex:0 0 34vw;height:58vh;border-left:1px solid rgba(58,33,20,.3);padding:0 3.4vw;display:flex;flex-direction:column;justify-content:space-between}.guest .q p{font:300 clamp(25px,2.3vw,37px)/1.22 Rokkitt,serif}
+
+.gate{position:relative;min-height:112vh;display:grid;align-items:end;padding:120px 7vw 130px;overflow:hidden}
+.gate>img{position:absolute;inset:0;width:100%;height:100%;object-position:50% 40%}
+.gate .glass{position:relative;width:min(560px,100%);background:rgba(58,33,20,.82);color:var(--straw);padding:52px}.gate h2{font-size:74px;margin-bottom:26px}
+.gate dl{display:grid;grid-template-columns:1fr 1.15fr;border-bottom:1px solid rgba(247,241,226,.25)}.gate dt,.gate dd{padding:11px 0;border-top:1px solid rgba(247,241,226,.25)}
+.gate .ring{display:inline-block;margin-top:30px;border:1px solid var(--straw);padding:15px 30px;transition:.35s}.gate .ring:hover{background:#e4b04c;color:var(--walnut)}
+
+@media(max-width:820px){
+.barn{height:170vh}.stall{height:100svh;min-height:0}.door{background:repeating-linear-gradient(90deg,var(--barn) 0 46px,#c4bfb1 46px 47px,var(--batten) 47px 53px,#bdb7a8 53px 54px)}.door:before{inset:18px}.door:after{top:9%}.door.l:after{right:12px}.door.r:after{left:12px}
+.over{padding:0 34px 60px}.over h1{font-size:19.6vw}.over h1 .c{font-size:.38em}.over p{font-weight:500;font-size:15px}.edge{left:34px;right:34px;bottom:96px}.edge span:last-child{display:none}.edge{justify-content:center}
+.yard{height:auto;padding:80px 20px 60px;display:flex;flex-direction:column;gap:18px}.yard .huge,.yard figure,.yard .say{position:static;width:100%}.yard .huge{font-size:17.5vw;white-space:normal}.yard figure{height:78vw}.yard .p3{height:104vw}.yard .say{padding-top:20px}
+.sign{grid-template-columns:1fr;padding:80px 20px;gap:44px}.sign .n{gap:30px}.sign .n b{font-size:50px}
+.chalk{display:block;padding:80px 20px}.chalk aside{margin-bottom:46px}.chalk li{display:block}.chalk li small{display:block;text-align:left;margin-top:5px;max-width:none}
+.guest .hs-track>.q{padding:0 20px;flex-basis:80vw!important}.guest .q p{font-size:27px;margin-bottom:34px}.guest .lead h2{font-size:21vw}
+.gate{padding:0;display:block;min-height:0;background:var(--walnut)}.gate>img{position:static;height:80vw}.gate .glass{border:0;padding:50px 20px 110px;width:100%;background:none}
+}
+@media (prefers-reduced-motion:reduce){.door{transition:none}}
+</style></head>
+<body data-book="book.html" data-pvlabel="A preview made for Branding Iron Cafe">
+<section class="barn"><div class="stall"><div class="kb"><img src="img/gm05.jpg" alt="Eggs, bacon and hash browns with French toast"><img src="img/gm06.jpg" alt="Grilled cheese with sweet potato fries"><img src="img/gm08.jpg" alt="French toast with hash browns and a glass of milk"></div>
+<i class="door l"></i><i class="door r"></i>
+<div class="over"><span class="tag">Wahoo, Nebraska</span><h1><span>Branding</span><span>Iron</span><span class="c">Cafe</span></h1><p>Homestyle breakfast and lunch, served in a big white barn with sunflowers by the door.</p></div>
+<div class="edge tag"><span>4.9 stars on Google</span><span>Scroll to slide the doors</span></div></div></section>
+<div class="rail marq"><div><span>Cinnamon rolls</span><span>Hot beef sandwich</span><span>Eggs Benedict</span><span>Huevos rancheros</span><span>Sweet potato fries</span><span>Philly steak omelet</span><span>Sticky buns</span><span>Bread pudding</span><span>Cinnamon rolls</span><span>Hot beef sandwich</span><span>Eggs Benedict</span><span>Huevos rancheros</span><span>Sweet potato fries</span><span>Philly steak omelet</span><span>Sticky buns</span><span>Bread pudding</span></div></div>
+
+<section class="yard"><h2 class="huge h1a" data-speed="-.05">Pull into the yard</h2>
+<figure class="p1" data-speed=".04"><img src="img/gm00.jpg" alt="The white barn, red door and Branding Iron Cafe sign"></figure><figure class="p2" data-speed=".1"><img src="img/gm07.jpg" alt="Hot beef sandwich with mashed potato and gravy"></figure>
+<h2 class="huge h2a" data-speed="-.06">hang up your hat</h2>
+<figure class="p3" data-speed=".05"><img src="img/gm09.jpg" alt="A giant cinnamon roll in a to-go box"></figure><figure class="p4" data-speed=".09"><img src="img/gm01.jpg" alt="Breakfast sandwich with egg, spinach and bacon"></figure>
+<div class="say" data-reveal><b>Get the cinnamon roll.</b>Guests keep saying it: don't head out the door without one, or a sticky bun if you beat everyone to it.</div>
+<h2 class="huge h3a" data-speed="-.04">and eat.</h2></section>
+
+<section class="sign"><div class="plank tilt"><img src="img/gm02.jpg" alt="The Branding Iron Cafe sign with sunflowers"></div><div data-reveal><h2>Follow the sunflowers</h2><p>Find us at the edge of town, by the stockyard. Wood paneling, sunflower pictures, a counter to sit at, and coffee to go with it.</p><div class="n"><div><b>4.9</b><span class="tag">Google rating</span></div><div><b>254</b><span class="tag">Reviews</span></div></div></div></section>
+
+<section class="chalk"><aside><h2>What's cooking</h2><p>A few of the plates our guests write home about. Hover for a look.</p></aside><div class="hoverlist">
+<div class="grp"><h3>Breakfast</h3><ul><li data-img="img/gm05.jpg"><b>Eggs, bacon &amp; hash browns</b><small>Fried up crisp, French toast on the side if you like</small></li><li data-img="img/gm08.jpg"><b>French toast</b><small>With hash browns and a cold glass of milk</small></li><li><b>Eggs Benedict</b></li><li><b>Huevos rancheros</b></li><li><b>Philly steak omelet</b></li></ul></div>
+<div class="grp"><h3>Lunch</h3><ul><li data-img="img/gm07.jpg"><b>Hot beef sandwich</b><small>Potatoes and gravy on top</small></li><li data-img="img/gm06.jpg"><b>Grilled cheese</b><small>With sweet potato fries</small></li></ul></div>
+<div class="grp"><h3>From the oven</h3><ul><li data-img="img/gm09.jpg"><b>Cinnamon rolls</b><small>Huge. Bring a friend, or don't.</small></li><li><b>Sticky buns</b></li><li><b>Bread pudding</b></li></ul></div></div></section>
+
+<section class="hs guest"><div class="hs-sticky"><div class="hs-track"><div class="lead intro"><h2>Kind words</h2></div>
+<div class="q"><p>"When you arrive you realize it is in a cattle stockyard. Small, local, friendly, delicious!"</p><span class="tag">Michael Foor, Google</span></div>
+<div class="q"><p>"Nice little place to eat some real home style food."</p><span class="tag">Lupe Lopez, Google</span></div>
+<div class="q"><p>"Don't miss picking up a huge Cinnamon Roll or Sticky Bun on your way out!"</p><span class="tag">David, Google</span></div>
+<div class="q"><p>"This country cafe was amazing little gem in Wahoo!"</p><span class="tag">christopher gabry, Google</span></div>
+<div class="q"><p>"Hands down, the BEST scrambled eggs I've ever been served in a restaurant."</p><span class="tag">Google review</span></div></div></div></section>
+
+<section class="gate"><img src="img/gm03.jpg" alt="The tall white barn that houses the cafe"><div class="glass"><h2>Come on in</h2><dl><dt>Saturday</dt><dd>7 AM to 2 PM</dd><dt>Sunday</dt><dd>7 AM to 2 PM</dd><dt>Monday</dt><dd>7 AM to 2 PM</dd><dt>Tuesday, Wednesday</dt><dd>Closed</dd><dt>Thursday, Friday</dt><dd>Call for this week's hours</dd><dt>Find us</dt><dd>636 E 1st St, Wahoo, NE 68066</dd></dl><a class="ring tag" href="book.html">(402) 443-1100</a></div></section>
+<script src="../fx/fx.js"></script><script>
+(()=>{const b=document.querySelector('.barn');const f=()=>{const p=Math.min(1,Math.max(0,scrollY/(b.offsetHeight-innerHeight)*1.15));b.style.setProperty('--open',location.hash==='#static'?1:p.toFixed(3))};addEventListener('scroll',f,{passive:true});f()})()
+</script></body></html>
