@@ -1,0 +1,76 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Deer Stand Cafe, Antlers, Oklahoma</title><meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Bellefair&family=Albert+Sans:ital,wght@0,300;0,500;1,300&display=swap" rel="stylesheet"><link rel="stylesheet" href="../fx/fx.css">
+<style>
+:root{--timber:#241c16;--sage:#66745b;--pale:#dfe2d3;--pine:#d9a869;--linen:#f4f0e6;--enamel:#2c4a78}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--linen);color:var(--timber);font-family:"Albert Sans",sans-serif;font-size:17px;font-weight:300;line-height:1.72}
+img{display:block;object-fit:cover}a{color:inherit;text-decoration:none}
+h1,h2,h3,.bf{font-family:Bellefair,serif;font-weight:400;line-height:.94}
+.cap{font-weight:500;font-size:11.5px;letter-spacing:.26em;text-transform:uppercase}
+
+.dawn{position:relative;height:100vh;min-height:680px;background:var(--timber);overflow:hidden;color:var(--linen);text-align:center}
+.dawn .veil{position:absolute;inset:0;background:linear-gradient(0deg,rgba(30,22,16,.93) 4%,rgba(30,22,16,.4) 55%,rgba(30,22,16,.66))}
+.dawn .rack{position:absolute;left:50%;top:3vh;width:min(780px,104vh);margin-left:calc(min(780px,104vh)/-2);z-index:2}
+.rack path{fill:none;stroke:var(--pine);stroke-width:2.1;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:1;animation:grow 2.6s .4s cubic-bezier(.4,0,.2,1) forwards}.rack path.t{animation-delay:1.5s;animation-duration:1.4s}
+@keyframes grow{to{stroke-dashoffset:0}}
+.dawn .name{position:absolute;z-index:3;left:0;right:0;bottom:19vh}.dawn h1{font-size:min(17.4vw,31vh);letter-spacing:-.02em}.dawn .name p{margin-top:20px;font-size:19px}
+.dawn .low{position:absolute;z-index:3;left:44px;right:44px;bottom:42px;display:flex;justify-content:space-between}
+
+.band{background:var(--timber);color:var(--pine);border-top:1px solid rgba(217,168,105,.35);padding:14px 0;font-size:13px;line-height:1.4;letter-spacing:.21em;text-transform:uppercase}.band u{text-decoration:none;padding:0 30px}
+
+.trail{position:relative;height:2380px;overflow:hidden}
+.trail figure{position:absolute;overflow:hidden;z-index:2}.trail figure img{width:100%;height:100%;transition:transform 1.5s}.trail figure:hover img{transform:scale(1.05)}
+.trail h2{position:absolute;font-size:15vw;letter-spacing:-.03em;white-space:nowrap;color:var(--sage)}
+.trail .e1{left:5vw;top:120px}.trail .e2{right:5vw;top:1010px;z-index:3;color:var(--enamel)}.trail .e3{left:5vw;top:2030px;z-index:3}
+.f1{left:5vw;top:400px;width:48vw;height:36vw}.f2{right:9vw;top:330px;width:25vw;height:32vw}.f3{left:14vw;top:1190px;width:27vw;height:35vw}.f4{right:5vw;top:1420px;width:43vw;height:25vw}
+.trail .aside{position:absolute;left:58vw;top:1870px;width:360px}
+.tracks{position:absolute;inset:0;width:100%;height:100%;z-index:1}.tracks g{opacity:0;transition:opacity .6s}.tracks g.on{opacity:.5}.tracks path{fill:var(--pine)}
+
+.table{background:var(--sage);color:var(--linen);padding:140px 5vw}
+.table .hd{display:grid;grid-template-columns:1fr 320px;align-items:end;margin-bottom:70px}.table h2{font-size:clamp(76px,11vw,190px)}
+.table li{list-style:none;display:grid;grid-template-columns:90px 1fr 34%;align-items:baseline;border-top:1px solid rgba(244,240,230,.35);padding:20px 0;transition:background .4s,padding .4s}.table li:last-child{border-bottom:1px solid rgba(244,240,230,.35)}.table li:hover{background:rgba(36,28,22,.24);padding-left:22px}.table li b{font:400 clamp(33px,3.7vw,60px)/1 Bellefair,serif}
+
+.cone{display:grid;grid-template-columns:1fr 1fr;min-height:90vh;background:var(--pale)}.cone .pic{overflow:hidden;position:relative}.cone .pic img{position:absolute;inset:-9% 0;width:100%;height:118%}.cone .tx{padding:0 7vw;align-self:center}.cone h2{font-size:clamp(58px,6.6vw,116px);color:var(--enamel)}.cone p{margin-top:28px;max-width:440px}
+
+.logbook{background:var(--timber);color:var(--linen)}.logbook .hs-track{gap:0;align-items:stretch}.logbook .hs-track>*{border-right:1px solid rgba(217,168,105,.32)}
+.logbook .sc{flex:0 0 34vw;display:flex;flex-direction:column;justify-content:center}.logbook .sc b{font:400 23vw/.8 Bellefair,serif;color:var(--pine);letter-spacing:-.05em;margin-bottom:34px}
+.logbook .e{flex:0 0 32vw;height:64vh;padding:26px 3.2vw;display:flex;flex-direction:column;justify-content:space-between}.logbook .e p{font:400 clamp(26px,2.45vw,40px)/1.18 Bellefair,serif}.logbook .e .cap{color:var(--pine)}
+
+.porch{position:relative;min-height:108vh;overflow:hidden;display:flex;justify-content:flex-end;align-items:center;padding:110px 5vw}.porch>img{position:absolute;inset:0;width:100%;height:100%}
+.porch .glass{position:relative;background:rgba(36,28,22,.76);color:var(--linen);width:min(530px,100%);padding:54px 50px;border-color:rgba(217,168,105,.5)}.porch h2{font-size:82px;margin-bottom:28px;color:var(--pine)}.porch .p{padding:15px 0;border-top:1px solid rgba(244,240,230,.24)}.porch .p .cap{display:block;color:var(--pine);margin-bottom:4px}
+.porch .tel{display:block;text-align:center;margin-top:22px;border:1px solid var(--pine);padding:16px;transition:.35s}.porch .tel:hover{background:var(--pine);color:var(--timber)}
+
+@media(max-width:820px){
+.dawn{height:100svh;min-height:0}.dawn .rack{width:112vw;margin-left:-56vw;top:11svh}.dawn .name{bottom:23svh;padding:0 20px}.dawn h1{font-size:27vw;line-height:.8}.dawn h1 span{display:block}.dawn .low{left:20px;right:20px;bottom:92px;justify-content:center}.dawn .low span+span{display:none}
+.trail{height:auto;padding:76px 20px 56px;display:flex;flex-direction:column;gap:18px}.trail h2,.trail figure,.trail .aside{position:static;width:100%;white-space:normal}.trail h2{font-size:21vw}.trail figure{height:84vw}.tracks{display:none}
+.table{padding:80px 20px}.table .hd{display:block;margin-bottom:40px}.table h2{font-size:21vw;margin-bottom:22px}.table li{grid-template-columns:1fr}.table li .cap{display:none}.table li b{font-size:36px}.table li span:last-child{margin-top:4px;font-size:16px}
+.cone{display:block}.cone .pic{height:96vw}.cone .tx{padding:60px 20px 76px}.cone h2{font-size:16.5vw}
+.logbook .sc b{font-size:50vw}.logbook .e{padding:20px 22px}.logbook .e p{font-size:29px;margin-bottom:36px}
+.porch{display:block;padding:0 0 110px;min-height:0;background:var(--timber)}.porch>img{position:static;height:76vw}.porch .glass{width:100%;border:0;background:none;padding:50px 20px 0}
+}
+@media(prefers-reduced-motion:reduce){.rack path{animation:none;stroke-dashoffset:0}}
+</style></head>
+<body data-book="book.html" data-pvlabel="A preview made for Deer Stand Cafe">
+<section class="dawn"><div class="kb"><img src="img/gm03.jpg" alt="Bacon, eggs, gravy and golden toast"><img src="img/gm06.jpg" alt="Seasoned beef, beans, lettuce, tomato and cheese piled on a plate"><img src="img/gm08.jpg" alt="Burger and fries in a paper lined basket"></div><div class="veil"></div>
+<svg class="rack" viewBox="0 0 780 430"><g><path pathLength="1" d="M372 424C360 352 268 348 196 300C124 252 92 172 116 74"/><path class="t" pathLength="1" d="M318 356C300 300 306 262 326 226"/><path class="t" pathLength="1" d="M236 322C216 246 226 180 256 122"/><path class="t" pathLength="1" d="M158 268C146 196 164 130 198 62"/><path class="t" pathLength="1" d="M112 180C84 158 66 132 58 98"/></g><g transform="matrix(-1 0 0 1 780 0)"><path pathLength="1" d="M372 424C360 352 268 348 196 300C124 252 92 172 116 74"/><path class="t" pathLength="1" d="M318 356C300 300 306 262 326 226"/><path class="t" pathLength="1" d="M236 322C216 246 226 180 256 122"/><path class="t" pathLength="1" d="M158 268C146 196 164 130 198 62"/><path class="t" pathLength="1" d="M112 180C84 158 66 132 58 98"/></g></svg>
+<div class="name"><h1><span>Deer</span> <span>Stand</span></h1><p>Cafe on Highway 271, just south of Antlers. Up at five.</p></div><div class="low cap"><span>4.9 stars on Google</span><span>Breakfast &amp; lunch</span><span>Closed Sunday</span></div></section>
+<div class="band marq"><div><u>Biscuits &amp; gravy</u><u>Fried fish</u><u>Hush puppies</u><u>Chicken spaghetti</u><u>Gumbo</u><u>The Buck breakfast</u><u>Homemade ice cream</u><u>Biscuits &amp; gravy</u><u>Fried fish</u><u>Hush puppies</u><u>Chicken spaghetti</u><u>Gumbo</u><u>The Buck breakfast</u><u>Homemade ice cream</u></div></div>
+
+<section class="trail"><svg class="tracks" viewBox="0 0 1440 2380" preserveAspectRatio="none"></svg>
+<h2 class="e1" data-speed="-.05">Up before sunrise</h2><figure class="f1" data-speed=".04"><img src="img/gm03.jpg" alt="Breakfast plate with bacon, eggs, toast and gravy"></figure><figure class="f2" data-speed=".09"><img src="img/gm02.jpg" alt="Fried fish and fries in a basket"></figure>
+<h2 class="e2" data-speed="-.06">hungry by noon</h2><figure class="f3" data-speed=".08"><img src="img/gm05.jpg" alt="Cheeseburger and fries on a blue and white plate"></figure><figure class="f4" data-speed=".04"><img src="img/gm08.jpg" alt="Burger and fries"></figure>
+<div class="aside" data-reveal><p>Follow the tracks to a wooden table, a hot cup of coffee and somebody who's glad you stopped.</p></div><h2 class="e3" data-speed="-.04">full by two.</h2></section>
+
+<section class="table"><div class="hd"><h2>On the table</h2><p>A taste of what guests order, then order again. Ask about the day's special when you sit down.</p></div><ul class="hoverlist">
+<li data-img="img/gm03.jpg"><span class="cap">Early</span><b>Biscuits &amp; gravy</b><span>with eggs, bacon and sausage</span></li><li><span class="cap">Early</span><b>The Buck breakfast</b><span>big enough for a big appetite</span></li><li data-img="img/gm02.jpg"><span class="cap">Noon</span><b>Fried fish</b><span>hush puppies, beans, coleslaw</span></li><li data-img="img/gm08.jpg"><span class="cap">Noon</span><b>Burgers &amp; fries</b><span>add a fried egg if you're serious</span></li><li data-img="img/loaf.jpg"><span class="cap">Noon</span><b>Plate lunch</b><span>mashed potatoes, white gravy, a roll</span></li><li><span class="cap">Noon</span><b>Chicken spaghetti</b><span>country comfort in a bowl</span></li><li><span class="cap">Noon</span><b>Pulled pork sandwich</b><span>guests bring it up a lot</span></li><li><span class="cap">Special</span><b>Gumbo</b><span>one guest called it "a masterpiece"</span></li></ul></section>
+
+<section class="cone"><div class="tx" data-reveal><h2>Come hungry. Save room.</h2><p>Plates come loaded. Then there's homemade ice cream, served in a cone. One guest in a party of fourteen praised every dish and still saved the capital letters for that.</p></div><div class="pic"><img src="img/gm06.jpg" alt="A loaded plate topped with lettuce, tomato and sour cream" data-speed=".05"></div></section>
+
+<section class="hs logbook"><div class="hs-sticky"><div class="hs-track"><div class="sc intro"><b>4.9</b><span class="cap">116 Google reviews</span></div>
+<div class="e"><p>"An absolute gem in Antlers, Oklahoma! If you're looking for genuine, down-home country cooking, Deer Stand Cafe is the place to go!"</p><span class="cap">Jevon Mascalino</span></div><div class="e"><p>"The hush puppies were so delicious and the gumbo was a masterpiece."</p><span class="cap">Amy Bruner</span></div><div class="e"><p>"Clean and cozy atmosphere, friendly service, delicious food."</p><span class="cap">Valerie Stephenson</span></div><div class="e"><p>"THE HOME MADE ICE CREAM served in a cone is the best!!!!"</p><span class="cap">Clifford Tarno</span></div></div></div></section>
+
+<section class="porch"><img src="img/gm00.jpg" alt="The covered patio with a pine ceiling and sage green walls"><div class="glass"><h2>Pull up a chair</h2><div class="p"><span class="cap">Hours</span>Monday to Saturday, 5 AM to 2 PM</div><div class="p"><span class="cap">Find us</span>193181 US-271, Antlers, OK 74523<br>A quarter mile south of town, west side of the road</div><div class="p"><span class="cap">Staying the night?</span>RV spots next to the cafe</div><a class="tel" href="book.html">To go orders: (580) 982-3837</a></div></section>
+<script>
+(()=>{const s=document.querySelector('.tracks'),N='http://www.w3.org/2000/svg',n=30;for(let i=0;i<n;i++){const t=i/n,y=120+t*2200,x=720+Math.sin(t*7.2)*470+(i%2?22:-22),a=180-Math.atan2(Math.cos(t*7.2)*470*7.2/2200,1)*57;const g=document.createElementNS(N,'g');g.setAttribute('transform',`translate(${x} ${y}) rotate(${a}) scale(1.25)`);g.innerHTML='<path d="M-2 14C-13 12-13-6-3-17C1-6 1 4-2 14Z"/><path d="M2 14C13 12 13-6 3-17C-1-6-1 4 2 14Z"/>';s.appendChild(g)}
+const G=[...s.children];const f=()=>{const r=s.getBoundingClientRect();G.forEach((g,i)=>g.classList.toggle('on',location.hash==='#static'||r.top+(120+i/n*2200)*r.height/2380<innerHeight*.72))};addEventListener('scroll',f,{passive:true});f()})()
+</script><script src="../fx/fx.js"></script></body></html>
