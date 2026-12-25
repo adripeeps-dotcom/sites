@@ -1,0 +1,73 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>5th &amp; Main Bakery &amp; Restaurant, Bottineau, North Dakota</title><meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,900;1,400&family=Rubik:wght@300;400&display=swap" rel="stylesheet"><link rel="stylesheet" href="../fx/fx.css">
+<style>
+:root{--rasp:#8a1d44;--floor:#5b1723;--tile:#f6ead9;--glaze:#eb9d63;--mint:#cfe0d0;--soot:#2a1318}
+*{margin:0;box-sizing:border-box;padding:0}
+body{font-variant-numeric:lining-nums;background:var(--tile);color:var(--soot);font-family:Rubik,sans-serif;font-weight:300;line-height:1.68;font-size:16.5px}
+img{display:block;object-fit:cover}a{text-decoration:none;color:inherit}
+h1,h2{font:900 1em/.86 "Playfair Display",serif;letter-spacing:-.03em}.ita{font:italic 400 1em/1.3 "Playfair Display",serif}
+.k{font-size:12px;font-weight:400;text-transform:uppercase;letter-spacing:.21em}
+
+.corner{height:100vh;min-height:700px;position:relative;overflow:hidden;background:var(--rasp);color:var(--tile)}
+.corner .lamp{position:absolute;width:52vw;height:52vw;border-radius:50%;left:calc(var(--mx,.3)*100% - 26vw);top:calc(var(--my,.4)*100% - 26vw);background:radial-gradient(closest-side,rgba(235,157,99,.55),transparent);transition:left .8s ease-out,top .8s ease-out}
+.corner .lino{position:absolute;left:-30%;right:-30%;bottom:-3vh;height:42vh;transform:perspective(520px) rotateX(58deg);transform-origin:50% 100%;background:repeating-conic-gradient(var(--floor) 0 25%,rgba(246,234,217,.9) 0 50%) 50% 100%/190px 190px;opacity:.34}
+.corner h1{position:absolute;left:5vw;top:11vh;font-size:min(20vw,37vh);z-index:3}.corner h1 .split{padding:.06em .1em .2em 0;margin-bottom:-.2em}.corner h1 .split+.split{margin-left:0}
+.corner .round{position:absolute;right:-9vw;top:12vh;width:47vw;height:47vw;border-radius:50%;overflow:hidden;animation:spin 80s linear infinite;box-shadow:0 0 0 1px rgba(246,234,217,.5),0 0 0 22px rgba(246,234,217,.08),0 40px 90px rgba(40,5,15,.5)}.corner .round img{width:100%;height:100%}
+.corner .where{position:absolute;left:5vw;bottom:96px;z-index:4;display:flex;gap:4vw;align-items:center}.corner .where .ita{font-size:clamp(22px,2vw,32px);max-width:420px}
+.post{position:relative;width:170px;height:96px;flex:none}.post i{position:absolute;left:0;width:170px;height:40px;border:1px solid var(--tile);background:rgba(207,224,208,.14);border-radius:3px;display:grid;place-items:center;font-style:normal;font-size:13px;letter-spacing:.24em;text-transform:uppercase}.post i:first-child{top:0;transform:perspective(420px) rotateY(calc(-24deg + var(--mx,.5)*56deg));transition:transform .7s ease-out}.post i:last-child{bottom:0;transform:perspective(420px) rotateY(calc(32deg - var(--mx,.5)*56deg));transition:transform .7s ease-out}
+.corner .seal{position:absolute;right:31vw;bottom:14vh;width:142px;height:142px;border-radius:50%;background:var(--tile);color:var(--rasp);z-index:4;display:grid;place-items:center;text-align:center}.corner .seal b{font:900 45px/1 "Playfair Display"}.corner .seal svg{position:absolute;inset:7px;animation:spin 26s linear infinite}.corner .seal text{font:400 10.3px Rubik;letter-spacing:.17em;fill:var(--rasp)}
+
+.run{background:var(--tile);padding:14px 0;border-bottom:1px solid rgba(42,19,24,.22);line-height:1.4;font-size:13px;letter-spacing:.19em;text-transform:uppercase}.run s{text-decoration:none;padding:0 32px;border-right:1px solid rgba(42,19,24,.22)}
+
+.flip{height:240vh;position:relative}.flip .stage{position:sticky;top:0;height:100vh;overflow:hidden;display:grid;grid-template-columns:repeat(8,1fr);grid-template-rows:repeat(5,1fr);perspective:1500px}
+.flip .sq{position:relative;transform-style:preserve-3d;transition:transform .9s cubic-bezier(.3,.9,.3,1)}.flip .sq.o{transform:rotateY(180deg)}.flip .sq u{position:absolute;inset:-.5px;backface-visibility:hidden;-webkit-backface-visibility:hidden}.flip .sq u+u{transform:rotateY(180deg);background-image:url(img/gm00.jpg);background-size:100vw auto}
+.flip .over{position:absolute;inset:0;display:grid;place-items:center;text-align:center;pointer-events:none}.flip .over h2{font-size:clamp(40px,5.4vw,96px);color:var(--tile);background:var(--rasp);padding:.24em .36em .3em}
+
+.pull{display:grid;grid-template-columns:55% 1fr;gap:7vw;padding:170px 5vw 130px;align-items:end}.pull h2{font-size:clamp(68px,10.3vw,186px);color:var(--floor)}.pull h2 span{color:var(--glaze)}.pull .ita{font-size:clamp(23px,2.1vw,34px);color:var(--rasp)}.pull .k{margin-top:24px}
+
+.mos{display:grid;grid-template-columns:repeat(12,1fr);gap:18px;padding:0 5vw 150px}.mos div{overflow:hidden;height:30vw;border-radius:2px}.mos div:nth-child(1){grid-column:1/8}.mos div:nth-child(2){grid-column:8/13}.mos div:nth-child(3){grid-column:1/5}.mos div:nth-child(4){grid-column:5/13}.mos img{width:100%;height:100%;transition:transform 1.3s,filter 1.3s}.mos div:hover img{transform:scale(1.07) rotate(-1deg)}
+
+.lista{background:var(--mint);padding:140px 5vw}.lista h2{font-size:clamp(66px,9.6vw,172px);color:var(--floor);margin-bottom:70px}.lista .three{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:rgba(91,23,35,.4);border:1px solid rgba(91,23,35,.4)}.lista .three>div{background:var(--mint);padding:38px 34px 46px;transition:background .5s}.lista .three>div:hover{background:var(--tile)}.lista .ita{font-size:34px;color:var(--rasp);margin-bottom:20px}.lista p{padding:11px 0;font-size:19px;border-top:1px solid rgba(42,19,24,.16)}.lista p small{display:block;font-size:14.5px;opacity:.8}
+
+.daily{position:relative;background:var(--glaze);padding:120px 5vw;display:grid;grid-template-columns:1fr 38vw;gap:6vw;align-items:center}.daily h2{font-size:clamp(58px,7.8vw,140px)}.daily p{margin-top:30px;max-width:460px}.daily img{width:38vw;height:38vw;border-radius:50%;transition:border-radius 1s}.daily img:hover{border-radius:3px}
+
+.chat{background:var(--floor);color:var(--tile)}.chat .hs-track{align-items:center;gap:60px}.chat .n{flex:0 0 33vw;font:900 24vw/.7 "Playfair Display";letter-spacing:-.06em;color:var(--glaze)}.chat .n span{display:block;font:400 12px Rubik;letter-spacing:.21em;color:var(--tile);margin-top:9vw}.chat article{flex:0 0 40vw;border-top:1px solid rgba(246,234,217,.5);padding-top:26px}.chat article p{font:italic 400 clamp(27px,2.7vw,44px)/1.24 "Playfair Display",serif}.chat article .k{display:block;margin-top:30px}
+
+.stop{display:grid;grid-template-columns:1fr 1fr;background:var(--tile)}.stop figure{overflow:hidden;min-height:92vh;position:relative}.stop figure img{position:absolute;inset:0;width:100%;height:100%}.stop .d{padding:110px 6vw;align-self:center}.stop h2{font-size:clamp(60px,7vw,124px);color:var(--rasp);margin-bottom:40px}.stop dl div{display:grid;grid-template-columns:42% 1fr;border-top:1px solid rgba(42,19,24,.22);padding:12px 0}.stop .btn{display:inline-block;margin-top:30px;border:1px solid var(--rasp);color:var(--rasp);padding:14px 30px;transition:.3s}.stop .btn:hover{background:var(--rasp);color:var(--tile)}
+
+@media(max-width:820px){
+.corner{height:100svh;min-height:0}.corner h1{left:20px;top:8svh;font-size:31vw}.corner .round{width:80vw;height:80vw;right:-30vw;top:32svh}.corner .where{left:20px;right:20px;bottom:88px;gap:0;display:block}.corner .where .ita{font-size:20px;margin-top:20px}.post{height:76px;width:140px}.post i{width:140px;height:33px;font-size:11px}.corner .seal{right:20px;bottom:25svh;width:104px;height:104px}.corner .seal b{font-size:32px}
+.flip{height:190vh}.flip .stage{grid-template-columns:repeat(4,1fr);grid-template-rows:repeat(7,1fr);height:100svh}.flip .sq u+u{background-size:auto 100svh}.flip .over h2{font-size:11.5vw}
+.pull{display:block;padding:84px 20px 60px}.pull h2{font-size:18vw;margin-bottom:40px}
+.mos{display:block;padding:0 20px 64px}.mos div{height:74vw;margin-bottom:14px}
+.lista{padding:80px 20px}.lista h2{font-size:18vw;margin-bottom:36px}.lista .three{grid-template-columns:1fr}.lista .three>div{padding:32px 24px}
+.daily{display:block;padding:80px 20px}.daily h2{font-size:16.4vw}.daily img{width:86vw;height:86vw;margin:46px auto 0}
+.chat .n{font-size:46vw}.chat article p{font-size:27px}.chat .hs-track{gap:24px!important}
+.stop{display:block;padding-bottom:100px}.stop figure{min-height:0;height:92vw}.stop .d{padding:60px 20px 0}.stop h2{font-size:18vw}
+}
+</style></head>
+<body data-book="book.html" data-pvlabel="A preview made for 5th &amp; Main">
+<section class="corner"><div class="lino"></div><div class="lamp"></div><div class="round"><img src="img/omelet.jpg" alt="Omelet with hash browns and toast"></div>
+<h1><span class="split foodtext" data-food="img/egg.jpg" style="--foodsize:760px">5th &amp;</span><span class="split foodtext" data-food="img/egg.jpg" style="--foodsize:760px">Main</span></h1>
+<div class="seal"><svg viewBox="0 0 130 130"><defs><path id="p" d="M65 65m-51 0a51 51 0 1 1 102 0a51 51 0 1 1-102 0"/></defs><text><textPath href="#p">GOOGLE STARS · 263 REVIEWS ·</textPath></text></svg><b>4.4</b></div>
+<div class="where"><div class="post"><i>Bakery</i><i>Restaurant</i></div><p class="ita">Eggs, donuts and good company on Main Street in Bottineau.</p></div></section>
+<div class="run marq"><div><s>Omelets</s><s>Donuts</s><s>Chicken fried steak</s><s>French toast</s><s>Caramel rolls</s><s>Burgers</s><s>Soup &amp; lunch specials</s><s>Omelets</s><s>Donuts</s><s>Chicken fried steak</s><s>French toast</s><s>Caramel rolls</s><s>Burgers</s><s>Soup &amp; lunch specials</s></div></div>
+
+<section class="flip"><div class="stage"></div></section>
+
+<section class="pull"><h2>Coffee is <span>better</span> with the regulars.</h2><div data-reveal><p class="ita">"I really enjoyed visiting the bakery and learning more about the history of Bottineau from the people who have coffee there every morning."</p><p class="k">Paul, Google review</p></div></section>
+<section class="mos"><div><img src="img/gm02.jpg" alt="Pancakes, eggs and bacon"></div><div><img src="img/gm04.jpg" alt="Loaded burger with bacon, cheese and an onion ring, with fries"></div><div><img src="img/gm03.jpg" alt="The dining room with red booths and wooden chairs"></div><div><img src="img/gm06.jpg" alt="Omelet with hash browns and toast"></div></section>
+
+<section class="lista"><h2>What'll it be?</h2><div class="three"><div><div class="ita">From the case</div><p>Donuts</p><p>Long johns</p><p>Caramel rolls</p><p>Pastries <small>grab one for the road</small></p></div><div><div class="ita">From the griddle</div><p>Chicken fried steak breakfast <small>with eggs and American fries</small></p><p>Omelets <small>hash browns and toast</small></p><p>Pancakes, eggs &amp; bacon</p><p>French toast</p></div><div><div class="ita">From the kitchen</div><p>Burgers &amp; fries</p><p>Meatballs <small>mashed potatoes and gravy</small></p><p>Soup of the day</p><p>Lunch special <small>a new one posted on Facebook</small></p></div></div></section>
+
+<section class="daily"><div data-reveal><h2>Lunch changes. Ask us.</h2><p>One day it's a mini shrimp dinner with fries, coleslaw and toast. Another day it's something else entirely, with a pot of soup to match.</p></div><img src="img/gm08.jpg" alt="Burger with crinkle fries and ketchup"></section>
+
+<section class="hs chat"><div class="hs-sticky"><div class="hs-track"><div class="n intro">4.4<span>263 GOOGLE REVIEWS</span></div><article><p>"This is truly a resource for this community. Great food. Great experience, great vibe."</p><span class="k">Paul</span></article><article><p>"The people were friendly and the food was delicious. We were too full to try the pastries...next time."</p><span class="k">Karin Ruppelius</span></article><article><p>"The chicken fried steak, bacon, and over-easy eggs were cooked great."</p><span class="k">Welding Rod</span></article><article><p>"Service, breakfast and the pastries we got were outstanding!!"</p><span class="k">Google review</span></article></div></div></section>
+
+<section class="stop"><figure><img src="img/gm00.jpg" alt="The glass bakery case and checkered floor"></figure><div class="d"><h2>Meet us at the corner booth</h2><dl><div><dt>Sunday to Wednesday</dt><dd>8 AM to 2 PM</dd></div><div><dt>Thursday, Friday</dt><dd>Call for this week's hours</dd></div><div><dt>Saturday</dt><dd>7:30 AM to 2 PM</dd></div><div><dt>Address</dt><dd>412 Main St, Bottineau, ND 58318</dd></div></dl><a class="btn k" href="book.html">(701) 228-2179</a></div></section>
+<script src="../fx/fx.js"></script><script>
+(()=>{const st=document.querySelector('.stage'),sec=document.querySelector('.flip'),m=innerWidth<=820,C=m?4:8,R=m?7:5,q=[];for(let r=0;r<R;r++)for(let c=0;c<C;c++){const d=document.createElement('div');d.className='sq';const a=document.createElement('u'),b=document.createElement('u');a.style.background=(r+c)%2?'#5b1723':'#f6ead9';b.dataset.c=c;b.dataset.r=r;d.append(a,b);st.append(d);q.push([d,(c+r*.7+((c*7+r*3)%5)*.5)/(C+R*.7+1)])}
+const o=document.createElement('div');o.className='over';o.innerHTML='<h2>Look down,<br>then look in the case.</h2>';st.append(o);
+const fit=()=>{const W=innerWidth,H=st.offsetHeight,A=1600/1508,w=Math.max(W,H*A),h=w/A;q.forEach(([d])=>{const b=d.lastChild;b.style.backgroundSize=`${w}px ${h}px`;b.style.backgroundPosition=`${-(w-W)/2-b.dataset.c*W/C}px ${-(h-H)/2-b.dataset.r*H/R}px`})};fit();addEventListener('resize',fit);
+const f=()=>{const t=sec.getBoundingClientRect(),p=location.hash==='#static'?1:-t.top/(sec.offsetHeight-innerHeight)*1.25;q.forEach(([d,k])=>d.classList.toggle('o',p>k+.02))};addEventListener('scroll',f,{passive:true});f()})()
+</script></body></html>
