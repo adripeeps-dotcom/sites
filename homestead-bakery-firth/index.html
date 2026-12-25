@@ -1,0 +1,66 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Homestead Bakery &amp; Cafe, Firth, Nebraska</title><meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@200;300;400&family=Lora:ital,wght@0,400;1,400&display=swap" rel="stylesheet"><link rel="stylesheet" href="../fx/fx.css">
+<style>
+:root{--ink:#1c2940;--brick:#a35440;--ched:#e3a544;--flour:#f5f0e7;--cookie:#33261f;--steam:#cdd3da}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--cookie);color:var(--ink);font-family:Lora,serif;font-size:17px;line-height:1.7}
+img{object-fit:cover;display:block}a{text-decoration:none;color:inherit}
+h1,h2,.jo{font-family:"Josefin Sans",sans-serif;font-weight:200;line-height:.95;text-transform:uppercase;letter-spacing:-.01em}
+.ty{font-family:"Josefin Sans",sans-serif;font-size:13px;font-weight:400;letter-spacing:.24em;text-transform:uppercase}
+.fold{position:sticky;top:0;height:100vh;min-height:660px;overflow:hidden;border-radius:0 0 0 0;will-change:transform,filter}
+
+.a{background:var(--ink);color:var(--flour)}
+.a .shot{position:absolute;right:0;top:0;width:50%;height:100%;overflow:hidden}.a .shot img{width:100%;height:108%;transform:translateY(calc((var(--my,.5) - .5)*-34px));object-position:50% 60%}
+.a .shot:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--ink),transparent 34%)}
+.puff{position:absolute;bottom:34%;left:50%;width:170px;height:170px;border-radius:50%;background:radial-gradient(closest-side,rgba(255,255,255,.5),transparent);filter:blur(16px);opacity:0;animation:rise 7s ease-in infinite;z-index:2}
+.puff:nth-of-type(2){left:36%;animation-delay:1.6s;width:130px;height:130px}.puff:nth-of-type(3){left:62%;animation-delay:3.1s}.puff:nth-of-type(4){left:44%;animation-delay:4.7s;width:210px;height:210px}
+@keyframes rise{0%{transform:translate(0,40px) scale(.5);opacity:0}22%{opacity:.85}60%{transform:translate(-40px,-210px) scale(1.7);opacity:.45}100%{transform:translate(46px,-470px) scale(3);opacity:0}}
+.a h1{position:absolute;z-index:4;left:4.6vw;top:50%;transform:translateY(-54%);font-size:min(15.4vw,32vh)}.a h1 small{display:block;font-size:.22em;letter-spacing:.34em;margin-top:.7em;font-weight:300}
+.a .tp{position:absolute;z-index:4;left:4.6vw;top:46px}.a .bt{position:absolute;z-index:4;left:4.6vw;bottom:88px;max-width:400px;font-style:italic}
+
+.b{background:var(--flour);display:grid;grid-template-columns:37vw 1fr}.b .im{overflow:hidden}.b .im img{width:100%;height:100%;transition:transform 2s}.b .im:hover img{transform:scale(1.06)}
+.b .tx{padding:0 6vw;align-self:center}.b h2{font-size:clamp(54px,7.6vw,138px);color:var(--brick)}.b blockquote{margin:44px 0 0;padding-left:28px;border-left:1px solid var(--brick);font-style:italic;font-size:clamp(20px,1.7vw,27px);line-height:1.5;max-width:640px}.b .ty{display:block;margin-top:20px;font-style:normal}
+
+.c{background:var(--steam);display:flex;flex-direction:column;justify-content:center}.c .r1{padding:0 4.6vw 4vh;display:flex;justify-content:space-between;align-items:end}.c h2{font-size:clamp(50px,6.6vw,120px)}
+.reel{display:flex;gap:1px;overflow-x:auto;scrollbar-width:none;cursor:grab;background:var(--ink);border-top:1px solid var(--ink);border-bottom:1px solid var(--ink)}.reel::-webkit-scrollbar{display:none}.reel div{position:relative;flex:0 0 31vw;height:58vh;overflow:hidden}.reel img{width:100%;height:100%;pointer-events:none;transition:transform 1.3s}.reel div:hover img{transform:scale(1.08)}.reel span{position:absolute;left:0;bottom:0;background:var(--flour);padding:13px 20px 9px}
+
+.d{background:var(--brick);color:var(--flour);padding:0 4.6vw;display:grid;grid-template-columns:27% 1fr 1fr 1fr;gap:3.4vw;align-content:center}.d h2{font-size:clamp(56px,6.2vw,112px)}.d .co{border-top:1px solid rgba(245,240,231,.55);padding-top:16px}.d .co .ty{color:#f6d596}.d ul{list-style:none;margin-top:20px}.d li{padding:9px 0;font-size:19px;line-height:1.35;transition:translate .4s}.d li:hover{translate:10px 0}.d li i{display:block;font-size:15px;opacity:.88}
+
+.e{background:var(--cookie);color:var(--flour)}.e>img{position:absolute;inset:0;width:100%;height:100%;object-position:50% 72%}.e:before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(0deg,rgba(35,24,18,.92),rgba(35,24,18,.5) 55%,rgba(35,24,18,.12))}.e .bx{position:absolute;z-index:2;left:4.6vw;right:4.6vw;bottom:15vh;display:flex;justify-content:space-between;align-items:end;gap:5vw}.e h2{font-size:clamp(66px,10.4vw,190px);font-weight:300}.e p{flex:0 0 330px;padding-bottom:14px}
+
+.f{background:var(--ched)}.f .ct{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center}.f .ct .jo{font-size:min(34vw,56vh);line-height:.8;padding-top:.1em}
+.slip{position:absolute;width:25vw;min-width:280px;background:var(--flour);border:1px solid rgba(28,41,64,.3);padding:30px 28px 24px;cursor:grab;border-radius:2px;box-shadow:0 14px 30px rgba(90,55,0,.16);rotate:var(--t);transition:rotate .4s}.slip:hover{rotate:0deg}.slip p{font-style:italic;font-size:19px;line-height:1.5}.slip .ty{font-size:11.5px;display:block;margin-top:18px;color:var(--brick)}
+.s1{left:4vw;top:9vh;--t:2.5deg}.s2{right:5vw;top:7vh;--t:-3deg}.s3{left:7vw;bottom:14vh;--t:-2deg}.s4{right:4vw;bottom:12vh;--t:3deg}
+
+.g{background:var(--ink);color:var(--flour);display:grid;grid-template-columns:1fr 46vw}.g .l{padding:0 5vw 0 4.6vw;align-self:center}.g h2{font-size:clamp(52px,6.4vw,114px);margin-bottom:38px}.g .ro{display:grid;grid-template-columns:1fr 1.3fr;border-top:1px solid rgba(245,240,231,.26);padding:9px 0}.g>img{width:100%;height:100%}.g .cl{display:inline-block;margin-top:26px;border:1px solid var(--ched);color:var(--ched);padding:18px 30px 13px;transition:.3s}.g .cl:hover{background:var(--ched);color:var(--ink)}
+
+@media(max-width:820px){
+.fold{position:relative;height:auto;min-height:0;transform:none!important;filter:none!important}
+.a{height:100svh}.a .shot{width:100%;height:66%;top:0}.a .shot:after{background:linear-gradient(0deg,var(--ink) 2%,transparent 48%,rgba(28,41,64,.55))}.a h1{top:auto;transform:none;bottom:198px;left:20px;font-size:15.4vw}.a h1 small{font-size:.31em;letter-spacing:.2em}.a .tp{left:20px;top:28px}.a .bt{left:20px;right:20px;bottom:88px}
+.b{display:block}.b .im{height:104vw}.b .tx{padding:64px 20px 76px}.b h2{font-size:15.4vw}.b blockquote{padding-left:20px}
+.c{padding:76px 0}.c .r1{padding:0 20px 30px}.c .r1 .ty{display:none}.c h2{font-size:14.6vw}.reel div{flex-basis:78vw;height:100vw}
+.d{display:block;padding:80px 20px 50px}.d h2{font-size:18vw;margin-bottom:44px}.d .co{margin-bottom:38px}
+.e{height:92svh}.e .bx{display:block;left:20px;right:20px;bottom:104px}.e h2{font-size:18.5vw;margin-bottom:18px}.e p{padding:0}
+.f{padding:80px 20px 60px}.f .ct,.slip{position:static}.f .ct{margin-bottom:44px}.f .ct .jo{font-size:48vw}.slip{width:auto;margin-bottom:16px}
+.g{display:block;padding-bottom:104px}.g>img{height:80vw}.g .l{padding:70px 20px 56px}.g h2{font-size:15vw}
+}
+@media(prefers-reduced-motion:reduce){.puff{animation:none}}
+</style></head>
+<body data-book="book.html" data-pvlabel="A preview made for Homestead Bakery">
+<section class="fold a"><div class="shot"><img src="img/gm05.jpg" alt="Burger on a pretzel bun dripping with cheese, in front of a brick wall"><i class="puff"></i><i class="puff"></i><i class="puff"></i><i class="puff"></i></div><span class="tp ty">Firth, Nebraska</span><h1>Home<br>stead<small>Bakery &amp; Cafe</small></h1><p class="bt">Smoked burgers, homemade sweets and a big brick room to eat them in.</p></section>
+
+<section class="fold b"><div class="im"><img src="img/gm01.jpg" alt="Loaded burger with bacon and cheese in a checkered paper"></div><div class="tx"><h2>Low smoke. High burger.</h2><blockquote>"It's not very often restaurants put in the time to smoke burgers so i 100% recommend stopping if you're unsure!"<span class="ty">Tony Montana, Google</span></blockquote></div></section>
+
+<section class="fold c"><div class="r1"><h2>Keep your fork</h2><span class="ty">Drag the counter</span></div><div class="reel"><div><img src="img/gm08.jpg" alt="Chocolate cupcakes with cookie crumb frosting"><span class="ty">Cupcakes</span></div><div><img src="img/gm05.jpg" alt="Cheese covered burger on a pretzel bun"><span class="ty">Burgers</span></div><div><img src="img/gm07.jpg" alt="A plate of biscuits covered in sausage gravy with an iced coffee"><span class="ty">Biscuits &amp; gravy</span></div><div><img src="img/gm01.jpg" alt="Bacon cheeseburger piled high"><span class="ty">Loaded, stacked</span></div><div><img src="img/gm03.jpg" alt="Brick walled dining room with a loft and staircase"><span class="ty">Room for you</span></div></div></section>
+
+<section class="fold d"><h2>Eat like you live here</h2><div class="co"><span class="ty">Omelettes, with tots</span><ul><li>Southern Charm<i>pulled pork, pickled jalapenos, onions, cheddar jack</i></li><li>Everything<i>topped with sausage gravy</i></li><li>Meat Lovers<i>ham, bacon, sausage, American cheese</i></li><li>Denver<i>ham, green peppers, onions, American cheese</i></li></ul></div><div class="co"><span class="ty">Lunch &amp; supper</span><ul><li>Smoked burgers</li><li>Pork tenderloin sandwich<i>crinkle cut fries on the side</i></li><li>Buffalo sandwich or wrap</li><li>Chicken tortilla soup</li><li>Turkey bacon sandwich</li></ul></div><div class="co"><span class="ty">Something sweet</span><ul><li>Pecan caramel rolls</li><li>Oreo cheesecake</li><li>Hummingbird cup</li><li>Root beer float</li><li>Shakes</li></ul></div></section>
+
+<section class="fold e"><img src="img/gm08.jpg" alt="Tray of chocolate cupcakes with cookies and cream frosting"><div class="bx"><h2>Baked,<br>then gone</h2><p>Cupcakes, cheesecake, caramel rolls. The case changes, so come see what made it out of the oven this week.</p></div></section>
+
+<section class="fold f"><div class="ct"><span class="jo">4.8</span><span class="ty">194 Google reviews</span></div><div class="slip s1 drag"><p>"Homestead Bakery and Cafe in Firth Nebraska is well worth the drive from Lincoln."</p><span class="ty">Diane Reyes</span></div><div class="slip s2 drag"><p>"Outstanding customer service, location is quaint and very accommodating. The food, I could eat daily!"</p><span class="ty">Darrell Thomas</span></div><div class="slip s3 drag"><p>"Really good food and very friendly staff. This cafe is a must to do."</p><span class="ty">Randy Walling</span></div><div class="slip s4 drag"><p>"Had the pork tenderloin sandwich, very good! Hot crinkle cut fries were great on the side."</p><span class="ty">Pamela Hudson</span></div></section>
+
+<section class="fold g"><div class="l"><h2>Worth the drive</h2><div class="ro"><span>Monday</span><span>11 AM to 8 PM</span></div><div class="ro"><span>Tuesday</span><span>8 AM to 8 PM</span></div><div class="ro"><span>Wednesday</span><span>8 AM to 9 PM</span></div><div class="ro"><span>Thursday, Friday</span><span>Call for this week's hours</span></div><div class="ro"><span>Saturday</span><span>8 AM to 9 PM</span></div><div class="ro"><span>Sunday</span><span>Closed</span></div><div class="ro"><span>Address</span><span>110 3rd St, Firth, NE 68358</span></div><a class="cl ty" href="book.html">(402) 791-0122</a></div><img src="img/gm03.jpg" alt="The dining room with brick walls, wooden beams and a staircase"></section>
+<script src="../fx/fx.js"></script><script>
+(()=>{const F=[...document.querySelectorAll('.fold')],ph=matchMedia('(max-width:820px)');const step=()=>{if(ph.matches)return;F.forEach((el,i)=>{if(!F[i+1])return;const v=Math.min(1,Math.max(0,1-F[i+1].getBoundingClientRect().top/innerHeight));el.style.transform=v?`translateY(${-9*v}vh) scale(${1-.05*v})`:'';el.style.filter=v?`brightness(${1-.5*v})`:''})};addEventListener('scroll',step,{passive:true});step();
+const R=document.querySelector('.reel');let held=0,px=0,sl=0;R.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse')return;held=1;px=e.clientX;sl=R.scrollLeft});addEventListener('pointerup',()=>held=0);addEventListener('pointermove',e=>{if(!held)return;const m=e.clientX-px;if(Math.abs(m)>5)window.__dragged=true;R.scrollLeft=sl-m})})()
+</script></body></html>
