@@ -1,0 +1,120 @@
+<!doctype html><html lang="en"><head><meta name="robots" content="noindex,nofollow"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Alaska Coffee | Ketchikan, Alaska</title><meta name="description" content="Espresso, grilled sandwiches and smoked salmon bagels at 310 Front Street, Ketchikan.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Serif:ital,opsz,wght@0,8..144,300;0,8..144,900;1,8..144,300&family=Sora:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../fx/fx.css">
+<style>
+:root{--clap:#22303c;--night:#141b22;--ox:#7a1f22;--paper:#f3ece1;--plank:#c08a4e;--fog:#a9b6c0}
+*{box-sizing:border-box;margin:0}
+body{background:var(--night);color:var(--paper);font:300 17px/1.7 Sora,sans-serif}
+h1,h2,.big{font-family:"Roboto Serif",serif;font-weight:900;letter-spacing:-.035em;line-height:.92}
+i,em{font-family:"Roboto Serif",serif;font-weight:300;font-style:italic}
+.cap{font:400 11.5px/1.5 Sora,sans-serif;letter-spacing:.24em;text-transform:uppercase;color:var(--fog)}
+a{color:inherit;text-decoration:none}
+.go{display:inline-block;border:1px solid currentColor;padding:15px 26px;font:400 11.5px/1 Sora;letter-spacing:.2em;text-transform:uppercase;border-radius:2px;transition:background .4s,color .4s}
+.go:hover{background:var(--paper);color:var(--night)}
+/* storefront siding */
+.front{position:relative;min-height:100vh;overflow:hidden;background:repeating-linear-gradient(180deg,transparent 0 43px,rgba(0,0,0,.24) 43px 44px,rgba(255,255,255,.035) 44px 45px),var(--clap)}
+.lamp{position:absolute;inset:0;background:radial-gradient(420px circle at var(--cx,60%) var(--cy,40%),rgba(192,138,78,.26),transparent 70%)}
+.bar{position:absolute;z-index:5;top:0;left:0;right:0;display:flex;justify-content:space-between;align-items:center;padding:30px 5vw}
+.bar b{font:900 19px/1 "Roboto Serif";letter-spacing:-.01em}
+.bar div{display:flex;gap:34px}
+.greet{position:relative;z-index:3;padding:23vh 0 0 5vw;width:64vw}
+.greet h1{font-size:min(14.4vw,27vh);margin:18px 0 10px}
+.greet h1 span{line-height:.95}
+.greet>i{display:block;font-size:clamp(21px,1.9vw,30px);line-height:1.4;max-width:21em;margin:12px 0 32px}
+.deck{position:absolute;z-index:2;right:-13vw;top:50%;width:min(50vw,94vh);aspect-ratio:1;translate:0 -50%}
+.disc{position:absolute;inset:0;border-radius:50%;background:repeating-radial-gradient(circle,#0c1014 0 3px,#1a2129 3.6px 5px);box-shadow:0 40px 110px rgba(0,0,0,.55);animation:spin 26s linear infinite}
+.disc::before{content:"";position:absolute;inset:0;border-radius:50%;background:conic-gradient(from 20deg,transparent 0 8%,rgba(255,255,255,.13) 12%,transparent 17% 52%,rgba(255,255,255,.1) 60%,transparent 66%)}
+.disc img{position:absolute;inset:15%;width:70%;height:70%;border-radius:50%;object-fit:cover}
+.arm{position:absolute;left:-1%;top:-4%;width:46%;height:46%;transform-origin:6% 6%;transform:rotate(calc(-14deg + min(1,var(--sy,0)/700)*20deg));transition:transform .3s linear}
+.score{position:absolute;z-index:4;right:4vw;bottom:9vh;width:128px;height:128px;border-radius:50%;background:var(--ox);border:1px solid rgba(243,236,225,.45);display:grid;place-content:center;text-align:center}
+.score b{font:900 38px/1 "Roboto Serif"}.score small{font-size:10px;letter-spacing:.14em;text-transform:uppercase;margin-top:5px}
+.tape{border-block:1px solid rgba(243,236,225,.2);padding:14px 0;background:var(--ox)}
+.tape span{font:300 13px/1 Sora;letter-spacing:.24em;text-transform:uppercase;padding-right:46px}
+/* on the air */
+.aisle{display:grid;grid-template-columns:1.25fr 1fr;gap:7vw;padding:17vh 5vw;align-items:end}
+.aisle h2{font-size:clamp(46px,7.4vw,124px)}
+.aisle h2 em{display:block;color:var(--plank);letter-spacing:-.03em}
+.aisle blockquote{border-left:1px solid var(--ox);padding-left:32px;font:italic 300 clamp(21px,2vw,31px)/1.45 "Roboto Serif"}
+.aisle .cap{display:block;margin-top:20px}
+.wall{display:grid;grid-template-columns:repeat(12,1fr);gap:20px;padding:0 5vw 16vh}
+.wall figure{overflow:hidden;border-radius:3px;position:relative}
+.wall img{width:100%;height:100%;object-fit:cover;display:block;transition:scale 1.4s cubic-bezier(.2,.8,.2,1)}
+.wall figure:hover img{scale:1.05}
+.w1{grid-column:1/8;height:66vh}.w2{grid-column:8/13;height:66vh;margin-top:11vh}.w3{grid-column:3/8;height:52vh}.w4{grid-column:8/12;height:40vh;margin-top:11vh}
+.wall figcaption{position:absolute;left:0;bottom:0;background:var(--night);padding:9px 18px 7px 0;font:400 11px/1.4 Sora;letter-spacing:.16em;text-transform:uppercase}
+/* track list */
+.sleeve{background:var(--paper);color:var(--night);padding:16vh 5vw;position:relative}
+.sleeve::before{content:"";position:absolute;top:0;left:0;right:0;height:26px;background:conic-gradient(var(--ox) 25%,transparent 0 50%,var(--ox) 0 75%,transparent 0) 0 0/26px 26px;opacity:.85}
+.sleeve h2{font-size:clamp(44px,7vw,112px);max-width:9em}
+.sides{display:grid;grid-template-columns:1fr 1fr;gap:4vh 7vw;margin-top:9vh}
+.side h3{font:300 italic 26px/1 "Roboto Serif";color:var(--ox);padding-bottom:20px;border-bottom:1px solid rgba(20,27,34,.35)}
+.side li{list-style:none;display:grid;grid-template-columns:46px 1fr;padding:19px 0;border-bottom:1px solid rgba(20,27,34,.14);transition:padding .4s}
+.side li:hover{padding-left:12px}
+.side ol{padding:0}.side li u{text-decoration:none;font-size:11.5px;color:var(--ox);padding-top:7px}
+.side li b{font:900 23px/1.25 "Roboto Serif";letter-spacing:-.02em}
+.side li p{grid-column:2;font-size:14.5px;line-height:1.55;opacity:.78}
+/* plank */
+.plank{position:relative;height:104vh;overflow:hidden}
+.plank img{position:absolute;inset:-12% 0;width:100%;height:124%;object-fit:cover}
+.plank::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(20,27,34,.93) 8%,rgba(20,27,34,.62) 42%,transparent 74%)}
+.plank div{position:absolute;z-index:2;left:5vw;bottom:14vh;max-width:570px}
+.plank h2{font-size:clamp(42px,5.8vw,92px);margin:16px 0 22px}
+.crowd{background:var(--ox)}
+.crowd .lead{flex:0 0 33vw;align-self:center}.crowd .lead .big{font-size:clamp(110px,17vw,270px);display:block}
+.note{flex:0 0 min(430px,80vw);min-height:390px;background:var(--paper);color:var(--night);border-radius:3px;padding:38px;display:flex;flex-direction:column;justify-content:space-between;box-shadow:0 22px 60px rgba(0,0,0,.22)}
+.note q{font:italic 300 22px/1.5 "Roboto Serif";quotes:"“" "”"}.note .cap{color:var(--ox);margin-top:26px}
+.dock{display:grid;grid-template-columns:1fr 1fr;min-height:100vh}
+.dock .pic{background:url(img/front.jpg) center 20%/cover;min-height:62vw;max-height:115vh}
+.dock .where{padding:12vh 6vw;align-self:center}
+.where h2{font-size:clamp(42px,5.6vw,88px);margin:18px 0 38px}
+.where dl{border-top:1px solid rgba(243,236,225,.22);margin-bottom:36px}.where dl div{display:grid;grid-template-columns:110px 1fr;padding:18px 0;border-bottom:1px solid rgba(243,236,225,.22)}.where dd{margin:0}
+footer{padding:34px 5vw 100px;border-top:1px solid rgba(243,236,225,.14)}
+@media(max-width:820px){
+ body{font-size:16px}.bar{padding:22px 22px}.bar div a:not(.go){display:none}.bar .go{padding:11px 14px;font-size:10px}
+ .front{min-height:0;padding-bottom:42px}.greet{width:auto;padding:112px 22px 0}.greet h1{font-size:22.5vw}
+ .deck{position:relative;right:auto;top:auto;translate:none;width:104vw;margin:38px 0 0 14vw}.score{right:auto;left:22px;bottom:44px;width:112px;height:112px}
+ .aisle,.sides,.dock{grid-template-columns:1fr}.aisle{padding:86px 22px;gap:42px}.aisle blockquote{padding-left:22px}
+ .wall{display:block;padding:0 22px 80px}.wall figure{height:78vw;margin:0 0 16px}
+ .sleeve{padding:92px 22px 80px}.sides{margin-top:46px;gap:50px}
+ .plank{height:auto;padding:0 0 70px;background:var(--night)}.plank img{position:static;height:76vw;translate:none}.plank::after{display:none}.plank div{position:static;padding:36px 22px 0}
+ .crowd .hs-track{scroll-padding-left:22px}.crowd .lead{flex-basis:70vw!important}.note{min-height:330px!important;padding:28px}.note q{font-size:19px}
+ .dock .pic{min-height:0;height:112vw}.where{padding:60px 22px!important}.where dl div{grid-template-columns:84px 1fr}
+}
+@media(prefers-reduced-motion:reduce){.disc{animation:none}}
+</style></head>
+<body data-book="book.html" data-pvlabel="A preview made for Alaska Coffee">
+<section class="front"><div class="lamp"></div>
+<header class="bar"><b>Alaska Coffee</b><div class="cap"><a href="#">Track list</a><a href="#">The crowd</a><a class="go" href="#">Call the counter</a></div></header>
+<div class="greet"><span class="cap">310 Front Street, Ketchikan</span>
+<h1 class="split foodtext" data-food="img/gm01.jpg" style="--foodsize:820px">Alaska Coffee</h1>
+<i>Dark espresso, hot off the grill bagels and a little rock and roll.</i><a class="go" href="#">See what's playing</a></div>
+<div class="deck"><div class="disc"><img src="img/bagel.jpg" alt="Grilled bagel breakfast sandwich with egg, cheese and ham"></div>
+<svg class="arm" viewBox="0 0 200 200" fill="none" aria-hidden="true"><circle cx="13" cy="13" r="11" fill="#c08a4e"/><path d="M13 13L128 118L146 150" stroke="#e8dfd2" stroke-width="3"/><path d="M141 141l14 23-9 5-13-23z" fill="#7a1f22"/></svg></div>
+<div class="score"><b>4.5</b><small>108 Google<br>reviews</small></div></section>
+<div class="tape marq"><div><span>Espresso</span><span>Smoked salmon bagels</span><span>Pelmeni</span><span>Bear claws</span><span>Chai latte</span><span>Grilled sandwiches</span><span>Hot chocolate</span><span>Old fashioned donuts</span><span>Espresso</span><span>Smoked salmon bagels</span><span>Pelmeni</span><span>Bear claws</span><span>Chai latte</span><span>Grilled sandwiches</span><span>Hot chocolate</span><span>Old fashioned donuts</span></div></div>
+<section class="aisle"><h2 data-reveal>Small shop. <em>Loud red walls.</em></h2><div data-reveal><blockquote>“The atmosphere was very cool with a little diorama at the window, posters/photos/shirts all over the place, and a heavy rock and roll aesthetic.”</blockquote><span class="cap">Carlos Garcia, Google review</span></div></section>
+<section class="wall"><figure class="w1" data-reveal><img src="img/gm02.jpg" alt="Red walled shop lined with mugs, coffee and band style shirts"><figcaption>Inside 310</figcaption></figure><figure class="w2" data-reveal><img src="img/gm01.jpg" alt="Grilled sandwich with melted cheese on checkered paper"><figcaption>From the grill</figcaption></figure><figure class="w3" data-reveal><img src="img/case.jpg" alt="Pastry case with donuts, bear claws and loaves"><figcaption>The pastry case</figcaption></figure><figure class="w4" data-reveal><img src="img/gm06.jpg" alt="Hanging Alaska Coffee sign above the open door"><figcaption>Look for the sign</figcaption></figure></section>
+<section class="sleeve hoverlist"><h2 data-reveal>Flip the record, pick a side.</h2><div class="sides">
+<div class="side" data-reveal><h3>Side A, morning</h3><ol>
+<li data-img="img/bagel.jpg"><u>A1</u><b>Breakfast sandwiches</b><p>Grilled on a bagel. One reviewer's “breakfast beast” came with sausage, ham, bacon, cheese and eggs on jalapeño cheese.</p></li>
+<li><u>A2</u><b>Smoked salmon cream cheese bagel</b><p>Alaska smoked salmon, on the bagel of your choice.</p></li>
+<li data-img="img/case.jpg"><u>A3</u><b>From the case</b><p>Bear claws, old fashioned donuts, cinnamon rolls, coffee cake, pumpkin swirl loaf.</p></li>
+<li><u>A4</u><b>Espresso, mocha, chai latte</b><p>And hot chocolate for a Front Street kind of rain.</p></li></ol></div>
+<div class="side" data-reveal><h3>Side B, lunch</h3><ol>
+<li data-img="img/gm01.jpg"><u>B1</u><b>Roast-Beast</b><p>The grilled roast beef one people ask for by name.</p></li>
+<li><u>B2</u><b>Pesto-Turkey</b><p>A grilled lunch sandwich from the board.</p></li>
+<li><u>B3</u><b>Pilgrim, T.B.R. and Home-Style Beef</b><p>The rest of the grilled lunch line-up.</p></li>
+<li><u>B4</u><b>Pelmeni</b><p>Right there on the sidewalk sign, between the breakfast sandwich and the bagels.</p></li></ol></div></div></section>
+<section class="plank"><img src="img/gm07.jpg" data-speed=".08" alt="Live edge wood counter over shelves of mugs and bagged coffee"><div data-reveal><span class="cap">Take the show home</span><h2>Mugs, shirts, whole beans.</h2><p>Shelves of bagged coffee and Alaska Coffee gear, tucked under a slab of live edge wood.</p></div></section>
+<section class="hs crowd"><div class="hs-sticky"><div class="hs-track">
+<div class="lead intro"><span class="cap" style="color:inherit">The crowd says</span><span class="big">4.5</span><i>from 108 Google reviews</i></div>
+<div class="note"><q>Excellent espresso! This was our first stop after getting off the cruise boat.</q><span class="cap">Adrienne of the planet</span></div>
+<div class="note"><q>The service was awesome and we felt at home with the smiling face of the cashier...</q><span class="cap">Carlos Garcia</span></div>
+<div class="note"><q>Great small coffee shop.</q><span class="cap">Robert Degnan</span></div>
+<div class="note"><q>I tried the breakfast burrito, absolutely delicious...</q><span class="cap">David Harris</span></div>
+<div class="note"><q>Friendly service, great staff and the food is amazing!</q><span class="cap">Google review</span></div></div></div></section>
+<section class="dock"><div class="pic" role="img" aria-label="Blue clapboard storefront of Alaska Coffee at 310 Front Street"></div><div class="where" data-reveal><span class="cap">Find us</span><h2>Blue siding, red sign.</h2><dl><div><dt class="cap">Where</dt><dd>310 Front St, Ketchikan, AK 99901</dd></div><div><dt class="cap">Phone</dt><dd>(907) 225-2233</dd></div><div><dt class="cap">Hours</dt><dd>Call the counter for today's hours</dd></div><div><dt class="cap">How</dt><dd>Dine in, takeout or delivery</dd></div></dl><a class="go" href="#">Call the counter</a></div></section>
+<footer class="cap">Alaska Coffee, Ketchikan, Alaska</footer>
+<script src="../fx/fx.js"></script></body></html>
