@@ -1,0 +1,80 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>56 Family Restaurant, Galva, Kansas</title><meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Overpass:wght@200;300;600&family=Newsreader:ital,opsz,wght@0,6..72,300;1,6..72,300&display=swap" rel="stylesheet"><link rel="stylesheet" href="../fx/fx.css">
+<style>
+:root{--guide:#1d5441;--tar:#25282a;--line:#e9c46a;--shoulder:#efece4;--teal:#3f8d8a;--coral:#c65038;--ink:#1d2322}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Overpass,sans-serif;font-weight:300;font-size:17.5px;line-height:1.65;background:var(--tar);color:var(--ink)}
+img{object-fit:cover;display:block}a{color:inherit;text-decoration:none}
+em,.nr{font-family:Newsreader,serif;font-style:italic;font-weight:300}
+.exit{font-size:12px;font-weight:600;letter-spacing:.2em;text-transform:uppercase}
+.leg{position:sticky;top:0;height:100vh;min-height:640px;overflow:hidden;transform-origin:50% 0;will-change:transform}
+.leg:after{content:"";position:absolute;inset:0;background:#0d1011;opacity:var(--dim,0);pointer-events:none;z-index:20}
+
+.start{background:var(--tar);display:grid;place-items:center}
+.start .road{position:absolute;left:0;right:0;bottom:0;height:44%;perspective:340px;overflow:hidden}
+.start .road i{position:absolute;left:50%;bottom:-20%;width:26px;height:190%;margin-left:-13px;transform:rotateX(62deg);transform-origin:50% 100%;background:repeating-linear-gradient(0deg,var(--line) 0 90px,transparent 90px 190px);animation:drive 1.5s linear infinite;opacity:.75}
+@keyframes drive{to{background-position:0 190px}}
+.guide{position:relative;z-index:2;width:min(1120px,84vw);background:var(--guide);color:#fff;border-radius:18px;padding:58px 64px 50px;margin-bottom:70px;transform:perspective(1200px) rotateY(calc((var(--mx,.5) - .5)*7deg)) rotateX(calc((var(--my,.5) - .5)*-5deg));transition:transform .5s ease-out;box-shadow:0 40px 90px rgba(0,0,0,.45);background-image:linear-gradient(calc(100deg + var(--mx,.5)*40deg),transparent 30%,rgba(255,255,255,.12) 48%,transparent 62%)}
+.guide:before{content:"";position:absolute;inset:11px;border:1px solid rgba(255,255,255,.85);border-radius:11px}
+.guide .tab{position:absolute;right:40px;top:-39px;background:var(--guide);padding:12px 24px 9px;border-radius:9px 9px 0 0;border-bottom:1px solid rgba(255,255,255,.4)}
+.guide .top{display:flex;align-items:center;gap:5vw}.guide .no{font-weight:200;font-size:min(27vw,48vh);line-height:.74;letter-spacing:-.06em;padding-top:.09em}
+.guide h1{font-weight:300;font-size:clamp(38px,5.6vw,90px);line-height:1;letter-spacing:-.02em}.guide h1 small{display:block;font-size:.34em;letter-spacing:0;margin-top:20px}
+.guide .towns{display:flex;justify-content:space-between;margin-top:42px;padding-top:24px;border-top:1px solid rgba(255,255,255,.5);font-size:21px}
+
+.plates{background:var(--shoulder);display:grid;grid-template-columns:39% 1fr}
+.plates .txt{padding:0 0 0 6vw;align-self:center;z-index:2}.plates h2,.pie h2,.reel h2,.lunch h2,.road2 h2{font-weight:200;letter-spacing:-.045em;line-height:.95}
+.plates h2{font-size:clamp(52px,6.4vw,112px);color:var(--guide)}.plates h2 em{color:var(--coral);letter-spacing:-.03em}.plates p{margin-top:28px;max-width:400px}
+.oval{position:absolute;overflow:hidden;border-radius:50%;transition:border-radius .9s cubic-bezier(.2,.8,.2,1),transform .9s}.oval:hover{border-radius:4px;transform:scale(1.03)}.oval img{width:100%;height:100%}
+.oval.o1{right:-5vw;top:8vh;width:51vw;height:62vh}.oval.o2{right:32vw;bottom:-7vh;width:27vw;height:44vh;box-shadow:0 0 0 14px var(--shoulder)}
+
+.reel{background:var(--teal);color:#fff;padding:9vh 0 0}.reel header{display:flex;justify-content:space-between;align-items:end;padding:0 6vw 5vh}.reel h2{font-size:clamp(50px,6vw,104px)}
+.strip{display:flex;gap:22px;padding:0 6vw;overflow-x:auto;scrollbar-width:none;cursor:grab}.strip::-webkit-scrollbar{display:none}
+.strip figure{flex:0 0 auto;width:27vw}.strip figure img{width:100%;height:49vh;pointer-events:none;border-radius:3px}.strip figcaption{padding-top:15px;font-size:20px}.strip figcaption em{display:block;font-size:18px;opacity:.88}
+
+.lunch{background:#fff;padding:0 6vw;display:grid;grid-template-columns:1fr 1fr 1fr;column-gap:4vw;align-content:center}
+.lunch h2{grid-column:1/-1;font-size:clamp(46px,5.6vw,98px);color:var(--ink);margin-bottom:5vh}.lunch h2 em{color:var(--guide)}
+.lunch section{border-top:1px solid var(--guide);padding-top:18px}.lunch h3{font-size:12px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--guide);margin-bottom:14px}
+.lunch p{font-size:23px;line-height:1.25;padding:13px 0;border-bottom:1px solid #dcdfda;transition:.35s}.lunch p:hover{color:var(--coral);letter-spacing:.01em}.lunch p small{display:block;font-size:15px;color:#59605d;margin-top:5px}
+
+.pie{background:var(--coral);color:#fff}.pie img{position:absolute;right:0;top:0;width:62%;height:100%;object-position:38% 50%}.pie .w{position:relative;z-index:2;height:100%;display:flex;flex-direction:column;justify-content:center;padding-left:6vw;width:52%}
+.pie h2{font-size:clamp(74px,12.4vw,214px)}.pie p{max-width:350px;margin-top:34px;font-size:19px}
+
+.notes{background:var(--line);overflow:hidden}.notes .mid{position:absolute;inset:0;display:grid;place-content:center;text-align:center}.notes .mid b{font-weight:200;font-size:36vh;line-height:.8;letter-spacing:-.07em}.notes .mid span{margin-top:26px}
+.ys{position:absolute;width:25vw;min-width:270px;padding:28px 28px 22px;background:#fffdf6;border:1px solid rgba(29,35,34,.28);border-radius:4px;cursor:grab;box-shadow:0 16px 34px rgba(80,60,10,.13);transition:rotate .4s}.ys:hover{rotate:0deg}.ys p{font:300 21px/1.32 Newsreader,serif}.ys .exit{display:block;margin-top:18px;font-size:10.5px}
+.y1{left:5vw;top:11vh;rotate:-3deg}.y2{right:6vw;top:9vh;rotate:2deg}.y3{left:9vw;bottom:15vh;rotate:2.5deg}.y4{right:8vw;bottom:17vh;rotate:-2deg}
+
+.road2{background:var(--guide);color:#fff;display:grid;grid-template-columns:1fr 1fr}
+.road2 .pic{position:relative;overflow:hidden}.road2 .pic img{width:100%;height:100%;object-position:30% 40%}.road2 .inf{padding:0 6vw;align-self:center}
+.road2 h2{font-size:clamp(50px,5.6vw,96px);margin-bottom:34px}.road2 .r{display:flex;justify-content:space-between;gap:20px;border-top:1px solid rgba(255,255,255,.35);padding:12px 0 9px}.road2 .go{display:inline-block;border:1px solid #fff;border-radius:7px;padding:16px 26px 12px;margin-top:26px;transition:.3s}.road2 .go:hover{background:#fff;color:var(--guide)}
+
+@media(max-width:820px){
+.leg{position:relative;height:auto;min-height:0;transform:none!important}.leg:after{display:none}
+.start{height:100svh;padding-bottom:70px}.guide{width:calc(100vw - 32px);padding:44px 30px 32px;margin:0}.guide .top{display:block}.guide .no{font-size:54vw}.guide h1{font-size:12.4vw;margin-top:26px}.guide h1 small{font-size:17px;margin-top:12px;line-height:1.4}.guide .towns{font-size:15px;margin-top:26px;padding-top:18px}.guide .tab{right:26px}
+.plates{display:block;padding:80px 20px 60px}.plates .txt{padding:0}.plates h2{font-size:15.6vw}.oval{position:relative}.oval.o1{right:auto;top:auto;width:112%;height:84vw;margin:44px 0 0}.oval.o2{right:auto;bottom:auto;width:70vw;height:58vw;margin:-50px 0 0;box-shadow:0 0 0 9px var(--shoulder)}
+.reel{padding:76px 0}.reel header{display:block;padding:0 20px 34px}.reel header .exit{margin-top:14px;display:block}.reel h2{font-size:14.5vw}.strip{padding:0 20px;gap:14px}.strip figure{width:76vw}.strip figure img{height:92vw}
+.lunch{display:block;padding:80px 20px 50px}.lunch h2{font-size:14.5vw;margin-bottom:36px}.lunch section{margin-bottom:40px}
+.pie img{position:static;width:100%;height:92vw}.pie .w{width:auto;padding:54px 20px 70px}.pie h2{font-size:27vw}
+.notes{padding:76px 20px 60px}.notes .mid,.ys{position:static}.notes .mid{margin-bottom:46px}.notes .mid b{font-size:46vw}.ys{width:auto;margin-bottom:16px}
+.road2{display:block;padding-bottom:110px}.road2 .pic{height:104vw}.road2 .inf{padding:56px 20px 0}
+}
+</style></head>
+<body data-book="book.html" data-pvlabel="A preview made for 56 Family Restaurant">
+<div class="leg start"><div class="road"><i></i></div><div class="guide"><span class="tab exit">Galva, Kansas</span><div class="top"><div class="no">56</div><h1>Family Restaurant<small>Kansas country home cooking, right on the highway</small></h1></div><div class="towns"><span>&larr; Marion</span><span>McPherson &rarr;</span></div></div></div>
+
+<div class="leg plates"><div class="txt" data-reveal><h2>The chicken fried is <em>huge.</em></h2><p>That's a guest talking, not us. It comes under white gravy with hash browns, and your eggs and toast get a plate of their own.</p></div><div class="oval o1"><img src="img/gm04.jpg" alt="Chicken fried steak with gravy on a teal plate, eggs and toast on a blue one"></div><div class="oval o2"><img src="img/gm03.jpg" alt="Pancake, eggs, toast and chicken fried steak"></div></div>
+
+<div class="leg reel"><header><h2>Clear your plate</h2><span class="exit">Drag along the table &rarr;</span></header><div class="strip">
+<figure><img src="img/gm05.jpg" alt="Burger with mac and cheese and onion rings"><figcaption>Mac and cheese burger<em>with bacon and onion rings</em></figcaption></figure><figure><img src="img/gm02.jpg" alt="Grilled sandwich with melted cheese and fries"><figcaption>Melted &amp; griddled<em>fries on the side</em></figcaption></figure><figure><img src="img/gm06.jpg" alt="Salad bar plate and a bowl of chili with chips"><figcaption>From the salad bar<em>go back for more</em></figcaption></figure><figure><img src="img/gm08.jpg" alt="Toasted club style sandwich with bacon"><figcaption>Bacon, stacked<em>on toast</em></figcaption></figure><figure><img src="img/gm09.jpg" alt="Chocolate pie with whipped cream and marshmallows"><figcaption>Pie for one<em>or two forks</em></figcaption></figure></div></div>
+
+<div class="leg lunch"><h2>Tastes like it's <em>made from scratch</em></h2><section><h3>Morning</h3><p>Pancakes<small>with their own homemade syrup</small></p><p>Belgian waffle</p><p>Homemade sausage</p><p>Chicken fried steak &amp; eggs</p></section><section><h3>Noon</h3><p>Reuben<small>piled high with corned beef and sauerkraut</small></p><p>Hot beef sandwich<small>with homemade potatoes</small></p><p>Mushroom Swiss burger</p></section><section><h3>Evening</h3><p>Breaded chicken<small>crisp on the outside, juicy on the inside</small></p><p>Turkey &amp; stuffing</p><p>Slice of pie<small>ask if there's strawberry</small></p></section></div>
+
+<div class="leg pie"><img src="img/gm09.jpg" alt="Whipped cream pie topped with marshmallows and chocolate"><div class="w"><h2>Yield<br>for pie</h2><p class="nr">"The star of the show," one guest wrote about the pie. We're not going to argue.</p></div></div>
+
+<div class="leg notes"><div class="mid"><b>4.7</b><span class="exit">365 Google reviews</span></div>
+<div class="ys y1 drag"><p>"Everything feels and tastes like it's made 100% from scratch and the prices are very reasonable."</p><span class="exit">Spencer Klein</span></div><div class="ys y2 drag"><p>"The chicken fried is HUGE, the pancakes are sweet pancakes and they have their own homemade syrup"</p><span class="exit">Terri Magee</span></div><div class="ys y3 drag"><p>"My new favorite Reuben sandwich."</p><span class="exit">Jami Mayfield</span></div><div class="ys y4 drag"><p>"Excellent food, service was exceptional"</p><span class="exit">Google review</span></div></div>
+
+<div class="leg road2"><div class="pic"><img src="img/gm00.jpg" alt="Highway signs over the counter inside the restaurant"></div><div class="inf"><h2>Pull over</h2><div class="r"><span>Monday, Tuesday</span><span>6 AM to 2 PM</span></div><div class="r"><span>Wednesday</span><span>6 AM to 8 PM</span></div><div class="r"><span>Thursday, Friday</span><span>Call for this week's hours</span></div><div class="r"><span>Saturday</span><span>6 AM to 2 PM</span></div><div class="r"><span>Sunday</span><span>Closed</span></div><div class="r"><span>Address</span><span>220 US-56, Galva, KS 67443</span></div><a class="go" href="book.html">(620) 654-3500</a></div></div>
+<script src="../fx/fx.js"></script><script>
+(()=>{const L=[...document.querySelectorAll('.leg')],m=matchMedia('(max-width:820px)');const f=()=>{if(m.matches)return;L.forEach((l,i)=>{const n=L[i+1];if(!n)return;const p=Math.min(1,Math.max(0,1-n.getBoundingClientRect().top/innerHeight));l.style.transform=p?`scale(${1-p*.07})`:'';l.style.setProperty('--dim',p*.5)})};addEventListener('scroll',f,{passive:true});f();
+const s=document.querySelector('.strip');let d=0,x,l;s.onpointerdown=e=>{if(e.pointerType!='mouse')return;d=1;x=e.clientX;l=s.scrollLeft;window.__dragged=false};addEventListener('pointermove',e=>{if(d){if(Math.abs(e.clientX-x)>5)window.__dragged=true;s.scrollLeft=l-(e.clientX-x)}});addEventListener('pointerup',()=>d=0)})()
+</script></body></html>
