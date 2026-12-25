@@ -1,0 +1,109 @@
+<!doctype html><html lang="en"><head><meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tina Lynn's Depot Café · Adams Center, New York</title>
+<link href="https://fonts.googleapis.com/css2?family=Sorts+Mill+Goudy:ital@0;1&family=Barlow+Condensed:wght@400;500&family=Barlow:wght@300;400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../fx/fx.css">
+<style>
+:root{--plum:#43222f;--clap:#ebe4d2;--lamp:#a8443a;--iron:#232226;--honey:#d39c52;--moss:#6f7a5b}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--iron);color:var(--iron);font:300 17.5px/1.7 Barlow,sans-serif}
+a{color:inherit;text-decoration:none}img{display:block;width:100%;object-fit:cover}
+h1,h2,.gd{font-family:"Sorts Mill Goudy",serif;font-weight:400;line-height:1;letter-spacing:-.03em}
+.bc{font:500 13px/1.4 "Barlow Condensed",sans-serif;letter-spacing:.2em;text-transform:uppercase}
+.stopp{position:sticky;top:0;height:100vh;min-height:650px;overflow:hidden}
+.stopp>.coach{position:absolute;inset:0;transform:translateX(calc(var(--pull,0)*-5vw)) scale(calc(1 - var(--pull,0)*.04));filter:brightness(calc(1 - var(--pull,0)*.45))}
+
+.plat{background:var(--plum);color:var(--clap)}
+.plat .coach{display:grid;grid-template-columns:1fr 43vw}
+.plat .l{position:relative;padding:34px 0 0 4vw}
+.plat .links{display:flex;gap:32px}
+.plat h1{position:absolute;left:4vw;top:11vh;font-size:min(17vw,31vh);line-height:.82;z-index:3;white-space:nowrap}
+.plat h1 small{display:block;font:500 clamp(18px,1.9vw,30px)/1 "Barlow Condensed";letter-spacing:.42em;text-transform:uppercase;color:var(--honey);margin:.0em 0 0 .4em;padding-top:2em}
+.plat .r{position:relative;overflow:hidden}.plat .r img{height:108%;object-position:50% 62%;transform:translateY(calc(var(--my,.5)*-4%));transition:transform .9s ease-out}
+.plat .low{position:absolute;left:4vw;bottom:92px;display:flex;gap:30px;align-items:center;z-index:3}.plat .low p{max-width:320px;line-height:1.55}
+.punch{width:112px;height:112px;flex:none;border-radius:50%;background:var(--lamp);display:grid;place-content:center;text-align:center;box-shadow:0 0 0 8px rgba(168,68,58,.22),0 0 60px rgba(168,68,58,.75);animation:glow 3.4s ease-in-out infinite}
+@keyframes glow{50%{box-shadow:0 0 0 12px rgba(168,68,58,.16),0 0 95px rgba(168,68,58,.95)}}
+.punch b{font:400 40px/1 "Sorts Mill Goudy"}.punch .bc{font-size:9.5px;letter-spacing:.14em}
+
+.built{background:var(--clap)}
+.built .num{position:absolute;left:0;right:0;top:7vh;text-align:center;font-size:min(38vw,66vh);line-height:.9;color:var(--plum);letter-spacing:-.06em}
+.built .tw{position:absolute;bottom:25vh;left:4vw;right:4vw;display:grid;grid-template-columns:1fr 1fr 1fr;gap:4vw}
+.built .tw p{border-top:1px solid var(--plum);padding-top:14px;max-width:360px}
+.built svg{position:absolute;left:0;bottom:12.5vh;height:9vh;width:auto;transform:translateX(calc(-110% + var(--in,0)*(100vw + 118%)))}
+.built .rail{position:absolute;left:0;right:0;bottom:11.6vh;height:9px;border-top:2px solid var(--iron);background:repeating-linear-gradient(90deg,var(--iron) 0 14px,transparent 14px 34px) 0 100%/100% 5px no-repeat}
+
+.flap{background:var(--iron);color:var(--clap)}
+.flap .coach{padding:7vh 4vw 0}
+.flap .hdr{display:flex;justify-content:space-between;align-items:end;margin-bottom:4vh}.flap h2{font-size:clamp(50px,5.6vw,98px)}
+.flap .ln{display:grid;grid-template-columns:7vw 1fr 27vw;align-items:center;border-top:1px solid rgba(235,228,210,.16);padding:.95vh 0}
+.flap .ln .bc{color:var(--honey)}.flap .ln .bc:last-child{text-align:right;letter-spacing:.14em}
+.cells{display:flex;gap:3px;flex-wrap:nowrap}.cells i{font:500 clamp(18px,min(2vw,3.9vh),34px)/1.55 "Barlow Condensed";font-style:normal;width:1.02em;text-align:center;background:linear-gradient(#37353b 49%,#1a191c 49% 51%,#312f35 51%);border-radius:3px;min-height:1.55em}
+
+.tray{background:var(--moss);color:var(--clap)}
+.tray h2{position:absolute;left:4vw;top:9vh;font-size:clamp(54px,6.6vw,114px);width:32vw}.tray .hint{position:absolute;left:4vw;bottom:15vh;max-width:250px}
+.belt{position:absolute;left:36vw;right:0;top:0;bottom:0;display:flex;align-items:center;gap:26px;overflow-x:auto;scrollbar-width:none;cursor:grab;padding-right:4vw}.belt::-webkit-scrollbar{display:none}
+.belt figure{flex:none;width:min(390px,58vh);background:var(--clap);color:var(--iron);padding:14px 14px 0;box-shadow:0 20px 44px rgba(35,34,38,.28)}.belt figure:nth-child(even){transform:translateY(5vh)}.belt img{height:52vh;pointer-events:none}.belt figcaption{padding:14px 2px 16px;font:400 23px/1.15 "Sorts Mill Goudy"}
+
+.mum{background:var(--plum);color:var(--clap)}
+.mum .im{position:absolute;inset:0 0 0 38vw}.mum .im img{height:100%}
+.mum .bx{position:absolute;left:0;top:0;bottom:0;width:46vw;background:var(--plum);padding:0 5vw 0 4vw;display:flex;flex-direction:column;justify-content:center;clip-path:polygon(0 0,100% 0,82% 100%,0 100%)}
+.mum h2{font-size:clamp(52px,5.8vw,102px);max-width:34vw}.mum p{max-width:385px;margin-top:26px}
+
+.tags{background:var(--clap)}
+.tags h2{position:absolute;left:4vw;top:9vh;font-size:clamp(54px,6.6vw,116px);color:var(--plum)}
+.tg{position:absolute;width:29vw;max-width:430px;padding:30px 34px 26px 62px;background:var(--honey);color:var(--iron);clip-path:polygon(34px 0,100% 0,100% 100%,34px 100%,0 calc(100% - 38px),0 38px);cursor:grab}
+.tg:before{content:"";position:absolute;left:20px;top:50%;width:16px;height:16px;margin-top:-8px;border-radius:50%;background:var(--clap)}
+.tg p{font:400 clamp(21px,1.75vw,28px)/1.32 "Sorts Mill Goudy";margin-bottom:14px}.t2,.t5{background:var(--plum);color:var(--clap)}.t3{background:#d9cdb1}
+.t1{left:4vw;top:36vh;rotate:-2deg}.t2{left:36vw;top:30vh;rotate:1.6deg}.t3{right:4vw;top:14vh;rotate:-1.4deg}.t4{right:6vw;top:52vh;rotate:2deg}.t5{left:21vw;top:62vh;rotate:-.8deg}
+
+.tik{background:var(--lamp);color:var(--iron)}
+.tik .coach{display:grid;place-items:center;padding-bottom:50px}
+.tk{width:min(1120px,90vw);background:var(--clap);display:grid;grid-template-columns:1fr 330px;-webkit-mask:radial-gradient(circle 15px at 0 50%,transparent 98%,#000) 0 0/51% 100% no-repeat,radial-gradient(circle 15px at 100% 50%,transparent 98%,#000) 100% 0/51% 100% no-repeat;mask:radial-gradient(circle 15px at 0 50%,transparent 98%,#000) 0 0/51% 100% no-repeat,radial-gradient(circle 15px at 100% 50%,transparent 98%,#000) 100% 0/51% 100% no-repeat}
+.tk .a{padding:54px 56px}.tk h2{font-size:clamp(46px,5.4vw,88px);color:var(--plum);margin-bottom:36px}.tk .f{display:grid;grid-template-columns:1fr 1fr;gap:24px 36px}.tk .bc{color:var(--lamp)}
+.tk .b{border-left:1px dashed var(--plum);padding:54px 38px;display:flex;flex-direction:column;justify-content:space-between;gap:28px}.tk .b div div{display:flex;justify-content:space-between;border-bottom:1px solid rgba(67,34,47,.18);padding:4px 0}
+.tk a.bc{border:1px solid var(--plum);color:var(--plum);text-align:center;padding:14px;transition:.3s}.tk a.bc:hover{background:var(--plum);color:var(--clap)}
+
+@media(max-width:820px){
+ .stopp{position:relative;height:auto;min-height:0}.stopp>.coach{position:relative;transform:none;filter:none}
+ .plat{height:100svh}.plat .coach{height:100%;display:block}.plat .r{position:absolute;inset:0 0 38% 0}.plat .r img{object-position:50% 40%}.plat .r:after{content:"";position:absolute;inset:0;background:linear-gradient(rgba(67,34,47,.55),transparent 25%,transparent 60%,var(--plum))}
+ .plat .l{position:absolute;inset:0;z-index:2;padding:22px 20px}.plat .links{display:none}.plat h1{left:20px;top:auto;bottom:206px;font-size:27vw}.plat h1 small{padding-top:1.1em;font-size:17px;margin-left:2px}.plat .low{left:20px;right:20px;bottom:86px;gap:18px}.plat .low p{font-size:15px;line-height:1.45}.punch{width:88px;height:88px}.punch b{font-size:31px}.punch .bc{font-size:8px}
+ .built .coach{padding:64px 20px 150px}.built .num,.built .tw{position:static}.built .num{font-size:47vw}.built .tw{display:block;margin-top:26px}.built .tw p{margin-bottom:22px;max-width:none}.built svg{height:64px;bottom:72px}.built .rail{bottom:66px}
+ .flap .coach{padding:68px 14px 74px}.flap .hdr{display:block}.flap h2{font-size:14vw}.flap .hdr .bc{margin-top:14px}.flap .ln{grid-template-columns:1fr;gap:6px;padding:13px 0}.flap .ln .bc:first-child{display:none}.flap .ln .bc:last-child{text-align:left}.cells{gap:2px}.cells i{font-size:3.95vw;width:1.13em}.cells i.pad{display:none}
+ .tray .coach{padding:72px 0 80px}.tray h2,.tray .hint{position:static;width:auto;padding:0 20px;max-width:none}.tray h2{font-size:15vw}.tray .hint{margin:12px 0 30px}.belt{position:static;padding:0 20px;gap:14px}.belt figure:nth-child(n){width:78vw;transform:none}.belt img{height:92vw}
+ .mum .im{position:static}.mum .im img{height:78vw}.mum .bx{position:static;width:auto;clip-path:none;padding:58px 20px 74px}.mum h2{font-size:14vw;max-width:none}
+ .tags .coach{padding:72px 20px 76px}.tags .tg{inset:auto!important}.tags h2,.tg{position:static;width:auto;max-width:none;rotate:0deg}.tags h2{font-size:15vw;margin-bottom:30px}.tg{position:relative;margin-bottom:12px}.tg p{font-size:23px}
+ .tik .coach{padding:64px 16px 120px}.tk{width:100%;display:block;-webkit-mask:none;mask:none}.tk .a{padding:40px 26px 30px}.tk h2{font-size:13vw}.tk .f{grid-template-columns:1fr;gap:18px}.tk .b{border-left:0;border-top:1px dashed var(--plum);padding:30px 26px}
+}
+</style></head>
+<body data-book="book.html" data-pvlabel="A preview made for Tina Lynn's Depot Café">
+<section class="stopp plat"><div class="coach"><div class="l"><nav class="links bc" style="position:relative;left:0!important;top:0!important;padding:0!important"><a href="#built">The depot</a><a href="#flap">Menu</a><a href="#tags">Reviews</a><a href="#tik">Visit</a></nav><h1>Tina<br>Lynn’s<small>Depot Café</small></h1><div class="low"><div class="punch"><b>4.8</b><span class="bc">237 Google<br>reviews</span></div><p>Fresh artisan coffee, scratch-baked goodies and friendly service every day we’re open.</p></div></div><div class="r"><img src="img/gm04.jpg" alt="Tina Lynn's Depot Café, a cream depot building beside the tracks"></div></div></section>
+
+<section class="stopp built" id="built"><div class="coach"><div class="num gd">1853</div><div class="tw"><p>The year this building went up as a train station. Passengers boarded here for about a hundred years.</p><p>Some customers still remember getting on the train.</p><p>The trains still pass, just feet away. Kids and grown-ups both run to the windows.</p></div>
+<svg viewBox="0 0 900 90" aria-hidden="true"><g fill="#43222f"><path d="M690 18H760V8H800V30H862Q886 32 890 66H690Z"/><rect x="836" y="6" width="14" height="26"/><rect x="470" y="20" width="204" height="48" rx="4"/><rect x="250" y="20" width="204" height="48" rx="4"/><rect x="30" y="20" width="204" height="48" rx="4"/><path d="M234 58H250V62H234ZM454 58H470V62H454ZM674 58H690V62H674Z"/></g><g fill="#d39c52"><rect x="706" y="26" width="38" height="18"/><path d="M50 30H72V48H50ZM84 30H106V48H84ZM118 30H140V48H118ZM152 30H174V48H152ZM186 30H208V48H186ZM270 30H292V48H270ZM304 30H326V48H304ZM338 30H360V48H338ZM372 30H394V48H372ZM406 30H428V48H406ZM490 30H512V48H490ZM524 30H546V48H524ZM558 30H580V48H558ZM592 30H614V48H592ZM626 30H648V48H626Z"/></g><g fill="#232226"><circle cx="64" cy="74" r="13"/><circle cx="100" cy="74" r="13"/><circle cx="196" cy="74" r="13"/><circle cx="284" cy="74" r="13"/><circle cx="420" cy="74" r="13"/><circle cx="504" cy="74" r="13"/><circle cx="640" cy="74" r="13"/><circle cx="724" cy="70" r="17"/><circle cx="772" cy="70" r="17"/><circle cx="820" cy="70" r="17"/><circle cx="864" cy="76" r="11"/></g></svg><div class="rail"></div></div></section>
+
+<section class="stopp flap" id="flap"><div class="coach"><div class="hdr"><h2>Now arriving</h2><span class="bc">Everything homemade, made here</span></div><div id="bd"></div></div></section>
+
+<section class="stopp tray"><div class="coach"><h2>Straight from the kitchen</h2><p class="hint">Pull the plates along to see what’s coming down the line.</p><div class="belt"><figure><img src="img/gm09.jpg" alt="A tray of iced cinnamon rolls"><figcaption>Cinnamon rolls</figcaption></figure><figure><img src="img/gm03.jpg" alt="French toast with bacon and whipped cream"><figcaption>French toast &amp; bacon</figcaption></figure><figure><img src="img/gm05.jpg" alt="Breakfast sandwich on a bagel with egg, cheese and hash brown"><figcaption>Loaded breakfast bagel</figcaption></figure><figure><img src="img/gm01.jpg" alt="A coffee drink topped with little marshmallows"><figcaption>Marshmallow-topped coffee</figcaption></figure></div></div></section>
+
+<section class="stopp mum"><div class="coach"><div class="im"><img src="img/gm02.jpg" alt="The dining room with lanterns, tall windows and a Christmas tree"></div><div class="bx"><h2>Named for the one who taught them to cook</h2><p>In 2025 the café took a new name in honor of the owners’ mother, who taught them the art of cooking. The menu grew with it.</p><p>Old hometown photos on the walls, railroad lanterns overhead, handmade mugs on the table.</p></div></div></section>
+
+<section class="stopp tags" id="tags"><div class="coach"><h2>Tagged by travelers</h2>
+<div class="tg t1 drag"><p>“I've never seen English muffins so thick”</p><span class="bc">Kelly</span></div>
+<div class="tg t2 drag"><p>“Outdoor seating was lovely with a view of the hosta lined picket fence along the railroad tracks.”</p><span class="bc">April</span></div>
+<div class="tg t3 drag"><p>“Stumbled upon this quaint little cafe and I've fallen in love!”</p><span class="bc">Tara</span></div>
+<div class="tg t4 drag"><p>“The bread they bake for their sandwiches/French toast is delicious.”</p><span class="bc">Melissa</span></div>
+<div class="tg t5 drag"><p>“Always like places with some history too.”</p><span class="bc">Shaun</span></div></div></section>
+
+<section class="stopp tik" id="tik"><div class="coach"><div class="tk"><div class="a"><h2>Admit one,<br>or the whole family</h2><div class="f"><div><span class="bc">Station</span><br>13449 Depot St<br>Adams Center, NY 13606</div><div><span class="bc">Call</span><br>(315) 284-4062</div><div><span class="bc">Seating</span><br>Inside, or outdoors by the tracks</div><div><span class="bc">To go</span><br>In-store pickup</div></div></div><div class="b"><div><span class="bc">Timetable</span><div><span>Mon &amp; Tue</span><span>8 to noon</span></div><div><span>Wed</span><span>Closed</span></div><div><span>Thu to Sat</span><span>8 to noon</span></div><div><span>Sun</span><span>Closed</span></div><div><span>Holidays</span><span>Please call</span></div></div><a class="bc" href="#">Plan your stop</a></div></div></div></section>
+<script src="../fx/fx.js"></script>
+<script>
+(()=>{const q=s=>document.querySelector(s),D=[["EGGS BENEDICT","With home fries"],["SOUTHWEST BENNY","Onions & peppers in the home fries"],["FRENCH TOAST","On their own baked bread"],["ENGLISH MUFFINS","Homemade, and thick"],["CINNAMON ROLLS","By the tray"],["HAM AND CHEESE","Grilled"],["MACCHIATO LATTE","Specialty coffee"],["MAPLE BACON COFFEE","With bourbon flavor"]],N=18,A="ABCDEFGHIJKLMNOPQRSTUVWXYZ";
+q('#bd').innerHTML=D.map((d,i)=>`<div class="ln"><span class="bc">No. ${i+1}</span><div class="cells" aria-label="${d[0]}">${[...d[0].padEnd(N)].map((c,k)=>`<i data-c="${c}"${k>=d[0].length?' class="pad"':''}>${c}</i>`).join('')}</div><span class="bc">${d[1]}</span></div>`).join('');
+const run=r=>{[...r.querySelectorAll('i')].forEach((e,k)=>{if(e.dataset.c===' ')return;let n=5+k;const t=setInterval(()=>{n--;e.textContent=n>0?A[Math.random()*26|0]:e.dataset.c;if(n<=0)clearInterval(t)},45)})};
+if(location.hash!=='#static'){const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){run(e.target);io.unobserve(e.target)}}),{threshold:.6});document.querySelectorAll('.ln').forEach(l=>{io.observe(l);l.addEventListener('mouseenter',()=>run(l))})}
+const S=[...document.querySelectorAll('.stopp')],B=q('.built'),c=x=>Math.min(1,Math.max(0,x));
+const f=()=>{const v=innerHeight,m=innerWidth<=820;if(!m)S.forEach((s,i)=>S[i+1]&&s.style.setProperty('--pull',c(1-S[i+1].getBoundingClientRect().top/v).toFixed(3)));
+const b=B.getBoundingClientRect(),n=S[2].getBoundingClientRect();B.style.setProperty('--in',m?c((v-b.top)/(v+b.height)):c((v*1.7-n.top)/(v*1.25)).toFixed(4))};
+addEventListener('scroll',f,{passive:true});f();
+const s=q('.belt');let x=null,o=0,mv;s.addEventListener('pointerdown',e=>{if(e.pointerType==='mouse'){x=e.clientX;o=s.scrollLeft;mv=false}});addEventListener('pointermove',e=>{if(x!==null){if(Math.abs(e.clientX-x)>5)window.__dragged=true;s.scrollLeft=o-(e.clientX-x)}});addEventListener('pointerup',()=>x=null)})()
+</script></body></html>
