@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en"><head><meta name="robots" content="noindex,nofollow"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Honey's Place | Lunch on the square in Kosciusko, Mississippi</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Vidaloka&family=Kumbh+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../fx/fx.css">
+<style>
+:root{--soot:#1d1b1f;--plaster:#efe5d2;--honey:#d3a04a;--plank:#7d5535;--tin:#8fa0ab}
+*{box-sizing:border-box}
+body{margin:0;background:var(--soot);color:var(--plaster);font:300 18px/1.65 'Kumbh Sans',sans-serif}
+h1,h2{font-family:Vidaloka,serif;font-weight:400;line-height:1;margin:0}
+p,ul,figure,blockquote{margin:0;padding:0}li{list-style:none}
+.room{position:sticky;top:0;height:100vh;min-height:640px;overflow:hidden;transform-origin:50% 0}
+.ring{display:inline-block;border:1px solid currentColor;border-radius:2px;color:inherit;text-decoration:none;padding:15px 26px;font-size:12px;font-weight:500;letter-spacing:.18em;text-transform:uppercase;transition:background .4s,color .4s}
+.ring:hover{background:var(--honey);color:var(--soot);border-color:var(--honey)}
+
+.facade{display:grid;grid-template-columns:38vw 1fr;background:var(--soot)}
+.facade .say{padding:0 2vw 5vh 5vw;align-self:center}
+.facade h1{font-size:min(8.5vw,20vh);letter-spacing:-.015em;margin-bottom:30px}
+.facade h1 em{font-style:normal;color:var(--honey)}
+.facade .say p{font-size:20px;max-width:25em;margin-bottom:34px}
+.wallof{display:grid;grid-template-columns:1.15fr .9fr 1.1fr;grid-template-rows:1.25fr 1fr;gap:20px;padding:5vh 3vw 5vh 1vw;perspective:1700px}
+.sash{position:relative;background:#0f0e11;box-shadow:inset 0 0 0 1px rgba(239,229,210,.2);transform-style:preserve-3d}
+.sash>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.sash>i{position:absolute;inset:0;transform-origin:0 50%;border:13px solid #b08a5c;box-shadow:inset 0 0 0 1px rgba(40,22,10,.55),0 10px 26px rgba(0,0,0,.35);
+ background:linear-gradient(#b08a5c,#b08a5c) 50% 0/9px 100% no-repeat,linear-gradient(#b08a5c,#b08a5c) 0 50%/100% 9px no-repeat,linear-gradient(140deg,rgba(214,226,232,.72),rgba(143,160,171,.56) 46%,rgba(226,234,236,.7));transition:transform 1.5s cubic-bezier(.3,.7,.15,1)}
+.sash:nth-child(2n)>i{transform-origin:100% 50%;border-color:#ddd0b8;background:linear-gradient(#ddd0b8,#ddd0b8) 0 33%/100% 9px no-repeat,linear-gradient(#ddd0b8,#ddd0b8) 0 67%/100% 9px no-repeat,linear-gradient(140deg,rgba(214,226,232,.72),rgba(143,160,171,.56) 46%,rgba(226,234,236,.7))}
+.sash.ajar>i{transform:rotateY(-82deg)}.sash.ajar:nth-child(2n)>i{transform:rotateY(82deg)}
+.sash.ajar:hover>i{transform:rotateY(-14deg)}.sash.ajar:nth-child(2n):hover>i{transform:rotateY(14deg)}
+
+.square{background:#000}.square>img{position:absolute;inset:-4%;width:108%;height:108%;max-width:none;object-fit:cover;translate:calc((var(--mx,.5) - .5)*-30px) 0}
+.square::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(20,17,20,.94) 8%,rgba(20,17,20,.12) 68%)}
+.square div{position:absolute;z-index:2;left:5vw;right:5vw;bottom:13vh;display:grid;grid-template-columns:1.25fr 1fr;gap:6vw;align-items:end}
+.square h2{font-size:min(7vw,14vh)}.square p{font-size:20px}
+
+.board{background:var(--plaster);color:var(--soot);display:grid;place-items:center}
+.glassy{width:88vw;height:80vh;background:linear-gradient(118deg,#17161a 0 38%,#212430 52%,#17161a 70%);color:var(--plaster);border-radius:3px;padding:6vh 4.4vw;display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:4vw;box-shadow:0 34px 70px rgba(70,46,24,.38);position:relative}
+.glassy::before{content:"";position:absolute;inset:14px;background:radial-gradient(circle,#c9ccd0 0 4px,transparent 5px) 0 0/calc(100% - 10px) calc(100% - 10px);pointer-events:none;opacity:.8}
+.glassy h2{font-size:3.5vw;margin-bottom:3vh}.glassy h3{font:400 27px/1.1 Vidaloka,serif;margin:0 0 2vh;color:var(--tin)}
+.lines{display:grid;grid-template-columns:1fr 1fr;column-gap:2.6vw}
+.lines li,.shorts li{padding:1.25vh 0;border-bottom:1px solid rgba(239,229,210,.2);transition:color .3s,padding .4s}.lines li{font-size:21px}
+.lines li:hover,.shorts li:hover{color:var(--honey);padding-left:10px}
+.lines small{display:block;font-size:15px;line-height:1.4;opacity:.76}.shorts{margin-bottom:4vh}
+.glassy .c2 h3{color:#d9a7a0}.glassy .c3 h3{color:var(--honey)}
+
+.pour{background:var(--honey);color:var(--soot)}
+.pour h2{position:absolute;left:5vw;top:9vh;font-size:min(7vw,14vh)}.pour>p{position:absolute;right:5vw;top:11vh;width:27vw}
+.reelbar{position:absolute;left:0;top:35vh;display:flex;gap:22px;padding:0 5vw;cursor:grab}
+.reelbar figure{flex:none}.reelbar img{height:48vh;width:auto;max-width:none;display:block;border-radius:2px;pointer-events:none;box-shadow:0 18px 40px rgba(70,42,8,.28)}.reelbar figcaption{font-size:15px;padding-top:14px}
+
+.planks{background:repeating-linear-gradient(180deg,#75502f 0 17vh,#6c4929 17vh 17.3vh,#80593a 17.3vh 33vh,#64431f 33vh 33.3vh)}
+.planks h2{position:absolute;left:5vw;top:10vh;width:34vw;font-size:min(6.4vw,13vh)}.planks>p{position:absolute;left:5vw;bottom:15vh;font-size:19px;width:22vw}.planks>p b{display:block;font:400 90px/1 Vidaloka,serif;color:#f0c777}
+.memo{position:absolute;width:26vw;min-width:310px;background:#f5ecda;color:var(--soot);padding:34px 32px 26px;font-size:19px;line-height:1.5;border:1px solid rgba(60,34,12,.25);box-shadow:0 20px 44px rgba(30,14,2,.38);border-radius:2px;cursor:grab}
+.memo span{display:block;margin-top:16px;font-size:14px;color:var(--plank);font-weight:400}
+.m1{left:40vw;top:9vh;rotate:-1.6deg}.m2{right:4vw;top:22vh;rotate:1.8deg}.m3{left:36vw;top:54vh;rotate:1deg}.m4{right:7vw;top:61vh;rotate:-1.4deg}
+
+.come{background:var(--plaster);color:var(--soot);display:grid;grid-template-columns:1fr 46vw}
+.come>div{align-self:center;padding:0 5vw 4vh}.come h2{font-size:min(6vw,12vh);margin-bottom:26px}.come>img{width:100%;height:100%;object-fit:cover;object-position:50% 70%}
+.when{margin:30px 0 36px}.when p{display:flex;justify-content:space-between;border-top:1px solid rgba(29,27,31,.28);padding:12px 0}.when p:last-child{border-bottom:1px solid rgba(29,27,31,.28)}
+@media(max-width:820px){
+ .room{position:relative;height:auto;min-height:0}
+ .facade{display:block;padding:34px 20px 100px}.facade .say{padding:0}.facade h1{font-size:23vw;margin-bottom:22px}.facade .say p{font-size:18px;margin-bottom:26px}
+ .wallof{grid-template-columns:1fr 1fr;grid-template-rows:repeat(3,48vw);gap:12px;padding:44px 0 0;perspective:900px}.sash>i{border-width:9px}
+ .square{height:88svh}.square div{left:20px;right:20px;bottom:90px;display:block}.square h2{font-size:13vw;margin-bottom:18px}.square p{font-size:18px}
+ .board{padding:22px 12px;display:block}.glassy{display:block;width:auto;height:auto;padding:52px 26px}.glassy h2{font-size:11vw}.lines{display:block;margin-bottom:44px}.lines li,.shorts li{padding:12px 0}.shorts{margin-bottom:40px}.glassy .c3 .shorts:last-child{margin-bottom:0}
+ .pour{padding:80px 0 90px}.pour h2,.pour>p{position:static;width:auto;margin:0 20px 18px}.pour h2{font-size:13vw}.reelbar{position:static;overflow-x:auto;gap:12px;padding:14px 20px;scroll-snap-type:x mandatory}.reelbar figure{scroll-snap-align:center}.reelbar img{width:76vw;height:92vw;object-fit:cover}
+ .planks{padding:80px 20px 100px}.planks h2,.planks>p{position:static;width:auto}.planks h2{font-size:13vw;margin-bottom:22px}.memo{position:relative;inset:auto;width:auto;min-width:0;margin-top:26px}
+ .come{display:flex;flex-direction:column-reverse}.come>img{height:100vw}.come>div{align-self:stretch;padding:60px 20px 120px}.come h2{font-size:13vw}
+}
+</style></head>
+<body data-book="book.html" data-pvlabel="A preview made for Honey's Place">
+<section class="room facade"><div class="say"><h1>Honey’s<br><em>Place</em></h1><p>Family owned comfort food and homemade milkshakes, on the historic Kosciusko square.</p><a class="ring" href="tel:+16625168072">(662) 516-8072</a></div>
+<div class="wallof"><div class="sash"><img src="img/gm08.jpg" alt="The front dining room with its tin ceiling" style="object-position:50% 35%"><i></i></div><div class="sash"><img src="img/gm01.jpg" alt="A milkshake with chocolate and caramel" style="object-position:50% 62%"><i></i></div><div class="sash"><img src="img/gm03.jpg" alt="A pressed sandwich with a cup of soup"><i></i></div><div class="sash"><img src="img/gm09.jpg" alt="The salad bar"><i></i></div><div class="sash"><img src="img/gm05.jpg" alt="The wall of old windows"><i></i></div><div class="sash"><img src="img/gm04.jpg" alt="A stacked sandwich with a pickle spear" style="object-position:75% 30%"><i></i></div></div></section>
+<section class="room square"><img src="img/gm05.jpg" alt="A wall of old windows beside the salad bar and milkshake bar"><div><h2>Behind the wall of old windows</h2><p>Mismatched chairs, lantern light, a salad bar on one side and a milkshake bar on the other. Pull up a seat with Jon and Tece Goins and stay for lunch.</p></div></section>
+<section class="room board"><div class="glassy"><div><h2>What’s on the board</h2><ul class="lines"><li>Hot Dolly<small>Pimento cheese, pepper jelly and bacon, grilled</small></li><li>The Boss BLT</li><li>Club</li><li>Roast Beef</li><li>Chicken Salad</li><li>Pimento</li><li>Turkey</li><li>Ham</li><li>Grilled Cheese</li></ul></div>
+<div class="c2"><h3>Salads</h3><ul class="shorts"><li>Salad bar</li><li>Large or side salad</li><li>Salad trio, pick three</li></ul><h3>Sides</h3><ul class="shorts"><li>Pasta salad</li><li>Potato salad</li><li>Chips</li></ul></div>
+<div class="c3"><h3>Ask about</h3><ul class="shorts"><li>Soup of the day</li><li>Desserts of the day</li><li>Homemade milkshakes</li></ul><h3>For the kids</h3><ul class="shorts"><li>Grilled PB&amp;J</li><li>Grilled cheese</li></ul></div></div></section>
+<section class="room pour"><h2>Then a milkshake</h2><p>Start at the salad bar, finish at the milkshake bar. Nobody on the square will judge the order.</p><div class="reelbar" id="reelbar">
+<figure><img src="img/gm06.jpg" alt="A chocolate milkshake with the Honey's Place bee label"><figcaption>Chocolate, with the bee on it</figcaption></figure><figure><img src="img/gm09.jpg" alt="Fresh toppings along the salad bar"><figcaption>The salad bar</figcaption></figure><figure><img src="img/gm03.jpg" alt="Pressed sandwich and soup"><figcaption>Pressed, with a bowl of soup</figcaption></figure><figure><img src="img/gm01.jpg" alt="Milkshake striped with chocolate and caramel"><figcaption>Whipped cream, two drizzles</figcaption></figure><figure><img src="img/gm04.jpg" alt="Stacked sandwich in a basket"><figcaption>Stacked, pickle on the side</figcaption></figure><figure><img src="img/gm07.jpg" alt="The black glass menu board"><figcaption>The board itself</figcaption></figure></div></section>
+<section class="room planks"><h2>Word gets around the square</h2><p><b>4.9</b>from 94 Google reviews</p>
+<blockquote class="memo m1 drag">“Not only was the food great, the service and atmosphere is so compelling that you want to go back everyday.”<span>Alecia Nell, on Google</span></blockquote><blockquote class="memo m2 drag">“Hot Dolly sandwich was the best flavored pimento cheese, pepper jelly bacon sandwich I have ever had.”<span>D Howell, on Google</span></blockquote><blockquote class="memo m3 drag">“Cute place with small-town charm. Delicious BLT and Chicken Salad sandwiches.”<span>Delinda Johnson, on Google</span></blockquote><blockquote class="memo m4 drag">“Homemade Chicken Noodle soup was amazzzzing!!!”<span>Wissie Hampton, on Google</span></blockquote></section>
+<section class="room come"><div><h2>See y’all at eleven</h2><p>135 N Madison St<br>Kosciusko, MS 39090</p><div class="when"><p><span>Tuesday to Friday</span><span>11 am to 3 pm</span></p><p><span>Saturday</span><span>11 am to 2 pm</span></p><p><span>Sunday and Monday</span><span>Closed</span></p></div><a class="ring" href="tel:+16625168072">Call Honey’s Place</a></div><img src="img/gm08.jpg" alt="Tables, a woven rug and a gallery of frames in the dining room"></section>
+<script src="../fx/fx.js"></script>
+<script>
+(()=>{const big=matchMedia('(min-width:821px)'),R=[...document.querySelectorAll('.room')],b=document.getElementById('reelbar');
+const lay=()=>R.forEach((r,i)=>{const n=R[i+1];if(!big.matches||!n){r.style.transform=r.style.filter='';return}const k=Math.min(1,Math.max(0,1-n.getBoundingClientRect().top/innerHeight));r.style.transform=k?`scale(${1-k*.06})`:'';r.style.filter=k?`brightness(${1-k*.45})`:''});
+addEventListener('scroll',lay,{passive:true});lay();
+document.querySelectorAll('.sash').forEach((s,i)=>setTimeout(()=>s.classList.add('ajar'),500+i*230));
+let d=0,s=0,x=0;b.addEventListener('pointerdown',e=>{if(!big.matches)return;d=1;s=e.clientX-x;b.setPointerCapture(e.pointerId)});b.addEventListener('pointermove',e=>{if(!d)return;window.__dragged=true;x=Math.max(Math.min(0,innerWidth-b.scrollWidth),Math.min(0,e.clientX-s));b.style.transform=`translateX(${x}px)`});b.addEventListener('pointerup',()=>d=0)})();
+</script></body></html>
