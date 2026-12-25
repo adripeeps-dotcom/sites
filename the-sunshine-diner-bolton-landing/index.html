@@ -1,0 +1,117 @@
+<!doctype html><html lang="en"><head><meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Sunshine Diner · Bolton Landing, New York</title>
+<link href="https://fonts.googleapis.com/css2?family=Oranienbaum&family=Instrument+Sans:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../fx/fx.css">
+<style>
+:root{--rail:#2c4679;--deep:#16213b;--sun:#dca23c;--enamel:#f5eeda;--snow:#e4eaf0}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--enamel);color:var(--deep);font:400 16.5px/1.75 "Instrument Sans",sans-serif}
+a{color:inherit;text-decoration:none}img{display:block;width:100%;object-fit:cover}
+h1,h2,h3,.or{font-family:Oranienbaum,serif;font-weight:400;line-height:.95;letter-spacing:-.02em}
+.sm{font-size:11px;letter-spacing:.22em;text-transform:uppercase;font-weight:500}
+
+.car{height:100vh;min-height:640px;position:relative;overflow:hidden;color:var(--enamel)}
+.car:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(22,33,59,.55),transparent 32%,rgba(22,33,59,.1) 44%,rgba(22,33,59,.9)),linear-gradient(75deg,rgba(22,33,59,.6),transparent 55%)}
+.car .top{position:absolute;z-index:3;left:4vw;right:4vw;top:30px;display:flex;justify-content:space-between}.car .top div{display:flex;gap:36px}
+.car h1{position:absolute;z-index:3;left:3.6vw;bottom:92px;font-size:min(13.6vw,31vh);line-height:.82}
+.car h1 i{display:block;font-style:normal;font-size:.32em;letter-spacing:0;margin:0 0 .22em .06em;color:var(--sun)}
+.car .rate{position:absolute;z-index:3;right:4vw;bottom:108px;text-align:right}.car .rate b{display:block;font:400 74px/1 Oranienbaum,serif;color:var(--sun)}
+
+.stripe{background:var(--rail);color:var(--enamel);border-block:1px solid var(--sun)}
+.stripe .marq span{padding:14px 26px;font-size:12.5px;letter-spacing:.24em;text-transform:uppercase}
+
+.blow{position:relative;display:grid;grid-template-columns:1fr 1fr;align-items:center;padding:17vh 4vw 15vh;gap:4vw}
+.blow h2{font-size:clamp(54px,6.9vw,122px);color:var(--rail)}.blow p{max-width:440px;margin-top:30px}
+.clock{width:min(42vw,620px);overflow:visible;justify-self:center}
+.clock .sd{transform:translate(calc(var(--b,0)*var(--x)),calc(var(--b,0)*var(--y))) rotate(calc(var(--b,0)*var(--r)));opacity:calc(1.15 - var(--b,0)*.75)}
+
+.year{height:300vh;position:relative}
+.year .pin{position:sticky;top:0;height:100vh;overflow:hidden;background:var(--deep)}
+.year .pin img{position:absolute;inset:0;height:100%}
+.year .cold{position:absolute;inset:0;clip-path:inset(0 0 0 calc(100% - var(--w,0)*100%))}
+.year .rule{position:absolute;top:0;bottom:0;width:1px;background:var(--enamel);left:calc(100% - var(--w,0)*100%)}
+.year .cap{position:absolute;left:0;right:0;bottom:0;padding:130px 4vw 88px;background:linear-gradient(transparent,rgba(22,33,59,.88));color:var(--enamel);display:flex;justify-content:space-between;align-items:end}
+.year h2{font-size:clamp(60px,9vw,164px)}.year .cap p{max-width:300px}
+
+.lane{position:relative;height:205vh;background:var(--rail);color:var(--enamel);overflow:clip}
+.lane .big{position:absolute;font:400 25vw/.8 Oranienbaum,serif;letter-spacing:-.04em;color:rgba(220,162,60,.92);white-space:nowrap}
+.lane figure{position:absolute}.lane figure img{border-radius:120px 120px 3px 3px}.lane figcaption{padding-top:12px}
+.lane blockquote{position:absolute;font:400 clamp(28px,3vw,50px)/1.18 Oranienbaum,serif;width:35vw}
+.lane blockquote span{display:block;margin-top:18px;color:var(--sun);font-family:"Instrument Sans"}
+
+.order{padding:16vh 4vw;background:var(--enamel)}
+.order .cols{display:grid;grid-template-columns:.8fr 1.2fr;gap:6vw}
+.order h2{font-size:clamp(54px,6.6vw,116px);color:var(--rail);position:sticky;top:12vh}
+.order .row{display:grid;grid-template-columns:1fr 1.05fr;gap:30px;border-top:1px solid rgba(44,70,121,.3);padding:24px 0;transition:.35s}
+.order .row:hover{padding-left:18px;border-color:var(--sun)}.order .row b{font:400 clamp(26px,2.5vw,40px)/1.08 Oranienbaum,serif;color:var(--deep)}
+
+.talk{background:var(--deep);color:var(--enamel)}
+.talk .hs-track{gap:0;align-items:stretch}
+.talk .intro{flex:none;width:44vw;padding-right:6vw;align-self:center}.talk .intro h2{font-size:clamp(56px,7.4vw,130px)}
+.talk .win{flex:none;width:33vw;height:58vh;border:1px solid rgba(245,238,218,.35);border-right:0;padding:44px 38px;display:flex;flex-direction:column;justify-content:space-between}
+.talk .win:last-child{border-right:1px solid rgba(245,238,218,.35)}.talk .win p{font:400 clamp(25px,2.2vw,36px)/1.26 Oranienbaum,serif}.talk .win .sm{color:var(--sun)}
+
+.stop{position:relative;min-height:100vh;display:flex;align-items:center;justify-content:flex-end;padding:12vh 4vw}
+.stop>img{position:absolute;inset:0;height:100%;object-position:60% 50%}
+.stop .pane{position:relative;width:min(500px,100%);padding:48px 44px;background:rgba(22,33,59,.72);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid rgba(245,238,218,.3);color:var(--enamel)}
+.stop h2{font-size:64px;margin-bottom:30px}.stop .ln{border-top:1px solid rgba(245,238,218,.22);padding:14px 0;display:flex;justify-content:space-between;gap:20px}.stop .ln .sm{color:var(--sun);padding-top:4px}.stop .ln span:last-child{text-align:right}
+.stop .btn{display:block;text-align:center;border:1px solid var(--sun);color:var(--sun);padding:16px;margin-top:24px;transition:.3s}.stop .btn:hover{background:var(--sun);color:var(--deep)}
+
+@media(max-width:820px){
+ .car{height:100svh}.car .top{left:20px;right:20px;top:22px}.car .top div{display:none}.car .kb img{object-position:38% 50%}
+ .car h1{left:18px;bottom:178px;font-size:23vw}.car h1 i{font-size:.4em}.car .rate{left:20px;right:auto;bottom:86px;text-align:left;display:flex;align-items:center;gap:14px}.car .rate b{font-size:52px}
+ .blow{display:block;padding:84px 20px 70px}.blow h2{font-size:15vw}.clock{width:76vw;margin:56px auto 0;display:block}
+ .year{height:240vh}.year .pin{height:100svh}.year .warm img{object-position:40% 50%}.year .cold img{object-position:20% 50%}.year .cap{display:block;padding:110px 20px 96px}.year h2{font-size:18vw}.year .cap p{margin-top:16px}
+ .lane{height:auto;padding:80px 20px 70px;display:flex;flex-direction:column;gap:34px}.lane .big,.lane figure,.lane blockquote{position:static;width:auto!important}.lane .big{font-size:22.5vw}.lane figure img{height:108vw!important}.lane blockquote{font-size:31px}
+ .order{padding:80px 20px}.order .cols{display:block}.order h2{position:static;font-size:15vw;margin-bottom:36px}.order .row{grid-template-columns:1fr;gap:8px}
+ .talk .intro{width:auto}.talk .intro h2{font-size:14vw}.talk .win{padding:32px 26px;gap:34px;border-right:1px solid rgba(245,238,218,.35)}
+ .stop{padding:62vw 20px 110px;background:var(--deep)}.stop>img{height:74vw;bottom:auto}.stop .pane{padding:36px 26px}.stop h2{font-size:52px}
+}
+</style></head>
+<body data-book="book.html" data-pvlabel="A preview made for The Sunshine Diner">
+<section class="car"><div class="kb"><img src="img/gm00.jpg" alt="Blue stools and booths down the length of the diner car"><img src="img/gm03.jpg" alt="The blue dining car with lilies along the front"><img src="img/gm06.jpg" alt="A table full of omelettes, pancakes and coffee"></div>
+<div class="top sm"><span>Lake Shore Drive, Bolton Landing</span><div><a href="#year">The car</a><a href="#order">Menu</a><a href="#talk">Reviews</a><a href="#stop">Visit</a></div></div>
+<h1><i>The</i><span class="split">Sunshine</span><span class="split">Diner</span></h1><div class="rate"><b>4.6</b><span class="sm">142 Google reviews</span></div></section>
+<div class="stripe"><div class="marq"><div><span>Breakfast all day</span><span>Blueberry pancakes</span><span>Real maple syrup</span><span>Corned beef hash</span><span>Tuna melt</span><span>Log Bay Island Sandwich</span><span>Hot &amp; iced coffee</span><span>Breakfast all day</span><span>Blueberry pancakes</span><span>Real maple syrup</span><span>Corned beef hash</span><span>Tuna melt</span><span>Log Bay Island Sandwich</span><span>Hot &amp; iced coffee</span></div></div></div>
+
+<section class="blow" id="blow"><div><h2 class="split">Follow the sunshine into a 1940s dining car</h2><p data-reveal>Chrome, checkered floors and blue booths along the windows, in the middle of Bolton Landing. Slide onto a stool, or take your coffee outside when the weather is warm.</p></div>
+<svg class="clock" viewBox="-260 -260 520 520"><path d="M0 40C-14 120 -34 190 -8 256" fill="none" stroke="#2c4679" stroke-width="3"/><g id="seeds"></g><circle r="34" fill="#16213b"/><circle r="26" fill="none" stroke="#dca23c" stroke-dasharray="2 7" stroke-width="5"/></svg></section>
+
+<section class="year" id="year"><div class="pin"><div class="warm"><img src="img/gm03.jpg" alt="The dining car in summer"></div><div class="cold"><img src="img/gm05.jpg" alt="The same dining car under snow and icicles"></div><div class="rule"></div><div class="cap"><h2 id="sea">Lily season</h2><p>Open every day, all year round, seven in the morning to two in the afternoon.</p></div></div></section>
+
+<section class="lane"><div class="big" style="left:3vw;top:7vh" data-speed=".12">All day</div>
+<figure style="right:7vw;top:16vh;width:31vw" data-speed=".06"><img src="img/gm01.jpg" style="height:82vh" alt="Corned beef hash, eggs and toast beside a Sunshine Diner mug"><figcaption class="sm">Hash, eggs, toast</figcaption></figure>
+<blockquote style="left:7vw;top:62vh" data-speed="-.04">“Pancakes were fluffy, eggs cooked just right, and the coffee hit the spot.”<span class="sm">Google review</span></blockquote>
+<figure style="left:9vw;top:112vh;width:27vw" data-speed=".1"><img src="img/gm08.jpg" style="height:66vh" alt="Egg and cheese on a shiny roll"><figcaption class="sm">Egg &amp; cheese on a roll</figcaption></figure>
+<div class="big" style="right:2vw;top:150vh" data-speed="-.08">breakfast</div></section>
+
+<section class="order" id="order"><div class="cols"><div><h2>Off the board</h2></div><div class="hoverlist">
+<div class="row" data-img="img/gm06.jpg"><b>Blueberry pancakes</b><span>With real maple syrup</span></div>
+<div class="row" data-img="img/gm01.jpg"><b>Hash &amp; eggs</b><span>And toast to go with it</span></div>
+<div class="row" data-img="img/gm08.jpg"><b>Egg sandwich</b><span>Stacked on a roll</span></div>
+<div class="row"><b>Apple cinnamon yogurt parfait</b><span>For a lighter start</span></div>
+<div class="row"><b>Log Bay Island Sandwich</b><span>Sliced roast beef, provolone cheese and horseradish mayo</span></div>
+<div class="row"><b>Fresh salads</b><span>And vegetarian dishes too</span></div>
+<div class="row"><b>Tuna melt</b><span>A diner classic</span></div>
+<div class="row" data-img="img/gm02.jpg"><b>Coffee, hot or iced</b><span>With an assortment of flavor shots</span></div></div></div></section>
+
+<section class="talk hs" id="talk"><div class="hs-sticky"><div class="hs-track"><div class="intro"><h2>Overheard down the counter</h2></div>
+<div class="win"><p>“A short and scenic drive from Lake George Village, in the heart of Bolton Landing, is this precious historic gem of a diner.”</p><span class="sm">Steve</span></div>
+<div class="win"><p>“Great food, great people, perfect place to have breakfast in a charming old diner with an interesting history.”</p><span class="sm">Thomas</span></div>
+<div class="win"><p>“Great service, excellent food and comfy nostalgic atmosphere.”</p><span class="sm">Google review</span></div>
+<div class="win"><p>“She was incredibly attentive, friendly, and made us feel so welcomed from the moment we arrived.”</p><span class="sm">Jennyfer, about Katie</span></div>
+<div class="win"><p>“Super friendly staff, great food, and a great place for breakfast!”</p><span class="sm">Google review</span></div></div></div></section>
+
+<section class="stop" id="stop"><img src="img/gm09.jpg" alt="The Sunshine Diner sign hanging over the car in winter"><div class="pane"><h2>All aboard for breakfast</h2><div class="ln"><span class="sm">Where</span><span>4967 Lake Shore Dr<br>Bolton Landing, NY 12814</span></div><div class="ln"><span class="sm">When</span><span>Every day, 7 AM to 2 PM<br>Holidays, please call</span></div><div class="ln"><span class="sm">Call</span><span>(518) 240-6189</span></div><a class="btn sm" href="#">Plan your visit</a></div></section>
+<script src="../fx/fx.js"></script>
+<script>
+(()=>{const q=s=>document.querySelector(s),c=x=>Math.min(1,Math.max(0,x));let h='';
+for(let i=0;i<44;i++){const a=i*360/44,l=150+(i*37%5)*14,t=Math.abs((a+180)%360-180)/180;
+h+=`<g class="sd" style="--x:${(260+i*53%420)*(1.2-t)}px;--y:${-120-(i*71%260)}px;--r:${40+i*29%200}deg"><g transform="rotate(${a})"><path d="M0 -38V-${l}" stroke="#2c4679" stroke-width="1"/><path d="M0 -${l-34}C10 -${l} 7 -${l+20} 0 -${l+38}C-7 -${l+20} -10 -${l} 0 -${l-34}Z" fill="${i%3?'#dca23c':'#c5822c'}"/></g></g>`}
+q('#seeds').innerHTML=h;const B=q('#blow'),Y=q('#year'),S=q('#sea');
+const f=()=>{const v=innerHeight,b=B.getBoundingClientRect(),y=Y.getBoundingClientRect(),m=innerWidth<=820;
+B.style.setProperty('--b',c((v*(m?.35:.12)-b.top)/(b.height*(m?.75:.8))).toFixed(3));
+const w=c((-y.top/(y.height-v)-.15)/.65);Y.style.setProperty('--w',w.toFixed(4));const t=w>.55?'Icicle season':'Lily season';if(S.textContent!==t)S.textContent=t};
+addEventListener('scroll',f,{passive:true});f()})()
+</script></body></html>
