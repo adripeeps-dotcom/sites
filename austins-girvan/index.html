@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en-GB"><head><meta name="robots" content="noindex,nofollow"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Austins | Dinner by the harbour in Girvan</title>
+<link href="https://fonts.googleapis.com/css2?family=Ibarra+Real+Nova:ital,wght@0,400;0,500;1,400&family=Albert+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../fx/fx.css">
+<style>
+:root{--linen:#f3efe6;--jus:#24130f;--claret:#5b1a26;--prawn:#d08a68;--fold:#ddd5c6;--hair:rgba(36,19,15,.18)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--linen);color:var(--jus);font:300 17px/1.75 'Albert Sans',sans-serif}
+h1,h2,h3,blockquote,.w{font-family:'Ibarra Real Nova',serif;font-weight:400}
+.eb{font-size:12px;letter-spacing:.24em;text-transform:uppercase;font-weight:400}
+.table1{position:relative;height:100vh;min-height:640px;color:var(--linen);overflow:hidden;background:var(--jus)}
+.table1::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(36,19,15,.62),rgba(36,19,15,.32) 45%,rgba(36,19,15,.86))}
+.table1 .line{position:absolute;z-index:3;top:34px;left:46px;right:46px;display:flex;justify-content:space-between}
+.table1 h1{position:absolute;z-index:3;left:0;right:0;top:50%;transform:translateY(-56%);text-align:center;font-size:min(25vw,390px);line-height:.95;letter-spacing:-.035em}
+.table1 .sub{position:absolute;z-index:3;left:0;right:0;bottom:112px;text-align:center;font:italic 400 27px/1.35 'Ibarra Real Nova',serif}
+.marq{border-top:1px solid var(--hair);border-bottom:1px solid var(--hair);padding:13px 0;font-size:13px;line-height:1.4;letter-spacing:.2em;text-transform:uppercase;font-weight:300}
+.marq span{margin:0 34px}
+.greet{padding:150px 24px 60px;max-width:1060px;margin:auto;text-align:center}
+.greet h2{font-size:clamp(42px,5.6vw,84px);line-height:1.06;letter-spacing:-.02em;margin-top:26px}
+.greet h2 em{color:var(--claret)}
+.greet p{max-width:560px;margin:34px auto 0}
+.col{position:relative;height:1500px;max-width:1440px;margin:auto}
+.col .ph{position:absolute;overflow:hidden;background:var(--fold)}
+.col .ph img{width:100%;height:100%;object-fit:cover;display:block;transition:transform 1.4s}.col .ph:hover img{transform:scale(1.05)}
+.p1{left:6%;top:90px;width:31%;height:560px}.p2{right:7%;top:300px;width:39%;height:470px}.p3{left:19%;top:900px;width:28%;height:510px}.p4{right:13%;top:960px;width:25%;height:420px}
+.col .w{position:absolute;font-size:min(17vw,250px);line-height:.9;letter-spacing:-.04em;color:var(--claret);z-index:2;pointer-events:none}
+.w1{left:29%;top:20px}.w2{right:4%;top:775px;font-style:italic}
+.card{background:var(--jus);color:var(--linen);padding:130px 6vw 140px}
+.card .hd{display:flex;justify-content:space-between;align-items:end;gap:40px;margin-bottom:56px}
+.card h2{font-size:clamp(50px,7vw,112px);line-height:.95;letter-spacing:-.03em}
+.card .hd p{max-width:330px;font-size:15.5px;opacity:.75}
+.course{display:grid;grid-template-columns:220px 1fr;border-top:1px solid rgba(243,239,230,.2);padding:30px 0 34px}
+.course i{font:italic 400 24px 'Ibarra Real Nova',serif;color:var(--prawn);padding-top:10px}
+.course h3{font-size:clamp(30px,3.7vw,56px);line-height:1.28;transition:color .35s,padding .5s}
+.course h3:hover{color:var(--prawn);padding-left:20px}
+.lace{background:var(--claret);color:var(--linen);height:190vh;position:relative}
+.lace .pin{position:sticky;top:0;height:100vh;display:grid;place-items:center;overflow:hidden}
+.lace svg{width:min(92vh,92vw);height:auto;grid-area:1/1}
+.lace .mid{grid-area:1/1;text-align:center;color:var(--claret);z-index:2}
+.lace .mid b{display:block;font:400 min(17vh,120px)/1 'Ibarra Real Nova',serif;letter-spacing:-.04em}
+.lace .mid span{font-size:13px;line-height:1.5;display:block;font-weight:400}
+.lace .side{position:absolute;font:italic 400 clamp(24px,2.3vw,36px)/1.2 'Ibarra Real Nova',serif;max-width:220px}
+.lace .l{left:4vw;top:16vh}.lace .r{right:4vw;bottom:18vh;text-align:right}
+.hs{background:var(--linen)}
+.hs-track{scroll-padding-left:20px}.hs-track>.intro{flex:0 0 440px;align-self:center}.hs-track .intro h2{font-size:clamp(50px,5.6vw,88px);line-height:.98;letter-spacing:-.03em}
+.say{flex:0 0 480px;min-height:400px;background:#fbf9f4;border:1px solid var(--hair);padding:46px 42px;display:flex;flex-direction:column;justify-content:space-between;border-radius:2px;box-shadow:0 18px 40px rgba(36,19,15,.06)}
+.say blockquote{font-size:29px;line-height:1.28}.say cite{font-style:normal;font-size:14px;margin-top:30px;color:var(--claret);font-weight:400}
+.door{position:relative;min-height:100vh;display:flex;align-items:center;justify-content:flex-end;padding:110px 6vw 130px;background:var(--jus);overflow:hidden}
+.door>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.pane{position:relative;width:min(540px,100%);color:var(--linen);padding:52px 46px;border-radius:3px;background:rgba(36,19,15,.74)!important}
+.pane h2{font-size:clamp(46px,4.8vw,74px);line-height:.98;letter-spacing:-.03em;margin:14px 0 30px}
+.pane dl{display:grid;grid-template-columns:auto 1fr}.pane dt,.pane dd{border-top:1px solid rgba(243,239,230,.25);padding:12px 0}.pane dd{text-align:right}
+.pane a{display:inline-block;margin-top:30px;border:1px solid var(--linen);color:var(--linen);text-decoration:none;padding:14px 28px;font-size:12.5px;letter-spacing:.16em;text-transform:uppercase;font-weight:400;transition:.3s}.pane a:hover{background:var(--linen);color:var(--jus)}
+@media(max-width:820px){
+.table1{height:100svh}.table1 .line{left:22px;right:22px;top:24px;font-size:10.5px}.table1 .line span:last-child{display:none}
+.table1 h1{font-size:27vw;top:47%}.table1 .sub{font-size:22px;padding:0 30px;bottom:104px}
+.greet{padding:90px 22px 30px}.greet h2{font-size:41px}
+.col .ph{height:104vw}.col .w{text-align:center}
+.card{padding:84px 22px 90px}.card .hd{display:block}.card .hd p{margin-top:20px}.course{grid-template-columns:minmax(0,1fr);padding:22px 0 26px}.course h3{font-size:31px;line-height:1.35}
+.lace{height:auto;padding:80px 0}.lace .pin{position:relative;height:auto;overflow:visible;padding:0}.lace .side{position:static;max-width:none;text-align:center;padding:0 30px;grid-column:1}.lace .side.l{order:-1;margin-bottom:30px}.lace .pin{display:block}.lace .hold{display:grid;place-items:center}.lace .r{margin-top:30px}.lace .mid b{font-size:74px}
+.say{padding:34px 28px}.say blockquote{font-size:25px}
+.door{padding:80px 16px 110px}.door>img{object-position:62% 100%;transform:scale(1.35);transform-origin:60% 100%}.pane{padding:40px 26px}.pane dt,.pane dd{font-size:15.5px}
+}
+.hold{display:grid;place-items:center}
+</style></head>
+<body data-book="book.html" data-pvlabel="A preview made for Austins">
+<section class="table1"><div class="kb"><img src="img/gm08.jpg" alt="Garlic prawns with bread at Austins"><img src="img/gm00.jpg" alt="Beef in a dark sauce"><img src="img/gm09.jpg" alt="Melon and strawberries"></div>
+ <div class="line eb"><span>57 Knockcushan Street</span><span>01465 714668</span></div>
+ <h1 class="split">Austins</h1><p class="sub">Dinner on white linen, down by the harbour in Girvan</p></section>
+<div class="marq"><div><span>Garlic prawns</span><span>Goats cheese</span><span>Feather blade of beef</span><span>Sirloin steak</span><span>Haddock</span><span>Profiteroles</span><span>Sticky toffee pudding</span><span>Garlic prawns</span><span>Goats cheese</span><span>Feather blade of beef</span><span>Sirloin steak</span><span>Haddock</span><span>Profiteroles</span><span>Sticky toffee pudding</span></div></div>
+<section class="greet"><span class="eb" data-reveal>Good evening</span><h2 data-reveal>A small room, a proper tablecloth, and <em>three courses</em> with nowhere else to be.</h2><p data-reveal>Austins is at the harbour end of the street. Come for a birthday, or because it is Wednesday.</p></section>
+<section class="col"><div class="w w1" data-speed=".12">Linen</div><div class="ph p1" data-speed=".04"><img src="img/gm02.jpg" alt="Profiteroles with two sauces"></div><div class="ph p2" data-speed="-.05"><img src="img/gm03.jpg" alt="Dressed salad starter on a white plate"></div><div class="w w2" data-speed=".14">&amp; pudding</div><div class="ph p3" data-speed=".06"><img src="img/gm01.jpg" alt="Chicken with spinach in a cream sauce"></div><div class="ph p4" data-speed="-.03"><img src="img/gm09.jpg" alt="Melon with strawberries"></div></section>
+<section class="card"><div class="hd"><h2 class="split">Three courses</h2><p>Dishes guests have written about and photographed. Ask what is on this week.</p></div>
+ <div class="hoverlist"><div class="course"><i>To start</i><div><h3 data-img="img/gm08.jpg">Prawns, with bread for the sauce</h3><h3>Goats cheese</h3><h3 data-img="img/gm09.jpg">Melon and strawberries</h3></div></div>
+ <div class="course"><i>And then</i><div><h3 data-img="img/gm00.jpg">Feather blade of beef</h3><h3>Sirloin steak</h3><h3>Haddock</h3><h3 data-img="img/gm01.jpg">Chicken and spinach in cream</h3></div></div>
+ <div class="course"><i>To finish</i><div><h3 data-img="img/gm02.jpg">Profiteroles</h3><h3>Sticky toffee pudding</h3><h3>Chocolate fudge cake</h3></div></div></div></section>
+<section class="lace"><div class="pin"><p class="side l">The good plates come on lace.</p><div class="hold"><svg viewBox="-300 -300 600 600" aria-hidden="true"></svg><div class="mid"><b>4.7</b><span>from 178<br>Google reviews</span></div></div><p class="side r">So does the score.</p></div></section>
+<section class="hs"><div class="hs-sticky"><div class="hs-track"><div class="intro"><span class="eb">From the tables</span><h2>What guests say after pudding</h2></div>
+ <div class="say"><blockquote>“This is an absolute gem of a place. It's a set price menu and it's extremely good value.”</blockquote><cite>Trish Firman</cite></div>
+ <div class="say"><blockquote>“... it was fantastic to see an independent place packed on a Saturday night.”</blockquote><cite>Jenny Milton</cite></div>
+ <div class="say"><blockquote>“Food was great from start to finish and everyone including the kids ate everything.”</blockquote><cite>The Brown Family</cite></div>
+ <div class="say"><blockquote>“Food was delicious, the staff incredibly friendly, restaurant sparkling clean and comfortable.”</blockquote><cite>Maliek Mills</cite></div></div></div></section>
+<section class="door"><img src="img/gm05.jpg" alt="Main course with vegetables and red wine"><div class="pane glass"><span class="eb">Knockcushan Street</span><h2>Keep us an evening</h2><dl><dt>Wednesday</dt><dd>3 to 7.30pm</dd><dt>Friday to Sunday</dt><dd>3 to 7.30pm</dd><dt>Mon, Tue, Thu</dt><dd>Closed</dd><dt>Where</dt><dd>57 Knockcushan St, Girvan KA26 9AG</dd></dl><a href="#">Ring 01465 714668</a></div></section>
+<script src="../fx/fx.js"></script>
+<script>
+(function(){var s=document.querySelector('.lace svg'),N='http://www.w3.org/2000/svg',rings=[];
+function el(t,a,p){var e=document.createElementNS(N,t);for(var k in a)e.setAttribute(k,a[k]);(p||s).appendChild(e);return e}
+var body=el('g',{});for(var i=0;i<28;i++){var a=i/28*6.2832;el('circle',{cx:Math.cos(a)*262,cy:Math.sin(a)*262,r:33,fill:'#f3efe6'},body)}el('circle',{r:266,fill:'#f3efe6'},body);
+[[270,28,9,9],[238,28,13,6],[206,42,5,5],[180,21,8,17],[148,28,6,6]].forEach(function(q,n){var g=el('g',{});for(var i=0;i<q[1];i++){var d=(i+(n%2)/2)/q[1]*360;el('ellipse',{cx:q[0],cy:0,rx:q[3],ry:q[2],fill:'#5b1a26',transform:'rotate('+d+')'},g)}rings.push(g)});
+el('circle',{r:128,fill:'none',stroke:'#5b1a26','stroke-width':1});
+function mv(){var r=s.closest('.lace').getBoundingClientRect(),small=innerWidth<821,p=small?(innerHeight-r.top)/(innerHeight*.95):(innerHeight*.6-r.top)/(innerHeight*1.2);p=Math.max(0,Math.min(1,p));
+s.style.transform='rotate('+(p*50)+'deg)';rings.forEach(function(g,i){var k=Math.max(0,Math.min(1,p*6-(4-i)));[].forEach.call(g.children,function(e){e.style.opacity=k})})}
+addEventListener('scroll',mv,{passive:true});mv()})();
+</script></body></html>
