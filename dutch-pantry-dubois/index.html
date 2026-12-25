@@ -1,0 +1,140 @@
+<!doctype html><html lang="en"><head><meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dutch Pantry Family Restaurant · DuBois, Pennsylvania</title>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&family=Libre+Franklin:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../fx/fx.css">
+<style>
+:root{--barn:#8a2a2c;--linen:#f6f0e6;--sky:#a9c4d8;--night:#1d2a3f;--walnut:#352015;--gravy:#c79a5b}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font:300 17px/1.7 "Libre Franklin",sans-serif;color:var(--night);background:var(--walnut)}
+img{display:block;width:100%;object-fit:cover}a{text-decoration:none;color:inherit}
+h1,h2,.cas{font-family:"Libre Caslon Display",serif;font-weight:400;line-height:.98;letter-spacing:-.025em}
+.lab{font-size:11px;font-weight:500;letter-spacing:.24em;text-transform:uppercase}
+.board{position:sticky;top:0;height:100vh;min-height:640px;overflow:hidden}
+.board>.in2{position:absolute;inset:0;transform-origin:50% 0;transform:scale(calc(1 - var(--gone,0)*.07));opacity:calc(1 - var(--gone,0)*.45)}
+
+.road{color:var(--linen)}
+.road img{position:absolute;inset:0;height:100%;object-position:40% 100%}
+.road .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(29,42,63,.62),rgba(29,42,63,.18) 42%,transparent 60%,rgba(29,42,63,.72))}
+.road header{position:absolute;z-index:2;top:32px;left:48px;right:48px;display:flex;justify-content:space-between}
+.road header span+span{display:flex;gap:32px}
+.road h1{position:absolute;z-index:2;left:0;right:0;top:9.5vh;text-align:center;font-size:min(15.2vw,31vh)}
+.road .foot{position:absolute;z-index:2;left:48px;right:48px;bottom:88px;display:flex;justify-content:space-between;align-items:end}
+.road .foot p{max-width:410px;background:var(--barn);padding:20px 24px;font-size:16px;line-height:1.6}
+.hex{width:158px;height:158px;position:relative;flex:none}
+.hex svg{width:100%;height:100%;animation:spin 40s linear infinite}
+.hex div{position:absolute;inset:0;display:grid;place-content:center;text-align:center;color:var(--barn)}
+.hex b{font:400 38px/1 "Libre Caslon Display",serif}.hex i{font:500 7.5px/1.4 "Libre Franklin";letter-spacing:.12em;text-transform:uppercase}
+
+.since{background:var(--barn);color:var(--linen)}
+.since .in2{display:grid;grid-template-columns:1.25fr 1fr}
+.since .txt{padding:0 5vw 40px 48px;align-self:center}
+.since .yr{font-size:min(23vw,48vh);line-height:.78;letter-spacing:-.05em;margin:26px 0 38px -.03em;display:flex}
+.since .yr span{display:inline-block;transform:translateY(calc((1 - var(--in,1))*var(--d)))}
+.since p{max-width:500px}.since .im{height:100%;overflow:hidden}.since .im img{height:112%;transform:translateY(calc(var(--in,1)*-8%))}
+
+.pegs{position:relative;height:290vh}
+.pegs .hold{position:sticky;top:0;height:100vh;min-height:640px;background:var(--walnut) repeating-linear-gradient(91deg,rgba(255,220,180,.022) 0 3px,transparent 3px 11px);color:var(--linen);display:grid;grid-template-columns:1fr 1fr;align-items:center;padding:0 48px}
+.pegs h2{font-size:clamp(56px,6.6vw,112px)}.pegs p{max-width:400px;margin-top:26px}
+.pegs .left{margin-top:34px;color:var(--gravy)}
+.tri{width:min(44vw,76vh);justify-self:center;overflow:visible}
+.tri .pg{transition:transform .5s cubic-bezier(.4,0,.2,1),opacity .4s}
+.pegs+.board{margin-top:-100vh}
+
+.table{background:var(--linen)}
+.table .hd{padding:8vh 48px 4.5vh;display:flex;justify-content:space-between;align-items:baseline}
+.table h2{font-size:clamp(52px,6.4vw,110px);color:var(--barn)}
+.rail{display:flex;gap:26px;overflow-x:auto;scrollbar-width:none;padding:0 48px;cursor:grab}.rail::-webkit-scrollbar{display:none}
+.rail figure{flex:none;width:34vw}.rail img{height:52vh;border-radius:3px;pointer-events:none}.rail figure:nth-child(2n){margin-top:5vh}
+.rail figcaption{display:flex;justify-content:space-between;border-bottom:1px solid var(--barn);padding:15px 0 11px;font-size:16px}
+
+.bill{background:var(--night);color:var(--linen)}
+.bill .in2{padding:8vh 48px;display:grid;grid-template-rows:auto 1fr;gap:5vh}
+.bill h2{font-size:clamp(50px,5.8vw,98px)}.bill h2 em{font-style:normal;color:var(--sky)}
+.bill .hoverlist{display:grid;grid-template-columns:repeat(3,1fr);gap:0 4vw;align-content:start}
+.bill .lab{color:var(--gravy);padding-bottom:16px;border-bottom:1px solid rgba(169,196,216,.35);margin-bottom:12px}
+.bill li{list-style:none;font:400 clamp(25px,min(2.7vw,5.2vh),46px)/1.55 "Libre Caslon Display",serif;transition:.3s}
+.bill li:hover{color:var(--sky);padding-left:12px}
+
+.said{background:var(--sky)}
+.said h2{position:absolute;left:48px;bottom:15vh;font-size:clamp(56px,7.2vw,124px);color:var(--night);max-width:46vw}
+.mat{position:absolute;background:var(--linen);width:27vw;padding:32px 32px 26px;box-shadow:0 14px 34px rgba(29,42,63,.2);cursor:grab;border:1px solid #fff;outline:1px solid var(--barn);outline-offset:-10px}
+.mat p{font:400 24px/1.32 "Libre Caslon Display",serif;margin-bottom:18px}.mat .lab{color:var(--barn);font-size:10px}
+.m1{left:48px;top:9vh;rotate:-1.2deg}.m2{left:34vw;top:14vh;rotate:1.4deg}.m3{right:48px;top:8vh;rotate:-.8deg}.m4{right:7vw;top:49vh;rotate:1deg}
+
+.come{background:var(--linen)}
+.come .in2{display:grid;grid-template-columns:1fr 1fr}
+.come .im{position:relative;height:100%}.come .im img{height:100%;object-position:20% 50%}
+.come .cap{position:absolute;left:30px;bottom:90px;right:30px;background:var(--barn);color:var(--linen);padding:24px 28px;max-width:400px}
+.come .cap b{display:block;font:400 30px/1.1 "Libre Caslon Display",serif;margin-bottom:8px}
+.come .how{padding:0 48px 50px;align-self:center}.come h2{font-size:clamp(52px,6vw,104px);color:var(--barn);margin-bottom:4vh}
+.come dl{display:grid;grid-template-columns:150px 1fr}.come dt,.come dd{border-top:1px solid rgba(29,42,63,.2);padding:13px 0}.come dt{padding-top:17px;color:var(--barn)}
+.come .go{display:inline-block;margin-top:26px;border:1px solid var(--barn);color:var(--barn);padding:15px 30px;transition:.3s}.come .go:hover{background:var(--barn);color:var(--linen)}
+
+@media(max-width:820px){
+ .board{position:relative;height:auto;min-height:0}.board>.in2{position:relative;transform:none;opacity:1}
+ .road{height:100svh}.road>.in2{height:100%}.road img{object-position:27% 100%}.road header{left:20px;right:20px;top:22px}.road header span+span{display:none}
+ .road h1{top:13svh;font-size:25vw;line-height:.86}.road .foot{left:20px;right:20px;bottom:88px;gap:14px}.road .foot p{font-size:14px;line-height:1.5;padding:14px 16px}.hex{width:112px;height:112px}.hex b{font-size:27px}.hex i{font-size:5.6px}
+ .since .in2{display:block}.since .txt{padding:76px 20px 54px}.since .yr{font-size:43vw}.since .im{height:104vw}
+ .pegs{height:230vh}.pegs .hold{height:100svh;min-height:0;grid-template-columns:1fr;align-content:center;gap:30px;padding:0 20px 60px}.pegs h2{font-size:14.5vw}.pegs p{margin-top:16px}.pegs .left{margin-top:16px}.tri{width:82vw}.pegs+.board{margin-top:0}
+ .table{padding-bottom:70px}.table .hd{padding:72px 20px 30px;display:block}.table .hd p{margin-top:12px}.table h2{font-size:15vw}.rail{padding:0 20px;gap:14px}.rail figure:nth-child(n){width:80vw;margin-top:0}.rail img{height:86vw}
+ .bill .in2{padding:72px 20px 60px;display:block}.bill h2{font-size:14vw;margin-bottom:40px}.bill .hoverlist{display:block}.bill ul{margin-bottom:36px}.bill li{font-size:27px}
+ .said .in2{padding:72px 20px 64px}.said h2,.mat{position:static;width:auto;rotate:0deg;max-width:none}.said h2{font-size:15vw;margin-bottom:32px}.mat{margin-bottom:14px}
+ .come .in2{display:block}.come .im{height:120vw}.come .cap{left:20px;right:20px;bottom:20px}.come .how{padding:60px 20px 120px}.come h2{font-size:14vw}.come dl{grid-template-columns:112px 1fr}
+}
+</style></head>
+<body data-book="book.html" data-pvlabel="A preview made for Dutch Pantry">
+<section class="board road"><div class="in2"><img src="img/gm00.jpg" alt="The red and white striped roof and cupola of Dutch Pantry on Rich Highway"><div class="veil"></div>
+<header class="lab"><span>2044 Rich Highway, DuBois</span><span><a href="#since">Since 1971</a><a href="#bill">Menu</a><a href="#said">Reviews</a><a href="#come">Visit</a></span></header>
+<h1 class="split">Dutch Pantry</h1>
+<div class="foot"><p>A family style restaurant serving home cooked meals, from everyone’s favorites to classic PA Dutch style foods.</p>
+<div class="hex"><svg viewBox="-100 -100 200 200"><circle r="98" fill="#f6f0e6"/><circle r="92" fill="none" stroke="#8a2a2c"/><g id="hx" fill="#8a2a2c"></g><circle r="50" fill="#f6f0e6"/></svg><div><b>4.5</b><i>1,525 Google<br>reviews</i></div></div></div></div></section>
+
+<section class="board since" id="since"><div class="in2"><div class="txt"><span class="lab">The doors opened August 31</span><div class="yr cas"><span style="--d:18vh">1</span><span style="--d:42vh">9</span><span style="--d:28vh">7</span><span style="--d:60vh">1</span></div>
+<p>Tom Larson started out as a cook in high school, became a manager, and took over the DuBois restaurant in 1987. The circular counter is still here. So is the red, white and blue out front.</p></div><div class="im"><img src="img/gm06.jpg" alt="Wooden chairs, timber beams and wildlife mounts in the dining room"></div></div></section>
+
+<section class="pegs" id="pegs"><div class="hold"><div><h2>There’s a peg game on the table</h2><p>Scrabble, too. Scroll to jump the pegs while the kitchen works on your order.</p><div class="left lab"><span id="cnt">14 pegs left</span></div></div><svg class="tri" viewBox="0 0 500 450"><path d="M250 8 Q262 8 270 22 L488 408 Q500 440 466 440 L34 440 Q0 440 12 408 L230 22 Q238 8 250 8Z" fill="#b07c48" stroke="#d9ad78"/><g id="holes"></g><g id="pg"></g></svg></div></section>
+
+<section class="board table"><div class="in2"><div class="hd"><h2>Home cooked, plate by plate</h2><p>Drag to look around the table.</p></div><div class="rail">
+<figure><img src="img/gm05.jpg" alt="Turkey with stuffing, mashed potatoes and green beans"><figcaption>Turkey, stuffing, green beans</figcaption></figure>
+<figure><img src="img/gm04.jpg" alt="Warm apples beside a glass dish of ice cream"><figcaption>Something warm, something cold</figcaption></figure>
+<figure><img src="img/gm09.jpg" alt="Sandwich on toasted bread with fries"><figcaption>Toasted sandwich &amp; fries</figcaption></figure>
+<figure><img src="img/gm07.jpg" alt="Beef, gravy and mashed potatoes at the counter"><figcaption>Beef &amp; gravy at the round counter</figcaption></figure>
+<figure><img src="img/gm03.jpg" alt="The dining room with collectable cans on the high shelf"><figcaption>Collectable cans, all along the shelf</figcaption></figure></div></div></section>
+
+<section class="board bill" id="bill"><div class="in2"><h2>What people <em>come back for</em></h2><div class="hoverlist">
+<ul><li class="lab" style="font:500 11px/1.4 'Libre Franklin'">Suppers</li><li data-img="img/gm07.jpg">Beef Pot Roast</li><li>Country Fried Chicken</li><li>Country Fried Steak</li><li>Meatloaf</li><li>Beef Liver &amp; Onions</li><li>Ham Steak</li></ul>
+<ul><li class="lab" style="font:500 11px/1.4 'Libre Franklin'">On the side</li><li>Corn Nuggets</li><li>Tater Tots</li><li data-img="img/gm05.jpg">Mashed Potatoes</li><li data-img="img/gm05.jpg">Green Beans</li><li>Cole Slaw</li></ul>
+<ul><li class="lab" style="font:500 11px/1.4 'Libre Franklin'">Save room</li><li>Apple Fritters</li><li>Shoo Fly Pie</li></ul></div></div></section>
+
+<section class="board said" id="said"><div class="in2"><h2>Good words from the counter</h2>
+<div class="mat m1 drag"><p>“Country fried chicken is an absolute must if you haven't had it here.”</p><span class="lab">S. Sung, Google</span></div>
+<div class="mat m2 drag"><p>“The atmosphere is truly like being a member of their family.”</p><span class="lab">Christopher, Google</span></div>
+<div class="mat m3 drag"><p>“The food was home cooking comfort food, fresh no package stuff.”</p><span class="lab">Google review</span></div>
+<div class="mat m4 drag"><p>“Great staff - friendly, attentive and engaging!”</p><span class="lab">Christopher, Google</span></div></div></section>
+
+<section class="board come" id="come"><div class="in2"><div class="im"><img src="img/gm08.jpg" alt="Shelves of gifts and jars in the shop by the front door"><div class="cap"><b>Leave through the gift shop</b>Unique gifts, jams, jellies and more.</div></div><div class="how"><h2>Just off<br>Interstate 80</h2><dl><dt class="lab">Find us</dt><dd>2044 Rich Hwy, DuBois, PA 15801</dd><dt class="lab">Sun to Thu</dt><dd>7 AM to 8 PM</dd><dt class="lab">Fri &amp; Sat</dt><dd>7 AM to 9 PM</dd><dt class="lab">Holidays</dt><dd>Please call ahead</dd><dt class="lab">Phone</dt><dd>(814) 371-6987</dd></dl><a class="go lab" href="#">Get directions</a></div></div></section>
+<script src="../fx/fx.js"></script>
+<script>
+(()=>{const q=s=>document.querySelector(s),cl=x=>Math.min(1,Math.max(0,x));
+let h='';for(let i=0;i<12;i++)h+=`<path transform="rotate(${i*30})" d="M0-88 L11-62 L0-46 L-11-62Z" opacity="${i%2?.55:1}"/>`;q('#hx').innerHTML=h;
+const M=[[3,1,0],[5,4,3],[0,2,5],[6,3,1],[9,5,2],[11,7,4],[12,8,5],[1,4,8],[2,5,9],[14,9,5],[5,8,12],[13,12,11],[10,11,12]],P=[];for(let r=0;r<5;r++)for(let k=0;k<=r;k++)P.push([250+(k-r/2)*88,82+r*78]);
+q('#holes').innerHTML=P.map(p=>`<circle cx="${p[0]}" cy="${p[1]}" r="11" fill="#5e3b1f"/>`).join('');
+const C=['#8a2a2c','#a9c4d8','#f6f0e6'];
+q('#pg').innerHTML=P.map((p,i)=>i?`<g class="pg"><ellipse cx="4" cy="9" rx="17" ry="13" opacity=".25"/><circle r="17" fill="${C[i%3]}"/><circle cx="-5" cy="-6" r="5" fill="#fff" opacity=".35"/></g>`:'').join('');
+const G=[...document.querySelectorAll('.pg')];let cur=-1;
+const set=n=>{if(n===cur)return;cur=n;const at=P.map((_,i)=>i?i-1:null),pos=G.map((_,i)=>i+1),off=new Set;
+for(let j=0;j<n;j++){const[a,o,t]=M[j];off.add(at[o]);at[t]=at[a];pos[at[t]]=t;at[a]=at[o]=null}
+G.forEach((g,i)=>{const p=P[pos[i]];g.style.transform=`translate(${p[0]}px,${p[1]}px)`;g.style.opacity=off.has(i)?0:1});
+const l=14-n;q('#cnt').textContent=l>1?l+' pegs left':'One peg left. Nicely done.'};
+const B=[...document.querySelectorAll('.board,.pegs')],S=q('.since'),T=q('.pegs');
+const go=()=>{const v=innerHeight,m=innerWidth<=820;
+if(!m)B.forEach((b,i)=>{const n=B[i+1];if(n)b.style.setProperty('--gone',cl(1-n.getBoundingClientRect().top/v).toFixed(3))});
+S.style.setProperty('--in',m?1:cl(1-S.getBoundingClientRect().top/v).toFixed(3));
+const r=T.getBoundingClientRect(),room=T.offsetHeight-v*(m?1:2);set(Math.round(cl((-r.top+v*.15)/(room*.96))*13))};
+addEventListener('scroll',go,{passive:true});addEventListener('resize',go);go();
+const s=q('.rail');let x=null,o=0,mv=false;
+s.addEventListener('pointerdown',e=>{if(e.pointerType==='mouse'){x=e.clientX;o=s.scrollLeft;mv=false}});
+addEventListener('pointermove',e=>{if(x!==null){if(Math.abs(e.clientX-x)>5)mv=window.__dragged=true;s.scrollLeft=o-(e.clientX-x)}});
+addEventListener('pointerup',()=>x=null)})()
+</script></body></html>
