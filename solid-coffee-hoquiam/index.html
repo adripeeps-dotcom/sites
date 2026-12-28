@@ -1,0 +1,99 @@
+<!doctype html><html lang="en"><head><meta name="robots" content="noindex,nofollow"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Solid Coffee | Vasa Hall, Hoquiam, Washington</title><meta name="description" content="Independent coffee shop and bakery in the historic Vasa Hall, Hoquiam, Washington.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Albert+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet"><link rel="stylesheet" href="../fx/fx.css">
+<style>
+:root{--shake:#ebe4d3;--shake2:#ddd4bf;--brick:#a5382f;--chair:#a9ccd0;--fir:#8a4f28;--bark:#2b221c}
+*{margin:0;box-sizing:border-box}
+body{font:300 18px/1.65 "Albert Sans",sans-serif;background:var(--shake);color:var(--bark)}
+h1,h2,h3,.huge{font-family:"Young Serif",serif;font-weight:400;letter-spacing:-.025em;line-height:1}
+.tag{font-size:12px;font-weight:400;letter-spacing:.19em;text-transform:uppercase}
+a{text-decoration:none;color:inherit}
+.btn{border:1px solid;padding:14px 24px;display:inline-block;font-size:12px;font-weight:500;letter-spacing:.17em;text-transform:uppercase;border-radius:40px;transition:.4s}
+.btn:hover{background:var(--brick);border-color:var(--brick);color:#fff}
+.hall{height:175vh;position:relative}
+.hall-in{position:sticky;top:0;height:100vh;overflow:hidden;color:#fff;background:var(--bark)}
+.hall-in::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(43,34,28,.86),rgba(43,34,28,.1) 62%,rgba(43,34,28,.35))}
+.shakes{position:absolute;inset:0;z-index:2;perspective:1400px;pointer-events:none}
+.shakes div{height:12.5%;display:flex;transform-origin:50% 0;transform:rotateX(0);transition:transform .9s cubic-bezier(.6,0,.2,1),opacity .7s .25s;margin-left:var(--o,0)}
+.shakes div.up{transform:rotateX(-96deg);opacity:0}
+.shakes span{flex:var(--f,1) 0 0;background:linear-gradient(180deg,#cfc5ae,var(--shake) 26%,var(--shake2));border-right:1px solid #b3a88f;border-bottom:1px solid #a4987e;box-shadow:0 5px 8px rgba(43,34,28,.22)}
+.top{position:absolute;z-index:6;color:var(--bark);height:12.5vh;top:0;left:0;right:0;padding:0 4.5vw;display:flex;justify-content:space-between;align-items:center}
+.top b{font:400 23px/1 "Young Serif"}
+.title{position:absolute;z-index:4;left:4.5vw;right:4.5vw;bottom:14vh;display:flex;justify-content:space-between;align-items:end;gap:5vw}
+.title h1{font-size:min(13.8vw,30vh);line-height:.86}
+.title p{max-width:340px;margin:0 0 22px}
+.strip{border-block:1px solid rgba(43,34,28,.24);padding:14px 0}.strip span{font-size:13px;line-height:1;letter-spacing:.2em;text-transform:uppercase;padding-right:54px}
+.road{padding:19vh 4.5vw 11vh;display:grid;grid-template-columns:5fr 4fr;gap:8vw}
+.road h2{font-size:clamp(44px,6.3vw,104px)}
+.road blockquote{font-size:clamp(20px,1.75vw,27px);line-height:1.5}
+.road .tag{color:var(--brick);display:block;margin-top:24px}
+.drift{position:relative;height:235vh}
+.drift .huge{position:absolute;font-size:17.5vw;white-space:nowrap;color:var(--brick);z-index:2}
+.drift .huge.pale{color:var(--chair);z-index:0;filter:brightness(.86)}
+.drift figure{position:absolute;overflow:hidden;z-index:1}.drift img{width:100%;height:100%;object-fit:cover;display:block}
+.board{background:var(--bark);color:var(--shake);padding:17vh 4.5vw}
+.board header{display:flex;justify-content:space-between;align-items:end;margin-bottom:8vh;gap:30px}
+.board h2{font-size:clamp(46px,7vw,116px)}
+.board ul{padding:0;list-style:none;columns:2;column-gap:7vw}
+.board li{break-inside:avoid;border-top:1px solid rgba(235,228,211,.2);padding:20px 0;display:flex;justify-content:space-between;align-items:baseline;gap:22px;transition:color .3s,padding .4s}
+.board li:hover{color:var(--chair);padding-left:14px}
+.board li b{font:400 27px/1.2 "Young Serif"}.board li small{font-size:14.5px;opacity:.72;text-align:right;max-width:250px;line-height:1.45}
+.said{background:var(--chair)}.said .first{flex:0 0 38vw}.said .first .huge{font-size:19vw;color:var(--brick);font-variant-numeric:lining-nums;margin-bottom:.22em}
+.mug{flex:0 0 440px;height:440px;border-radius:50%;border:1px solid rgba(43,34,28,.35);background:rgba(255,255,255,.42);display:grid;place-content:center;padding:64px;text-align:center;position:relative}
+.mug::after{content:"";position:absolute;right:-46px;top:155px;width:46px;height:128px;border:1px solid rgba(43,34,28,.35);border-left:0;border-radius:0 70px 70px 0}
+.mug p{font-size:20px;line-height:1.5}.mug .tag{margin-top:18px;color:var(--brick)}
+.said .hs-track{gap:92px;align-items:center}
+.door{position:relative;min-height:112vh;display:flex;align-items:center;justify-content:flex-end;padding:12vh 4.5vw;background:url(img/hall.jpg) 50% 45%/cover}
+.pane{background:rgba(43,34,28,.74);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border:1px solid rgba(235,228,211,.28);color:var(--shake);padding:54px;width:min(530px,100%);border-radius:4px}
+.pane h2{font-size:54px;margin:14px 0 28px}.pane p{padding:15px 0;border-top:1px solid rgba(235,228,211,.2);display:flex;justify-content:space-between;gap:24px}.pane p span:last-child{text-align:right}.pane .btn{margin-top:26px}
+.end{padding:32px 4.5vw 96px;background:var(--bark);color:var(--shake)}
+@media(max-width:820px){
+ body{font-size:16.5px}.top{padding:0 20px}.top .btn{padding:11px 15px;font-size:10.5px}
+ .hall{height:135vh}.title{left:20px;right:20px;bottom:100px;display:block}.title h1{font-size:25vw;margin-bottom:18px}
+ .shakes span:nth-child(n+5){display:none}
+ .road{grid-template-columns:1fr;padding:84px 20px 50px;gap:34px}
+ .drift{height:auto;padding:0 20px 60px;display:grid;gap:14px}.drift>*{position:static!important;width:auto!important;translate:none!important}.drift figure{height:86vw!important}.drift .huge{font-size:17vw;padding-top:14px}
+ .board{padding:84px 20px}.board header{display:block}.board header p{margin-top:16px}.board ul{columns:1}.board li{display:block}.board li small{display:block;text-align:left;max-width:none;margin-top:5px}.board li b{font-size:24px}
+ .said .hs-track{gap:22px!important;scroll-padding-left:20px}.said .first{flex-basis:72vw!important}.said .first .huge{font-size:38vw}.mug{padding:34px;border-radius:14px;flex-basis:80vw!important;min-height:250px!important}.mug::after{display:none}.mug p{font-size:18px}
+ .door{min-height:0;padding:74vw 14px 40px;background-size:auto 105vw;background-position:50% 0;background-repeat:no-repeat;background-color:var(--bark)}.pane{padding:32px 24px}.pane h2{font-size:42px}
+}
+@media(prefers-reduced-motion:reduce){.shakes{display:none}}
+</style></head>
+<body data-book="book.html" data-pvlabel="A preview made for Solid Coffee">
+<section class="hall"><div class="hall-in"><div class="kb"><img src="img/room.jpg" alt="Solid Coffee's room with fir floors and pale blue chairs"><img src="img/window.jpg" alt="Corner window table under string lights"></div>
+<div class="shakes" aria-hidden="true"></div>
+<div class="top"><b>Solid Coffee</b><a class="btn" href="#">Order ahead</a></div>
+<div class="title"><h1 class="split">Solid Coffee</h1><div><p>Espresso, food and homemade pastries inside Hoquiam's historic Vasa Hall.</p><a class="btn" href="#">See the board</a></div></div></div></section>
+<div class="strip marq rev"><div><span>Cardamom latte</span><span>Orange blossom mocha</span><span>Pumpkin bread</span><span>Bee pollen &amp; honey latte</span><span>Mexican mocha</span><span>Chipotle turkey panini</span><span>Rose mocha</span><span>Cardamom latte</span><span>Orange blossom mocha</span><span>Pumpkin bread</span><span>Bee pollen &amp; honey latte</span><span>Mexican mocha</span><span>Chipotle turkey panini</span><span>Rose mocha</span></div></div>
+<section class="road"><h2 data-reveal>The stop you make on the way to the coast.</h2><div data-reveal><blockquote>“...the coffee's great, and its a super-cool location - funky and historic, and right on the main road out of town heading west.”</blockquote><span class="tag">Michael R, Google review</span></div></section>
+<section class="drift">
+<div class="huge pale" data-speed=".12" style="left:3vw;top:3vh">cardamom</div><figure data-speed=".04" style="left:37vw;top:16vh;width:40vw;height:74vh"><img src="img/corner.jpg" alt="Window table with pale blue chairs and string lights"></figure>
+<figure data-speed=".16" style="left:6vw;top:58vh;width:23vw;height:23vw"><img src="img/latte.jpg" alt="Latte with a poured heart and chocolate covered beans"></figure>
+<div class="huge" data-speed="-.08" style="right:4vw;top:88vh">lavender</div><figure data-speed=".07" style="left:9vw;top:116vh;width:47vw;height:64vh"><img src="img/case.jpg" alt="Pastry case with pumpkin bread, muffins and bagels"></figure>
+<figure data-speed=".18" style="right:6vw;top:134vh;width:26vw;height:33vw"><img src="img/cup.jpg" alt="Solid Coffee takeaway cup topped with whipped cream"></figure>
+<div class="huge pale" data-speed=".05" style="left:25vw;top:196vh;z-index:2">honey</div></section>
+<section class="board hoverlist"><header><h2 data-reveal>On the board</h2><p class="tag">Most drinks hot or iced</p></header><ul>
+<li data-img="img/latte.jpg"><b>Cardamom latte</b><small>Or lavender, or vanilla</small></li>
+<li data-img="img/cup.jpg"><b>Bee pollen &amp; honey latte</b><small>One of the house specialties</small></li>
+<li data-img="img/mocha.jpg"><b>Mexican mocha</b><small>The one reviewers tell each other to try</small></li>
+<li><b>Orange blossom mocha</b><small>Or make it rose</small></li>
+<li><b>London fog</b><small>Loose leaf teas and chai too</small></li>
+<li data-img="img/panini.jpg"><b>Bacon, egg &amp; cheese</b><small>Cheddar, on a buttered ciabatta roll</small></li>
+<li><b>Chipotle turkey panini</b><small>Pepper jack, Mama Lil's peppers, homemade chipotle mayo</small></li>
+<li><b>Bistro ham &amp; cheese panini</b><small>Swiss, cornichon pickles, dijon, buttered French sourdough</small></li>
+<li><b>Vegetarian ‘Italiano’ panini</b><small>Mozzarella, basil pesto, sun-dried tomatoes</small></li>
+<li data-img="img/case.jpg"><b>From the pastry case</b><small>Pumpkin bread, muffins, cookies, bagels</small></li></ul></section>
+<section class="hs said"><div class="hs-sticky"><div class="hs-track"><div class="first intro"><span class="tag">Google reviews</span><div class="huge">4.8</div><p>across 133 reviews</p></div>
+<div class="mug"><p><q>Good place to sit and chat with a huge mug of Mexican mocha!</q></p><span class="tag">Google review</span></div>
+<div class="mug"><p><q>Such a cute little café! Really good pastries, especially the pumpkin bread...</q></p><span class="tag">Dariia Podshivalova</span></div>
+<div class="mug"><p><q>Best cookies ever! Oatmeal raisin and Snickerdoodle cookies like nowhere else...</q></p><span class="tag">Michael R</span></div>
+<div class="mug"><p><q>Small business coffee shop with very personal and friendly atmosphere.</q></p><span class="tag">Google review</span></div></div></div></section>
+<section class="door"><div class="pane" data-reveal><span class="tag">At the Vasa Hall</span><h2>Look for the round sign.</h2><p><span>Find us</span><span>1941 Riverside Ave<br>Hoquiam, WA 98550</span></p><p><span>Mon to Wed, Sat</span><span>7 AM to 4 PM</span></p><p><span>Sunday</span><span>8 AM to 3 PM</span></p><p><span>Thu, Fri</span><span>Call for hours</span></p><p><span>Phone</span><span>(206) 591-6718</span></p><a class="btn" href="#">Get directions</a></div></section>
+<footer class="end tag">Solid Coffee, Hoquiam, Washington</footer>
+<script>
+(()=>{const w=document.querySelector('.shakes'),st=location.hash==='#static';if(st){w.remove();return}
+const f=[1.2,.8,1,1.4,.7,1.1,.9,1.3,.8,1];for(let r=0;r<8;r++){const d=document.createElement('div');d.style.setProperty('--o',r%2?'-4%':'0');if(r%2)d.style.width='108%';for(let i=0;i<10;i++){const s=document.createElement('span');s.style.setProperty('--f',f[(i*3+r)%10]);d.append(s)}w.append(d)}
+const rows=[...w.children];let base=0;const paint=()=>{const n=base+Math.floor(scrollY/innerHeight*5);rows.forEach((d,i)=>d.classList.toggle('up',i>0&&i>=8-n))};
+let t=setInterval(()=>{base++;paint();if(base>=7)clearInterval(t)},170);addEventListener('scroll',paint,{passive:true})})();
+</script><script src="../fx/fx.js"></script></body></html>
