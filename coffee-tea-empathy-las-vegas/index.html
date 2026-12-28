@@ -1,0 +1,109 @@
+<!doctype html><html lang="en"><head><meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Coffee, Tea & Empathy · Coffee shop in Las Vegas, New Mexico</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,900;1,400&family=Red+Hat+Text:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../fx/fx.css">
+<style>
+:root{--iron:#33465b;--night:#1d2836;--cobalt:#27408c;--amber:#d9a441;--leaded:#5f8f5b;--ruby:#8e2f3a;--plaster:#efebe3;--foam:#dcc3a0}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--plaster);color:var(--night);font:300 17px/1.8 "Red Hat Text",sans-serif}
+a{color:inherit;text-decoration:none}
+.big{font:900 1em/.9 "Playfair Display",serif;letter-spacing:-.03em;font-variant-numeric:lining-nums}
+.ital{font:italic 400 1em/1.35 "Playfair Display",serif}
+.cap{font-size:11.5px;font-weight:400;letter-spacing:.22em;text-transform:uppercase}
+
+.front{position:relative;height:100vh;min-height:740px;background:var(--iron);color:var(--plaster);overflow:hidden}
+.front .lamp{position:absolute;width:620px;height:620px;margin:-310px;border-radius:50%;left:0;top:0;background:radial-gradient(circle,rgba(217,164,65,.34),transparent 66%);transform:translate(var(--cx,30vw),var(--cy,40vh));transition:transform .5s ease-out}
+.front nav{position:absolute;z-index:6;top:34px;left:4.5vw;right:4.5vw;display:flex;justify-content:space-between}
+.front nav em{font-style:normal;margin-left:36px}
+.name{position:absolute;z-index:3;left:4.5vw;top:14vh;font-size:min(10.6vw,20.5vh)}
+.name .split{padding:.06em .05em 0 0;margin:-.06em 0 -.2em}.name .ch{padding-bottom:.28em}
+.name .split+.split{margin-left:.7em}.name .split+.split+.split{margin-left:0}
+.front .under{position:absolute;z-index:3;left:4.7vw;bottom:15vh;font-size:clamp(22px,2vw,32px);max-width:500px}
+.plate{position:absolute;z-index:2;right:-5vw;top:50%;translate:0 -50%;width:min(46vw,86vh);aspect-ratio:1;border-radius:50%;overflow:hidden;box-shadow:0 40px 90px rgba(0,0,0,.35)}
+.plate img{width:100%;height:100%;object-fit:cover;animation:spin 80s linear infinite}
+.seal{position:absolute;z-index:4;right:39vw;bottom:9vh;width:148px;height:148px;border-radius:50%;background:var(--night);display:grid;place-items:center;text-align:center}
+.seal svg{position:absolute;inset:0;animation:spin 36s linear infinite reverse}.seal text{font:400 10.5px "Red Hat Text";letter-spacing:.2em;fill:var(--foam);text-transform:uppercase}
+.seal b{font-size:40px}
+
+.marq{background:var(--plaster);border-bottom:1px solid rgba(29,40,54,.25);padding:14px 0;line-height:18px}
+.marq span{font-size:13px;letter-spacing:.2em;text-transform:uppercase;margin-right:56px}
+
+/* the transom: panes light one by one as you scroll */
+.transom{position:relative;height:230vh;background:var(--night)}
+.transom .hold{position:sticky;top:0;height:100vh;padding:7vh 6vw;display:grid;place-items:center;overflow:hidden}
+.leads{width:100%;height:100%;display:grid;grid-template-columns:repeat(14,1fr);grid-template-rows:repeat(8,1fr);gap:5px;background:#10161e;padding:5px}
+.leads i{background:var(--g);opacity:.13;transition:opacity .8s,filter .8s;filter:saturate(.5)}
+.leads i.lit{opacity:1;filter:none;box-shadow:inset 0 0 26px rgba(255,255,255,.22)}
+.leads .sky{grid-area:2/2/8/14;background:linear-gradient(170deg,#d8e4ea,#f4eee0);display:grid;place-content:center;padding:4vh 7vw;text-align:center;color:var(--night)}
+.leads .sky p{font-size:clamp(28px,3.7vw,58px)}.leads .sky .cap{margin-top:34px}
+
+.room{padding:170px 6vw 140px;display:grid;grid-template-columns:repeat(12,1fr);gap:2vw;align-items:start}
+.room h2{grid-column:1/9;font-size:clamp(72px,10vw,172px)}.room h2 span{display:block;color:var(--cobalt)}
+.room .say{grid-column:9/13;padding-top:30px;border-top:1px solid rgba(29,40,54,.35);margin-top:24px}
+.room figure{overflow:hidden;border-radius:3px}.room img{width:100%;height:100%;object-fit:cover;display:block}
+.room .a{grid-column:1/8;height:620px;margin-top:70px}.room .b{grid-column:8/13;height:760px;margin-top:150px}
+.room .c{grid-column:2/6;height:560px;margin-top:-60px}.room .d{grid-column:6/13;height:470px;margin-top:20px}
+
+.board{background:var(--cobalt);color:var(--plaster);padding:150px 6vw}
+.board h2{font-size:clamp(70px,9vw,156px);margin-bottom:70px}
+.board .hoverlist{display:grid;grid-template-columns:1fr 1fr;gap:0 7vw}
+.board h3{font-size:32px;color:var(--amber);padding-bottom:18px}
+.board a{display:block;border-top:1px solid rgba(239,235,227,.3);padding:15px 0;font-size:21px;transition:padding .4s}.board a:hover{padding-left:18px}
+.board small{display:block;font-size:15px;margin-top:22px;max-width:420px}
+
+.stay{display:grid;grid-template-columns:1fr 1fr;min-height:96vh;background:var(--foam)}
+.stay .pic{position:relative;overflow:hidden}.stay .pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.stay .txt{align-self:center;padding:110px 6vw}.stay h2{font-size:clamp(60px,6.8vw,118px);margin-bottom:36px}.stay p{max-width:440px}
+
+.kind .hs-track{padding:0 6vw;gap:4vw}
+.kind .sum{flex:0 0 32vw}.kind .sum b{display:block;font-size:clamp(160px,20vw,330px);color:var(--ruby)}
+.kind blockquote{flex:0 0 480px;min-height:390px;padding:44px;background:#fbf9f4;border:1px solid rgba(29,40,54,.2);border-top:1px solid var(--gl);border-radius:3px;display:flex;flex-direction:column;justify-content:space-between;box-shadow:0 20px 50px rgba(29,40,54,.07)}
+.kind blockquote p{font-size:27px}.kind blockquote .cap{color:var(--gl);margin-top:26px}
+
+.come{background:var(--iron);color:var(--plaster);display:grid;grid-template-columns:1.1fr 1fr}
+.come .txt{padding:130px 6vw 160px}.come h2{font-size:clamp(66px,8vw,140px);margin-bottom:50px}
+.come .ln{display:flex;justify-content:space-between;gap:24px;padding:15px 0;border-bottom:1px solid rgba(239,235,227,.28)}.come .ln span+span{text-align:right}
+.come .btn{display:inline-block;margin-top:38px;border:1px solid var(--plaster);padding:16px 32px}
+.come .pic{position:relative;overflow:hidden}.come .pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+
+@media(max-width:820px){
+ .front{height:auto;min-height:0;padding:92px 20px 80px}.front nav{padding:0!important;top:26px!important;left:20px!important;right:20px!important}.front nav span+span{display:none}
+ .name{position:relative;left:0;top:0;font-size:20.5vw}.name .split+.split{margin-left:0}
+ .front .under{position:relative;left:0;bottom:0;margin-top:26px;font-size:23px}
+ .plate{position:relative;right:auto;top:auto;translate:none;width:84vw;margin:50px auto 0}.seal{right:16px;bottom:40px;width:122px;height:122px}.seal b{font-size:33px}
+ .transom{height:190vh}.transom .hold{padding:12vh 14px 14vh}.leads{grid-template-columns:repeat(8,1fr);grid-template-rows:repeat(12,1fr);gap:4px;padding:4px}.leads .sky{grid-area:2/2/12/8;padding:20px}.leads .sky p{font-size:27px}.leads .x{display:none}
+ .room{display:block;padding:90px 20px 70px}.room h2{font-size:19vw}.room .say{margin:34px 0 0}.room figure:nth-of-type(n){height:96vw;margin-top:16px}.room .a,.room .d{height:66vw!important}
+ .board{padding:88px 20px}.board h2{font-size:19vw;margin-bottom:44px}.board .hoverlist{display:block}.board .hoverlist>div+div{margin-top:52px}
+ .stay{display:block}.stay .pic{height:104vw}.stay .txt{padding:72px 20px 80px}.stay h2{font-size:16vw}
+ .kind .sum b{font-size:44vw}.kind blockquote{padding:30px 26px}.kind blockquote p{font-size:23px}
+ .come{display:flex;flex-direction:column-reverse}.come .pic{height:100vw}.come .txt{padding:70px 20px 120px}.come h2{font-size:18vw;margin-bottom:30px}
+}
+</style></head>
+<body data-book="book.html" data-pvlabel="A preview made for Coffee, Tea &amp; Empathy">
+<section class="front"><div class="lamp"></div><nav class="cap"><span>Las Vegas, New Mexico</span><span><em>The case</em><em>The room</em><em>Visit</em></span></nav>
+<h1 class="name big"><span class="split foodtext" data-food="img/rolls.jpg">Coffee,</span><span class="split foodtext" data-food="img/rolls.jpg">Tea &amp;</span><span class="split foodtext" data-food="img/rolls.jpg">Empathy</span></h1>
+<p class="under ital">A boutique coffee shop on Railroad Avenue, locally owned and operated.</p>
+<div class="plate"><img src="img/cup.jpg" alt="Latte in a blue and white painted cup and saucer"></div>
+<div class="seal"><svg viewBox="0 0 148 148"><defs><path id="rg" d="M74 74m-58 0a58 58 0 1 1 116 0a58 58 0 1 1-116 0"/></defs><text><textPath href="#rg" textLength="356">106 Google reviews · 4.8 stars · </textPath></text></svg><b class="big">4.8</b></div></section>
+<div class="marq"><div><span>Quiche</span><span>Scones</span><span>Cinnamon rolls</span><span>Iced tea</span><span>Brownies</span><span>Cold brew</span><span>Dirty chai</span><span>Matcha latte</span><span>House lemonade</span><span>Quiche</span><span>Scones</span><span>Cinnamon rolls</span><span>Iced tea</span><span>Brownies</span><span>Cold brew</span><span>Dirty chai</span><span>Matcha latte</span><span>House lemonade</span></div></div>
+<section class="transom"><div class="hold"><div class="leads" id="leads"><div class="sky"><p class="ital">“You’ll get a heavy dose of empathy along with delicious coffee, yummy homemade baked goods, excellent tea selection and a fascinating history lesson of this cool and quirky town.”</p><span class="cap">Kari Grady Grossman, Google review</span></div></div></div></section>
+<section class="room"><h2 class="big">Pull up<span>a chair.</span></h2><p class="say" data-reveal>Colored glass over the door, pendant lamps, deep armchairs, and shelves of pottery and finds to look through while the espresso pours.</p>
+<figure class="a"><img src="img/gm09.jpg" alt="Shelves of pottery, mirrors and gifts under stained glass"></figure><figure class="b"><img src="img/gm06.jpg" alt="Latte, a cookie and a slice of pie on a tray"></figure><figure class="c"><img src="img/gm01.jpg" alt="Pan of iced cinnamon rolls"></figure><figure class="d"><img src="img/gm05.jpg" alt="Pastry case with quiches, scones and rolls"></figure></section>
+<section class="board"><h2 class="big split">On the board</h2><div class="hoverlist"><div><h3 class="ital">Poured over ice</h3><a data-img="img/gm07.jpg">Iced coffee &amp; cold brew</a><a data-img="img/gm07.jpg">Iced latte, mocha, Americano</a><a data-img="img/gm07.jpg">Iced chai latte &amp; dirty chai</a><a data-img="img/gm07.jpg">Iced matcha &amp; matcha latte</a><a>Iced tea &amp; tea latte</a><a>House lemonade</a><a>Italian soda, your choice of flavoring</a><small>Milk options: whole, half and half, oat, almond, coconut.</small></div>
+<div><h3 class="ital">From the case</h3><a data-img="img/gm05.jpg">Quiche</a><a data-img="img/gm05.jpg">Scones</a><a data-img="img/gm01.jpg">Cinnamon rolls</a><a data-img="img/gm06.jpg">Cookies</a><a data-img="img/gm05.jpg">Brownies</a><small>Ask at the counter what came out of the oven today.</small></div></div></section>
+<section class="stay"><div class="pic"><img src="img/gm02.jpg" alt="The storefront lit up at dusk"></div><div class="txt"><h2 class="big">And then it’s evening</h2><p class="ital" style="font-size:27px" data-reveal>“On Fridays they do wine and pasta and turn the coffee shop into a bistro.”</p><p style="margin-top:26px">That’s one Google reviewer’s description. Call ahead to ask what’s cooking this week.</p></div></section>
+<section class="hs kind"><div class="hs-sticky"><div class="hs-track"><div class="sum intro"><b class="big">4.8</b><p class="cap">From 106 Google reviews</p></div>
+<blockquote style="--gl:#27408c"><p class="ital">“We had cinnamon rolls, that you can tell were made with love.”</p><span class="cap">Deanna Lopez</span></blockquote>
+<blockquote style="--gl:#8e2f3a"><p class="ital">“I’m very picky about espresso and I really liked theirs.”</p><span class="cap">Ana Fredlund</span></blockquote>
+<blockquote style="--gl:#4a7446"><p class="ital">“Cute little coffee shop with a sweet cosy atmosphere. Warm and welcoming staff.”</p><span class="cap">Pamela Taylor</span></blockquote>
+<blockquote style="--gl:#96691a"><p class="ital">“I could sit here and chat for hours.”</p><span class="cap">Sara11</span></blockquote></div></div></section>
+<section class="come"><div class="txt"><h2 class="big">Come sit a while</h2><div class="ln"><span>Sunday</span><span>8 AM to 2 PM</span></div><div class="ln"><span>Monday &amp; Tuesday</span><span>8 AM to 4 PM</span></div><div class="ln"><span>Rest of the week</span><span>Give us a call</span></div><div class="ln"><span>Find us</span><span>529 Railroad Ave, Ste C<br>Las Vegas, NM 87701</span></div><a class="btn cap" href="tel:+15053983036">(505) 398-3036</a></div><div class="pic"><img src="img/gm00.jpg" alt="Coffee, Tea and Empathy storefront with stained glass"></div></section>
+<script src="../fx/fx.js"></script>
+<script>
+(()=>{const L=document.getElementById('leads'),c=['#27408c','#2f55b0','#5f8f5b','#d9a441','#8e2f3a','#5b4a8f'],phone=matchMedia('(max-width:820px)').matches,n=phone?36:40,p=[];
+for(let i=0;i<n;i++){const e=document.createElement('i');e.style.setProperty('--g',c[(i*5+(i>>2))%6]);L.appendChild(e);p.push(e)}
+const order=p.map((_,i)=>(i*17)%n),T=document.querySelector('.transom');
+const go=()=>{const r=T.getBoundingClientRect(),k=Math.min(1,Math.max(0,(innerHeight*.5-r.top)/(r.height-innerHeight*.7)));p.forEach((e,i)=>e.classList.toggle('lit',order[i]<k*n))};
+addEventListener('scroll',go,{passive:true});go()})();
+</script></body></html>
