@@ -1,0 +1,101 @@
+<!doctype html><html lang="en"><head><meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Thelma's Kitchen · Eufaula, Alabama</title>
+<link href="https://fonts.googleapis.com/css2?family=Cardo:ital@0;1&family=Be+Vietnam+Pro:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../fx/fx.css">
+<style>
+:root{--turm:#d9a93a;--ox:#64191f;--plum:#3d1b2c;--collard:#2c4635;--yam:#b4552b;--corn:#f7eedb;--ink:#24110f}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--ink);color:var(--ink);font:300 16.5px/1.75 "Be Vietnam Pro",sans-serif}
+a{color:inherit;text-decoration:none}img{display:block;width:100%;object-fit:cover}
+h1,h2,.ca{font-family:Cardo,serif;font-weight:400;line-height:1;letter-spacing:-.025em}
+h1,em{font-style:italic}
+.k{font-size:11.5px;letter-spacing:.2em;text-transform:uppercase;font-weight:500;line-height:1.6}
+.sl{position:sticky;top:0;height:100vh;min-height:640px;overflow:hidden;transform-origin:50% 0;scale:calc(1 - var(--q,0)*.06);filter:brightness(calc(1 - var(--q,0)*.5))}
+
+.door{background:var(--turm);display:grid;grid-template-columns:57fr 43fr}
+.door .lft{position:relative;padding:34px 0 0 4vw;display:flex;flex-direction:column;justify-content:space-between}
+.door nav{position:static!important;padding:0!important;display:flex;gap:32px}
+.door h1{font-size:min(17.4vw,38vh);line-height:.9;letter-spacing:-.05em;color:var(--ink);white-space:nowrap;position:relative;z-index:3;margin-left:-.03em}
+.door h1 .split{padding:.12em .1em .14em .04em;margin:-.12em 0 -.1em}
+.blk{display:flex;gap:9px;perspective:900px;margin-top:10px}
+.blk i{width:min(6.4vw,11.5vh);aspect-ratio:1;border-radius:7px;display:grid;place-items:center;color:var(--corn);font:500 min(3vw,5.4vh)/1 "Be Vietnam Pro",sans-serif;animation:flip 9s calc(var(--n)*.16s + 1.6s) cubic-bezier(.6,0,.2,1) infinite;transition:translate .35s}
+.blk i:hover{translate:0 -12px}@keyframes flip{0%{transform:rotateX(0)}11%,100%{transform:rotateX(360deg)}}
+.door .foot{display:flex;gap:42px;align-items:end;padding:0 4vw 92px 0}.door .foot p{max-width:290px}.door .foot b{display:block;font:400 62px/1 Cardo,serif}
+.door .pic{position:relative;overflow:hidden}.door .pic img{height:112%;object-position:50% 62%}
+.door .pic:after{content:"";position:absolute;inset:22px;border:1px solid rgba(247,238,219,.6);pointer-events:none}
+
+.line{background:var(--ox);color:var(--corn);padding:9vh 4vw 0;display:grid;grid-template-columns:1fr 1fr;gap:5vw}
+.line h2{font-size:clamp(48px,6.2vw,108px)}
+.line .now{margin-top:5vh;border:1px solid rgba(247,238,219,.4);border-radius:26px;padding:34px 38px;min-height:35vh;display:flex;flex-direction:column;justify-content:space-between;gap:20px}
+.line .now p{font:italic 400 clamp(27px,2.9vw,50px)/1.18 Cardo,serif;color:var(--turm);transition:opacity .3s}
+.line .cols{display:grid;grid-template-columns:1fr 1fr;gap:3vw;align-content:start}
+.line li{list-style:none;font:400 clamp(21px,1.75vw,30px)/1.15 Cardo,serif;padding:1.65vh 0;border-top:1px solid rgba(247,238,219,.24);transition:padding .35s,color .35s}
+.line .k{margin-bottom:20px;color:var(--turm)}.line li.on{padding-left:16px;color:var(--turm)}
+
+.fish{background:var(--collard);color:var(--corn)}.fish img{position:absolute;right:0;top:0;width:54%;height:100%;object-position:50% 45%}
+.fish div{position:absolute;left:4vw;top:50%;translate:0 -50%;width:39vw}.fish h2{font-size:clamp(50px,6.5vw,116px)}.fish p{margin:30px 0 14px;max-width:420px}
+
+.table{background:var(--corn);padding-top:9vh}
+.table .hd{display:flex;justify-content:space-between;align-items:end;padding:0 4vw 5vh}.table h2{font-size:clamp(48px,6vw,106px);color:var(--plum)}
+.reel{display:flex;gap:22px;padding-left:4vw;width:max-content;cursor:grab}.reel figure{width:var(--w,25vw)}.reel img{height:52vh;border-radius:3px;pointer-events:none}.reel figcaption{padding-top:12px;color:var(--yam)}
+
+.wall{background:linear-gradient(160deg,#7d2429,#5c161c)}
+.wall h2{position:absolute;left:50%;top:50%;translate:-50% -50%;text-align:center;color:var(--corn);font-size:clamp(50px,6.6vw,118px);width:44vw}
+.fr{position:absolute;width:var(--w,24vw);background:var(--corn);border:11px solid #17100f;outline:1px solid rgba(247,238,219,.25);box-shadow:0 18px 40px rgba(0,0,0,.35);padding:28px 26px;cursor:grab}
+.fr p{font:400 clamp(18px,1.45vw,25px)/1.36 Cardo,serif}.fr .k{display:block;margin-top:14px;color:var(--ox)}
+
+.home{background:var(--turm)}.home>img{position:absolute;left:0;top:0;width:62%;height:100%;object-position:34% 50%}
+.home .sign{position:absolute;right:4vw;top:50%;translate:0 -50%;width:min(43vw,620px);background:var(--corn);padding:50px 48px;border-top:1px solid var(--ox);box-shadow:0 24px 60px rgba(36,17,15,.22);border-radius:3px}
+.home h2{font-size:clamp(44px,4.8vw,80px);color:var(--ox);margin-bottom:26px}.home dl{display:grid;grid-template-columns:92px 1fr}.home dt,.home dd{border-top:1px solid rgba(100,25,31,.22);padding:13px 0}.home dt{padding-top:17px;color:var(--yam)}
+.home .go{display:block;text-align:center;border:1px solid var(--ox);color:var(--ox);padding:15px;margin-top:20px;transition:.3s}.home .go:hover{background:var(--ox);color:var(--corn)}
+
+@media(max-width:820px){
+ .sl{position:relative;height:auto;min-height:0;scale:1;filter:none}
+ .door{display:flex;flex-direction:column-reverse}.door .pic{height:46svh}.door .pic img{height:100%}.door .lft{padding:26px 20px 104px;gap:22px}.door nav{display:none!important}.door h1{font-size:25.5vw}.blk{gap:6px}.blk i{width:calc((100vw - 76px)/7);font-size:6.4vw}.door .foot{padding:8px 0 0;gap:24px}.door .foot b{font-size:50px}
+ .line{display:block;padding:80px 20px}.line h2{font-size:15vw}.line .now{padding:26px 24px;min-height:250px;margin:32px 0 44px}.line .cols{gap:22px}.line li{font-size:21px;padding:13px 0}.line li.on{padding-left:8px}
+ .fish img{position:static;width:100%;height:112vw}.fish div{position:static;translate:none;width:auto;padding:56px 20px 76px}.fish h2{font-size:14vw}
+ .table{padding:80px 0}.table .hd{display:block;padding:0 20px 32px}.table h2{font-size:15vw;margin-bottom:14px}.reelbox{overflow-x:auto}.reel{padding:0 20px;gap:14px}.reel figure{width:74vw}.reel img{height:92vw}
+ .wall{padding:84px 20px;display:flex;flex-direction:column;gap:26px}.wall h2{position:static;translate:none;width:auto;font-size:14.5vw;margin-bottom:16px;order:-1}.fr{position:static;width:88%;transform:none!important}.fr:nth-of-type(even){align-self:flex-end}.fr p{font-size:20px}
+ .home{padding-bottom:104px}.home>img{position:static;width:100%;height:78vw}.home .sign{position:relative;right:auto;translate:none;width:auto;margin:-40px 16px 0;padding:36px 24px}.home h2{font-size:12.5vw}
+}
+</style></head>
+<body data-book="book.html" data-pvlabel="A preview made for Thelma's Kitchen">
+<section class="sl door"><div class="lft"><nav class="k"><a href="#line">The line</a><a href="#table">Plates</a><a href="#wall">Reviews</a><a href="#home">Visit</a></nav>
+<div><h1><span class="split">Thelma’s</span></h1><div class="blk" aria-label="Kitchen"><i style="--n:0;background:#4b2036">K</i><i style="--n:1;background:#b4552b">I</i><i style="--n:2;background:#2c5a45">T</i><i style="--n:3;background:#4b2036">C</i><i style="--n:4;background:#8a2329">H</i><i style="--n:5;background:#b4552b">E</i><i style="--n:6;background:#2c5a45">N</i></div></div>
+<div class="foot"><div><b>4.7</b><span class="k">1,581 Google reviews</span></div><p>Homestyle Southern cuisine on Mack Street in Eufaula, Alabama.</p></div></div>
+<div class="pic"><img src="img/gm02.jpg" data-speed=".04" alt="Ribs, collard greens, sweet potatoes and cornbread at Thelma's Kitchen"></div></section>
+
+<section class="sl line" id="line"><div><h2>Point at what looks <em>good</em></h2><div class="now"><span class="k">Now on your plate</span><p id="plate">Fried chicken with mac n cheese and collard greens.</p><span style="font-size:14.5px">Cafeteria style. What is on the line can change, so come see.</span></div></div>
+<div class="cols" id="cols"><div><div class="k">Meats</div><ul><li>Fried chicken</li><li>Catfish</li><li>BBQ ribs</li><li>Baked chicken</li><li>Pork chops</li><li>Lasagna</li><li>Pig feet</li></ul></div><div><div class="k">Sides</div><ul><li>Mac n cheese</li><li>Collard greens</li><li>Sweet potatoes</li><li>Mashed potatoes</li><li>Lima beans</li><li>Rutabagas</li></ul></div></div></section>
+
+<section class="sl fish"><img src="img/gm08.jpg" alt="Fried catfish, fried chicken, collard greens and mac and cheese"><div><h2>“Get the catfish and collard greens”</h2><p>Good advice. The tartar sauce is homemade, and there is sweet potato pie for after.</p><span class="k">Mackenzie, Google review</span></div></section>
+
+<section class="sl table" id="table"><div class="hd"><h2>Bring your <em>appetite</em></h2><span class="k">Drag along the table</span></div><div class="reelbox"><div class="reel drag">
+<figure><img src="img/gm03.jpg" style="object-position:50% 60%" alt="Yellow rice, mac and cheese, cornbread, fried chicken and ribs"><figcaption class="k">Mac n cheese &amp; yellow rice</figcaption></figure>
+<figure style="--w:38vw"><img src="img/gm05.jpg" style="object-position:30% 78%" alt="A table in the dining room at Thelma's Kitchen"><figcaption class="k">A seat in the dining room</figcaption></figure>
+<figure><img src="img/gm02.jpg" style="object-position:50% 62%" alt="Ribs with greens and sweet potatoes"><figcaption class="k">Ribs, greens, sweet potatoes</figcaption></figure>
+<figure style="--w:30vw"><img src="img/gm08.jpg" style="object-position:50% 48%" alt="Catfish and fried chicken plate"><figcaption class="k">Catfish &amp; fried chicken</figcaption></figure></div></div></section>
+
+<section class="sl wall" id="wall"><h2>Family on the <em>wall</em></h2>
+<div class="fr drag" style="left:4vw;top:8vh;--w:27vw"><p>“The lady in the front welcomed us as if we were at a family member home.”</p><span class="k">Lisa</span></div>
+<div class="fr drag" style="left:39vw;top:6vh;--w:23vw"><p>“True soul food made with love.”</p><span class="k">Edward</span></div>
+<div class="fr drag" style="right:4vw;top:10vh;--w:25vw"><p>“Fried chicken was juicy &amp; tender &amp; crispy”</p><span class="k">Sarah</span></div>
+<div class="fr drag" style="left:7vw;top:58vh;--w:23vw"><p>“The staff was amazing from the story of how the restaurant began”</p><span class="k">Natasha</span></div>
+<div class="fr drag" style="right:6vw;top:55vh;--w:25vw"><p>“Ribs were flavorful, smoked &amp; tender, Mac n cheese was cheesy and homemade.”</p><span class="k">Sarah</span></div></section>
+
+<section class="sl home" id="home"><img src="img/gm00.jpg" alt="The yellow Thelma's Kitchen building in Eufaula"><div class="sign"><h2>Look for the yellow building</h2><dl>
+<dt class="k">Where</dt><dd>26 Mack St, Eufaula, AL 36027</dd>
+<dt class="k">When</dt><dd>Tuesday &amp; Wednesday, 11 AM to 3 PM<br>Saturday, 11 AM to 7 PM<br>Sunday, 11 AM to 5 PM<br>Closed Monday. Thursday &amp; Friday, please call</dd>
+<dt class="k">Call</dt><dd>(334) 232-4546<br>Professional catering available</dd></dl><a class="go k" href="#">Plan your visit</a></div></section>
+<script src="../fx/fx.js"></script>
+<script>
+(()=>{const S=[...document.querySelectorAll('.sl')],[M,D]=[...document.querySelectorAll('#cols ul')].map(u=>[...u.children]),P=document.querySelector('#plate');
+const f=()=>{if(innerWidth<=820)return;S.forEach((s,i)=>{const n=S[i+1];if(n)s.style.setProperty('--q',Math.min(1,Math.max(0,1-n.getBoundingClientRect().top/innerHeight)).toFixed(3))})};
+addEventListener('scroll',f,{passive:true});f();
+let m=0,d=[0,1],k=0,held=0;const low=s=>s.toLowerCase();
+const show=()=>{M.forEach((e,i)=>e.classList.toggle('on',i===m));D.forEach((e,i)=>e.classList.toggle('on',d.includes(i)));P.style.opacity=0;setTimeout(()=>{P.textContent=`${M[m].textContent} with ${low(D[d[0]].textContent)} and ${low(D[d[1]].textContent)}.`;P.style.opacity=1},220)};
+M.forEach((e,i)=>e.addEventListener('mouseenter',()=>{held=Date.now();m=i;show()}));
+D.forEach((e,i)=>e.addEventListener('mouseenter',()=>{held=Date.now();if(!d.includes(i)){d=[d[1],i];show()}}));
+setInterval(()=>{if(Date.now()-held<6000)return;k++;m=k%M.length;d=[k%D.length,(k+1+k%3)%D.length];show()},3000);show()})()
+</script></body></html>
