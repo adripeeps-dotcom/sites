@@ -126,3 +126,18 @@
     }
   }
 })();
+
+/* Visit log: page name, what happened, phone/computer. No cookies, no IP, no personal info.
+   Ignores test robots, and any device where the page was once opened with ?me=1. */
+(() => {
+  if (location.hostname !== 'adripeeps-dotcom.github.io' || location.hash === '#static') return;
+  if (navigator.webdriver || /headless|bot|crawl|spider|preview/i.test(navigator.userAgent)) return;
+  try { if (/[?&]me=1/.test(location.search)) localStorage.setItem('fxme', '1'); if (localStorage.getItem('fxme')) return; } catch (e) {}
+  const p = location.pathname.split('/'), slug = p[2]; if (!slug || p[1] !== 'sites') return;
+  const log = event => { try { fetch('https://script.google.com/macros/s/AKfycbzsqfIclUYvN19joFpF8CL3VmhFatAR1D-NuKHIViAEZuQBk5CC6BTA3V6mxLzg8RgK/exec', { method: 'POST', mode: 'no-cors', keepalive: true,
+    headers: { 'Content-Type': 'text/plain' }, body: JSON.stringify({ visit: slug, event, device: matchMedia('(pointer:coarse)').matches ? 'phone' : 'computer' }) }).catch(() => {}); } catch (e) {} };
+  if (/book\.html$/.test(location.pathname)) { log('booking page'); return; }
+  let secs = 0; const t = setInterval(() => { if (document.visibilityState === 'visible' && ++secs === 2) { clearInterval(t); log('opened'); } }, 1000);
+  let done = false; const go = () => { if (!done && scrollY > innerHeight * .5) { done = true; log('explored'); } };
+  addEventListener('scroll', go, { passive: true });
+})();
