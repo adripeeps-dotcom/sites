@@ -1,0 +1,101 @@
+<!doctype html><html lang="en"><head><meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Just Dandy Apothecary & Cafe · Ketchikan, Alaska</title>
+<link href="https://fonts.googleapis.com/css2?family=Italiana&family=Nunito+Sans:opsz,wght@6..12,300;6..12,400;6..12,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../fx/fx.css">
+<style>
+:root{--dove:#e6e7e2;--paper:#f7f6f0;--dande:#d3ae35;--ink:#25292a;--sage:#8fa79a;--beet:#7c2a47;--rail:#4d5a55}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--dove);color:var(--ink);font:300 17px/1.8 "Nunito Sans",sans-serif}
+a{color:inherit;text-decoration:none}
+.thin{font-family:Italiana,serif;font-weight:400;line-height:.94;letter-spacing:-.015em}
+.lbl{font-size:12px;font-weight:400;letter-spacing:.2em;text-transform:uppercase}
+
+.open{position:relative;height:100vh;min-height:680px;overflow:hidden;background:var(--ink);color:var(--paper)}
+.open::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(24,27,27,.6),rgba(24,27,27,.12) 32%,rgba(24,27,27,.18) 52%,rgba(24,27,27,.86))}
+.open::after{content:"";position:absolute;inset:22px;z-index:2;border:1px solid rgba(211,174,53,.8);pointer-events:none}
+.open nav{position:absolute;z-index:3;top:52px;left:60px;right:60px;display:flex;justify-content:space-between}.open nav u{text-decoration:none;margin-left:34px}
+.open .ttl{position:absolute;z-index:3;left:56px;right:60px;bottom:96px;display:flex;justify-content:space-between;align-items:flex-end;gap:40px}
+.open h1{font-size:clamp(110px,16.4vw,290px)}.open .ttl p{max-width:270px;padding-bottom:34px}
+
+.marq{border-bottom:1px solid rgba(37,41,42,.22);padding:14px 0;line-height:18px;background:var(--paper)}
+.marq span{font-size:13px;letter-spacing:.18em;text-transform:uppercase;padding:0 28px;border-right:1px solid var(--dande)}
+
+.walk{position:relative;height:2050px;margin:0 5vw}
+.walk .w{position:absolute;font-size:clamp(130px,20vw,350px);z-index:2;pointer-events:none}
+.walk .ph{position:absolute;overflow:hidden;border-radius:2px}.walk .ph img{width:100%;height:100%;object-fit:cover;display:block;transition:scale 1.6s}.walk .ph:hover img{scale:1.05}
+.walk .note{position:absolute;max-width:340px;z-index:3}
+
+.chest{background:var(--rail);color:var(--paper);padding:150px 5vw 170px}
+.chest .top{display:flex;justify-content:space-between;align-items:flex-end;gap:60px;margin-bottom:80px}.chest h2{font-size:clamp(70px,9.4vw,170px)}.chest .top p{max-width:340px}
+.drawers{display:grid;grid-template-columns:repeat(3,1fr);gap:86px 14px;padding:14px 14px 90px;border:1px solid rgba(247,246,240,.35);perspective:1400px}
+.dr{position:relative;height:270px;background:#2f3835}
+.dr .in{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 120%,var(--p),color-mix(in srgb,var(--p),#1c2120 72%) 78%);display:flex;justify-content:center;padding-top:26px;font-size:15px;opacity:0;transition:opacity .7s}
+.dr .face{position:absolute;inset:0;background:#dfe0d8;color:var(--ink);border:1px solid rgba(37,41,42,.2);transition:transform 1.1s cubic-bezier(.2,.8,.2,1);display:grid;place-content:center;text-align:center;transform-origin:50% 100%}
+.dr .face b{font:400 33px/1.15 Italiana,serif;border:1px solid var(--dande);background:var(--paper);padding:20px 24px;width:280px}
+.dr .face::after{content:"";width:15px;height:15px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#efd87e,#94751a);margin:24px auto 0}
+.dr.out .in{opacity:1}.dr.out .face{transform:translateY(27%) scale(1.025);box-shadow:0 26px 40px rgba(0,0,0,.35)}
+
+.salad{padding:160px 5vw;background:var(--paper);display:grid;grid-template-columns:1fr 1.7fr;gap:6vw}
+.salad h2{font-size:clamp(64px,7.4vw,130px);margin-bottom:34px}.salad .hoverlist{border-top:1px solid rgba(37,41,42,.3)}
+.salad .it{display:block;border-bottom:1px solid rgba(37,41,42,.3);padding:25px 0 23px;transition:padding .5s,color .5s}.salad .it b{display:block;font:400 clamp(32px,3.3vw,54px)/1.1 Italiana,serif}.salad .it:hover{padding-left:24px;color:var(--beet)}
+
+.signs{position:relative;display:grid;grid-template-columns:1.8fr 1fr;background:var(--dande)}
+.signs .s{overflow:hidden;height:auto;aspect-ratio:1.62}.signs .s img{width:100%;height:100%;object-fit:cover;display:block}
+.signs .q{align-self:center;padding:70px 5vw}.signs .q p{font-size:clamp(32px,3.2vw,52px);line-height:1.16}.signs .q .lbl{display:block;margin-top:30px}
+
+.talk .hs-track{gap:0;padding:0 5vw}.talk .n{flex:0 0 35vw}.talk .n b{display:block;font-size:clamp(200px,26vw,430px);font-weight:400;color:var(--beet)}
+.talk .r{flex:0 0 520px;padding:20px 54px;border-left:1px solid rgba(37,41,42,.3);display:flex;flex-direction:column;justify-content:space-between;min-height:400px}.talk .r p{font-size:34px;line-height:1.22}
+
+.door{position:relative;min-height:100vh;display:flex;align-items:center;justify-content:flex-end;overflow:hidden;padding:90px 6vw}
+.door>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 12%}
+.door .pane{position:relative;width:530px;padding:54px 48px;color:var(--paper);background:rgba(28,33,33,.72);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid rgba(211,174,53,.7);border-radius:3px}
+.door h2{font-size:78px;margin-bottom:30px}.door dl{display:grid;grid-template-columns:110px 1fr}.door dt,.door dd{padding:13px 0;border-top:1px solid rgba(247,246,240,.25)}.door dt.lbl{padding-top:17px}
+.door .btn{display:inline-block;border:1px solid var(--dande);padding:15px 30px;margin-top:26px}
+
+@media(max-width:820px){
+ .open::after{inset:12px}.open nav{padding:0!important;top:36px!important;left:30px!important;right:30px!important}.open nav span+span{display:none}
+ .open .ttl{left:28px;right:28px;bottom:110px;display:block}.open h1{font-size:31vw}.open .ttl p{padding:22px 0 0}
+ .walk{height:auto;margin:0;padding:80px 20px 60px}.walk>*{position:relative!important;left:auto!important;right:auto!important;top:auto!important;width:100%!important}.walk .w{font-size:29vw;margin-bottom:14px}.walk .ph{height:100vw!important;margin-bottom:34px}.walk .note{max-width:none;margin-bottom:44px}
+ .chest{padding:84px 20px 100px}.chest .top{display:block;margin-bottom:44px}.chest h2{font-size:19vw;margin-bottom:24px}.drawers{grid-template-columns:1fr 1fr;gap:64px 9px;padding:9px 9px 66px}.dr{height:200px}.dr .face b{width:142px;font-size:20px;padding:13px 8px}.dr .in{font-size:12.5px;padding-top:15px}.dr .face::after{margin-top:15px}
+ .salad{display:block;padding:84px 20px}.salad h2{font-size:18vw}.salad .hoverlist{margin-top:44px}
+ .signs{display:block}.signs .s{width:100%}.signs .q{padding:60px 20px 70px}
+ .talk .n b{font-size:52vw}.talk .r{padding:10px 24px;min-height:300px!important}.talk .r p{font-size:27px}
+ .door{padding:62vw 14px 100px;background:var(--rail)}.door>img{height:80vw}.door .pane{width:100%;padding:38px 26px}.door h2{font-size:56px}.door dl{grid-template-columns:86px 1fr}
+}
+</style></head>
+<body data-book="book.html" data-pvlabel="A preview made for Just Dandy">
+<section class="open"><div class="kb"><img src="img/h2.jpg" alt="Rice bowl with green onion, sesame and shredded vegetables"><img src="img/h1.jpg" alt="Mango sticky rice on a wooden table"><img src="img/h3.jpg" alt="Lunch bowl and coffee"></div>
+<nav class="lbl"><span>Apothecary &amp; Cafe</span><span><u>Drinks</u><u>Salads</u><u>Find us</u></span></nav><div class="ttl"><h1 class="thin split">Just Dandy</h1><p>Fresh and local food on Main Street in Ketchikan, Alaska.</p></div></section>
+<div class="marq"><div><span>Pineapple teriyaki bowl</span><span>Mango sticky rice</span><span>Matcha latte</span><span>Thai bowls</span><span>Ruby cocoa</span><span>Lavender London fog</span><span>Vegan options</span><span>Pineapple teriyaki bowl</span><span>Mango sticky rice</span><span>Matcha latte</span><span>Thai bowls</span><span>Ruby cocoa</span><span>Lavender London fog</span><span>Vegan options</span></div></div>
+<section class="walk">
+<div class="ph" data-speed=".05" style="left:0;top:170px;width:43vw;height:760px"><img src="img/gm01.jpg" alt="Mango sticky rice with coconut"></div>
+<div class="w thin" data-speed="-.08" style="left:31vw;top:210px;color:var(--beet)">Fresh</div>
+<p class="note" style="right:0;top:640px" data-reveal>“This cafe is amazing. It has very healthy food that is freshly made and very cute decorations.”<br><span class="lbl">Cameron Clifton</span></p>
+<div class="ph" data-speed="-.04" style="right:0;top:880px;width:36vw;height:640px"><img src="img/gm04.jpg" alt="Tofu fresh rolls with two dipping sauces"></div>
+<div class="w thin" data-speed=".07" style="left:3vw;top:1120px;color:var(--rail)">&amp; local</div>
+<div class="ph" data-speed=".03" style="left:8vw;top:1440px;width:41vw;height:470px"><img src="img/gm00.jpg" alt="The bright dining room with plants and big windows"></div></section>
+<section class="chest"><div class="top"><h2 class="thin split">The apothecary</h2><p>Six blends from the drinks board, each poured as a latte in 12 or 16 ounces. Go on, open a drawer.</p></div>
+<div class="drawers"><div class="dr" style="--p:#d99a2b"><div class="in">Chai + turmeric</div><div class="face"><b>Golden Chai</b></div></div><div class="dr" style="--p:#e07f2c"><div class="in">Orange + turmeric</div><div class="face"><b>Golden Orange</b></div></div><div class="dr" style="--p:#a32f4f"><div class="in">Cocoa + beetroot</div><div class="face"><b>Ruby Cocoa</b></div></div><div class="dr" style="--p:#c4486a"><div class="in">Ginger + beetroot</div><div class="face"><b>Ruby Ginger</b></div></div><div class="dr" style="--p:#8dab54"><div class="in">Vanilla maple + matcha</div><div class="face"><b>Vanilla Maple Jade</b></div></div><div class="dr" style="--p:#7c8d4a"><div class="in">Maca, cocoa + matcha</div><div class="face"><b>Maca Cocoa Jade</b></div></div></div></section>
+<section class="salad"><div><h2 class="thin">Salads with a sense of humor</h2><p>Straight from the Dandy Lunch Menu. Or build your own: pick the bases, the toppings and the dressing.</p></div><div class="hoverlist">
+<a class="it"><b>Chop Chop It Like It’s Hot</b>Romaine, coconut bacon, cabbage, carrots, cucumber, avocado, roasted corn, goddess dressing</a>
+<a class="it"><b>Romaine Calm Caesar</b>Romaine, massaged kale, chicken, coconut bacon, parmesan crisps, tomatoes</a>
+<a class="it"><b>Let the Beet Drop</b>Arugula, beets, roasted sweet potatoes, pickled onions, cranberries, pecans, balsamic vinaigrette</a>
+<a class="it"><b>Everyday I’m Brusselin’</b>Shaved brussels sprouts, hemp hearts, cucumber, bell pepper, almonds, sesame ginger dressing</a>
+<a class="it" data-img="img/gm03.jpg"><b>Rice bowls</b>Pineapple teriyaki and Thai are the ones reviewers name</a>
+<a class="it" data-img="img/gm04.jpg"><b>Fresh rolls</b>Crisp vegetables in rice paper, sauces on the side</a>
+<a class="it" data-img="img/gm01.jpg"><b>Mango sticky rice</b>“Delicious &amp; filling,” says one Google reviewer</a></div></section>
+<section class="signs"><div class="s"><img src="img/sign.jpg" alt="The hanging Just Dandy Apothecary and Cafe sign"></div><div class="q"><p class="thin" data-reveal>“You’ll enter a very bright and cozy cafe. The service is quick and friendly...”</p><span class="lbl">Alois Callemyn, Google review</span></div></section>
+<section class="hs talk"><div class="hs-sticky"><div class="hs-track"><div class="n intro"><b class="thin">4.8</b><span class="lbl">78 Google reviews</span></div>
+<div class="r"><p class="thin">“The flavors were delicious, service fantastic, and I want to take them along with us throughout Alaska.”</p><span class="lbl">Rebecca Becker</span></div>
+<div class="r"><p class="thin">“Had the ruby cocoa drink which was delicious. Loved this place.”</p><span class="lbl">Kami Finkel</span></div>
+<div class="r"><p class="thin">“We listened to the owner and got the Thai Bowls and they are delicious!”</p><span class="lbl">Alois Callemyn</span></div>
+<div class="r"><p class="thin">“Also great to support local year round businesses.”</p><span class="lbl">Rebecca Becker</span></div></div></div></section>
+<section class="door"><img src="img/gm08.jpg" alt="Yellow framed front door at 223 Main Street"><div class="pane"><h2 class="thin">Door’s open</h2><dl><dt class="lbl">Hours</dt><dd>Monday to Friday, 10:30 AM to 3 PM</dd><dt class="lbl">Where</dt><dd>223 Main St, in the Heckman Building<br>Ketchikan, AK 99901</dd><dt class="lbl">Ways</dt><dd>Dine in or curbside pickup</dd></dl><a class="btn lbl" href="tel:+19072258280">(907) 225-8280</a></div></section>
+<script src="../fx/fx.js"></script>
+<script>
+(()=>{const d=[...document.querySelectorAll('.dr')];
+const go=()=>d.forEach((e,i)=>{const r=e.getBoundingClientRect();if(!e.matches(':hover'))e.classList.toggle('out',r.top<innerHeight*(.7-(i%3)*.09)&&r.bottom>60)});
+d.forEach(e=>{e.addEventListener('mouseenter',()=>e.classList.toggle('out'))});
+addEventListener('scroll',go,{passive:true});go()})();
+</script></body></html>
