@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en"><head><meta name="robots" content="noindex,nofollow"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Goel Coffee &amp; Cafe | Organic coffee and breakfast in Hillsville, Virginia</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Piazzolla:ital,opsz,wght@0,8..30,400;0,8..30,900;1,8..30,400&family=Lexend:wght@200;300;400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../fx/fx.css">
+<style>
+:root{--slate:#32465a;--chalk:#17191d;--copper:#cf8a5c;--milk:#eee9df;--moss:#b7ba72}
+*{box-sizing:border-box}
+body{margin:0;background:var(--slate);color:var(--milk);font:300 17px/1.7 Lexend,sans-serif}
+h1,h2,h3{font-family:Piazzolla,serif;font-weight:900;margin:0;line-height:.98;letter-spacing:-.02em;word-spacing:.12em}
+p,ul,figure,blockquote{margin:0;padding:0}li{list-style:none}em{font-family:Piazzolla,serif;font-style:italic;font-weight:400;letter-spacing:0}
+.knock{display:inline-block;border:1px solid currentColor;border-radius:40px;padding:14px 28px;color:inherit;text-decoration:none;font-size:12px;font-weight:400;letter-spacing:.16em;text-transform:uppercase}
+
+.morning{position:relative;height:100vh;min-height:660px;overflow:hidden;background:var(--slate)}
+.morning .lamp{position:absolute;inset:0;background:radial-gradient(42vw circle at var(--cx,38vw) var(--cy,40vh),rgba(207,138,92,.42),transparent 68%)}
+.morning h1{position:absolute;z-index:4;left:5vw;top:17vh;font-size:min(25vw,47vh);line-height:.8;padding-top:.06em;--foodsize:760px}
+.morning .sub{position:absolute;z-index:4;left:5.6vw;top:62vh;font-size:36px;line-height:1.2;max-width:15em}
+.morning .slip{position:absolute;z-index:4;left:5.6vw;bottom:7vh;display:flex;gap:30px;align-items:center;font-size:15px}
+.pie{position:absolute;z-index:2;width:98vh;height:98vh;right:-22vh;top:9vh;border-radius:50%;animation:spin 95s linear infinite;filter:drop-shadow(0 40px 60px rgba(10,16,22,.55))}.pie img{width:100%;height:100%;display:block}
+.token{position:absolute;z-index:5;right:58vh;bottom:9vh;width:158px;height:158px}.token svg{width:100%;height:100%;animation:spin 30s linear infinite reverse;background:var(--chalk);border-radius:50%}.token text{font:400 12.4px Lexend,sans-serif;letter-spacing:.17em;fill:var(--milk);text-transform:uppercase}.token b{position:absolute;inset:0;display:grid;place-items:center;font:900 46px Piazzolla,serif;color:var(--copper)}
+
+.thin{background:var(--chalk);border-top:1px solid rgba(238,233,223,.25);border-bottom:1px solid rgba(238,233,223,.25);padding:14px 0;font-size:13px;font-weight:200;letter-spacing:.2em;text-transform:uppercase}.thin span{padding:0 28px}
+
+.why{background:var(--milk);color:var(--chalk);padding:20vh 6vw 16vh;display:grid;grid-template-columns:1.35fr 1fr;gap:8vw;align-items:end}
+.why h2{font-size:8.2vw}.why h2 span{display:block;color:var(--copper)}.why blockquote{font:italic 400 29px/1.4 Piazzolla,serif}.why cite{display:block;font:300 15px Lexend;margin-top:20px}
+
+.tin{position:relative;padding:15vh 0 17vh;background:repeating-linear-gradient(90deg,#77828a 0,#c9d0d3 11px,#8a959c 19px,#5f6a72 26px)}
+.tin::before{content:"";position:absolute;inset:0;background:radial-gradient(26vw circle at var(--cx,50vw) 50%,rgba(255,240,222,.5),transparent 70%),linear-gradient(180deg,rgba(23,25,29,.32),rgba(23,25,29,.02) 40%,rgba(23,25,29,.35));background-attachment:fixed,scroll}
+.tin .pics{position:relative;display:grid;grid-template-columns:1.1fr .8fr 1.25fr .8fr;gap:18px;padding:0 5vw;align-items:center}
+.tin figure{background:var(--chalk);padding:10px;border-radius:3px;box-shadow:0 24px 44px rgba(20,28,34,.4);transition:translate .6s}.tin figure:hover{translate:0 -12px}.tin img{display:block;width:100%;height:46vh;object-fit:cover;border-radius:2px}.tin figure:nth-child(even) img{height:62vh}.tin figcaption{padding:12px 6px 4px;font-size:14px}
+
+.story{background:var(--chalk);padding:18vh 6vw;position:relative;overflow:clip}
+.story .head{display:grid;grid-template-columns:1fr 330px;gap:5vw;align-items:center;margin-bottom:10vh}.story h2{font-size:7vw}
+.story svg{width:100%;overflow:visible}.story path{fill:none;stroke:var(--milk);stroke-width:5;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:calc(1 - var(--draw,1))}.story path.ice{stroke:var(--copper);stroke-width:3}
+.pages{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid rgba(238,233,223,.35)}
+.pages>div{padding:44px 3vw 10px 0}.pages>div+div{border-left:1px solid rgba(238,233,223,.2);padding-left:3vw}
+.pages h3{font-size:39px;color:var(--copper);margin-bottom:8px}.pages em{font-size:19px;opacity:.85}.pages ul{margin-top:26px}.pages li{padding:13px 0;border-top:1px solid rgba(238,233,223,.17);transition:color .3s,padding .4s}.pages li:hover{color:var(--moss);padding-left:10px}
+
+.cup{display:grid;grid-template-columns:44vw 1fr;min-height:100vh}.cup>img{width:100%;height:100%;object-fit:cover}.cup>div{align-self:center;padding:10vh 7vw}.cup h2{font-size:6vw;margin-bottom:28px}.cup p{font-size:19px;max-width:28em}.flav{display:flex;flex-wrap:wrap;gap:10px;margin-top:34px}.flav li{border:1px solid rgba(238,233,223,.5);border-radius:40px;padding:8px 18px;font-size:15px;transition:background .3s,color .3s}.flav li:hover{background:var(--copper);color:var(--chalk)}
+
+.hs-sticky{background:var(--copper);color:var(--chalk)}.hs-track{align-items:stretch}.tot{flex:0 0 30vw;align-self:center}.tot b{display:block;font:900 15vw/.85 Piazzolla,serif;letter-spacing:-.04em}
+.leaf{flex:0 0 35vw;min-height:46vh;background:var(--milk);border-radius:3px;padding:44px 40px;display:flex;flex-direction:column;justify-content:space-between}.leaf p{font:italic 400 28px/1.38 Piazzolla,serif}.leaf span{font-size:14px;padding-top:24px}
+
+.pull{position:relative;background:var(--slate);padding:0 0 12vh}.pull>img{display:block;width:100%;height:66vh;object-fit:cover;object-position:50% 60%}
+.pull .row{display:grid;grid-template-columns:1.1fr 1fr 1fr;gap:5vw;padding:9vh 6vw 0}.pull h2{font-size:5vw}.pull .row p+p{margin-top:16px}
+@media(max-width:820px){
+ .morning{height:100svh}.morning .lamp{background:radial-gradient(90vw circle at 80% 70%,rgba(207,138,92,.4),transparent 70%)}.morning h1{left:16px;top:64px;font-size:39vw;--foodsize:420px}.morning .sub{left:20px;right:20px;top:calc(72px + 39vw);font-size:26px}.morning .slip{left:20px;bottom:92px;display:block}.morning .slip span{display:none}
+ .pie{width:82vw;height:82vw;right:-26vw;top:auto;bottom:22px}.token{width:110px;height:110px;right:20px;bottom:84px}.token b{font-size:32px}.morning .knock{background:var(--chalk);border-color:var(--chalk)}
+ .why{display:block;padding:90px 20px}.why h2{font-size:17vw;margin-bottom:40px}.why blockquote{font-size:24px}
+ .tin{padding:50px 0}.tin .pics{grid-template-columns:1fr 1fr;gap:12px;padding:0 14px}.tin img,.tin figure:nth-child(even) img{height:54vw}
+ .story{padding:80px 20px}.story .head{display:block;margin-bottom:50px}.story h2{font-size:14vw}.story svg{width:56vw;margin:34px auto 0;display:block}.pages{display:block;border:0}.pages>div,.pages>div+div{padding:34px 0 10px;border-left:0;border-top:1px solid rgba(238,233,223,.35)}
+ .cup{display:block}.cup>img{height:112vw}.cup>div{padding:64px 20px 80px}.cup h2{font-size:14vw}
+ .hs-track{scroll-padding-left:20px}.tot b{font-size:34vw}.leaf{padding:30px 26px}.leaf p{font-size:23px}
+ .pull{padding-bottom:120px}.pull>img{height:64vw}.pull .row{display:block;padding:54px 20px 0}.pull h2{font-size:12vw}.pull .row>div{margin-top:30px}
+}
+</style></head>
+<body data-book="book.html" data-pvlabel="A preview made for Goel Coffee">
+<header class="morning"><div class="lamp"></div><h1 class="split foodtext" data-food="img/gm01.jpg">Goel</h1><p class="sub"><em>Organic coffee, breakfast, lunch and something sweet in Hillsville.</em></p><div class="slip"><a class="knock" href="tel:+15403001831">(540) 300-1831</a><span>Drive through or stay a while</span></div>
+<div class="pie"><img src="img/pie.webp" alt="A pepperoni personal pizza"></div><div class="token"><svg viewBox="0 0 160 160"><defs><path id="o" d="M80 80m-60 0a60 60 0 1 1 120 0a60 60 0 1 1 -120 0"/></defs><text><textPath href="#o" textLength="368">83 Google reviews · Hillsville VA · </textPath></text></svg><b>4.8</b></div></header>
+<div class="marq thin"><div><span>Cinnamon rolls</span><span>Campfire latte</span><span>Huckleberry smoothie</span><span>Matcha</span><span>Chai</span><span>Lemonade</span><span>Butter pecan frappe</span><span>Cinnamon rolls</span><span>Campfire latte</span><span>Huckleberry smoothie</span><span>Matcha</span><span>Chai</span><span>Lemonade</span><span>Butter pecan frappe</span></div></div>
+<section class="why"><h2 data-reveal>Organic, fair trade, <span>made by hand</span></h2><blockquote data-reveal>“What I love most about this place is the fact that the owner Janice cares about the health of others.”<cite>The Marcum Tribe, on Google</cite></blockquote></section>
+<section class="tin"><div class="pics"><figure><img src="img/gm01.jpg" alt="Chocolate chip cookies"><figcaption>Chocolate chip cookies</figcaption></figure><figure><img src="img/gm04.jpg" alt="A chocolate frappe with whipped cream"><figcaption>Whipped, drizzled, domed</figcaption></figure><figure><img src="img/gm06.jpg" alt="A toasted wrap cut in half"><figcaption>Toasted and tucked</figcaption></figure><figure><img src="img/gm05.jpg" alt="An iced coffee with the Goel label"><figcaption>Iced, for the road</figcaption></figure></div></section>
+<section class="story" id="story"><div class="head"><h2>The menu reads like a good book</h2><svg viewBox="0 0 330 230" aria-hidden="true"><path pathLength="1" d="M165 118c8-8 22 2 16 15c-8 16-36 14-44-4c-10-24 14-46 42-44c36 3 54 36 40 64c-16 32-66 38-98 16c-36-26-34-78 6-100c44-24 104-10 126 30c18 34 8 76-22 98"/><path class="ice" pathLength="1" d="M58 170c20 34 70 48 122 44c30-2 52-10 66-22"/><path class="ice" pathLength="1" d="M130 34c-12-14 12-20 0-34M166 26c-12-14 12-20 0-34M202 34c-12-14 12-20 0-34"/></svg></div>
+<div class="pages"><div><h3>Chapter One</h3><em>Breakfast</em><ul><li>Egg, cheese and bacon</li><li>Egg, cheese and ham</li><li>Egg, cheese and sausage</li><li>Croissant, wrap, house-made or gluten free bun</li></ul></div><div><h3>The Great Story</h3><em>Lunch</em><ul><li>Turkey club</li><li>Toasted wraps</li><li>Personal pizza, cheese or pepperoni</li><li>Sandwiches come with a bag of chips</li></ul></div><div><h3>The Delights</h3><em>The sweet ending</em><ul><li>Organic cinnamon rolls</li><li>Chocolate chip cookies</li><li>Gluten free brownie</li></ul></div></div></section>
+<section class="cup"><img src="img/gm04.jpg" alt="Chocolate frappe on the cafe counter"><div><h2>Pick a flavor</h2><p>Lattes, frappes, smoothies, matcha and chai, all organic and non-GMO. Here is a start.</p><ul class="flav"><li>Caramel</li><li>Butter Pecan</li><li>Lavender</li><li>Toasted Marshmallow</li><li>Hazelnut</li><li>White Chocolate</li><li>Cinnamon</li><li>Campfire</li><li>Huckleberry</li></ul></div></section>
+<section class="hs"><div class="hs-sticky"><div class="hs-track"><div class="tot"><b>4.8</b>from 83 Google reviews</div><div class="leaf"><p>“Janice’s homemade organic cinnamon rolls were melt in your mouth wonderful”</p><span>Gina Frye, on Google</span></div><div class="leaf"><p>“Great coffee and food served in a clean, comfortable and friendly atmosphere!”</p><span>Richard Marquette, on Google</span></div><div class="leaf"><p>“The egg, cheese &amp; sausage on a homemade bun was delicious”</p><span>Katelyn Stevens, on Google</span></div><div class="leaf"><p>“Each time I go home, I’ll make it a point to go here and start trying something new every time.”</p><span>Happybird, on Google</span></div></div></div></section>
+<section class="pull"><img src="img/gm07.jpg" alt="The slate blue Goel Coffee building with its window signs"><div class="row"><h2>Pull in or pull through</h2><div><p>43 Sylvatus Hwy<br>Hillsville, VA 24343</p><p>Look for the work by local artists inside.</p></div><div><p>Monday to Saturday<br>7:30 am to 1 pm</p><p><a class="knock" href="tel:+15403001831">Call the cafe</a></p></div></div></section>
+<script src="../fx/fx.js"></script>
+<script>
+(()=>{const s=document.getElementById('story'),f=()=>{const r=s.getBoundingClientRect();s.style.setProperty('--draw',Math.max(0,Math.min(1,(innerHeight*.72-r.top)/(innerHeight*.75))).toFixed(3))};addEventListener('scroll',f,{passive:true});f()})();
+</script></body></html>
