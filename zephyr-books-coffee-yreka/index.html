@@ -1,0 +1,128 @@
+<!doctype html><html lang="en"><head><meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Zephyr Books &amp; Coffee · Yreka, California</title>
+<link href="https://fonts.googleapis.com/css2?family=Philosopher:ital@0;1&family=Assistant:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../fx/fx.css">
+<style>
+:root{--sage:#7f9d8d;--moss:#2c3d35;--awn:#b04f39;--kraft:#cfb596;--ox:#4d211c;--glow:#e8b05c;--page:#f4efe3}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--moss);color:var(--moss);font:300 18px/1.65 Assistant,sans-serif}
+img{display:block;width:100%;height:100%;object-fit:cover}a{color:inherit;text-decoration:none}ul{list-style:none}
+h1,h2,.ph{font-family:Philosopher,serif;font-weight:400;line-height:1;letter-spacing:-.02em}
+h2{font-size:clamp(50px,6vw,104px)}
+.sm{font:400 12px/1.5 Assistant,sans-serif;letter-spacing:.2em;text-transform:uppercase}
+.leaf{position:sticky;top:0;height:100vh;min-height:660px;overflow:hidden}
+.leaf>div{position:absolute;inset:0;transform:scale(calc(1 - var(--g,0)*.06)) translateY(calc(var(--g,0)*-3vh));filter:brightness(calc(1 - var(--g,0)*.5))}
+
+.front>div{background:var(--sage);display:grid;grid-template-columns:1.12fr 1fr}
+.awning{position:absolute;z-index:3;left:0;right:0;top:0;height:92px;background:linear-gradient(#bd5b43,var(--awn));color:var(--page);display:flex;justify-content:space-between;align-items:center;padding:0 52px}
+.awning nav{position:static;display:flex;gap:36px}
+.flaps{position:absolute;z-index:3;left:0;right:0;top:92px;display:flex;height:44px}
+.flaps i{flex:1;background:var(--awn);border-right:1px solid rgba(77,33,28,.35);border-top:1px solid rgba(77,33,28,.3);border-radius:0 0 50% 50%/0 0 14px 14px;transform-origin:50% 0;animation:breeze 5.5s ease-in-out infinite;animation-delay:calc(var(--n)*.13s)}
+@keyframes breeze{0%,55%,100%{transform:none}18%{transform:skewX(-7deg) scaleY(.9)}32%{transform:skewX(4deg) scaleY(1.05)}44%{transform:skewX(-2deg)}}
+.front .say{align-self:end;padding:0 40px 104px 52px;color:var(--page)}
+.front h1{font-size:min(17.4vw,38vh);line-height:.8;margin-left:-.04em}
+.front .amp{font-size:min(4.6vw,9.6vh);font-style:italic;margin:3vh 0 3.4vh}
+.front .say p{max-width:440px}
+.front .win{overflow:hidden}.front .win img{object-position:50% 60%;transform:scale(1.08) translate(calc((var(--mx,.5) - .5)*-22px),calc((var(--my,.5) - .5)*-14px));transition:transform .5s ease-out}
+
+.wall>div{background:#dfe0d0 radial-gradient(circle at 26% 0,rgba(232,176,92,.5),transparent 34%) ;display:grid;grid-template-columns:.95fr 2.4fr;gap:4vw;padding:0 52px}
+.wall .hd{align-self:center}.wall .hd p{margin-top:24px;max-width:300px}
+.rolls{display:grid;grid-template-columns:repeat(3,1fr);gap:2.6vw;padding-top:7vh;align-items:start}
+.roll{position:relative}.roll:nth-child(2){margin-top:5vh}.roll:nth-child(3){margin-top:-1vh}
+.roll:before,.roll .tube{content:"";position:relative;z-index:2;display:block;height:11px;margin:0 -10px;background:linear-gradient(#7d4633,#4a211a);border-radius:2px;box-shadow:0 5px 10px rgba(44,61,53,.25)}
+.sheet{height:0;overflow:hidden;transition:height 2s cubic-bezier(.3,.7,.2,1)}
+.roll:nth-child(2) .sheet{transition-delay:.25s}.roll:nth-child(3) .sheet{transition-delay:.5s}
+.sheet>ul{background:linear-gradient(90deg,rgba(77,33,28,.13),transparent 9%,transparent 91%,rgba(77,33,28,.13)),var(--kraft);padding:0 26px;color:var(--ox)}
+.sheet li{font:400 clamp(20px,min(1.75vw,3.3vh),30px)/1.62 Philosopher,serif;border-bottom:1px solid rgba(77,33,28,.16);transition:.3s}.sheet li:hover{padding-left:9px}
+.sheet li.sm{font:400 12px/1.5 Assistant;padding:26px 0 14px;letter-spacing:.17em}.sheet li:last-child{border:0;padding-bottom:20px}
+.roll .tube{height:15px;border-radius:8px}
+
+.nook>div{color:var(--page)}
+.nook img{position:absolute;inset:0;object-position:60% 50%;filter:brightness(calc(.3 + var(--lit,1)*.62)) saturate(calc(.6 + var(--lit,1)*.45))}
+.nook .dim{position:absolute;inset:0;background:linear-gradient(90deg,rgba(24,30,26,.86),rgba(24,30,26,.5) 42%,transparent 72%)}
+.nook blockquote{position:absolute;left:52px;bottom:17vh;max-width:min(53vw,860px)}
+.nook blockquote .ph{font-size:clamp(46px,5.5vw,96px);line-height:1.04;margin-bottom:30px}
+
+.bake>div{background:var(--ox);color:var(--page);display:grid;grid-template-columns:.72fr 1.5fr}
+.bake .pic{overflow:hidden}.bake .pic img{object-position:50% 100%}
+.bake .r{display:flex;flex-direction:column;justify-content:space-between;padding:9vh 52px 11vh 5vw;min-width:0}
+.bake .r p{max-width:430px;margin-top:20px}
+.spines{display:flex;align-items:flex-end;gap:3px;border-bottom:13px solid #7d4633;height:52vh}
+.spines b{flex:1 1 0;height:var(--h);background:var(--c);color:var(--t,var(--page));writing-mode:vertical-rl;transform:none;display:flex;align-items:center;justify-content:space-between;padding:22px 0;font:400 clamp(19px,min(1.7vw,3.2vh),28px)/1.1 Philosopher,serif;border-radius:3px 3px 0 0;box-shadow:inset 7px 0 9px -7px rgba(255,255,255,.3),inset -8px 0 10px -6px rgba(0,0,0,.4);transition:transform .5s cubic-bezier(.2,.85,.2,1)}
+.spines b:after{content:"";width:46%;height:16px;border:solid currentColor;border-width:1px 0;opacity:.55}
+.spines b:hover{transform:translateY(-22px)}.spines b.lean{transform:rotate(5deg);transform-origin:0 100%;margin:0 30px 0 4px}.spines b.lean:hover{transform:rotate(2deg) translateY(-22px)}
+
+.shop>div{background:var(--page);padding-top:8vh}
+.shop .hd{display:flex;justify-content:space-between;align-items:end;padding:0 52px 5vh}.shop .hd p{max-width:290px}
+.walk{display:flex;gap:22px;height:58vh;padding:0 52px;overflow-x:auto;scrollbar-width:none;cursor:grab}.walk::-webkit-scrollbar{display:none}
+.walk figure{flex:none;display:flex;flex-direction:column}.walk img{width:auto;height:calc(58vh - 44px);border-radius:2px;pointer-events:none;user-select:none}
+.walk figcaption{padding-top:12px;font-size:16px}
+
+.cards>div{background:var(--awn);color:var(--page)}
+.cards h2{position:absolute;left:52px;top:9vh;font-size:min(31vw,62vh);line-height:.75;letter-spacing:-.06em}
+.cards h2+p{position:absolute;left:56px;bottom:15vh;max-width:250px}
+.slip{position:absolute;width:25.5vw;background:var(--page);color:var(--moss);padding:24px 28px 26px;border-radius:3px;box-shadow:0 12px 34px rgba(77,33,28,.32);cursor:grab}
+.slip .sm{display:flex;justify-content:space-between;color:var(--awn);border-bottom:1px solid var(--awn);padding-bottom:12px}
+.slip q{display:block;quotes:"“" "”";font:400 clamp(21px,1.75vw,29px)/38px Philosopher,serif;background:repeating-linear-gradient(transparent 0 37px,rgba(127,157,141,.45) 37px 38px);margin-top:10px}
+.s1{left:41vw;top:9vh;rotate:-1.6deg}.s2{right:52px;top:13vh;rotate:1.3deg}.s3{left:37vw;top:51vh;rotate:1deg}.s4{right:7vw;top:55vh;rotate:-1.1deg}
+
+.door>div{background:var(--moss);color:var(--page);display:grid;grid-template-columns:1.15fr 1fr}
+.door .in3{align-self:center;padding:0 52px 50px 5vw}.door h2{margin-bottom:4.5vh}
+.door dl{display:grid;grid-template-columns:130px 1fr;font-size:19px}.door dl>*{border-top:1px solid rgba(244,239,227,.2);padding:11px 0}.door dt{padding-top:16px!important;color:var(--glow)}
+.door .walkin{display:inline-block;margin-top:30px;border:1px solid var(--glow);color:var(--glow);padding:15px 30px;transition:.35s}.door .walkin:hover{background:var(--glow);color:var(--moss)}
+
+@media(max-width:820px){
+ .leaf{position:relative;height:auto;min-height:0}.leaf>div{position:relative;transform:none;filter:none}
+ .awning{height:66px;padding:0 20px;justify-content:center}.awning nav{display:none!important}.flaps{top:66px;height:30px}.flaps i:nth-child(n+13){display:none}
+ .front>div{display:flex;flex-direction:column;min-height:100svh}.front .say{padding:132px 20px 34px}.front h1{font-size:29vw}.front .amp{font-size:9.6vw;margin:16px 0 18px}.front .win{flex:1;min-height:92vw;position:relative}.front .win img{position:absolute;inset:0}
+ .wall>div{display:block;padding:76px 20px 84px}.wall .hd p{max-width:none;margin:16px 0 44px}.rolls{display:block;padding:0 10px}.roll:nth-child(n){margin:0 0 46px}.sheet li{font-size:25px}.roll .sheet{transition-delay:0s!important}
+ h2{font-size:14vw}
+ .nook>div{height:100svh}.nook img{object-position:72% 50%}.nook .dim{background:linear-gradient(transparent 12%,rgba(24,30,26,.9) 72%)}.nook blockquote{left:20px;right:20px;bottom:100px;max-width:none}.nook blockquote .ph{font-size:11.4vw;margin-bottom:18px}
+ .bake>div{display:block}.bake .pic{height:96vw}.bake .r{padding:56px 20px 76px;display:block}
+ .spines{height:auto;flex-direction:column;align-items:center;margin-top:44px;gap:2px}.spines b,.spines b.lean{writing-mode:horizontal-tb;flex:none;width:var(--h);height:58px;padding:0 18px;margin:0;font-size:21px;border-radius:2px;transform:none}.spines b:after{width:14px;height:58%;border-width:0 1px}.spines b:nth-child(2n){align-self:flex-start;margin-left:6px}.spines b:nth-child(3n){align-self:flex-end}
+ .shop>div{padding:76px 0 80px}.shop .hd{display:block;padding:0 20px 30px}.shop .hd p{margin-top:16px;max-width:none}.walk{height:112vw;padding:0 20px;gap:12px}.walk img{height:calc(112vw - 44px);max-width:84vw}
+ .cards>div{padding:76px 20px 84px}.cards h2,.cards h2+p,.slip{position:static;width:auto;rotate:0deg}.cards h2{font-size:46vw}.cards h2+p{margin:26px 0 34px;max-width:none}.slip{margin-bottom:14px;padding:20px}.slip q{font-size:23px}
+ .door>div{display:block}.door .im{height:96vw}.door .in3{padding:60px 20px 128px}.door dl{grid-template-columns:104px 1fr}
+}
+</style></head>
+<body data-book="book.html" data-pvlabel="A preview made for Zephyr Books &amp; Coffee">
+<section class="leaf front"><div>
+<div class="awning"><span class="sm">328 W Miner Street, Yreka</span><nav class="sm"><a href="#wall">Menu</a><a href="#shop">The shop</a><a href="#cards">Reviews</a><a href="#door">Visit</a></nav></div><div class="flaps"></div>
+<div class="say"><h1 class="split">Zephyr</h1><div class="ph amp">Books &amp; Coffee</div><p>An independent bookstore with new and used books, locally roasted coffee, and organic baked goods.</p></div>
+<div class="win"><img src="img/gm05.jpg" alt="The front window of Zephyr Books and Coffee with cafe tables on the sidewalk"></div></div></section>
+
+<section class="leaf wall" id="wall"><div><div class="hd"><h2>Read the walls first</h2><p>The menu hangs behind the counter on long paper scrolls. Beans come from Northbound Coffee Roasters in Mount Shasta.</p></div>
+<div class="rolls"><div class="roll"><div class="sheet"><ul><li class="sm">Hot coffee drinks</li><li>Espresso</li><li>Americano</li><li>French Press</li><li>Macchiato</li><li>Cappuccino</li><li>Latte</li><li>Mocha</li><li>Breve</li><li>Red Eye</li></ul></div><div class="tube"></div></div>
+<div class="roll"><div class="sheet"><ul><li class="sm">Cold coffee drinks</li><li>Cold Brew</li><li>Nitro</li><li>Mocha</li><li>Latte</li><li>Breve</li></ul></div><div class="tube"></div></div>
+<div class="roll"><div class="sheet"><ul><li class="sm">Hot or cold tea drinks</li><li>Organic Tea</li><li>London Fog</li><li>Arnold Palmer</li><li>Masala Chai</li><li>Ginger Turmeric Chai</li><li>Spicy Masala Chai</li></ul></div><div class="tube"></div></div></div></div></section>
+
+<section class="leaf nook"><div><img src="img/gm08.jpg" alt="Leather sofa, a lit lamp and plants in front of full bookshelves"><div class="dim"></div><blockquote><div class="ph">“You come in and don't want to leave.”</div><span class="sm">Osnat Emanuel, Google review</span></blockquote></div></section>
+
+<section class="leaf bake"><div><div class="pic"><img src="img/gm09.jpg" alt="Muffins on a blue tray in the bakery case"></div><div class="r"><div><h2>A shelf you can eat</h2><p>“Heavenly fresh scones that just came out of the oven,” as one guest put it. Pull one down.</p></div>
+<div class="spines"><b style="--h:86%;--c:#7f9d8d">Fresh Scones</b><b style="--h:73%;--c:#cfb596;--t:#4d211c">Cowboy Cookie</b><b style="--h:97%;--c:#2c3d35">Chocolate-Filled Coffee Cake</b><b style="--h:68%;--c:#b04f39">Muffins</b><b style="--h:90%;--c:#e8b05c;--t:#4d211c">Tuna Salad w/ Crackers</b><b class="lean" style="--h:94%;--c:#f4efe3;--t:#4d211c">Iced Salted Caramel Latte</b><b style="--h:78%;--c:#5f7d8a">Cookies</b></div></div></div></section>
+
+<section class="leaf shop" id="shop"><div><div class="hd"><h2>Take the long way to the counter</h2><p>New books, used books, some board games and a chair or two. Drag to wander.</p></div>
+<div class="walk"><figure><img src="img/gm03.jpg" alt="The long room with bookshelves down one side and the counter down the other"><figcaption>Shelves on the left, coffee on the right</figcaption></figure><figure><img src="img/gm06.jpg" alt="A doorway framed by stacked books beside a velvet armchair"><figcaption>The doorway made of books</figcaption></figure><figure><img src="img/gm04.jpg" alt="The counter with paper scroll menus and copper pendant lamps"><figcaption>The counter</figcaption></figure><figure><img src="img/gm01.jpg" alt="Leather armchairs under paintings and a mirror ball"><figcaption>Mirror ball included</figcaption></figure><figure><img src="img/gm07.jpg" alt="Folding chairs and tables outside the window"><figcaption>A table on Miner Street</figcaption></figure></div></div></section>
+
+<section class="leaf cards" id="cards"><div><h2>4.7</h2><p>From 300 Google reviews. Move the cards around, nobody will shush you.</p>
+<div class="slip drag s1"><div class="sm"><span>Borrower</span><span>Zach Lam</span></div><q>The coffee was good, but the scones... some of the best I've ever had!!!</q></div>
+<div class="slip drag s2"><div class="sm"><span>Borrower</span><span>Cherry Mexa</span></div><q>Lovely coffee shop and bookstore, it was warm and had the coziest vibes.</q></div>
+<div class="slip drag s3"><div class="sm"><span>Borrower</span><span>Rob Sherman</span></div><q>Great service, friendly warm atmosphere. A gem!</q></div>
+<div class="slip drag s4"><div class="sm"><span>Borrower</span><span>Juli S.</span></div><q>Zephyr is the kind of place I would become a regular at.</q></div></div></section>
+
+<section class="leaf door" id="door"><div><div class="im"><img src="img/gm00.jpg" alt="The green Zephyr building with its red awning and hanging flower baskets"></div><div class="in3"><h2>Under the red awning</h2><dl><dt class="sm">Address</dt><dd>328 W Miner St, Yreka, CA 96097</dd><dt class="sm">Mon to Wed</dt><dd>7 AM to 5:30 PM</dd><dt class="sm">Thu &amp; Fri</dt><dd>Give us a call for hours</dd><dt class="sm">Saturday</dt><dd>8 AM to 4 PM</dd><dt class="sm">Sunday</dt><dd>10 AM to 3 PM</dd><dt class="sm">Phone</dt><dd>(530) 598-2584</dd></dl><a class="walkin sm" href="#">Get directions</a></div></div></section>
+<script src="../fx/fx.js"></script>
+<script>
+(()=>{const D=document,all=s=>[...D.querySelectorAll(s)],lim=x=>Math.max(0,Math.min(1,x));
+D.querySelector('.flaps').innerHTML=Array.from({length:26},(_,n)=>`<i style="--n:${n}"></i>`).join('');
+const L=all('.leaf'),nook=D.querySelector('.nook');
+const tick=()=>{const v=innerHeight,ph=innerWidth<=820;L.forEach((l,i)=>{if(!ph&&L[i+1])l.style.setProperty('--g',lim(1-L[i+1].getBoundingClientRect().top/v).toFixed(3))});
+nook.style.setProperty('--lit',lim((1-nook.getBoundingClientRect().top/v-.35)*1.7).toFixed(3))};
+addEventListener('scroll',tick,{passive:true});addEventListener('resize',tick);tick();
+const o=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){const s=x.target.querySelector('.sheet');s.style.height=s.scrollHeight+'px';setTimeout(()=>{s.style.transition='none';s.style.height='auto'},2800);o.unobserve(x.target)}}),{threshold:0,rootMargin:'0px 0px -35% 0px'});all('.roll').forEach(r=>o.observe(r));
+const w=D.querySelector('.walk');let from=null,at=0;
+w.addEventListener('pointerdown',e=>{if(e.pointerType=='mouse'){from=e.clientX;at=w.scrollLeft}});
+addEventListener('pointermove',e=>{if(from===null)return;const dx=e.clientX-from;if(Math.abs(dx)>5)window.__dragged=true;w.scrollLeft=at-dx});
+addEventListener('pointerup',()=>from=null)})()
+</script></body></html>
