@@ -1,0 +1,104 @@
+<!doctype html><html lang="en"><head><meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Scapes Cafe &amp; Bakery · Mount Vernon, Maine</title>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;1,6..72,300&family=Albert+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../fx/fx.css">
+<style>
+:root{--sap:#4d6a37;--white:#f7f6f1;--lake:#2d4650;--mist:#c8d5d6;--berry:#4a3560;--crust:#c08748;--pine:#1c2b26}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--white);color:var(--pine);font:300 17px/1.75 "Albert Sans",sans-serif}
+a{color:inherit;text-decoration:none}img{display:block;width:100%;object-fit:cover}
+h1,h2,.nr{font-family:Newsreader,serif;font-weight:300;line-height:.96;letter-spacing:-.045em}
+.sc{font-size:11px;font-weight:500;letter-spacing:.24em;text-transform:uppercase}
+
+.shore{position:relative;height:100vh;min-height:640px;overflow:hidden;background:var(--lake);color:var(--white)}
+.shore .land{position:absolute;left:0;right:0;top:0;height:66%;overflow:hidden}
+.shore .land .kb img{object-position:50% 34%}
+.shore .land:after{content:"";position:absolute;inset:0;background:linear-gradient(rgba(28,43,38,.5),transparent 34%,rgba(28,43,38,.5))}
+.shore .water{position:absolute;left:0;right:0;top:66%;bottom:0;overflow:hidden;background:var(--lake)}
+.shore .water .mir{position:absolute;left:-2%;width:104%;top:0;height:66vh;transform:scaleY(-1);object-position:50% 34%;opacity:.42;filter:url(#rip) saturate(.6)}
+.shore .water:after{content:"";position:absolute;inset:0;background:linear-gradient(rgba(45,70,80,.25),var(--lake) 88%)}
+.shore h1{position:absolute;left:0;right:0;text-align:center;top:66%;font-size:min(27vw,50vh);line-height:.72;transform:translateY(-100%);z-index:3;padding-bottom:.035em}
+.shore .echo{position:absolute;left:0;right:0;text-align:center;top:66%;z-index:2;font:300 min(27vw,50vh)/.72 Newsreader,serif;letter-spacing:-.045em;transform:scaleY(-1);opacity:.32;filter:url(#rip);padding-bottom:.035em}
+.shore .upr{position:absolute;z-index:4;top:30px;left:4vw;right:4vw;display:flex;justify-content:space-between}.shore .upr div{display:flex;gap:34px}
+.shore .btm{position:absolute;z-index:4;left:4vw;right:4vw;bottom:84px;display:flex;justify-content:space-between;align-items:end}.shore .btm p{max-width:330px}.shore .btm b{font:300 62px/.8 Newsreader,serif;display:block;margin-bottom:14px;text-align:right}
+
+.sill{border-block:1px solid var(--sap);color:var(--sap)}.sill .marq span{padding:14px 28px;font-size:12.5px;letter-spacing:.24em;text-transform:uppercase;font-weight:400}
+
+.walk{position:relative;height:235vh;overflow:clip}
+.walk .wd1{position:absolute;font:300 21vw/.8 Newsreader,serif;letter-spacing:-.06em;color:var(--sap);white-space:nowrap}
+.walk figure{position:absolute;overflow:hidden}.walk figure img{height:100%}
+.walk p{position:absolute;width:26vw;font:300 clamp(23px,2vw,33px)/1.35 Newsreader,serif}
+
+.purple{position:relative;height:210vh}
+.purple .hld{position:sticky;top:0;height:100vh;overflow:hidden;display:grid;grid-template-columns:1fr 1fr;align-items:center;padding:0 4vw;background:color-mix(in srgb,var(--berry) calc(var(--p,0)*100%),#efe6d4);color:color-mix(in srgb,var(--white) calc(var(--p,0)*100%),var(--pine))}
+.purple h2{font-size:clamp(58px,7.4vw,132px)}.purple .hld p{max-width:400px;margin-top:28px}
+.mug{width:min(40vw,70vh);justify-self:center}
+
+.case{background:var(--pine);color:var(--white);padding:16vh 4vw}
+.case .hd{display:flex;justify-content:space-between;align-items:end;margin-bottom:8vh}.case h2{font-size:clamp(58px,8.4vw,150px)}.case .hd p{max-width:280px;color:var(--mist)}
+.case .it2{display:grid;grid-template-columns:1.1fr 1.4fr 60px;gap:30px;align-items:baseline;border-top:1px solid rgba(200,213,214,.24);padding:22px 0;transition:.4s;color:var(--mist)}
+.case .it2 b{font:300 clamp(28px,3vw,50px)/1.05 Newsreader,serif;letter-spacing:-.025em;color:var(--white);transition:.4s}.case .it2 .sc{text-align:right;color:var(--crust)}
+.case .it2:hover{background:rgba(247,246,241,.05);padding-inline:20px}.case .it2:hover b{color:var(--crust)}
+
+.notes{background:var(--mist)}.notes .hs-track{gap:0;align-items:flex-end;height:74vh;padding-right:8vw!important}
+.notes .hd2{flex:none;width:40vw;align-self:flex-start}.notes h2{font-size:clamp(60px,8vw,144px);color:var(--lake)}
+.notes blockquote{flex:none;width:31vw;padding:0 3vw 0 26px;border-left:1px solid var(--lake)}
+.notes blockquote:nth-child(odd){align-self:center}.notes blockquote p{font:300 italic clamp(25px,2.3vw,38px)/1.28 Newsreader,serif;margin-bottom:22px}
+
+.door{position:relative;min-height:100vh;display:grid;grid-template-columns:1fr 1fr;background:var(--sap);color:var(--white)}
+.door .ph{position:relative;overflow:hidden}.door .ph img{position:absolute;inset:0;height:100%;object-position:50% 30%}
+.door .inf{padding:12vh 4vw 15vh 6vw;align-self:center}.door h2{font-size:clamp(58px,6.6vw,118px);margin-bottom:6vh}
+.door .gl{background:rgba(247,246,241,.09);border:1px solid rgba(247,246,241,.3);backdrop-filter:blur(10px);padding:14px 30px;position:relative}
+.door .gl div{display:grid;grid-template-columns:130px 1fr;padding:15px 0;border-top:1px solid rgba(247,246,241,.2)}.door .gl div:first-child{border:0}
+.door .ct{display:inline-block;margin-top:34px;padding:16px 32px;border:1px solid var(--white);transition:.3s}.door .ct:hover{background:var(--white);color:var(--sap)}
+
+@media(max-width:820px){
+ .shore{height:100svh}.shore .upr{left:20px;right:20px;top:22px}.shore .upr div{display:none}.shore .land,.shore .water{height:auto}.shore .land{height:58%}.shore .water,.shore h1,.shore .echo{top:58%}.shore h1,.shore .echo{font-size:35vw}.shore .land .kb img{object-position:62% 50%}
+ .shore .btm{left:20px;right:20px;bottom:86px;gap:20px}.shore .btm p{font-size:15px;line-height:1.5}.shore .btm b{font-size:48px}.shore .btm .sc{font-size:9px;letter-spacing:.14em;text-align:right;display:block;line-height:1.6}
+ .walk{height:auto;padding:76px 20px 60px;display:flex;flex-direction:column;gap:24px}.walk .wd1,.walk figure,.walk p{position:static;width:auto!important}.walk .wd1{font-size:21vw}.walk figure{height:104vw!important}.walk p{font-size:25px}
+ .purple{height:190vh}.purple .hld{height:100svh;grid-template-columns:1fr;align-content:center;padding:0 20px 60px;gap:26px}.purple h2{font-size:15.5vw}.purple .hld p{margin-top:16px}.mug{width:66vw}
+ .case{padding:80px 20px}.case .hd{display:block;margin-bottom:36px}.case h2{font-size:17vw}.case .hd p{margin-top:18px}.case .it2{grid-template-columns:1fr;gap:6px}.case .it2 .sc{display:none}.case .it2 b{font-size:32px}
+ .notes .hs-track{height:auto;align-items:center;scroll-padding-left:20px}.notes h2{font-size:16vw}.notes blockquote{padding-right:20px}.notes blockquote p{font-size:27px}
+ .door{display:block}.door .ph{height:112vw}.door .inf{padding:60px 20px 120px}.door h2{font-size:15vw;margin-bottom:30px}.door .gl{margin:0;padding:10px 20px}.door .gl div{grid-template-columns:96px 1fr}
+}
+</style></head>
+<body data-book="book.html" data-pvlabel="A preview made for Scapes Cafe &amp; Bakery">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="rip" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="turbulence" baseFrequency=".006 .07" numOctaves="2" seed="4" result="n"/><feDisplacementMap id="dm" in="SourceGraphic" in2="n" scale="26" xChannelSelector="R" yChannelSelector="G"/></filter></svg>
+<section class="shore"><div class="land"><div class="kb"><img src="img/gm03.jpg" alt="The white storefront and green door of Scapes, with flower boxes"><img src="img/gm05.jpg" alt="Pie, bagels and blueberry lemon muffins on the counter"></div></div><div class="water"><img class="mir" src="img/gm03.jpg" alt=""></div><h1>Scapes</h1><div class="echo" aria-hidden="true">Scapes</div>
+<div class="upr sc"><span>Cafe &amp; Bakery, Mount Vernon</span><div><a href="#case">Menu</a><a href="#notes">Reviews</a><a href="#door">Visit</a></div></div>
+<div class="btm"><p>On the shore of Minnehonk Lake, in beautiful downtown Mount Vernon, Maine.</p><div><b>4.9</b><span class="sc">187 Google reviews</span></div></div></section>
+<div class="sill"><div class="marq"><div><span>Sourdough</span><span>Blueberry lemon muffins</span><span>Lobster &amp; spinach quiche</span><span>Jalapeño cheddar bagels</span><span>Kolaches</span><span>French toast</span><span>Pie</span><span>Speckled Ax coffee</span><span>Sourdough</span><span>Blueberry lemon muffins</span><span>Lobster &amp; spinach quiche</span><span>Jalapeño cheddar bagels</span><span>Kolaches</span><span>French toast</span><span>Pie</span><span>Speckled Ax coffee</span></div></div></div>
+
+<section class="walk"><div class="wd1" style="left:3vw;top:12vh" data-speed=".1">Come in for</div><figure style="right:4vw;top:34vh;width:44vw;height:62vh" data-speed=".05"><img src="img/gm02.jpg" alt="Ham and bacon quiche and lobster and spinach quiche on stands"></figure><p style="left:4vw;top:58vh" data-speed="-.03">A long glass case of cookies, quiches, pastries, cupcakes, bars and cakes meets you at the door.</p>
+<figure style="left:4vw;top:104vh;width:33vw;height:84vh" data-speed=".09"><img src="img/gm06.jpg" alt="Sandwich on fresh sourdough with golden home fries"></figure><div class="wd1" style="right:3vw;top:122vh;color:var(--crust)" data-speed="-.07">the bread</div><figure style="right:9vw;top:158vh;width:30vw;height:58vh" data-speed=".06"><img src="img/gm09.jpg" alt="A pressed sandwich with slaw"></figure></section>
+
+<section class="purple" id="purple"><div class="hld"><div><h2>Yes, the latte is purple</h2><p>That’s the blueberry sauce. It’s homemade, it goes in the coffee, and it is very much Maine.</p></div>
+<svg class="mug" viewBox="0 0 400 400" aria-hidden="true"><defs><clipPath id="cu"><circle cx="180" cy="200" r="128"/></clipPath></defs><path d="M318 160C390 150 392 252 318 242" fill="none" stroke="#f7f6f1" stroke-width="24"/><circle cx="180" cy="200" r="154" fill="#f7f6f1"/><g clip-path="url(#cu)"><circle cx="180" cy="200" r="130" fill="#b98a5c"/><g class="sw" style="transform-origin:180px 200px;transform:rotate(calc(var(--p,0)*420deg)) scale(calc(.35 + var(--p,0)*1.5))"><path d="M180 200C180 170 220 165 232 192C246 228 208 262 168 254C116 242 104 180 138 146C186 100 268 130 284 194" fill="none" stroke="#6a4a88" stroke-width="30" stroke-linecap="round"/><path d="M180 200C182 220 156 222 148 200C142 168 178 146 210 156C254 172 262 232 226 264" fill="none" stroke="#ead9c4" stroke-width="13" stroke-linecap="round"/></g><circle cx="180" cy="200" r="130" fill="#7d5c99" style="opacity:calc(var(--p,0)*.45)"/></g></svg></div></section>
+
+<section class="case" id="case"><div class="hd"><h2>From the case<br>&amp; the kitchen</h2><p>Order at the register, then find a table by the windows.</p></div><div class="hoverlist">
+<div class="it2" data-img="img/gm07.jpg"><b>Lobster Omelet</b><span>With toast from their own bread</span><span class="sc">Eggs</span></div>
+<div class="it2"><b>French Toast</b><span>“Simply outstanding,” says one guest</span><span class="sc">Eggs</span></div>
+<div class="it2" data-img="img/gm06.jpg"><b>Turkey Club</b><span>Roasted turkey, applewood bacon, avocado, rosemary mayo, fresh sourdough</span><span class="sc">Lunch</span></div>
+<div class="it2" data-img="img/gm04.jpg"><b>Steak Sandwich</b><span>Bistro filet, pickled onions, sprouts, horseradish cheddar spread, jalapeño cheddar bagel</span><span class="sc">Lunch</span></div>
+<div class="it2"><b>Tarragon Chicken Salad</b><span>Cranberry, red onion, cucumber, tomato, cheddar, greens</span><span class="sc">Lunch</span></div>
+<div class="it2" data-img="img/gm02.jpg"><b>Quiche</b><span>Ham &amp; bacon, or lobster &amp; spinach</span><span class="sc">Case</span></div>
+<div class="it2" data-img="img/gm05.jpg"><b>Blueberry Lemon Muffins</b><span>Beside the biscuits, bagels and pies</span><span class="sc">Case</span></div>
+<div class="it2"><b>Not Your Average Blondie</b><span>Chocolate chunks and walnuts, two inches thick</span><span class="sc">Case</span></div></div></section>
+
+<section class="notes hs" id="notes"><div class="hs-sticky"><div class="hs-track"><div class="hd2"><h2>Worth the drive</h2></div>
+<blockquote><p>“We drove 45 minutes two days in a row to eat here. Highly recommend!”</p><span class="sc">Jonathan</span></blockquote>
+<blockquote><p>“The absolute best pastries. Their pies are to die for!”</p><span class="sc">Arabella</span></blockquote>
+<blockquote><p>“I had a wonderful lobster omelet that was perfectly prepared.”</p><span class="sc">L Fitzgerald</span></blockquote>
+<blockquote><p>“From the moment we arrived, the staff made us feel like special guests.”</p><span class="sc">Ausaf</span></blockquote>
+<blockquote><p>“Nice folks, amazing breads, sandwiches, and pastries - love this place!”</p><span class="sc">Google review</span></blockquote></div></div></section>
+
+<section class="door" id="door"><div class="ph"><img src="img/gm00.jpg" alt="The sap green front door under the Scapes sign" data-speed=".02"></div><div class="inf"><h2>Look for the green door</h2><div class="gl"><div><span class="sc">Find us</span><span>366 Pond Rd, Mt Vernon, ME 04352</span></div><div><span class="sc">Winter</span><span>Thursday to Sunday, 7 AM to 3 PM<br>Holidays, please call</span></div><div><span class="sc">Call</span><span>(207) 293-8080</span></div><div><span class="sc">Or</span><span>Take it to go</span></div></div><a class="ct sc" href="#">Plan your visit</a></div></section>
+<script src="../fx/fx.js"></script>
+<script>
+(()=>{const P=document.querySelector('#purple'),d=document.querySelector('#dm'),H=document.querySelector('.shore');
+const f=()=>{const r=P.getBoundingClientRect(),v=innerHeight;P.style.setProperty('--p',Math.min(1,Math.max(0,(-r.top/(r.height-v)-.08)/.7)).toFixed(3))};
+addEventListener('scroll',f,{passive:true});f();
+if(matchMedia('(pointer:fine)').matches&&location.hash!=='#static'){let k=0,tx=.5;addEventListener('mousemove',e=>tx=e.clientX/innerWidth);
+setInterval(()=>{if(H.getBoundingClientRect().bottom<0||document.hidden)return;k+=.07;d.setAttribute('scale',(24+Math.sin(k)*13+tx*22).toFixed(1))},66)}})()
+</script></body></html>
